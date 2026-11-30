@@ -75,7 +75,7 @@ export default function CartDrawer({
   const buildWhatsAppMessage = () => {
     if (!cartEntries.length) return '';
     const lines = [
-      '¡Hola! Quiero hacer el siguiente pedido desde el catálogo web (Bogotá):',
+      'Hola, quiero realizar el siguiente pedido en Attréa (Bogotá):',
       ''
     ];
     cartEntries.forEach(({ product, qty }) => {
@@ -122,27 +122,27 @@ export default function CartDrawer({
         className="cart-drawer"
         role="dialog"
         aria-modal="true"
-        aria-label="Mi Bolsa Glam"
+        aria-label="Bolsa de Pedido Attréa"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="drawer-header">
           <h3 className="font-youth">
-            <ShoppingBag size={19} color="#ff2a85" />
-            <span>Mi Bolsa Glam</span>
+            <ShoppingBag size={18} color="var(--secondary)" />
+            <span>Mi Bolsa Attréa</span>
             {totalItems > 0 && <span className="count-badge">{totalItems}</span>}
           </h3>
           <button className="icon-close-btn" onClick={onClose} type="button" aria-label="Cerrar">
-            <X size={17} />
+            <X size={16} />
           </button>
         </div>
 
         <div className="bogota-cart-notice">
           <span style={{ display: 'inline-flex', alignItems: 'center', gap: 5 }}>
-            <MapPin size={14} color="#ff2a85" />
+            <MapPin size={13} color="var(--secondary)" />
             Envíos exclusivos en <strong>Bogotá</strong>
           </span>
-          <span style={{ display: 'inline-flex', alignItems: 'center', gap: 4, fontSize: 11, opacity: 0.85 }}>
-            <Sparkles size={13} color="#8b5cf6" />
+          <span style={{ display: 'inline-flex', alignItems: 'center', gap: 4, fontSize: 11, color: 'var(--text-muted)' }}>
+            <Sparkles size={12} color="var(--secondary)" />
             Tonos por WhatsApp
           </span>
         </div>
@@ -150,12 +150,12 @@ export default function CartDrawer({
         <div className="drawer-body">
           {cartEntries.length === 0 ? (
             <div style={{ textAlign: 'center', padding: '48px 16px', color: 'var(--text-muted)' }}>
-              <ShoppingBag size={42} color="#ff2a85" style={{ opacity: 0.5, marginBottom: 10 }} />
-              <strong style={{ color: 'var(--text)', fontSize: 16, display: 'block', marginBottom: 6 }}>
+              <ShoppingBag size={38} color="var(--primary)" style={{ opacity: 0.6, marginBottom: 10 }} />
+              <strong style={{ color: 'var(--text)', fontSize: 15, fontWeight: 500, display: 'block', marginBottom: 6 }}>
                 Tu bolsa está vacía
               </strong>
-              <p style={{ margin: 0, fontSize: 13.5 }}>
-                Elige tus productos favoritos del catálogo y envía tu pedido directo a nuestro WhatsApp en Bogotá.
+              <p style={{ margin: 0, fontSize: 13 }}>
+                Selecciona tus productos del catálogo para enviar tu pedido por WhatsApp en Bogotá.
               </p>
             </div>
           ) : (
@@ -172,34 +172,34 @@ export default function CartDrawer({
                 <div style={{ display: 'flex', alignItems: 'center', gap: 4 }}>
                   <button
                     className="icon-close-btn"
-                    style={{ width: 27, height: 27 }}
+                    style={{ width: 26, height: 26 }}
                     onClick={() => onUpdateQty(product.id, qty - 1)}
                     type="button"
                     aria-label="Disminuir cantidad"
                   >
-                    <Minus size={13} />
+                    <Minus size={12} />
                   </button>
-                  <span style={{ minWidth: 20, textAlign: 'center', fontWeight: 800, fontSize: 13 }}>
+                  <span style={{ minWidth: 20, textAlign: 'center', fontWeight: 500, fontSize: 12.5 }}>
                     {qty}
                   </span>
                   <button
                     className="icon-close-btn"
-                    style={{ width: 27, height: 27 }}
+                    style={{ width: 26, height: 26 }}
                     onClick={() => onUpdateQty(product.id, qty + 1)}
                     type="button"
                     aria-label="Aumentar cantidad"
                   >
-                    <Plus size={13} />
+                    <Plus size={12} />
                   </button>
                   <button
                     className="icon-close-btn"
-                    style={{ width: 27, height: 27, color: '#ef4444' }}
+                    style={{ width: 26, height: 26, color: 'var(--text-muted)' }}
                     onClick={() => onUpdateQty(product.id, 0)}
                     type="button"
                     title="Eliminar"
                     aria-label="Eliminar producto"
                   >
-                    <Trash2 size={13} />
+                    <Trash2 size={12} />
                   </button>
                 </div>
               </div>
@@ -211,13 +211,13 @@ export default function CartDrawer({
           <div className="drawer-footer">
             <div className="checkout-field">
               <label>
-                <User size={12} style={{ verticalAlign: 'middle', marginRight: 4 }} />
+                <User size={11} style={{ verticalAlign: 'middle', marginRight: 4 }} />
                 Tu Nombre *
               </label>
               <input
                 type="text"
                 className="checkout-input"
-                placeholder="Ej: Valentina Gómez"
+                placeholder="Ej. Valentina Gómez"
                 value={customerName}
                 onChange={handleNameChange}
               />
@@ -225,7 +225,7 @@ export default function CartDrawer({
 
             <div className="checkout-field">
               <label>
-                <CreditCard size={12} style={{ verticalAlign: 'middle', marginRight: 4 }} />
+                <CreditCard size={11} style={{ verticalAlign: 'middle', marginRight: 4 }} />
                 Método de pago preferido
               </label>
               <div className="payment-chips">
@@ -238,7 +238,7 @@ export default function CartDrawer({
                       className={`pay-chip ${paymentMethod === pm.id ? 'selected' : ''}`}
                       onClick={() => handlePaymentSelect(pm.id)}
                     >
-                      <Icon size={13} />
+                      <Icon size={12} />
                       <span>{pm.label}</span>
                     </button>
                   );
@@ -247,28 +247,28 @@ export default function CartDrawer({
             </div>
 
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', paddingTop: 2 }}>
-              <span style={{ fontWeight: 700, fontSize: 14 }}>Total estimado:</span>
-              <strong style={{ fontSize: 20, color: 'var(--primary)', fontWeight: 800 }}>
+              <span style={{ fontWeight: 400, fontSize: 13.5 }}>Total estimado:</span>
+              <strong style={{ fontSize: 19, color: 'var(--secondary)', fontWeight: 500 }}>
                 {formatCOP(totalAmount)}
               </strong>
             </div>
 
             <button className="btn-whatsapp-order" onClick={handleSendWhatsApp} type="button">
-              <MessageCircle size={17} />
-              Pedir por WhatsApp (Bogotá)
+              <MessageCircle size={16} />
+              Solicitar pedido por WhatsApp (Bogotá)
             </button>
 
             <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 8 }}>
               <button className="pill-btn" onClick={handleCopyList} type="button" style={{ padding: '6px 10px' }}>
-                <Copy size={13} /> Copiar lista
+                <Copy size={12} /> Copiar resumen
               </button>
               <button
                 className="pill-btn"
                 onClick={onClearCart}
                 type="button"
-                style={{ color: '#ef4444', padding: '6px 10px' }}
+                style={{ color: 'var(--text-muted)', padding: '6px 10px' }}
               >
-                <Trash2 size={13} /> Vaciar bolsa
+                <Trash2 size={12} /> Vaciar bolsa
               </button>
             </div>
           </div>

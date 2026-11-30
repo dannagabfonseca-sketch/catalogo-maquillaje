@@ -8,12 +8,12 @@ import {
   Sun,
   Moon,
   MapPin,
-  Sparkles,
   MessageCircle,
   CheckCircle2,
   ArrowUp,
   SlidersHorizontal,
   ShieldCheck,
+  ChevronLeft,
   ChevronRight,
   ChevronDown
 } from 'lucide-react';
@@ -37,14 +37,16 @@ export default function StoreFront({
   const [onlyFavorites, setOnlyFavorites] = useState(false);
   const [sortBy, setSortBy] = useState('brand');
 
-  // Progressive rendering limits for fast DOM performance
-  const [visibleBrandsCount, setVisibleBrandsCount] = useState(6);
+  // Progressive rendering limits
+  const [visibleBrandsCount, setVisibleBrandsCount] = useState(8);
   const [visibleFlatCount, setVisibleFlatCount] = useState(48);
 
   const catStripRef = useRef(null);
+  const brandStripRef = useRef(null);
+  const catalogStartRef = useRef(null);
 
   useEffect(() => {
-    setVisibleBrandsCount(6);
+    setVisibleBrandsCount(8);
     setVisibleFlatCount(48);
   }, [searchQuery, selectedCat, selectedBrand, onlyAvailable, onlyFavorites, sortBy]);
 
@@ -111,7 +113,7 @@ export default function StoreFront({
       return copy;
     });
     if (nextQty === 1 && !cart[productId]) {
-      showToast('Agregado a tu bolsa Glam');
+      showToast('Agregado a tu bolsa Attréa');
     }
   };
 
@@ -193,25 +195,42 @@ export default function StoreFront({
     setSortBy('brand');
   };
 
-  const hasActiveFilters =
-    Boolean(searchQuery) ||
+  // Hide Hero automatically whenever the user selects a brand, category, search query, or filter
+  const isFilteringCatalog =
+    Boolean(searchQuery.trim()) ||
     selectedCat !== 'all' ||
     Boolean(selectedBrand) ||
     onlyAvailable ||
-    onlyFavorites ||
-    sortBy !== 'brand';
+    onlyFavorites;
+
+  const hasActiveFilters = isFilteringCatalog || sortBy !== 'brand';
+
+  const scrollStrip = (ref, delta) => {
+    if (ref.current) {
+      ref.current.scrollBy({ left: delta, behavior: 'smooth' });
+    }
+  };
+
+  const handleSelectCategory = (catId) => {
+    setSelectedCat(catId);
+    if (catId !== 'all') {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  };
+
+  const handleSelectBrand = (brandName) => {
+    const next = selectedBrand === brandName ? '' : brandName;
+    setSelectedBrand(next);
+    if (next) {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  };
 
   const handleQuickProductWa = (product) => {
     const msg = product.outOfStock
-      ? `¡Hola! Vi *${product.name}* (${product.brand}) como Agotado en la web de Bogotá. ¿Sabes cuándo vuelve a llegar?`
-      : `¡Hola! Estoy en Bogotá y me interesa pedir: *${product.name}* (${product.brand}) — ${formatCOP(product.price)}.`;
+      ? `Hola, vi *${product.name}* (${product.brand}) como Agotado en el catálogo de Attréa Bogotá. ¿Sabes cuándo vuelve a estar disponible?`
+      : `Hola, estoy en Bogotá y me interesa pedir de Attréa: *${product.name}* (${product.brand}) — ${formatCOP(product.price)}.`;
     window.open(`https://wa.me/${DEFAULT_WHATSAPP}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
-  };
-
-  const scrollCategoriesRight = () => {
-    if (catStripRef.current) {
-      catStripRef.current.scrollBy({ left: 260, behavior: 'smooth' });
-    }
   };
 
   const renderProductCard = (product) => {
@@ -241,7 +260,7 @@ export default function StoreFront({
             type="button"
             aria-label="Favorito"
           >
-            <Heart size={16} fill={isFav ? '#ff2a85' : 'none'} />
+            <Heart size={15} fill={isFav ? 'currentColor' : 'none'} />
           </button>
         </div>
 
@@ -257,7 +276,7 @@ export default function StoreFront({
 
           <div className="card-price-row">
             <span className="card-price">{formatCOP(product.price)}</span>
-            {hasShades && <span className="card-tone-hint">Tonos x WA</span>}
+            {hasShades && <span className="card-tone-hint">Tonos por WA</span>}
           </div>
 
           <div className="card-actions">
@@ -281,7 +300,7 @@ export default function StoreFront({
                 type="button"
                 onClick={() => updateCartQty(product.id, 1)}
               >
-                <ShoppingBag size={14} /> Agregar
+                <ShoppingBag size={13} /> Agregar
               </button>
             )}
 
@@ -292,7 +311,7 @@ export default function StoreFront({
               title="Consultar o pedir directo por WhatsApp"
               aria-label="Pedir por WhatsApp"
             >
-              <MessageCircle size={16} />
+              <MessageCircle size={15} />
             </button>
           </div>
         </div>
@@ -305,12 +324,12 @@ export default function StoreFront({
       {/* Top Banner Bogotá */}
       <div className="top-bogota-bar">
         <span className="bogota-pill">
-          <MapPin size={12} /> SOLO BOGOTÁ
+          <MapPin size={11} /> Solo Bogotá
         </span>
-        <span>Envíos en toda Bogotá · Elige tus productos y acordamos los tonos por WhatsApp</span>
+        <span>Envíos exclusivos en Bogotá · Selección de tonos y atención personalizada por WhatsApp</span>
       </div>
 
-      {/* Compact Sticky Header */}
+      {/* Sticky Header with Attréa Logo & Navigable Category/Brand Strips */}
       <header className="navbar">
         <div className="navbar-inner">
           <div className="nav-top">
@@ -320,24 +339,20 @@ export default function StoreFront({
                 resetFilters();
                 window.scrollTo({ top: 0, behavior: 'smooth' });
               }}
+              title="Volver al inicio"
             >
-              <div className="brand-icon">
-                <Sparkles size={20} />
+              <div className="attrea-logo-box">
+                <img src="/images/attrea-logo.jpg" alt="Attréa" className="attrea-logo-img" />
               </div>
-              <div className="brand-text">
-                <strong>Glam Bogotá</strong>
-                <span>
-                  <MapPin size={10} color="#ff2a85" /> Maquillaje & Skincare
-                </span>
-              </div>
+              <span className="brand-subtitle">Bogotá · Maquillaje & Skincare</span>
             </div>
 
             <div className="search-box">
-              <Search size={16} className="search-ico" />
+              <Search size={15} className="search-ico" />
               <input
                 type="search"
                 className="search-input"
-                placeholder="Buscar rubor, labial, Atenea, Trendy, Bioaqua..."
+                placeholder="Buscar producto, marca o categoría (ej. rubor, Atenea, Trendy)..."
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
               />
@@ -360,7 +375,7 @@ export default function StoreFront({
                 onClick={() => setOnlyAvailable(!onlyAvailable)}
                 title="Mostrar solo disponibles"
               >
-                <CheckCircle2 size={15} />
+                <CheckCircle2 size={14} />
                 <span className="hide-mobile-text">Disponibles</span>
               </button>
 
@@ -370,7 +385,7 @@ export default function StoreFront({
                 onClick={() => setOnlyFavorites(!onlyFavorites)}
                 title="Ver mis favoritos"
               >
-                <Heart size={15} fill={onlyFavorites ? '#fff' : 'none'} />
+                <Heart size={14} fill={onlyFavorites ? '#fff' : 'none'} />
                 <span className="count-badge">{favCount}</span>
               </button>
 
@@ -381,7 +396,7 @@ export default function StoreFront({
                 title="Cambiar tema claro/oscuro"
                 aria-label="Cambiar tema"
               >
-                {theme === 'dark' ? <Sun size={15} /> : <Moon size={15} />}
+                {theme === 'dark' ? <Sun size={14} /> : <Moon size={14} />}
               </button>
 
               <button
@@ -389,22 +404,31 @@ export default function StoreFront({
                 className="pill-btn pill-btn-primary"
                 onClick={() => setIsCartOpen(true)}
               >
-                <ShoppingBag size={15} />
+                <ShoppingBag size={14} />
                 <span>Bolsa</span>
                 <span className="count-badge">{cartSummary.totalQty}</span>
               </button>
             </div>
           </div>
 
-          {/* Categories Strip with Scroll Button */}
+          {/* Categories Strip with Left & Right Subtle Arrows */}
           <div className="strip-container">
+            <button
+              type="button"
+              className="strip-scroll-btn"
+              onClick={() => scrollStrip(catStripRef, -260)}
+              title="Categorías anteriores"
+              aria-label="Deslizar categorías a la izquierda"
+            >
+              <ChevronLeft size={14} />
+            </button>
             <div className="filter-row" ref={catStripRef}>
               {CATEGORIES.map((cat) => (
                 <button
                   key={cat.id}
                   type="button"
                   className={`chip ${selectedCat === cat.id ? 'active' : ''}`}
-                  onClick={() => setSelectedCat(cat.id)}
+                  onClick={() => handleSelectCategory(cat.id)}
                 >
                   <span>{cat.label}</span>
                   <small>({categoryCounts[cat.id] || 0})</small>
@@ -414,97 +438,135 @@ export default function StoreFront({
             <button
               type="button"
               className="strip-scroll-btn"
-              onClick={scrollCategoriesRight}
-              title="Deslizar categorías"
-              aria-label="Ver más categorías"
+              onClick={() => scrollStrip(catStripRef, 260)}
+              title="Más categorías"
+              aria-label="Deslizar categorías a la derecha"
             >
-              <ChevronRight size={16} />
+              <ChevronRight size={14} />
+            </button>
+          </div>
+
+          {/* Brands Strip with Left & Right Subtle Arrows */}
+          <div className="strip-container">
+            <button
+              type="button"
+              className="strip-scroll-btn"
+              onClick={() => scrollStrip(brandStripRef, -280)}
+              title="Marcas anteriores"
+              aria-label="Deslizar marcas a la izquierda"
+            >
+              <ChevronLeft size={14} />
+            </button>
+            <div className="filter-row" ref={brandStripRef}>
+              <button
+                type="button"
+                className={`chip brand-chip ${selectedBrand === '' ? 'active' : ''}`}
+                onClick={() => setSelectedBrand('')}
+              >
+                Todas las marcas
+              </button>
+              {brandsList.map((b) => (
+                <button
+                  key={b.name}
+                  type="button"
+                  className={`chip brand-chip ${selectedBrand === b.name ? 'active' : ''}`}
+                  onClick={() => handleSelectBrand(b.name)}
+                >
+                  <span>{b.name}</span>
+                  <small>({b.count})</small>
+                </button>
+              ))}
+            </div>
+            <button
+              type="button"
+              className="strip-scroll-btn"
+              onClick={() => scrollStrip(brandStripRef, 280)}
+              title="Ver más marcas"
+              aria-label="Deslizar marcas a la derecha"
+            >
+              <ChevronRight size={14} />
             </button>
           </div>
         </div>
       </header>
 
       {/* Main Content */}
-      <main className="main-container">
-        {/* Compact Youthful Hero */}
-        <section className="hero-banner">
-          <div className="hero-content">
-            <div className="hero-badges">
-              <span className="youth-tag bogota">
-                <MapPin size={12} /> Envíos exclusivos en Bogotá
-              </span>
-              <span className="youth-tag">
-                <Sparkles size={12} /> +{products.length} Productos Originales
-              </span>
+      <main className="main-container" ref={catalogStartRef}>
+        {/* Elegant Hero Banner — Automatically hidden when a brand, category, or search is active */}
+        {!isFilteringCatalog && (
+          <section className="hero-banner">
+            <div className="hero-content">
+              <div className="hero-badges">
+                <span className="youth-tag bogota">
+                  <MapPin size={11} /> Envíos exclusivos en Bogotá
+                </span>
+                <span className="youth-tag">
+                  Catálogo Oficial · {products.length} Productos
+                </span>
+              </div>
+
+              <h1>
+                Colección de maquillaje & cuidado facial, <span>entregas en Bogotá</span>
+              </h1>
+
+              <p>
+                Explora nuestra selección de marcas originales como Atenea, Trendy, Ani-K, Montoc, Engol y Bioaqua.
+                Agrega tus productos a la bolsa y finaliza tu pedido directamente por WhatsApp para acordar tonos y entrega.
+              </p>
+
+              <div className="hero-steps">
+                <div className="step-pill">
+                  <span className="step-num">1</span> Selecciona tus productos
+                </div>
+                <div className="step-pill">
+                  <span className="step-num">2</span> Indica tu método de pago
+                </div>
+                <div className="step-pill">
+                  <span className="step-num">3</span> Confirmamos tonos por WhatsApp
+                </div>
+              </div>
+
+              <div className="hero-cta-row">
+                <button
+                  type="button"
+                  className="pill-btn pill-btn-primary"
+                  style={{ padding: '10px 18px', fontSize: 12.5 }}
+                  onClick={() => setIsCartOpen(true)}
+                >
+                  <ShoppingBag size={14} />
+                  Abrir mi Bolsa ({cartSummary.totalQty})
+                </button>
+
+                <a
+                  className="pill-btn"
+                  style={{ padding: '10px 18px', fontSize: 12.5 }}
+                  href={`https://wa.me/${DEFAULT_WHATSAPP}?text=${encodeURIComponent(
+                    'Hola, estoy en Bogotá y quisiera asesoría con el catálogo de Attréa'
+                  )}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <MessageCircle size={14} />
+                  Atención por WhatsApp
+                </a>
+              </div>
             </div>
 
-            <h1>
-              Tu maquillaje favorito, <span>al instante en Bogotá</span>
-            </h1>
-
-            <p>
-              Explora marcas como <strong>Atenea, Trendy, Ani-K, Montoc, Engol y Bioaqua</strong>.
-              Arma tu bolsa en la web y envíanos tu pedido a WhatsApp para elegir tus tonos y coordinar tu entrega en Bogotá.
-            </p>
-
-            <div className="hero-steps">
-              <div className="step-pill">
-                <span className="step-num">1</span> Agrega a tu bolsa
-              </div>
-              <div className="step-pill">
-                <span className="step-num">2</span> Elige método de pago
-              </div>
-              <div className="step-pill">
-                <span className="step-num">3</span> Acordamos tonos en WhatsApp
-              </div>
+            <div className="hero-visual">
+              <img src="/images/hero.jpg" alt="Attréa Maquillaje Bogotá" />
             </div>
+          </section>
+        )}
 
-            <div className="hero-cta-row">
-              <a
-                className="pill-btn"
-                style={{
-                  padding: '9px 16px',
-                  fontSize: 13,
-                  background: 'var(--whatsapp)',
-                  color: '#fff',
-                  borderColor: 'var(--whatsapp)'
-                }}
-                href={`https://wa.me/${DEFAULT_WHATSAPP}?text=${encodeURIComponent(
-                  '¡Hola! Estoy en Bogotá y quiero asesoría con el catálogo de maquillaje'
-                )}`}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <MessageCircle size={16} />
-                Asesoría por WhatsApp
-              </a>
-
-              <button
-                type="button"
-                className="pill-btn"
-                style={{ padding: '9px 16px', fontSize: 13 }}
-                onClick={() => setIsCartOpen(true)}
-              >
-                <ShoppingBag size={15} color="#ff2a85" />
-                Abrir mi Bolsa ({cartSummary.totalQty})
-              </button>
-            </div>
-          </div>
-
-          <div className="hero-visual">
-            <img src="/images/hero.jpg" alt="Maquillaje Glam Bogotá" />
-          </div>
-        </section>
-
-        {/* Secondary Toolbar: Brand Filter, Sort & Active Count */}
+        {/* Secondary Toolbar: Brand Dropdown, Sort & Active Filter Count */}
         <div className="catalog-toolbar">
           <div>
             {loading ? (
-              <span>Cargando catálogo actualizado...</span>
+              <span>Cargando catálogo...</span>
             ) : (
               <span>
                 Mostrando <strong>{filteredProducts.length}</strong> de{' '}
-                <strong>{products.length}</strong> productos en <strong>Bogotá</strong>
+                <strong>{products.length}</strong> productos
                 {selectedBrand && (
                   <>
                     {' '}
@@ -514,7 +576,7 @@ export default function StoreFront({
                 {selectedCat !== 'all' && (
                   <>
                     {' '}
-                    · <strong>{CATEGORY_MAP[selectedCat]?.label}</strong>
+                    · Categoría: <strong>{CATEGORY_MAP[selectedCat]?.label}</strong>
                   </>
                 )}
               </span>
@@ -525,10 +587,10 @@ export default function StoreFront({
             <select
               className="pill-btn"
               value={selectedBrand}
-              onChange={(e) => setSelectedBrand(e.target.value)}
-              aria-label="Filtrar por marca"
+              onChange={(e) => handleSelectBrand(e.target.value)}
+              aria-label="Seleccionar marca"
             >
-              <option value="">Todas las marcas ({brandsList.length})</option>
+              <option value="">Ir a marca ({brandsList.length})</option>
               {brandsList.map((b) => (
                 <option key={b.name} value={b.name}>
                   {b.name} ({b.count})
@@ -552,10 +614,10 @@ export default function StoreFront({
               <button
                 type="button"
                 className="pill-btn"
-                style={{ color: 'var(--primary)', borderColor: 'var(--primary)' }}
+                style={{ color: 'var(--secondary)', borderColor: 'var(--primary)' }}
                 onClick={resetFilters}
               >
-                <SlidersHorizontal size={13} /> Limpiar filtros
+                <SlidersHorizontal size={13} /> Ver todo el catálogo
               </button>
             )}
           </div>
@@ -568,25 +630,25 @@ export default function StoreFront({
               textAlign: 'center',
               padding: '44px 20px',
               background: 'var(--surface)',
-              borderRadius: 22,
-              border: '1.5px solid var(--border)',
+              borderRadius: 18,
+              border: '1px solid var(--border)',
               maxWidth: 440,
               margin: '32px auto'
             }}
           >
-            <Search size={38} color="#ff2a85" style={{ opacity: 0.6, marginBottom: 8 }} />
-            <h3 className="font-youth" style={{ margin: '0 0 8px' }}>
-              No encontramos productos con ese filtro
+            <Search size={34} color="var(--primary)" style={{ opacity: 0.7, marginBottom: 8 }} />
+            <h3 className="font-youth" style={{ margin: '0 0 8px', fontSize: 22 }}>
+              Sin resultados para este filtro
             </h3>
-            <p style={{ color: 'var(--text-muted)', fontSize: 13.5, marginBottom: 16 }}>
-              Prueba buscando con otra palabra o limpia los filtros activos.
+            <p style={{ color: 'var(--text-muted)', fontSize: 13, marginBottom: 16 }}>
+              Intenta con otro término de búsqueda o restablece los filtros.
             </p>
             <button
               type="button"
               className="pill-btn pill-btn-primary"
               onClick={resetFilters}
             >
-              Ver todo el catálogo
+              Restablecer catálogo
             </button>
           </div>
         ) : groupedOrSorted.mode === 'grouped' ? (
@@ -601,10 +663,10 @@ export default function StoreFront({
                   <button
                     type="button"
                     className="pill-btn"
-                    style={{ padding: '4px 10px', fontSize: 11.5 }}
+                    style={{ padding: '4px 10px', fontSize: 11 }}
                     onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
                   >
-                    <ArrowUp size={12} /> Arriba
+                    <ArrowUp size={12} /> Subir
                   </button>
                 </div>
                 <div className="product-grid">{items.map(renderProductCard)}</div>
@@ -612,15 +674,23 @@ export default function StoreFront({
             ))}
 
             {visibleBrandsCount < groupedOrSorted.groups.length && (
-              <div style={{ textAlign: 'center', marginTop: 28 }}>
+              <div style={{ textAlign: 'center', marginTop: 32, display: 'flex', gap: 10, justifyContent: 'center', flexWrap: 'wrap' }}>
                 <button
                   type="button"
                   className="pill-btn pill-btn-primary"
-                  style={{ padding: '12px 24px', fontSize: 14 }}
-                  onClick={() => setVisibleBrandsCount((prev) => prev + 8)}
+                  style={{ padding: '11px 22px', fontSize: 13 }}
+                  onClick={() => setVisibleBrandsCount((prev) => prev + 10)}
                 >
-                  <ChevronDown size={17} />
-                  Cargar más marcas ({groupedOrSorted.groups.length - visibleBrandsCount} marcas restantes)
+                  <ChevronDown size={15} />
+                  Mostrar más marcas ({groupedOrSorted.groups.length - visibleBrandsCount} restantes)
+                </button>
+                <button
+                  type="button"
+                  className="pill-btn"
+                  style={{ padding: '11px 20px', fontSize: 13 }}
+                  onClick={() => setVisibleBrandsCount(groupedOrSorted.groups.length)}
+                >
+                  Ver todas las marcas
                 </button>
               </div>
             )}
@@ -634,15 +704,15 @@ export default function StoreFront({
             </section>
 
             {visibleFlatCount < groupedOrSorted.items.length && (
-              <div style={{ textAlign: 'center', marginTop: 28 }}>
+              <div style={{ textAlign: 'center', marginTop: 32 }}>
                 <button
                   type="button"
                   className="pill-btn pill-btn-primary"
-                  style={{ padding: '12px 24px', fontSize: 14 }}
-                  onClick={() => setVisibleFlatCount((prev) => prev + 48)}
+                  style={{ padding: '11px 24px', fontSize: 13 }}
+                  onClick={() => setVisibleFlatCount((prev) => prev + 60)}
                 >
-                  <ChevronDown size={17} />
-                  Ver más productos ({groupedOrSorted.items.length - visibleFlatCount} restantes)
+                  <ChevronDown size={15} />
+                  Mostrar más productos ({groupedOrSorted.items.length - visibleFlatCount} restantes)
                 </button>
               </div>
             )}
@@ -650,7 +720,7 @@ export default function StoreFront({
         )}
       </main>
 
-      {/* Floating Bottom Cart Button (Only shown when user has added items to bag) */}
+      {/* Floating Bottom Cart Button */}
       {cartSummary.totalQty > 0 && (
         <div className="floating-dock">
           <button
@@ -658,15 +728,15 @@ export default function StoreFront({
             className="fab-cart"
             onClick={() => setIsCartOpen(true)}
           >
-            <ShoppingBag size={17} />
-            <span>Ver mi Pedido</span>
+            <ShoppingBag size={16} />
+            <span>Mi Pedido</span>
             <span
               style={{
-                background: '#fff',
-                color: 'var(--primary)',
-                padding: '2px 8px',
+                background: '#ffffff',
+                color: 'var(--secondary)',
+                padding: '1px 8px',
                 borderRadius: 999,
-                fontSize: 12
+                fontSize: 11.5
               }}
             >
               {cartSummary.totalQty}
@@ -680,23 +750,23 @@ export default function StoreFront({
       <footer
         style={{
           background: 'var(--surface)',
-          borderTop: '1.5px solid var(--border)',
-          padding: '28px 16px 90px',
+          borderTop: '1px solid var(--border)',
+          padding: '30px 16px 90px',
           textAlign: 'center',
           color: 'var(--text-muted)',
-          fontSize: 13
+          fontSize: 12.5
         }}
       >
-        <div style={{ maxWidth: 800, margin: '0 auto', display: 'flex', flexDirection: 'column', gap: 8, alignItems: 'center' }}>
-          <strong className="font-youth" style={{ fontSize: 17, color: 'var(--text)' }}>
-            Glam Bogotá · Maquillaje & Skincare
-          </strong>
+        <div style={{ maxWidth: 800, margin: '0 auto', display: 'flex', flexDirection: 'column', gap: 10, alignItems: 'center' }}>
+          <div className="attrea-logo-box" style={{ height: 36 }}>
+            <img src="/images/attrea-logo.jpg" alt="Attréa" className="attrea-logo-img" style={{ height: 26 }} />
+          </div>
           <span>
-            Entregas únicamente en Bogotá · Pagos por Nequi, Daviplata, Transferencia o Efectivo.
+            Attréa · Entregas exclusivamente en Bogotá · Pagos vía Nequi, Daviplata, Transferencia o Efectivo.
           </span>
-          <div style={{ display: 'flex', gap: 10, marginTop: 6, flexWrap: 'wrap', justifyContent: 'center' }}>
-            <Link to="/admin" className="pill-btn" style={{ fontSize: 12 }}>
-              <ShieldCheck size={14} /> Panel Administradora (/admin)
+          <div style={{ display: 'flex', gap: 10, marginTop: 4, flexWrap: 'wrap', justifyContent: 'center' }}>
+            <Link to="/admin" className="pill-btn" style={{ fontSize: 11.5 }}>
+              <ShieldCheck size={13} /> Administración (/admin)
             </Link>
           </div>
         </div>
