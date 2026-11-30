@@ -134,31 +134,28 @@ a {
   flex-wrap: wrap;
 }
 
-/* Attréa Logo */
+/* Attréa Transparent Logo */
 .brand-logo {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 12px;
   cursor: pointer;
   user-select: none;
 }
 
 .attrea-logo-box {
   height: 40px;
-  padding: 4px 12px;
-  border-radius: 8px;
-  background-color: #050505;
   display: flex;
   align-items: center;
   justify-content: center;
-  border: 1px solid var(--border);
 }
 
 .attrea-logo-img {
-  height: 30px;
+  height: 36px;
   width: auto;
   object-fit: contain;
   display: block;
+  filter: drop-shadow(0 1px 2px rgba(90, 50, 65, 0.18));
 }
 
 .brand-subtitle {
@@ -1177,18 +1174,74 @@ a {
 }
 
 .admin-item-row {
-  display: grid;
-  grid-template-columns: 60px 1.6fr auto 115px 125px 160px;
+  display: flex;
   align-items: center;
-  gap: 12px;
-  padding: 10px 16px;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 18px;
   border-bottom: 1px solid var(--border);
+  flex-wrap: wrap;
 }
 
-@media (max-width: 860px) {
+.admin-item-main {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex: 1 1 320px;
+  min-width: 0;
+}
+
+.admin-item-info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.admin-item-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 11.5px;
+  color: var(--text-muted);
+}
+
+.admin-item-controls {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.admin-item-price {
+  font-weight: 600;
+  font-size: 14.5px;
+  color: var(--secondary);
+  white-space: nowrap;
+  min-width: 95px;
+  text-align: right;
+}
+
+@media (max-width: 720px) {
   .admin-item-row {
-    grid-template-columns: 56px 1fr;
-    gap: 8px;
-    padding: 12px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+    padding: 14px;
+  }
+  .admin-item-main {
+    flex: 1 1 auto;
+  }
+  .admin-item-controls {
+    justify-content: space-between;
+    border-top: 1px dashed var(--border);
+    padding-top: 10px;
+  }
+  .admin-item-price {
+    text-align: left;
+    min-width: auto;
   }
 }

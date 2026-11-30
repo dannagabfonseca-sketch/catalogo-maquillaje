@@ -444,46 +444,49 @@ export default function AdminPanel({
       <div className="admin-table-wrap">
         {paginatedItems.map((product) => (
           <div key={product.id} className="admin-item-row">
-            <div style={{ position: 'relative', width: 52, height: 52 }}>
+            <div className="admin-item-main">
               <img
                 src={getProductImage(product)}
                 alt={product.name}
                 style={{
-                  width: 52,
-                  height: 52,
-                  borderRadius: 11,
+                  width: 54,
+                  height: 54,
+                  borderRadius: 10,
                   objectFit: 'cover',
-                  border: product.imageUrl ? '2px solid #10b981' : '1px solid var(--border)'
+                  flex: 'none',
+                  border: product.imageUrl ? '1.5px solid var(--primary)' : '1px solid var(--border)'
                 }}
               />
+
+              <div className="admin-item-info">
+                <strong style={{ fontSize: 13.5, fontWeight: 500, display: 'block', lineHeight: 1.35 }}>
+                  {product.name}
+                </strong>
+                <div className="admin-item-meta">
+                  <span>
+                    Marca: <strong style={{ color: 'var(--text)', fontWeight: 500 }}>{product.brand}</strong>
+                  </span>
+                  <span>·</span>
+                  <span className="youth-tag" style={{ fontSize: 10, padding: '2px 8px' }}>
+                    {CATEGORIES.find((c) => c.id === product.category)?.label || product.category}
+                  </span>
+                </div>
+              </div>
             </div>
 
-            <div>
-              <strong style={{ fontSize: 13.5, display: 'block' }}>{product.name}</strong>
-              <span style={{ fontSize: 11.5, color: 'var(--text-muted)' }}>
-                Marca: <strong>{product.brand}</strong> · Sección: {product.section}
-              </span>
-            </div>
+            <div className="admin-item-controls">
+              <div className="admin-item-price">
+                {formatCOP(product.price)}
+              </div>
 
-            <div>
-              <span className="youth-tag" style={{ fontSize: 11 }}>
-                {CATEGORIES.find((c) => c.id === product.category)?.label || product.category}
-              </span>
-            </div>
-
-            <div style={{ fontWeight: 800, fontSize: 14.5, color: 'var(--primary)', whiteSpace: 'nowrap' }}>
-              {formatCOP(product.price)}
-            </div>
-
-            <div>
               <button
                 type="button"
                 className="pill-btn"
                 style={{
                   fontSize: 11.5,
                   padding: '5px 10px',
-                  borderColor: product.outOfStock ? '#fca5a5' : '#86efac',
-                  color: product.outOfStock ? '#dc2626' : '#15803d'
+                  borderColor: product.outOfStock ? '#e2b4bd' : '#b7d4c6',
+                  color: product.outOfStock ? '#9e475b' : '#3d6b58'
                 }}
                 onClick={() => handleToggleStock(product)}
               >
@@ -497,48 +500,49 @@ export default function AdminPanel({
                   </>
                 )}
               </button>
-            </div>
 
-            <div style={{ display: 'flex', gap: 6, justifyContent: 'flex-end', flexWrap: 'wrap' }}>
-              <label
-                className="pill-btn"
-                style={{
-                  padding: '5px 10px',
-                  fontSize: 11.5,
-                  background: 'var(--primary-light)',
-                  color: 'var(--primary)',
-                  borderColor: 'transparent'
-                }}
-                title="Subir foto real"
-              >
-                <Camera size={13} />
-                {uploadingId === product.id ? '...' : 'Foto'}
-                <input
-                  type="file"
-                  accept="image/*"
-                  style={{ display: 'none' }}
-                  onChange={(e) => handleQuickPhotoUpload(product, e.target.files?.[0])}
-                />
-              </label>
+              <div style={{ display: 'flex', gap: 6, alignItems: 'center' }}>
+                <label
+                  className="pill-btn"
+                  style={{
+                    padding: '5px 10px',
+                    fontSize: 11.5,
+                    background: 'var(--primary-light)',
+                    color: 'var(--secondary)',
+                    borderColor: 'transparent',
+                    cursor: 'pointer'
+                  }}
+                  title="Subir foto real"
+                >
+                  <Camera size={13} />
+                  {uploadingId === product.id ? '...' : 'Foto'}
+                  <input
+                    type="file"
+                    accept="image/*"
+                    style={{ display: 'none' }}
+                    onChange={(e) => handleQuickPhotoUpload(product, e.target.files?.[0])}
+                  />
+                </label>
 
-              <button
-                type="button"
-                className="pill-btn"
-                style={{ padding: '5px 10px', fontSize: 11.5 }}
-                onClick={() => openEditModal(product)}
-              >
-                Editar
-              </button>
+                <button
+                  type="button"
+                  className="pill-btn"
+                  style={{ padding: '5px 10px', fontSize: 11.5 }}
+                  onClick={() => openEditModal(product)}
+                >
+                  Editar
+                </button>
 
-              <button
-                type="button"
-                className="pill-btn"
-                style={{ padding: '5px 8px', fontSize: 11.5, color: '#ef4444' }}
-                onClick={() => handleDeleteProduct(product)}
-                title="Eliminar producto"
-              >
-                <Trash2 size={13} />
-              </button>
+                <button
+                  type="button"
+                  className="pill-btn"
+                  style={{ padding: '5px 8px', fontSize: 11.5, color: 'var(--text-muted)' }}
+                  onClick={() => handleDeleteProduct(product)}
+                  title="Eliminar producto"
+                >
+                  <Trash2 size={13} />
+                </button>
+              </div>
             </div>
           </div>
         ))}

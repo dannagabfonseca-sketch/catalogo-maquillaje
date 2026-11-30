@@ -342,7 +342,7 @@ export default function StoreFront({
               title="Volver al inicio"
             >
               <div className="attrea-logo-box">
-                <img src="/images/attrea-logo.jpg" alt="Attréa" className="attrea-logo-img" />
+                <img src="/images/attrea-logo.png" alt="Attréa" className="attrea-logo-img" />
               </div>
               <span className="brand-subtitle">Bogotá · Maquillaje & Skincare</span>
             </div>
@@ -759,7 +759,7 @@ export default function StoreFront({
       >
         <div style={{ maxWidth: 800, margin: '0 auto', display: 'flex', flexDirection: 'column', gap: 10, alignItems: 'center' }}>
           <div className="attrea-logo-box" style={{ height: 36 }}>
-            <img src="/images/attrea-logo.jpg" alt="Attréa" className="attrea-logo-img" style={{ height: 26 }} />
+            <img src="/images/attrea-logo.png" alt="Attréa" className="attrea-logo-img" style={{ height: 30 }} />
           </div>
           <span>
             Attréa · Entregas exclusivamente en Bogotá · Pagos vía Nequi, Daviplata, Transferencia o Efectivo.
