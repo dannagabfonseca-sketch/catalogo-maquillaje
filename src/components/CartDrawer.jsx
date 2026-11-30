@@ -1,13 +1,28 @@
-import React, { useState } from 'react';
-import { X, Trash2, Plus, Minus, Send, Copy, Sparkles, MapPin, CreditCard, User } from 'lucide-react';
+import React, { useState, useEffect } from 'react';
+import {
+  X,
+  Trash2,
+  Plus,
+  Minus,
+  Copy,
+  Sparkles,
+  MapPin,
+  CreditCard,
+  User,
+  MessageCircle,
+  Smartphone,
+  Landmark,
+  Banknote,
+  ShoppingBag
+} from 'lucide-react';
 import { getProductImage } from '../lib/supabase';
 import { DEFAULT_WHATSAPP } from '../data/initialProducts';
 
 const PAYMENT_METHODS = [
-  { id: 'Nequi', label: '💜 Nequi' },
-  { id: 'Daviplata', label: '❤️ Daviplata' },
-  { id: 'Bancolombia / Bre-B', label: '💛 Transferencia / Bre-B' },
-  { id: 'Efectivo / Contraentrega', label: '💵 Efectivo (Bogotá)' }
+  { id: 'Nequi', label: 'Nequi', icon: Smartphone },
+  { id: 'Daviplata', label: 'Daviplata', icon: Smartphone },
+  { id: 'Bancolombia / Bre-B', label: 'Transferencia / Bre-B', icon: Landmark },
+  { id: 'Efectivo / Contraentrega', label: 'Efectivo (Bogotá)', icon: Banknote }
 ];
 
 export const formatCOP = (num) => {
@@ -25,6 +40,15 @@ export default function CartDrawer({
 }) {
   const [customerName, setCustomerName] = useState(() => localStorage.getItem('glam_cust_name') || '');
   const [paymentMethod, setPaymentMethod] = useState(() => localStorage.getItem('glam_pay_method') || 'Nequi');
+
+  useEffect(() => {
+    if (!isOpen) return;
+    const onKeyDown = (e) => {
+      if (e.key === 'Escape') onClose();
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [isOpen, onClose]);
 
   if (!isOpen) return null;
 
@@ -51,7 +75,7 @@ export default function CartDrawer({
   const buildWhatsAppMessage = () => {
     if (!cartEntries.length) return '';
     const lines = [
-      '¡Hola! 💖✨ Quiero hacer el siguiente pedido desde el catálogo web (📍 Bogotá):',
+      '¡Hola! Quiero hacer el siguiente pedido desde el catálogo web (Bogotá):',
       ''
     ];
     cartEntries.forEach(({ product, qty }) => {
@@ -59,22 +83,22 @@ export default function CartDrawer({
       lines.push(`• ${qty}x *${product.name}*${brandTxt} — ${formatCOP(product.price * qty)}`);
     });
     lines.push('');
-    lines.push(`🛍️ *Total estimado:* ${formatCOP(totalAmount)} (${totalItems} productos)`);
-    lines.push(`👤 *Nombre:* ${customerName.trim() || 'Por confirmar'}`);
-    lines.push(`💳 *Método de pago:* ${paymentMethod}`);
-    lines.push(`📍 *Ciudad:* Bogotá`);
+    lines.push(`*Total estimado:* ${formatCOP(totalAmount)} (${totalItems} productos)`);
+    lines.push(`*Nombre:* ${customerName.trim() || 'Por confirmar'}`);
+    lines.push(`*Método de pago:* ${paymentMethod}`);
+    lines.push(`*Ciudad:* Bogotá`);
     lines.push('');
-    lines.push('✨ *Quedo atenta para confirmar disponibilidad y acordar los tonos.*');
+    lines.push('Quedo atenta para confirmar disponibilidad y acordar los tonos.');
     return lines.join('\n');
   };
 
   const handleSendWhatsApp = () => {
     if (!cartEntries.length) {
-      showToast('Agrega al menos un producto a tu bolsa 🛍️');
+      showToast('Agrega al menos un producto a tu bolsa');
       return;
     }
     if (!customerName.trim()) {
-      showToast('Porfa escribe tu nombre para el pedido 💖');
+      showToast('Por favor escribe tu nombre para el pedido');
       return;
     }
     const text = buildWhatsAppMessage();
@@ -86,7 +110,7 @@ export default function CartDrawer({
     if (!cartEntries.length) return;
     try {
       await navigator.clipboard.writeText(buildWhatsAppMessage());
-      showToast('¡Pedido copiado al portapapeles! 📋✨');
+      showToast('Pedido copiado al portapapeles');
     } catch {
       showToast('No se pudo copiar automáticamente');
     }
@@ -94,37 +118,44 @@ export default function CartDrawer({
 
   return (
     <div className="overlay-backdrop" onClick={onClose}>
-      <aside className="cart-drawer" onClick={(e) => e.stopPropagation()}>
+      <aside
+        className="cart-drawer"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Mi Bolsa Glam"
+        onClick={(e) => e.stopPropagation()}
+      >
         <div className="drawer-header">
           <h3 className="font-youth">
-            🛍️ Mi Bolsa Glam
+            <ShoppingBag size={19} color="#ff2a85" />
+            <span>Mi Bolsa Glam</span>
             {totalItems > 0 && <span className="count-badge">{totalItems}</span>}
           </h3>
           <button className="icon-close-btn" onClick={onClose} type="button" aria-label="Cerrar">
-            <X size={18} />
+            <X size={17} />
           </button>
         </div>
 
         <div className="bogota-cart-notice">
-          <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
-            <MapPin size={15} color="#ff2e88" />
-            <span>Envíos y entregas exclusivamente en <strong>Bogotá</strong></span>
-          </div>
-          <div style={{ display: 'flex', alignItems: 'center', gap: 6, fontSize: 11.5, opacity: 0.85 }}>
-            <Sparkles size={14} color="#8b5cf6" />
-            <span>Los tonos o referencias los eliges directo con nosotras en WhatsApp.</span>
-          </div>
+          <span style={{ display: 'inline-flex', alignItems: 'center', gap: 5 }}>
+            <MapPin size={14} color="#ff2a85" />
+            Envíos exclusivos en <strong>Bogotá</strong>
+          </span>
+          <span style={{ display: 'inline-flex', alignItems: 'center', gap: 4, fontSize: 11, opacity: 0.85 }}>
+            <Sparkles size={13} color="#8b5cf6" />
+            Tonos por WhatsApp
+          </span>
         </div>
 
         <div className="drawer-body">
           {cartEntries.length === 0 ? (
-            <div style={{ textAlign: 'center', padding: '52px 16px', color: 'var(--text-muted)' }}>
-              <div style={{ fontSize: 48, marginBottom: 10 }}>💄</div>
+            <div style={{ textAlign: 'center', padding: '48px 16px', color: 'var(--text-muted)' }}>
+              <ShoppingBag size={42} color="#ff2a85" style={{ opacity: 0.5, marginBottom: 10 }} />
               <strong style={{ color: 'var(--text)', fontSize: 16, display: 'block', marginBottom: 6 }}>
                 Tu bolsa está vacía
               </strong>
               <p style={{ margin: 0, fontSize: 13.5 }}>
-                Antójate de tus productos favoritos y envíanos tu pedido directo a WhatsApp en un clic.
+                Elige tus productos favoritos del catálogo y envía tu pedido directo a nuestro WhatsApp en Bogotá.
               </p>
             </div>
           ) : (
@@ -138,34 +169,37 @@ export default function CartDrawer({
                   </div>
                   <div className="cart-row-price">{formatCOP(product.price * qty)}</div>
                 </div>
-                <div style={{ display: 'flex', alignItems: 'center', gap: 5 }}>
+                <div style={{ display: 'flex', alignItems: 'center', gap: 4 }}>
                   <button
                     className="icon-close-btn"
-                    style={{ width: 28, height: 28 }}
+                    style={{ width: 27, height: 27 }}
                     onClick={() => onUpdateQty(product.id, qty - 1)}
                     type="button"
+                    aria-label="Disminuir cantidad"
                   >
-                    <Minus size={14} />
+                    <Minus size={13} />
                   </button>
-                  <span style={{ minWidth: 20, textAlign: 'center', fontWeight: 800, fontSize: 13.5 }}>
+                  <span style={{ minWidth: 20, textAlign: 'center', fontWeight: 800, fontSize: 13 }}>
                     {qty}
                   </span>
                   <button
                     className="icon-close-btn"
-                    style={{ width: 28, height: 28 }}
+                    style={{ width: 27, height: 27 }}
                     onClick={() => onUpdateQty(product.id, qty + 1)}
                     type="button"
+                    aria-label="Aumentar cantidad"
                   >
-                    <Plus size={14} />
+                    <Plus size={13} />
                   </button>
                   <button
                     className="icon-close-btn"
-                    style={{ width: 28, height: 28, color: '#ef4444' }}
+                    style={{ width: 27, height: 27, color: '#ef4444' }}
                     onClick={() => onUpdateQty(product.id, 0)}
                     type="button"
                     title="Eliminar"
+                    aria-label="Eliminar producto"
                   >
-                    <Trash2 size={14} />
+                    <Trash2 size={13} />
                   </button>
                 </div>
               </div>
@@ -177,8 +211,8 @@ export default function CartDrawer({
           <div className="drawer-footer">
             <div className="checkout-field">
               <label>
-                <User size={13} style={{ verticalAlign: 'middle', marginRight: 4 }} />
-                TU NOMBRE *
+                <User size={12} style={{ verticalAlign: 'middle', marginRight: 4 }} />
+                Tu Nombre *
               </label>
               <input
                 type="text"
@@ -191,41 +225,50 @@ export default function CartDrawer({
 
             <div className="checkout-field">
               <label>
-                <CreditCard size={13} style={{ verticalAlign: 'middle', marginRight: 4 }} />
-                MÉTODO DE PAGO PREFERIDO
+                <CreditCard size={12} style={{ verticalAlign: 'middle', marginRight: 4 }} />
+                Método de pago preferido
               </label>
               <div className="payment-chips">
-                {PAYMENT_METHODS.map((pm) => (
-                  <button
-                    key={pm.id}
-                    type="button"
-                    className={`pay-chip ${paymentMethod === pm.id ? 'selected' : ''}`}
-                    onClick={() => handlePaymentSelect(pm.id)}
-                  >
-                    {pm.label}
-                  </button>
-                ))}
+                {PAYMENT_METHODS.map((pm) => {
+                  const Icon = pm.icon;
+                  return (
+                    <button
+                      key={pm.id}
+                      type="button"
+                      className={`pay-chip ${paymentMethod === pm.id ? 'selected' : ''}`}
+                      onClick={() => handlePaymentSelect(pm.id)}
+                    >
+                      <Icon size={13} />
+                      <span>{pm.label}</span>
+                    </button>
+                  );
+                })}
               </div>
             </div>
 
-            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', paddingTop: 4 }}>
-              <span style={{ fontWeight: 700, fontSize: 14.5 }}>Total estimado:</span>
-              <strong style={{ fontSize: 22, color: 'var(--primary)', fontWeight: 800 }}>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', paddingTop: 2 }}>
+              <span style={{ fontWeight: 700, fontSize: 14 }}>Total estimado:</span>
+              <strong style={{ fontSize: 20, color: 'var(--primary)', fontWeight: 800 }}>
                 {formatCOP(totalAmount)}
               </strong>
             </div>
 
             <button className="btn-whatsapp-order" onClick={handleSendWhatsApp} type="button">
-              <Send size={18} />
+              <MessageCircle size={17} />
               Pedir por WhatsApp (Bogotá)
             </button>
 
             <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 8 }}>
-              <button className="pill-btn" onClick={handleCopyList} type="button">
-                <Copy size={14} /> Copiar lista
+              <button className="pill-btn" onClick={handleCopyList} type="button" style={{ padding: '6px 10px' }}>
+                <Copy size={13} /> Copiar lista
               </button>
-              <button className="pill-btn" onClick={onClearCart} type="button" style={{ color: '#ef4444' }}>
-                <Trash2 size={14} /> Vaciar bolsa
+              <button
+                className="pill-btn"
+                onClick={onClearCart}
+                type="button"
+                style={{ color: '#ef4444', padding: '6px 10px' }}
+              >
+                <Trash2 size={13} /> Vaciar bolsa
               </button>
             </div>
           </div>

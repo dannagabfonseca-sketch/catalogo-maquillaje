@@ -1,4 +1,4 @@
-import React, { useState, useMemo } from 'react';
+import React, { useState, useMemo, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import {
   ArrowLeft,
@@ -12,7 +12,9 @@ import {
   XCircle,
   Lock,
   LogOut,
-  Info
+  Info,
+  ChevronLeft,
+  ChevronRight
 } from 'lucide-react';
 import { CATEGORIES, BRANDS } from '../data/initialProducts';
 import {
@@ -26,6 +28,7 @@ import {
 import { formatCOP } from './CartDrawer';
 
 const ADMIN_PIN = import.meta.env.VITE_ADMIN_PIN || '2026';
+const PAGE_SIZE = 50;
 
 export default function AdminPanel({
   products,
@@ -37,11 +40,13 @@ export default function AdminPanel({
   });
   const [pinInput, setPinInput] = useState('');
 
-  // Admin filters
+  // Admin filters & pagination
   const [query, setQuery] = useState('');
   const [brandFilter, setBrandFilter] = useState('');
   const [catFilter, setCatFilter] = useState('all');
   const [photoFilter, setPhotoFilter] = useState('all'); // 'all' | 'with-photo' | 'no-photo'
+  const [page, setPage] = useState(1);
+  const [showHelpGuide, setShowHelpGuide] = useState(false);
 
   // Editing / New Product state
   const [editingItem, setEditingItem] = useState(null);
@@ -49,14 +54,18 @@ export default function AdminPanel({
   const [uploadingId, setUploadingId] = useState(null);
   const [syncingCloud, setSyncingCloud] = useState(false);
 
+  useEffect(() => {
+    setPage(1);
+  }, [query, brandFilter, catFilter, photoFilter]);
+
   const handleLogin = (e) => {
     e.preventDefault();
     if (pinInput.trim() === ADMIN_PIN) {
       sessionStorage.setItem('glam_admin_unlocked', '1');
       setIsUnlocked(true);
-      showToast('¡Bienvenida al Panel Admin! 💖');
+      showToast('Bienvenida al Panel Admin');
     } else {
-      showToast('PIN incorrecto. Por defecto es 2026');
+      showToast('PIN de acceso incorrecto');
     }
   };
 
@@ -80,19 +89,25 @@ export default function AdminPanel({
     });
   }, [products, query, brandFilter, catFilter, photoFilter]);
 
+  const totalPages = Math.max(1, Math.ceil(filteredList.length / PAGE_SIZE));
+  const paginatedItems = useMemo(() => {
+    const start = (page - 1) * PAGE_SIZE;
+    return filteredList.slice(start, start + PAGE_SIZE);
+  }, [filteredList, page]);
+
   const handleQuickPhotoUpload = async (product, file) => {
     if (!file) return;
     try {
       setUploadingId(product.id);
-      showToast('Comprimiendo y subiendo foto... 📷');
+      showToast('Comprimiendo y subiendo foto...');
       const { url, isCloud } = await uploadProductPhoto(product.id, file);
       const updated = { ...product, imageUrl: url };
       await saveProductChanges(updated, false);
       await onProductsUpdated();
       showToast(
         isCloud
-          ? '¡Foto guardada en Supabase Cloud! ☁️✨'
-          : '¡Foto actualizada! (Modo local hasta conectar Supabase)'
+          ? 'Foto guardada en Supabase Cloud'
+          : 'Foto actualizada en este navegador'
       );
     } catch (err) {
       showToast('Error al subir foto: ' + err.message);
@@ -106,7 +121,7 @@ export default function AdminPanel({
       const updated = { ...product, outOfStock: !product.outOfStock };
       await saveProductChanges(updated, false);
       await onProductsUpdated();
-      showToast(updated.outOfStock ? 'Marcado como Agotado ⛔' : 'Marcado como Disponible ✅');
+      showToast(updated.outOfStock ? 'Marcado como Agotado' : 'Marcado como Disponible');
     } catch (err) {
       showToast('Error al actualizar: ' + err.message);
     }
@@ -150,8 +165,8 @@ export default function AdminPanel({
       setEditingItem(null);
       showToast(
         savedToCloud
-          ? '¡Guardado en Supabase para todos los clientes! ☁️💖'
-          : '¡Guardado! (Conecta Supabase en Vercel para publicar en la nube)'
+          ? 'Guardado en Supabase para todos los clientes'
+          : 'Guardado localmente'
       );
     } catch (err) {
       showToast('Error al guardar: ' + err.message);
@@ -163,7 +178,7 @@ export default function AdminPanel({
     try {
       await deleteProductById(product.id);
       await onProductsUpdated();
-      showToast('Producto eliminado 🗑️');
+      showToast('Producto eliminado');
     } catch (err) {
       showToast('Error al eliminar: ' + err.message);
     }
@@ -172,9 +187,9 @@ export default function AdminPanel({
   const handleSyncAllToSupabase = async () => {
     try {
       setSyncingCloud(true);
-      showToast('Sincronizando los productos con Supabase... ☁️');
+      showToast('Sincronizando los productos con Supabase...');
       const count = await syncAllInitialProductsToSupabase(products);
-      showToast(`¡${count} productos sincronizados en Supabase! 🎉`);
+      showToast(`${count} productos sincronizados en Supabase`);
     } catch (err) {
       showToast(err.message);
     } finally {
@@ -184,12 +199,12 @@ export default function AdminPanel({
 
   if (!isUnlocked) {
     return (
-      <div className="admin-wrap" style={{ maxWidth: 440, paddingTop: 60 }}>
+      <div className="admin-wrap" style={{ maxWidth: 420, paddingTop: 60 }}>
         <div
           style={{
             background: 'var(--surface)',
             border: '2px solid var(--border)',
-            borderRadius: 26,
+            borderRadius: 24,
             padding: 28,
             boxShadow: 'var(--shadow-md)',
             textAlign: 'center'
@@ -197,9 +212,9 @@ export default function AdminPanel({
         >
           <div
             style={{
-              width: 56,
-              height: 56,
-              borderRadius: 18,
+              width: 54,
+              height: 54,
+              borderRadius: 16,
               background: 'var(--primary-light)',
               color: 'var(--primary)',
               display: 'grid',
@@ -207,13 +222,13 @@ export default function AdminPanel({
               margin: '0 auto 14px'
             }}
           >
-            <Lock size={26} />
+            <Lock size={24} />
           </div>
           <h2 className="font-youth" style={{ margin: '0 0 6px' }}>
             Panel Administradora
           </h2>
           <p style={{ color: 'var(--text-muted)', fontSize: 13.5, margin: '0 0 18px' }}>
-            Ingresa tu PIN para subir fotos reales, cambiar precios o agregar productos al catálogo de Bogotá.
+            Ingresa tu clave de acceso para gestionar fotos reales, precios y disponibilidad del catálogo de Bogotá.
           </p>
 
           <form onSubmit={handleLogin} style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
@@ -221,12 +236,13 @@ export default function AdminPanel({
               type="password"
               className="checkout-input"
               style={{ textAlign: 'center', fontSize: 18, letterSpacing: 4 }}
-              placeholder="PIN (ej: 2026)"
+              placeholder="••••"
+              aria-label="PIN de acceso"
               value={pinInput}
               onChange={(e) => setPinInput(e.target.value)}
               autoFocus
             />
-            <button type="submit" className="btn-add-bag" style={{ padding: '12px', fontSize: 15 }}>
+            <button type="submit" className="btn-add-bag" style={{ padding: '12px', fontSize: 14.5 }}>
               Entrar al Panel
             </button>
           </form>
@@ -248,8 +264,8 @@ export default function AdminPanel({
       <div className="admin-header-card">
         <div>
           <div style={{ display: 'flex', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}>
-            <h1 className="font-youth" style={{ margin: 0, fontSize: 26 }}>
-              ✨ Administrar Catálogo Glam
+            <h1 className="font-youth" style={{ margin: 0, fontSize: 24 }}>
+              Administrar Catálogo Glam
             </h1>
             <span
               className="youth-tag"
@@ -258,12 +274,12 @@ export default function AdminPanel({
                 color: isSupabaseConfigured ? '#15803d' : '#b45309'
               }}
             >
-              {isSupabaseConfigured ? '☁️ Conectado a Supabase Cloud' : '⚡ Modo Previsualización (Falta conectar variables Supabase)'}
+              {isSupabaseConfigured ? 'Conectado a Supabase Cloud' : 'Modo Local'}
             </span>
           </div>
-          <p style={{ margin: '6px 0 0', fontSize: 13.5, color: 'var(--text-muted)' }}>
-            Total: <strong>{products.length} productos</strong> · Fotos personalizadas subidas:{' '}
-            <strong>{customPhotosCount}</strong> · Las fotos se comprimen automáticamente a WebP ligero.
+          <p style={{ margin: '4px 0 0', fontSize: 13, color: 'var(--text-muted)' }}>
+            Total: <strong>{products.length} productos</strong> · Fotos propias:{' '}
+            <strong>{customPhotosCount}</strong> · Compresión automática WebP activa.
           </p>
         </div>
 
@@ -273,18 +289,26 @@ export default function AdminPanel({
             className="pill-btn pill-btn-primary"
             onClick={openNewProductModal}
           >
-            <Plus size={16} /> Nuevo Producto
+            <Plus size={15} /> Nuevo Producto
           </button>
 
-          {isSupabaseConfigured && (
+          {isSupabaseConfigured ? (
             <button
               type="button"
               className="pill-btn"
               onClick={handleSyncAllToSupabase}
               disabled={syncingCloud}
             >
-              <CloudUpload size={16} />
-              {syncingCloud ? 'Sincronizando...' : 'Subir catálogo base a Supabase'}
+              <CloudUpload size={15} />
+              {syncingCloud ? 'Sincronizando...' : 'Sincronizar catálogo base'}
+            </button>
+          ) : (
+            <button
+              type="button"
+              className="pill-btn"
+              onClick={() => setShowHelpGuide(!showHelpGuide)}
+            >
+              <Info size={15} /> Guía Supabase
             </button>
           )}
 
@@ -298,30 +322,22 @@ export default function AdminPanel({
         </div>
       </div>
 
-      {!isSupabaseConfigured && (
+      {showHelpGuide && !isSupabaseConfigured && (
         <div
           style={{
             background: 'var(--surface)',
             border: '1.5px dashed var(--primary)',
-            borderRadius: 18,
-            padding: '14px 18px',
-            marginBottom: 18,
-            fontSize: 13,
-            display: 'flex',
-            alignItems: 'flex-start',
-            gap: 10
+            borderRadius: 16,
+            padding: '12px 16px',
+            marginBottom: 14,
+            fontSize: 12.5
           }}
         >
-          <Info size={18} color="#ff2e88" style={{ flex: 'none', marginTop: 2 }} />
-          <div>
-            <strong>¿Cómo activar las fotos en la nube para todos tus clientes?</strong>
-            <div style={{ color: 'var(--text-muted)', marginTop: 3 }}>
-              1. Crea un proyecto gratis en <strong>supabase.com</strong> y pega el contenido del archivo{' '}
-              <code>SUPABASE_SETUP.sql</code> en el SQL Editor.
-              <br />
-              2. En Vercel (o en tu archivo <code>.env</code>), agrega <code>VITE_SUPABASE_URL</code> y{' '}
-              <code>VITE_SUPABASE_ANON_KEY</code>. El Cron Job en <code>vercel.json</code> mantendrá tu Supabase despierto automáticamente cada 3 días.
-            </div>
+          <strong>Cómo conectar Supabase en Vercel:</strong>
+          <div style={{ color: 'var(--text-muted)', marginTop: 4 }}>
+            1. Ejecuta <code>SUPABASE_SETUP.sql</code> en el SQL Editor de tu proyecto Supabase.
+            <br />
+            2. Configura <code>VITE_SUPABASE_URL</code> y <code>VITE_SUPABASE_ANON_KEY</code> en las variables de entorno de Vercel.
           </div>
         </div>
       )}
@@ -330,17 +346,17 @@ export default function AdminPanel({
       <div
         style={{
           display: 'flex',
-          gap: 10,
+          gap: 8,
           flexWrap: 'wrap',
-          marginBottom: 16,
+          marginBottom: 14,
           background: 'var(--surface)',
-          padding: 14,
-          borderRadius: 18,
+          padding: 12,
+          borderRadius: 16,
           border: '1.5px solid var(--border)'
         }}
       >
-        <div className="search-box" style={{ flex: '1 1 240px' }}>
-          <Search size={16} className="search-ico" />
+        <div className="search-box" style={{ flex: '1 1 220px' }}>
+          <Search size={15} className="search-ico" />
           <input
             type="search"
             className="search-input"
@@ -355,7 +371,7 @@ export default function AdminPanel({
           value={brandFilter}
           onChange={(e) => setBrandFilter(e.target.value)}
         >
-          <option value="">🏷️ Todas las secciones/marcas</option>
+          <option value="">Todas las marcas</option>
           {BRANDS.map((b) => (
             <option key={b} value={b}>
               {b}
@@ -370,7 +386,7 @@ export default function AdminPanel({
         >
           {CATEGORIES.map((c) => (
             <option key={c.id} value={c.id}>
-              {c.icon} {c.label}
+              {c.label}
             </option>
           ))}
         </select>
@@ -380,24 +396,62 @@ export default function AdminPanel({
           value={photoFilter}
           onChange={(e) => setPhotoFilter(e.target.value)}
         >
-          <option value="all">📷 Todas las fotos</option>
-          <option value="with-photo">✅ Con foto propia ({customPhotosCount})</option>
-          <option value="no-photo">🖼️ Con foto de categoría</option>
+          <option value="all">Todas las fotos</option>
+          <option value="with-photo">Con foto propia ({customPhotosCount})</option>
+          <option value="no-photo">Con foto de categoría</option>
         </select>
+      </div>
+
+      {/* Pagination Bar Top */}
+      <div
+        style={{
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between',
+          marginBottom: 10,
+          fontSize: 12.5,
+          color: 'var(--text-muted)'
+        }}
+      >
+        <span>
+          Mostrando <strong>{paginatedItems.length}</strong> de <strong>{filteredList.length}</strong> resultados (Página {page} de {totalPages})
+        </span>
+        {totalPages > 1 && (
+          <div style={{ display: 'flex', gap: 6, alignItems: 'center' }}>
+            <button
+              type="button"
+              className="pill-btn"
+              style={{ padding: '5px 10px' }}
+              disabled={page <= 1}
+              onClick={() => setPage((p) => Math.max(1, p - 1))}
+            >
+              <ChevronLeft size={14} /> Anterior
+            </button>
+            <button
+              type="button"
+              className="pill-btn"
+              style={{ padding: '5px 10px' }}
+              disabled={page >= totalPages}
+              onClick={() => setPage((p) => Math.min(totalPages, p + 1))}
+            >
+              Siguiente <ChevronRight size={14} />
+            </button>
+          </div>
+        )}
       </div>
 
       {/* Products List */}
       <div className="admin-table-wrap">
-        {filteredList.slice(0, 150).map((product) => (
+        {paginatedItems.map((product) => (
           <div key={product.id} className="admin-item-row">
-            <div style={{ position: 'relative', width: 56, height: 56 }}>
+            <div style={{ position: 'relative', width: 52, height: 52 }}>
               <img
                 src={getProductImage(product)}
                 alt={product.name}
                 style={{
-                  width: 56,
-                  height: 56,
-                  borderRadius: 12,
+                  width: 52,
+                  height: 52,
+                  borderRadius: 11,
                   objectFit: 'cover',
                   border: product.imageUrl ? '2px solid #10b981' : '1px solid var(--border)'
                 }}
@@ -405,8 +459,8 @@ export default function AdminPanel({
             </div>
 
             <div>
-              <strong style={{ fontSize: 14, display: 'block' }}>{product.name}</strong>
-              <span style={{ fontSize: 12, color: 'var(--text-muted)' }}>
+              <strong style={{ fontSize: 13.5, display: 'block' }}>{product.name}</strong>
+              <span style={{ fontSize: 11.5, color: 'var(--text-muted)' }}>
                 Marca: <strong>{product.brand}</strong> · Sección: {product.section}
               </span>
             </div>
@@ -417,7 +471,7 @@ export default function AdminPanel({
               </span>
             </div>
 
-            <div style={{ fontWeight: 800, fontSize: 15, color: 'var(--primary)' }}>
+            <div style={{ fontWeight: 800, fontSize: 14.5, color: 'var(--primary)', whiteSpace: 'nowrap' }}>
               {formatCOP(product.price)}
             </div>
 
@@ -426,8 +480,8 @@ export default function AdminPanel({
                 type="button"
                 className="pill-btn"
                 style={{
-                  fontSize: 12,
-                  padding: '6px 10px',
+                  fontSize: 11.5,
+                  padding: '5px 10px',
                   borderColor: product.outOfStock ? '#fca5a5' : '#86efac',
                   color: product.outOfStock ? '#dc2626' : '#15803d'
                 }}
@@ -435,11 +489,11 @@ export default function AdminPanel({
               >
                 {product.outOfStock ? (
                   <>
-                    <XCircle size={14} /> Agotado
+                    <XCircle size={13} /> Agotado
                   </>
                 ) : (
                   <>
-                    <CheckCircle2 size={14} /> Disponible
+                    <CheckCircle2 size={13} /> Disponible
                   </>
                 )}
               </button>
@@ -449,15 +503,15 @@ export default function AdminPanel({
               <label
                 className="pill-btn"
                 style={{
-                  padding: '6px 10px',
-                  fontSize: 12,
+                  padding: '5px 10px',
+                  fontSize: 11.5,
                   background: 'var(--primary-light)',
                   color: 'var(--primary)',
                   borderColor: 'transparent'
                 }}
                 title="Subir foto real"
               >
-                <Camera size={14} />
+                <Camera size={13} />
                 {uploadingId === product.id ? '...' : 'Foto'}
                 <input
                   type="file"
@@ -470,7 +524,7 @@ export default function AdminPanel({
               <button
                 type="button"
                 className="pill-btn"
-                style={{ padding: '6px 10px', fontSize: 12 }}
+                style={{ padding: '5px 10px', fontSize: 11.5 }}
                 onClick={() => openEditModal(product)}
               >
                 Editar
@@ -479,27 +533,62 @@ export default function AdminPanel({
               <button
                 type="button"
                 className="pill-btn"
-                style={{ padding: '6px 8px', fontSize: 12, color: '#ef4444' }}
+                style={{ padding: '5px 8px', fontSize: 11.5, color: '#ef4444' }}
                 onClick={() => handleDeleteProduct(product)}
                 title="Eliminar producto"
               >
-                <Trash2 size={14} />
+                <Trash2 size={13} />
               </button>
             </div>
           </div>
         ))}
-
-        {filteredList.length > 150 && (
-          <div style={{ padding: 14, textAlign: 'center', fontSize: 13, color: 'var(--text-muted)' }}>
-            Mostrando los primeros 150 de {filteredList.length} resultados. Usa el buscador arriba para ir a un producto específico.
-          </div>
-        )}
       </div>
+
+      {/* Pagination Bar Bottom */}
+      {totalPages > 1 && (
+        <div
+          style={{
+            display: 'flex',
+            justifyContent: 'center',
+            alignItems: 'center',
+            gap: 10,
+            marginTop: 18
+          }}
+        >
+          <button
+            type="button"
+            className="pill-btn"
+            disabled={page <= 1}
+            onClick={() => {
+              setPage((p) => Math.max(1, p - 1));
+              window.scrollTo({ top: 0, behavior: 'smooth' });
+            }}
+          >
+            <ChevronLeft size={15} /> Página anterior
+          </button>
+          <span style={{ fontSize: 13, fontWeight: 700 }}>
+            Página {page} de {totalPages}
+          </span>
+          <button
+            type="button"
+            className="pill-btn"
+            disabled={page >= totalPages}
+            onClick={() => {
+              setPage((p) => Math.min(totalPages, p + 1));
+              window.scrollTo({ top: 0, behavior: 'smooth' });
+            }}
+          >
+            Página siguiente <ChevronRight size={15} />
+          </button>
+        </div>
+      )}
 
       {/* Edit / Create Product Modal */}
       {editingItem && (
         <div className="center-modal-backdrop" onClick={() => setEditingItem(null)}>
           <div
+            role="dialog"
+            aria-modal="true"
             style={{
               width: 'min(480px, 100%)',
               background: 'var(--surface)',
@@ -510,13 +599,13 @@ export default function AdminPanel({
             }}
             onClick={(e) => e.stopPropagation()}
           >
-            <h3 className="font-youth" style={{ margin: '0 0 16px', fontSize: 21 }}>
-              {isCreatingNew ? '✨ Agregar Nuevo Producto' : '✏️ Editar Producto'}
+            <h3 className="font-youth" style={{ margin: '0 0 16px', fontSize: 20 }}>
+              {isCreatingNew ? 'Agregar Nuevo Producto' : 'Editar Producto'}
             </h3>
 
             <form onSubmit={handleSaveModal} style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
               <div className="checkout-field">
-                <label>NOMBRE DEL PRODUCTO *</label>
+                <label>Nombre del Producto *</label>
                 <input
                   type="text"
                   className="checkout-input"
@@ -528,7 +617,7 @@ export default function AdminPanel({
 
               <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10 }}>
                 <div className="checkout-field">
-                  <label>MARCA</label>
+                  <label>Marca</label>
                   <input
                     type="text"
                     className="checkout-input"
@@ -544,7 +633,7 @@ export default function AdminPanel({
                 </div>
 
                 <div className="checkout-field">
-                  <label>PRECIO EN PESOS (COP) *</label>
+                  <label>Precio en Pesos (COP) *</label>
                   <input
                     type="number"
                     className="checkout-input"
@@ -558,7 +647,7 @@ export default function AdminPanel({
 
               <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10 }}>
                 <div className="checkout-field">
-                  <label>CATEGORÍA</label>
+                  <label>Categoría</label>
                   <select
                     className="checkout-input"
                     value={editingItem.category}
@@ -566,14 +655,14 @@ export default function AdminPanel({
                   >
                     {CATEGORIES.filter((c) => c.id !== 'all').map((c) => (
                       <option key={c.id} value={c.id}>
-                        {c.icon} {c.label}
+                        {c.label}
                       </option>
                     ))}
                   </select>
                 </div>
 
                 <div className="checkout-field">
-                  <label>ESTADO</label>
+                  <label>Estado</label>
                   <select
                     className="checkout-input"
                     value={editingItem.outOfStock ? 'out' : 'in'}
@@ -581,14 +670,14 @@ export default function AdminPanel({
                       setEditingItem({ ...editingItem, outOfStock: e.target.value === 'out' })
                     }
                   >
-                    <option value="in">✅ Disponible</option>
-                    <option value="out">⛔ Agotado</option>
+                    <option value="in">Disponible</option>
+                    <option value="out">Agotado</option>
                   </select>
                 </div>
               </div>
 
               <div className="checkout-field">
-                <label>FOTO DEL PRODUCTO (Subir archivo o pegar link)</label>
+                <label>Foto del Producto (Subir archivo o pegar link)</label>
                 <div style={{ display: 'flex', gap: 8, alignItems: 'center' }}>
                   <input
                     type="text"
@@ -598,7 +687,7 @@ export default function AdminPanel({
                     onChange={(e) => setEditingItem({ ...editingItem, imageUrl: e.target.value })}
                   />
                   <label className="pill-btn" style={{ cursor: 'pointer' }}>
-                    <Camera size={15} /> Subir
+                    <Camera size={14} /> Subir
                     <input
                       type="file"
                       accept="image/*"
@@ -610,7 +699,7 @@ export default function AdminPanel({
                           showToast('Procesando foto...');
                           const { url } = await uploadProductPhoto(editingItem.id, file);
                           setEditingItem((prev) => ({ ...prev, imageUrl: url }));
-                          showToast('Foto lista ✨');
+                          showToast('Foto lista');
                         } catch (err) {
                           showToast('Error: ' + err.message);
                         }
@@ -621,8 +710,8 @@ export default function AdminPanel({
               </div>
 
               <div style={{ display: 'flex', gap: 10, marginTop: 8 }}>
-                <button type="submit" className="btn-add-bag" style={{ padding: '12px' }}>
-                  <Save size={16} /> Guardar Cambios
+                <button type="submit" className="btn-add-bag" style={{ padding: '11px' }}>
+                  <Save size={15} /> Guardar Cambios
                 </button>
                 <button
                   type="button"
