@@ -1,4 +1,4 @@
-// Catálogo completo importado desde Canva (882 productos con marcas y nombres corregidos)
+// Catálogo oficial Attréa (882 productos con fotos HD y tonos verificados)
 export const DEFAULT_WHATSAPP = "573115582507";
 
 export const CATEGORIES = [
@@ -154,7 +154,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 4000,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfLJ9t-PoY5uyPM1id-zdb0mt0eeDm0_boaHwB2Gv7tQ&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/9_83bd8267-09c5-4ddf-8481-8794e11bdc05.jpg?v=1758972510"
   },
   {
     "id": "SUB_a7cf996ea8194093b6fd73acb534fb7a",
@@ -187,7 +187,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 12900,
     "category": "skincare",
     "outOfStock": true,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdDV6q8CbdnnKzWYtCj7Rx1M2jMTrUsZk7V8NVqEmh0w&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/SerumfacialaloeveraLula_2.jpg?v=1763472785"
   },
   {
     "id": "SUB_0d3c77dc00a143e6926870c302df0d3c",
@@ -198,7 +198,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 14200,
     "category": "skincare",
     "outOfStock": true,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJjcZuSRxajXk845yb0he-jR8MiBsXtF8Urx2TNF9YDw&s=10"
+    "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/02/OT_00200825_EC_LULA_AGOSTO06769-1.png"
   },
   {
     "id": "SUB_9c39d125e9b142f39f0623381c9ea479",
@@ -209,7 +209,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 6700,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvaMprKMEHJwdLlOkooesnxmtswheLnlPnxUaDOMqVkg&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/FOTOS-TRENDY-LOCURA-94.png?v=1788326079"
   },
   {
     "id": "SUB_b5056a1711f64d3e88e8a1ed794d62d6",
@@ -220,7 +220,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 18900,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQr_iA3QMnYBQ-fuGuLuA4YGkRvcp98GnN2KUFRz_2a_w&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/SerumacidohialuronicoElaya_3.jpg?v=1770838388"
   },
   {
     "id": "SUB_e8bddfc33378425c8f225da0dc8a9a59",
@@ -231,7 +231,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 4000,
     "category": "skincare",
     "outOfStock": true,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyFE_gq2wmTpQiQrkw0jbVqtaq_LZk9DzhFodebARlpg&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/WhatsAppImage2026-07-03at4.09.25PM.jpg?v=1783113010"
   },
   {
     "id": "SUB_7c5c7fb1f2814a94a1bbb047c0f208c9",
@@ -242,7 +242,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 31100,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZsNFBOlDJztw1_Wa-0CdPSpCG2hLu1PFIkKkQsg1CKA&s=10"
+    "imageUrl": "https://www.lolastore.co/wp-content/uploads/Captura-de-pantalla-2026-02-26-173336.png"
   },
   {
     "id": "SUB_7ceb5a2a559448a589514c5cdf6e2e56",
@@ -253,7 +253,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 9800,
     "category": "skincare",
     "outOfStock": true,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhWJc_qYET5FNVsXVyiK_0aRVp-XCf5NyLaruSb7-8DA&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/SerumfacialconceramidasLula_1.jpg?v=1763476715"
   },
   {
     "id": "SUB_fadc6d2bfc6a40c3a56ef23da5f88332",
@@ -264,7 +264,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 26700,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZBB17OvEm6T6IBxLhKr3vjypVaZ0xTWfgKMjkI34gnA&s"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/WEB-SERUM-HIALURONICO-1.png?v=1787101138"
   },
   {
     "id": "SUB_29823040a46b41b09537780db2ead6b0",
@@ -275,7 +275,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 20800,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtRsP4M7okNTC0LFqe9sX0ce43Fea3vOOPKExtu4WgXg&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/WEB-SERUM-HIALURONICO-1.png?v=1787101138"
   },
   {
     "id": "SUB_d0ffee9f368f4e03a2806841350a1a2c",
@@ -286,7 +286,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 23400,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRa-gqs8buw8G86fYrH-XT-QiHnNCngyHDryELxjsMBgw&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Serum-de-vitamina-C-y-acido-tranexamico-Dream-On-Cosmetics.jpg?v=1754709724"
   },
   {
     "id": "SUB_9449e18ff2294232916a5f8d7ed9f961",
@@ -297,7 +297,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 24700,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://pandoramaquillaje.com/wp-content/uploads/2024/09/Photoroom_20250715_171021.jpg"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/Capturadepantalla2026-08-28120013.png?v=1787936819"
   },
   {
     "id": "SUB_d18215b63e8e47e2a4e9efdbed04357b",
@@ -308,7 +308,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 4000,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLHOA5aDiKcgb7CyAl1YGbpWUJO1wi-EIct-xdP44eQg&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0872/0410/2422/files/SERUMFACIALCONRETINOLBIOAQUAMUBESCOSMETICSPALMIRA_11zon.webp?v=1771344543"
   },
   {
     "id": "SUB_70ba4c4d7de34be5a8964d6562b577fc",
@@ -319,7 +319,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 26000,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRG3ynqvXZrzBtJSiRVcgByl55TmOxH4xVbXtG0OLi_7w&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/14E13325-21BF-483B-B90F-9F52EE12C24A.png?v=1792702041"
   },
   {
     "id": "SUB_99133e07e64c4d4aabc8c63e290fedab",
@@ -374,7 +374,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 2500,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBMlgLAflNNnVFhM3wXqq7cg_LBD-6QN1mj4sw2cTI3Q&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/WhatsAppImage2026-07-03at11.01.07AM_1.jpg?v=1783096361"
   },
   {
     "id": "SUB_099888fc7e1c446fbb57509e7be13fe3",
@@ -396,7 +396,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 2900,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLe2FDMPV5lH1gzYUN-SLZzfo_TPWc0cwnwbbopY3YGQ&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/WhatsAppImage2026-07-03at10.52.06AM.jpg?v=1783096587"
   },
   {
     "id": "SUB_fbbb9e4e667d46d1b385d43fe6ce60d9",
@@ -440,7 +440,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 4600,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRR9S0CXMNq_eqbMNj0vzkDpHzYoRxSsKjfTO-bGRMT0Q&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/1-ABRIL-BLOOMSHEL-1.png?v=1788320950"
   },
   {
     "id": "SUB_8003028c84d14c24bdd6ba3f07712f59",
@@ -451,7 +451,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 20800,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDjwQFZ0cFLVOQYiQKXrbS-1nkltt4RorgXVz_exdTMg&s"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/67DBE44D-C577-4833-9DE8-567834B21A76.png?v=1792702096"
   },
   {
     "id": "SUB_5b9c34b08af6449bafb690ae2cd77ec9",
@@ -473,7 +473,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 20200,
     "category": "skincare",
     "outOfStock": true,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqBa8R2ppp7eIQuzJPuHUfaXhovm2cU7Gj_05vJohPGg&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/07040n.jpg?v=1743201287"
   },
   {
     "id": "SUB_b077b50d38c94332beccda91bae6d0f4",
@@ -484,7 +484,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 2800,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyulIenPLwvtzQRwB-eNOg5yiNrxSB0FqFM_l-8iHZIA&s=10"
+    "imageUrl": "https://bioaqua.com.co/wp-content/uploads/2025/03/Contorno-ojos-hidratacion-intensiva-ha-bioaqua-1.png"
   },
   {
     "id": "SUB_03901604cb6945b89e19ec97dc2de35b",
@@ -495,7 +495,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 2600,
     "category": "skincare",
     "outOfStock": true,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqgfibVH50a0MO6elc9OMcRgZThzNM0-IseTKR2r5hJg&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/WhatsAppImage2026-07-03at10.52.05AM_1.jpg?v=1783096628"
   },
   {
     "id": "SUB_tonico_aloe_vera_bioaqua",
@@ -506,7 +506,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 6800,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIC5o_Cny07M4MEf9X9d8csjmVmeQGTPHWb8W8FEv0Zg&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/2970A745-2FF6-4109-BB0B-EB36D44B7471.jpg?v=1708028940"
   },
   {
     "id": "SUB_b955806c586548bb9b3512cfb4308cba",
@@ -517,7 +517,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 8900,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIC5o_Cny07M4MEf9X9d8csjmVmeQGTPHWb8W8FEv0Zg&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/2970A745-2FF6-4109-BB0B-EB36D44B7471.jpg?v=1708028940"
   },
   {
     "id": "SUB_ffb043ce16004fed8f84e6a9c6d03f0c",
@@ -528,7 +528,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 10300,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRf5-HtMUzifefN5l6GIufpzP3vFhIe8nvzZORS437iXQ&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0872/0410/2422/files/TONICOVITAMINACBIOAQUAMUBESCOSMETICSPALMIRA_11zon.webp?v=1771346097"
   },
   {
     "id": "SUB_ba47f199c5c34a50994fbc65a644729c",
@@ -539,7 +539,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 6100,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDF0X2tDQEtAV0kKShkfBcwwUiT5Izy7JXBtc8Z6jmsQ&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0872/0410/2422/files/TONICOVITAMINACBIOAQUAMUBESCOSMETICSPALMIRA_11zon.webp?v=1771346097"
   },
   {
     "id": "SUB_dbc9d0ba4e384385958479b5bf7ff2fe",
@@ -550,7 +550,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 7300,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQI_Tg8CAdhMzyEwS5SpIOb9_kX1hUVDI9CiB2enJ5lAw&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/3Tonico-facial-de-camellias-Bioaqua.jpg?v=1757115051"
   },
   {
     "id": "SUB_4e90e02f6f3b49a7a122220d25d7c687",
@@ -561,7 +561,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 7900,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6yWiJZtYE6-l5if4zXKcZssBNmontR5dd22-Mh5tzCw&s"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/6_d2d95d84-01f1-44b4-ba28-47b83b51a6ce.jpg?v=1763945484"
   },
   {
     "id": "SUB_e093151a76274857a7a28a3c2d524217",
@@ -583,7 +583,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 5400,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKOeRLipuut1RCsajP71Yqmvwrupy6HxOTDN64w-Tl3w&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/Nueva-Coleccion-100-1.png?v=1788329457"
   },
   {
     "id": "SUB_f4e54b48ad0e4262a87610b5d15de252",
@@ -605,7 +605,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 13000,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMihlX4-bHRxZHz6CLZqYBHiI7PVg-P16ObJgRzuUxoA&s=10"
+    "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/05/136eb168-25f3-4d10-868b-1f4d9d68.png"
   },
   {
     "id": "SUB_cee06a62d89f4d1183cac726b5f03cef",
@@ -616,7 +616,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 6800,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyPoR_zGedu_U-GdJl-ER5IIdkMQZ4XBupablfjQu0jA&s"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/6_25ef06d3-cd24-49ed-b865-fab61cee1275.jpg?v=1749923565"
   },
   {
     "id": "SUB_965efb5ab2d646689bb1e7dd50f66173",
@@ -627,7 +627,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 6700,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7Va7c2rEip4L3Q_2XQdtLGvwUOMkxEIFx1TPAhmylxA&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/WhatsAppImage2026-07-03at10.52.06AM_2.jpg?v=1783097280"
   },
   {
     "id": "SUB_0dfe86db26db4772bf39c2b1a4799e3b",
@@ -638,7 +638,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 7200,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt_uwSFMOVsqM4fBirSy8Rhk6faMvyHW0g0WtCzMCAtQ&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/3Crema-de-rosas-y-acido-hialuronico-Bioaqua.jpg?v=1757115079"
   },
   {
     "id": "SUB_c6e32cb67d574438a6ad9163e1bef319",
@@ -649,7 +649,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 6200,
     "category": "skincare",
     "outOfStock": true,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRqzqR8G4QsqPeeYhEHmtLMqVA-1UxzENjGg2CQlQkOQ&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/WhatsAppImage2026-07-03at11.44.51AM_1.jpg?v=1783097196"
   },
   {
     "id": "SUB_c5609a31ca0a4b49bc370562dd0caeed",
@@ -660,7 +660,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 5200,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP6jDUfc0y7Kte94b5ezPvK4tcpvjzkZOck4DV7IZ7pQ&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/2Crema-facial-de-camellias-Bioaqua.jpg?v=1757115044"
   },
   {
     "id": "SUB_8a20ef7cfc794108b17e00a156207325",
@@ -671,7 +671,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 7400,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGZRxZHUlH9lf_jsjYo3MDw0iV3gXVNRr9Mu7MCa0Tcg&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/6942349718809_148d3e55-8354-471d-afaa-4ce4a7b44b14.jpg?v=1755019234"
   },
   {
     "id": "SUB_9aa0815bdaa344f290cc061091b3639d",
@@ -704,7 +704,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 33600,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmf1AY-K0t31UFAP0QUKjBrOkMoM94sRzMYISrQDdmnQ&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/CremafacialhidratanteavanzadaElaya_1.jpg?v=1770838429"
   },
   {
     "id": "SUB_13f1bef78f694db9abaa574eb540d925",
@@ -737,7 +737,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 5900,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDt8E8HTdDxwa8KnFPya8IJ7nTGnbzS_56ao_TQ05hPQ&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0786/5758/5265/files/Limpiador-facial-anti-acne-centella-asiatica-by-Bioaqua-opti.webp?v=1791588239"
   },
   {
     "id": "SUB_a56b937f9bec4a858a744f32b2dcc329",
@@ -748,7 +748,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 7000,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzqEHqinxpwjZgSLrhV79bsMP9luFrC8vJ0fslk7WkzA&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/1_6d2ec77f-1a5e-4098-816c-421f86a4f5cc.jpg?v=1751812595"
   },
   {
     "id": "SUB_4c7429b533dd4c7a8a003bdcdfa1876d",
@@ -759,7 +759,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 5800,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREXr6Bj-7ww92cZchusMwa8g9-zZhsg8Cqk4CjBKY1Fw&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/O1CN01b4wMmM1F8U5LJ9CTW__974410442-0-cib.jpg?v=1741048132"
   },
   {
     "id": "SUB_d5c4d2961c534a0c85e5f609225af96b",
@@ -781,7 +781,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 7700,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNL-jNVEFqO6mCgCqPmofBWfubejq9XVs0vDAOnsBo8Q&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/O1CN01b4wMmM1F8U5LJ9CTW__974410442-0-cib.jpg?v=1741048132"
   },
   {
     "id": "SUB_189e86f51bda4f9eb376552d25b1a4f2",
@@ -792,7 +792,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 6000,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3fOuZsuZBVMBEd6WAeLBbbvzy6ui4OI9DHZ_8lB73mw&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/6942581714874.jpg?v=1793471679"
   },
   {
     "id": "SUB_70a96e542a7e4001a1374281af036efe",
@@ -814,7 +814,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 4900,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzwBsyXTT0c4Wm-p9JazJLtIix0vfqsqP_xe9lhB_sSA&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/6942581714867_2.jpg?v=1793471679"
   },
   {
     "id": "SUB_546297020e324367adb96abad9316ee9",
@@ -825,7 +825,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 4100,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZazlFj7jwBpuuYH2yxSVa7RMu3mZXYob7hclrLm68hg&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/6_9fce3ea5-82e8-4a50-bf7b-eaf162a1b5f5.jpg?v=1749924275"
   },
   {
     "id": "SUB_2e95c903bffd4c8cb5797199587ace66",
@@ -836,7 +836,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 6500,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgyPZHfpss7a5MOG1v5ngTi2o60NK_vAODYN5Z8oyf5w&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/100g.jpg?v=1749924690"
   },
   {
     "id": "SUB_74066a9ee49740f59779278bc6e883d4",
@@ -847,7 +847,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 6600,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJn1XbaTvvnx8xSeBI51Rv-8WpPYRwbrxXymGeHdDtCA&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/8_104ab83f-8cb2-4e61-8d54-54aec3a498ff.jpg?v=1749924852"
   },
   {
     "id": "SUB_7043e3fe1033407298f33b9261fb00b0",
@@ -858,7 +858,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 5800,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYp0JvhurqQfGI2ujBJLVyfleXihXQW3aXdo_hyxwjNQ&s=10"
+    "imageUrl": "https://bioaqua.com.co/wp-content/uploads/2026/06/Jabon-de-niacinamida.webp"
   },
   {
     "id": "SUB_1e63459978f54399ae94332a8e3f940c",
@@ -869,7 +869,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 5100,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDQqqP5-e-mnlMHPfgKSVy1kjARBJVVhATB7iYio3y2Q&s"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/6_1b236f91-125f-4f52-9a0c-a87d765dfe59.jpg?v=1749924329"
   },
   {
     "id": "SUB_328484f5362143ce8419aa7eece65dcf",
@@ -913,7 +913,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 9800,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFHiv78rpzfTROAaF3YlH1YZCn4o7GRUasS8TlsGCJtQ&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-60.jpg?v=1784141835"
   },
   {
     "id": "SUB_20b95c1e08b240408efb3f62d3277452",
@@ -935,7 +935,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 16300,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgrfXCs6Pj3fH5Bxepzh3-RXx1wOoM3gGOG6FR9uyBOA&s=10"
+    "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/05/2cfea553-11d4-44ee-a9b6-306cfc7e.png"
   },
   {
     "id": "SUB_a1c32c2cb358499abfb87e1be1f81dee",
@@ -946,7 +946,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 27300,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRA0xTN7WVFJcYH5jcUeJqvz_15kfXHPbLN4RKOokLNGA&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/WhatsAppImage2026-07-16at3.26.32PM_1.jpg?v=1784298600"
   },
   {
     "id": "SUB_c2c68752c37f478a8eb7788138361b28",
@@ -968,7 +968,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 15600,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEtiPLm8oSBZl1GofjkAMD7ONkJYxbH05Usng2G5onHA&s=10"
+    "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/05/92f29bc9-5ba3-4bbb-816e-2cb32ee4.png"
   },
   {
     "id": "SUB_602cf26c85b94ff78ade2dbff9652ae9",
@@ -979,7 +979,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 23400,
     "category": "skincare",
     "outOfStock": true,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZ9P0U7Y84-ZPK7fyw0Cd9PSSHgz56lKyH34V3WJgdbw&s=10"
+    "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/06/STN-DBB2485-1-1.webp"
   },
   {
     "id": "SUB_3be444b406b04d3d9f7504556f6a6d30",
@@ -990,7 +990,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 12600,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRWcldomwxjIsl6db_MLXZ7aJyrt-EWq7r2hOia1eF-w&s=10"
+    "imageUrl": "https://lignedor.com.co/wp-content/uploads/2021/02/Bifasico-Nuevo.jpg"
   },
   {
     "id": "SUB_2889aaa765e74a75a7629e7dfe6b1701",
@@ -1001,7 +1001,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 31900,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROaNO_bM3kX_or3vt8Im9hCpZrQQC0PfA9K81O_fEAPQ&s=10"
+    "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/156108/063000-1.jpg?v=639192265914770000"
   },
   {
     "id": "SUB_debd09a3e0694882a41267cb979dc37b",
@@ -1012,7 +1012,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 18800,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4dEYfZRknq7Hgr0MmHmVMFFMWLcPMhFCYARt6dbXOIdD-JmiWTzqwxdQ&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/AguamicelarLula_2.jpg?v=1763477264"
   },
   {
     "id": "SUB_0b6cb82ae1c842649f5efb0864233d24",
@@ -1023,7 +1023,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 26000,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_1bxyIxAzMw73Evnze7vPcLG-XizwCTo3tEK-t6I4cQ&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0726/7729/4370/files/MILKY.png?v=1719610391"
   },
   {
     "id": "SUB_25ce89f00eb24db2bca1507c83d2a8ee",
@@ -1034,7 +1034,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 19900,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROb0ZoXdQnNCzAmoKZUWe1E9geBwGO0kNRcI7i10_35w&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0630/7833/4537/files/Desmaquillante_Bifasico-600x600.webp?v=1740785540"
   },
   {
     "id": "SUB_c06159ba590d4f7bb9233abfd80be463",
@@ -1045,7 +1045,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 13000,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_aSDpTgm0Kfs7MMpW5Xuf23RoAbcWrt71IsufAx1j4A&s=10"
+    "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158521/RUTINA-NOCHE-PIEL-GRASA.jpg?v=639192266190970000"
   },
   {
     "id": "SUB_095c5b93f93843cd958064e9e77b1cff",
@@ -1056,7 +1056,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 11100,
     "category": "skincare",
     "outOfStock": true,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8z9Tjsaojm8P7ZFrHN2b63O1raq_iHeOc_tmnY0YsLw&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-15.jpg?v=1784142127"
   },
   {
     "id": "SUB_d02dfb5be81447409f5cd7d1390865a7",
@@ -1067,7 +1067,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 17600,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrkm1l3067JKu8FW3_PNTh7872SXgB437KIzyKOJT8XA&s"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/web-agua-micelar-bifasica-1.png?v=1764723476"
   },
   {
     "id": "SUB_f53f6bbdf6a4479fb4dd31a5884462c8",
@@ -1078,7 +1078,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 13000,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGv-m0aih9jpcnbbinUZ1_XKZnXJ6cWDqcRHoW9aYqAA&s"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/web-agua-micelar-bifasica-1.png?v=1764723476"
   },
   {
     "id": "SUB_26dd2ca25104438c966a25f9fb1b192a",
@@ -1089,7 +1089,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 16400,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1lkyGgopYczzn6QqXAnsxgx8gfBLuiZhwsrsTsbNoAw&s"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0630/7833/4537/files/aguamicelar-600x600.webp?v=1740785767"
   },
   {
     "id": "SUB_f0fa818adb814cbeb2f27e95ddee1df3",
@@ -1100,7 +1100,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 31200,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVu7YSaCqhOK_qxve-v2qc3YhuseZUqDg9F7czOXCnmA&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/ChatGPTImage9jun2026_10_38_33.png?v=1781019527"
   },
   {
     "id": "SUB_2eb53da5dbc5429eba6db3e2655160bd",
@@ -1111,7 +1111,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 11100,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWq55Nr5Ee7lsSgEzGTRaBqQUyWYKUeyUY1hpKP3t7mg&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Gel-Limpiador-facial-con-niacinamida-GRANDE-240-ml-Dream-On-Cosmetics.jpg?v=1757117214"
   },
   {
     "id": "SUB_09030a758d6145b18a2ec0cf7afd4a09",
@@ -1122,7 +1122,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 16900,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWq55Nr5Ee7lsSgEzGTRaBqQUyWYKUeyUY1hpKP3t7mg&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Gel-Limpiador-facial-con-niacinamida-GRANDE-240-ml-Dream-On-Cosmetics.jpg?v=1757117214"
   },
   {
     "id": "SUB_8f90b6195ec84ba183165075383eb9cd",
@@ -1144,7 +1144,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 15500,
     "category": "skincare",
     "outOfStock": true,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvZeRRvF_LfG9OTsMlxhrC3Qi4jayOiDO8b7Z5wOD8CQ&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/Tamanopaginaweb_a70757c0-c20a-47e7-851c-9e31d18c7ddf.png?v=1779564608"
   },
   {
     "id": "SUB_3509f13f311e4a76bfa5c23de78fc414",
@@ -1166,7 +1166,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 4200,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvv8nwtyV0A8wSUrI31AdReqx466Qr3T5Az_qwd8h_eA&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/NUEVA-COLECCION-96.png?v=1788321185"
   },
   {
     "id": "SUB_f38150b5f71746de8591da46c0a498aa",
@@ -1177,7 +1177,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 2000,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQK90Xno8cR7a158KId2Ehu1E2CGveLOi1y26puR7v-8Q&s"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/NUEVA-COLECCION-57_e73a60c5-d571-4a9b-896e-c7d0a2d2e4d0.png?v=1788320232"
   },
   {
     "id": "SUB_63a24e8cc30e4aac8daacfef2352fadc",
@@ -1188,7 +1188,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 1000,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2lIyou8NplYuD9rAN62of2E-IB-eyEPR3Y2xn--pD5GXxnhnMOX_c0yAR&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/D4687E0C-CBCC-4DAF-B550-B14580E63D6E.jpg?v=1708031948"
   },
   {
     "id": "SUB_b5d20d5113fc4a7c9793839aee4106aa",
@@ -1199,7 +1199,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 400,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTN7HIGZ4ZBDSb9FYw5Pbdr-dysVCcNM5TGBnwSz-wDLw&s"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/80-Sachet-mascarilla-aloe-vera-Bioaqua.jpg?v=1757114991"
   },
   {
     "id": "SUB_6c8c19fa5a63417cb805742649a08bfd",
@@ -1221,7 +1221,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 800,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRo0_tOM5j6zkyFKo9n7xR8rkOv7rTBJ-wKqCGzDUGA3w&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/ABRIL-15-8.png?v=1788321027"
   },
   {
     "id": "SUB_52465f111afe48f9bfd642ef08c403ca",
@@ -1232,7 +1232,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 1500,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhScJoaduh5V3Y0PPMXuL-yot_Wuv8wieUcM3ZRcuMmA&s"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/1345-47E.jpg?v=1776169530"
   },
   {
     "id": "SUB_69e8685c27044e90bfa2d89b4069af56",
@@ -1243,7 +1243,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 1500,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRk0TwOVTbxlR7_DMm82F90Qx7EqzNoD-ehrIUEGWfjyg&s"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/1345-47E.jpg?v=1776169530"
   },
   {
     "id": "SUB_814bbf91cbb143edb41a7e867d356f66",
@@ -1254,7 +1254,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 34000,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEWKuZzOf99sgHohWnUJQgFdqrqJdhWJqwC9IeEysRLA&s=10"
+    "imageUrl": "https://bioaqua.com.co/wp-content/uploads/2024/07/Kit-centella-asiatica-2.webp"
   },
   {
     "id": "SUB_14ec03a517a942f18d22ed59b46dfefb",
@@ -1265,7 +1265,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 34000,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9q_FCT5ol2IkmmjsR_cS9LENUVCECgjoXxyI9JQC0sA&s=10"
+    "imageUrl": "https://bioaqua.com.co/wp-content/uploads/2024/05/Kit-rejuvenecimiento-arroz-blanco-Photoroom.webp"
   },
   {
     "id": "SUB_21e46aeb5fc6452fad25764af10afbfe",
@@ -1276,7 +1276,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 36000,
     "category": "skincare",
     "outOfStock": true,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJH3DK050inZI-PmeEgDKBR2PgYHTuxdOhUu6c2VkBuQ&s=10"
+    "imageUrl": "https://www.lolastore.co/wp-content/uploads/IMG_1114-1.jpg"
   },
   {
     "id": "SUB_b1ed07dd94fc4f4c8691d62e010389ed",
@@ -1287,7 +1287,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 36000,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRaKVGsMODTPdOPVaWRmuCRDf7FnBL8P5HbsKIeWG45w&s=10"
+    "imageUrl": "https://www.lolastore.co/wp-content/uploads/IMG_1114-1.jpg"
   },
   {
     "id": "SUB_79223a48292a4ec6b247c80cf2ffa207",
@@ -1298,7 +1298,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 36000,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMd31f5C9_H9pZYXZRgXbiY8FChrj5jxig0w25Hk4aew&s=10"
+    "imageUrl": "https://bioaqua.com.co/wp-content/uploads/2025/02/kit-hidratacion-intensa.png"
   },
   {
     "id": "SUB_6fda4fae19fb4906b7d0ec6399dfdfd2",
@@ -1309,7 +1309,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 34000,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpoqfLwlxc3qU3LxmE2F-RHgyrduAtApwk1i-5I2tcZQ&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/COLECCION-AGOSTO-24-1.png?v=1788318173"
   },
   {
     "id": "SUB_4e0a724bc78540369ac38851ff3e464f",
@@ -1331,7 +1331,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 34000,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDEYG7xdIW2d2kq_7jz3vKlcYDKQ6y7xxlEIKPyp-08g&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/FOTOS-TRENDY-LOCURA-91-1.png?v=1788326072"
   },
   {
     "id": "SUB_d552e1defff74428aac66935e68a6723",
@@ -1342,7 +1342,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 10800,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTepbM7lbaMb3GKclaVZgcoRAoctxl27JxILShG2T8GhA&s=10"
+    "imageUrl": "https://www.lolastore.co/wp-content/uploads/IMG_3211.jpg"
   },
   {
     "id": "SUB_3b228458fa304cf39143df7faeb4322d",
@@ -1353,7 +1353,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 10800,
     "category": "skincare",
     "outOfStock": true,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-ZM7CJUZKVCqhdJ79OymlBy5jCQ69J_MbRzg5ULmUsg&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/CATALOGOMAQUILLAJE_93.png?v=1789950960"
   },
   {
     "id": "SUB_8c10c2caf2d3431b98929c3a1ba965c7",
@@ -1364,7 +1364,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 11000,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_eITxQ0mKH-k8-G3mpwZh9Cx1sChhfjqdwbcMI-Sk5g&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0786/5758/5265/files/KIT-VIAJERO-CENTELLA-ASIATICA-X-5-PRODUCTOS-EL-ORIGINAL-BY-BIOAQUA-REF.-BQY89984-1.webp?v=1791588986"
   },
   {
     "id": "SUB_fbd777f5a6774ced9a0a1d002784a128",
@@ -1375,7 +1375,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 13700,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmD_fjGoReELNWTeadQKX-hReSjkGUW__Wio058_klig&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/WhatsAppImage2026-07-03at2.27.38PM_1.jpg?v=1783107038"
   },
   {
     "id": "SUB_660d366acded406bb0c70ecd99db783a",
@@ -1408,7 +1408,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 70200,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqjHAawiTNMueAAdOw3Ows8o-GANTBMnVaAgjO3hBXiw&s"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/image-Photoroom_2.png?v=1785450247"
   },
   {
     "id": "SUB_a6d70fa106c24d07911dea8cab6ffe30",
@@ -1419,7 +1419,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 13000,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7UFnH3BoDSVSB0cLrsEOTmGDlGsKeEnwbdY7xfqp5vg&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/JUNIO-41.png?v=1788321709"
   },
   {
     "id": "SUB_bc75da082f2e4e618547080196c9b297",
@@ -1430,7 +1430,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 42700,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwp8jlcNspX1KsvCluHAVSkQxMevm-2-5AKxQWtA2iuw&s"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0726/7729/4370/files/TonosSwashesSunSoon.jpg?v=1768567045"
   },
   {
     "id": "SUB_e979dfdf11b0492e8d9fdcdb61e59291",
@@ -1463,7 +1463,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 7200,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtx1RDmZMaEQmH75t8Wj36HUDta9RXQeJHuj5gydAzaw&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/MAYO-18_a7d6dcac-3401-4a76-8a79-f5068037c06a.png?v=1788327996"
   },
   {
     "id": "SUB_b67fe52f5bb04fa0afb0ce424a779fa5",
@@ -1496,7 +1496,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 5600,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWKyWZC5pykZWR4kYN4vvA2WdoG4XsQZqi7_Vqdt50vQ&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/MAYO-7_98fd4809-dac8-406e-8934-5264fa9c3d8f.png?v=1788327914"
   },
   {
     "id": "SUB_2adafa12822641acb6df2f067f2e5192",
@@ -1507,7 +1507,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 8800,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQltx_OR88mgibS7Drl_ZmjTpvxG2dTpxSRhc3vpZFFgm56h76BcQuJrOw&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/20251020163654_1012_39.png?v=1773884720"
   },
   {
     "id": "SUB_8e3429457b8247f8a2cea7a275df33a1",
@@ -1518,7 +1518,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 9900,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAcRb_OUoErNapSYfgtUpF6b7sZ9-EWaWbJayfvQT0Ug&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/2413-47.jpg?v=1792247702"
   },
   {
     "id": "SUB_6c51e6e3c01947498fe597803ff68733",
@@ -1529,7 +1529,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 16300,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXokh7WShqqLzj9eKFzortYp5Qi2yIHqtZLuiiEgmxQQ&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/6930249987043_2.jpg?v=1792626932"
   },
   {
     "id": "SUB_15ef51d7bacf4d11944ccec69b623f60",
@@ -1540,7 +1540,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 30400,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDf3j-AvJhcY625xRXXzOSXAjBTA6HpDumqFDn3iGf0g&s"
+    "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/156226/021960-1.jpg?v=639192266041430000"
   },
   {
     "id": "SUB_710a49d3b4544d15939cc05b73a0ec5c",
@@ -1551,7 +1551,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 10900,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnIZhwsfXVQoc8u5B2UGvWlMPCCc4cifW2E8mUQjuXTA&s=10"
+    "imageUrl": "https://www.lolastore.co/wp-content/uploads/Captura-de-pantalla-2026-05-06-181306.png"
   },
   {
     "id": "SUB_ed6bb0a4be324563945ddbbf5247859d",
@@ -1562,7 +1562,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 9800,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFycstGaSnDyBUwfVwHEcbG0f8sOMsiDl7vCcq5vpwDg&s=10"
+    "imageUrl": "https://lignedor.com.co/wp-content/uploads/2021/02/Nuevo-Fijador-de-Maquillaje.jpg"
   },
   {
     "id": "SUB_e901fff5a37a4d56a7c3a3a09496af06",
@@ -1573,7 +1573,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 11700,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT229PIRKqfyXevERAq5sGzR9aANWHOtC0aUHUR9fdbzQ&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0707/7871/6474/files/FIJADORDEMAQUILLAJELULA.jpg?v=1789419411"
   },
   {
     "id": "SUB_cb49338bca7f461bb9fa5d1bd91678c0",
@@ -1584,7 +1584,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 13700,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4D69EbFisM_Vn7bq-iWF5qrHGrumQVpiNg2s9fjtrkQ&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0976/2213/1060/files/Imagen_de_ChatGPT_30_sept_2026_05_06_01_p.m..png?v=1790806027"
   },
   {
     "id": "SUB_f040a1338c6541d3a76062249b63b883",
@@ -1595,7 +1595,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 18900,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdN4rsXaTexwNd87IaII1bPhSkCqLrwBK0_umdzob2ng&s=10"
+    "imageUrl": "https://www.pigmentta.com/wp-content/uploads/2026/07/Fijador-Hidratante-Bloom-Mist-Bloomshell-3.jpg"
   },
   {
     "id": "SUB_dc15a52cebc445df9e97b548b31431bd",
@@ -1606,7 +1606,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 29300,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8XVS25Jnqhy4QtFMaqFIPXU9gzgMYkQIb5V29Wh2AFA&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0796/8699/2091/files/IMG-1803.jpg?v=1766166788"
   },
   {
     "id": "SUB_83322d405851427cb91b88620b517517",
@@ -1639,7 +1639,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 21500,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR95IV7oKsaxiYK2Rd-93POeqUMYtBs8uloNFZQipZWfQ&s=10"
+    "imageUrl": "https://www.lolastore.co/wp-content/uploads/Captura-de-pantalla-2026-06-30-172221.png"
   },
   {
     "id": "SUB_443c3ef2efae4434904a874f24a8b715",
@@ -1683,7 +1683,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 3200,
     "category": "skincare",
     "outOfStock": true,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRdvqco0l9gvNeSEa7aZ1fu378vJ9TvLBq4b0Doqou5A&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0788/8289/8197/files/Papel-Antigrasa-Karite.jpg?v=1772834444"
   },
   {
     "id": "SUB_964003fbb28e40b3969d487f80bff46c",
@@ -1716,7 +1716,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 5100,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrpMGzbuRzhUhFGYtUIk5MoFDSpdgAua3FGZvYNXClWA&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/1107-47.jpg?v=1782654529"
   },
   {
     "id": "SUB_70f7182155004c778bb2d8acd506a960",
@@ -1727,13 +1727,13 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 5200,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsaj83gXJvkkeRuSSBQf8mdXvaGRkCU_WAc8-xMP8UUQ&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/6930249918528_e257ec4d-2887-4776-a677-58e582145b8b.jpg?v=1795823184"
   },
   {
     "id": "SUB_fa7c0053bbf84b83889507b9c500b79b",
     "section": "ENGOL",
     "brand": "ENGOL",
-    "name": "Tinta stawberry",
+    "name": "Tinta strawberry",
     "price": 8000,
     "wholesalePrice": 4600,
     "category": "lips",
@@ -1749,7 +1749,29 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 13600,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTW_RgwCD34WSYvYVnIaEtN6UJVD8rVxQKeocXd_ih7Ng&s=10"
+    "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/159593/Lip-tint-01-Blood-kiss.jpg?v=639256895245500000",
+    "shades": [
+      {
+        "name": "01. Blood Kiss",
+        "hex": "#7E2640",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/159593/Lip-tint-01-Blood-kiss.jpg?v=639256895245500000"
+      },
+      {
+        "name": "02. Passion Kiss",
+        "hex": "#BF2D42",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/159594/Lip-tint-02-Passion-kiss.jpg?v=639256895247400000"
+      },
+      {
+        "name": "03. Eternal Kiss",
+        "hex": "#C67E90",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/159595/Lip-tint-03-Eternal-kiss.jpg?v=639256895247870000"
+      },
+      {
+        "name": "04. Honey Kiss",
+        "hex": "#CFA074",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/159597/Lip tint tapa de lado Cafe.jpg?v=639256895249100000"
+      }
+    ]
   },
   {
     "id": "SUB_b3298440dc7940688d84ad6223be8a91",
@@ -1760,7 +1782,19 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 8800,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqEWVyNiQ_uF9U2kYLjzk44kB5f1musZlAQep_epCMEQ&s=10"
+    "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/05/tinta2en1-2026-ppal-1.png",
+    "shades": [
+      {
+        "name": "Cereza",
+        "hex": "#BF2D42",
+        "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/05/tinta2en1-2026-ppal-1.png"
+      },
+      {
+        "name": "Fresa",
+        "hex": "#DB939D",
+        "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/05/tinta2en1-secundaria-1.png"
+      }
+    ]
   },
   {
     "id": "SUB_e8ea2426afe2411e8d3278a417eee1c1",
@@ -1771,7 +1805,49 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 13900,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCOA-Y8ZbzsQ5Pa5SccYvqMcsJPezT5ZDC1d_ragOLRg&s=10"
+    "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158329/TONO-2.jpg?v=639319115104730000",
+    "shades": [
+      {
+        "name": "02. Cake Pop",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158329/TONO-2.jpg?v=639319115104730000"
+      },
+      {
+        "name": "03. Marshmallow",
+        "hex": "#DB939D",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158332/TONO-3.jpg?v=639319115105070000"
+      },
+      {
+        "name": "04. Lollipop",
+        "hex": "#C9636E",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158335/TONO-4.jpg?v=639319115105700000"
+      },
+      {
+        "name": "05. Jelly",
+        "hex": "#BA4454",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158338/TONO-5.jpg?v=639319115106000000"
+      },
+      {
+        "name": "06. Cherry",
+        "hex": "#BF2D42",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158341/TONO-6.jpg?v=639319115106470000"
+      },
+      {
+        "name": "07. Cookie",
+        "hex": "#E1BA96",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158344/TONO-7.jpg?v=639319115106930000"
+      },
+      {
+        "name": "08. Chocolate",
+        "hex": "#916147",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158347/TONO-8.jpg?v=639319115107230000"
+      },
+      {
+        "name": "09. Brownie",
+        "hex": "#653D2D",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158350/TONO-9.jpg?v=639319115107870000"
+      }
+    ]
   },
   {
     "id": "SUB_6c0d7f695e824e7184517d71f4778c86",
@@ -1793,7 +1869,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 6500,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://www.tiendalafe.com/cdn/shop/files/76fd2617-cc97-46f8-a5cb-418756459d86.jpg?v=1758387794&width=800"
+    "imageUrl": "https://www.tiendalafe.com/cdn/shop/files/76fd2617-cc97-46f8-a5cb-418756459d86.jpg?v=1758387794&width=1000"
   },
   {
     "id": "SUB_25d647f95263425ba740ac1f0e36fad9",
@@ -1892,7 +1968,19 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 7600,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTclI7M_OBXUNx_it-_koQKKwwvjKVpEhrx8aQf21Fo6GUhaP4d"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/710601.jpg?v=1785450258",
+    "shades": [
+      {
+        "name": "Fresa",
+        "hex": "#BF2D42",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/Lula_EC_Sesion_N4_3613.webp?v=1785450259"
+      },
+      {
+        "name": "Sandía",
+        "hex": "#E46D65",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/Lula_EC_Sesion_N4_3618.webp?v=1785450260"
+      }
+    ]
   },
   {
     "id": "SUB_d297f95e12194dcd85a9a0fd526040c0",
@@ -1936,7 +2024,19 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 9100,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQIL3vMOuueMfqsFH9gYxnRd2Ij1zyTiELoZuE3Cav507IaHBCU"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/WhatsAppImage2026-06-17at4.06.27PM.jpg?v=1781791377",
+    "shades": [
+      {
+        "name": "Cherry",
+        "hex": "#BF2D42",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/p_ccb9af0c-0e64-4221-9bdf-b2cb7f42e775.jpg?v=1795708041"
+      },
+      {
+        "name": "Crystal",
+        "hex": "#F4EFF2",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/brillo-labial-hi-zis-crystal.png?v=1795767694"
+      }
+    ]
   },
   {
     "id": "SUB_2f336379af734b04a53cb51c559de473",
@@ -1969,7 +2069,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 7800,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSiHP8yfWYeijnXu5jsNqopuS0Jd_g4etYFGKoKuEelKkylMlFd"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/WhatsAppImage2026-08-04at10.08.51AM_4.jpg?v=1785859444"
   },
   {
     "id": "SUB_ed453d03023f4878ab62e7ed9c99a263",
@@ -1980,7 +2080,29 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 7200,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://cocopinkstore.com/cdn/shop/files/LipGlossCoffeeEditionEngol_3.png?v=1785868606"
+    "imageUrl": "https://cocopinkstore.com/cdn/shop/files/LipGlossCoffeeEditionEngol_3.png?v=1785868606",
+    "shades": [
+      {
+        "name": "Tono 1",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://www.lolastore.co/wp-content/uploads/IMG_3633.jpg"
+      },
+      {
+        "name": "Tono 2",
+        "hex": "#C9636E",
+        "imageUrl": "https://www.lolastore.co/wp-content/uploads/IMG_3633.jpg"
+      },
+      {
+        "name": "Tono 5",
+        "hex": "#8B263F",
+        "imageUrl": "https://www.lolastore.co/wp-content/uploads/IMG_3633.jpg"
+      },
+      {
+        "name": "Tono 6",
+        "hex": "#B55B6E",
+        "imageUrl": "https://www.lolastore.co/wp-content/uploads/IMG_3633.jpg"
+      }
+    ]
   },
   {
     "id": "SUB_841fceb9a3dc4828a9dbb87535f8beab",
@@ -1991,7 +2113,39 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 4700,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://esency.com.co/cdn/shop/files/LIPOILENGOL2_grande.webp?v=1781715634"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/gtt-84.jpg?v=1785865662",
+    "shades": [
+      {
+        "name": "Tono 01",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/gtt-84tns.jpg?v=1785865840"
+      },
+      {
+        "name": "Tono 02",
+        "hex": "#CF7C89",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/gtt-84tns.jpg?v=1785865840"
+      },
+      {
+        "name": "Tono 03",
+        "hex": "#BA4454",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/gtt-84tns.jpg?v=1785865840"
+      },
+      {
+        "name": "Tono 04",
+        "hex": "#A63044",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/gtt-84tns.jpg?v=1785865840"
+      },
+      {
+        "name": "Tono 05",
+        "hex": "#7C4B42",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/gtt-84tns.jpg?v=1785865840"
+      },
+      {
+        "name": "Tono 06",
+        "hex": "#B55B6E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/gtt-84tns.jpg?v=1785865840"
+      }
+    ]
   },
   {
     "id": "SUB_0f6ef4a2857144c7a86ee4eb5382889e",
@@ -2002,7 +2156,24 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 16300,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfr5IC1Yd-b6htex_BsrBsufGEpAyYKPpwyHzeF97gC8dOPNSvw42JqFoU&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/BRILLO_TONO_1_1000X1000_0d6acff2-93ed-4df0-ab24-da0b355fa841.jpg?v=1764462784",
+    "shades": [
+      {
+        "name": "Kim",
+        "hex": "#F1B2C2",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/BRILLO_TONO_2_1000X1000_e60b241f-988f-42b1-a636-a8205540c77a.jpg?v=1764462818"
+      },
+      {
+        "name": "Diva",
+        "hex": "#D83B80",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/BRILLO_TONO_1_1000X1000_0d6acff2-93ed-4df0-ab24-da0b355fa841.jpg?v=1764462784"
+      },
+      {
+        "name": "Angel",
+        "hex": "#CF7C89",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/BRILLO_TONO_3_1000X1000_6b4fc1fe-2fbc-40f6-ab98-cd91159bef45.jpg?v=1764462818"
+      }
+    ]
   },
   {
     "id": "SUB_f2dd320a25794789b09858edb4456c17",
@@ -2013,7 +2184,49 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 12000,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://www.pigmentta.com/wp-content/uploads/2020/10/LIP-OIL-GLOSS-RUBY-ROSE-2-1.jpg"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/SANDIA_75b99124-f794-4b3e-9595-efa7bdafe1ee.webp?v=1791238917",
+    "shades": [
+      {
+        "name": "Sandia",
+        "hex": "#E46D65",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/SANDIA_75b99124-f794-4b3e-9595-efa7bdafe1ee.webp?v=1791238917"
+      },
+      {
+        "name": "Lychee",
+        "hex": "#F1B2C2",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/LYCHEE.webp?v=1791239016"
+      },
+      {
+        "name": "Fresa",
+        "hex": "#BF2D42",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/FRESA_d12edfca-d832-4f33-a5b8-fee02f647666.webp?v=1791239081"
+      },
+      {
+        "name": "Manzana Verde",
+        "hex": "#6BA37C",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/MANZANA_VERDE_00728aeb-df66-4c30-9f5a-2ea97467c3c7.webp?v=1791239459"
+      },
+      {
+        "name": "Menta",
+        "hex": "#BA4454",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/MENTA_d6b393ac-8c25-4ee9-87d9-23aacd025992.webp?v=1791239469"
+      },
+      {
+        "name": "UVA",
+        "hex": "#7B469B",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/UVA_7566d0d6-13fd-4e9d-ad24-5be381f868fe.webp?v=1791239507"
+      },
+      {
+        "name": "Naranja",
+        "hex": "#EB9576",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/NARANJA_c8c332ef-de00-4053-abfb-959486316761.webp?v=1791239594"
+      },
+      {
+        "name": "Blueberry",
+        "hex": "#4C8EC4",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/BLUEBERRY.webp?v=1794585870"
+      }
+    ]
   },
   {
     "id": "SUB_de9e8574a8154695b22700fc404677cb",
@@ -2024,7 +2237,69 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 7800,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://s3.amazonaws.com/quicksales/-NDZ_KygsoaOx0grxUku/products/-O8vprN1DgGZ07AGtRCe.jpg"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-81.jpg?v=1784142958",
+    "shades": [
+      {
+        "name": "Tono 01",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-82.jpg?v=1784142958"
+      },
+      {
+        "name": "Tono 02",
+        "hex": "#DB939D",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-82.jpg?v=1784142958"
+      },
+      {
+        "name": "Tono 03",
+        "hex": "#CF7C89",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-82.jpg?v=1784142958"
+      },
+      {
+        "name": "Tono 04",
+        "hex": "#C9636E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-82.jpg?v=1784142958"
+      },
+      {
+        "name": "Tono 05",
+        "hex": "#BA4454",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-82.jpg?v=1784142958"
+      },
+      {
+        "name": "Tono 06",
+        "hex": "#A63044",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-82.jpg?v=1784142958"
+      },
+      {
+        "name": "Tono 07",
+        "hex": "#8B263F",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-83.jpg?v=1784142958"
+      },
+      {
+        "name": "Tono 08",
+        "hex": "#7C4B42",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-83.jpg?v=1784142958"
+      },
+      {
+        "name": "Tono 09",
+        "hex": "#D98574",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-83.jpg?v=1784142958"
+      },
+      {
+        "name": "Tono 10",
+        "hex": "#B55B6E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-83.jpg?v=1784142958"
+      },
+      {
+        "name": "Tono 11",
+        "hex": "#D98574",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-83.jpg?v=1784142958"
+      },
+      {
+        "name": "Tono 12",
+        "hex": "#B55B6E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-83.jpg?v=1784142958"
+      }
+    ]
   },
   {
     "id": "SUB_d4b427970d894bc3a847e03f83ff7bfc",
@@ -2068,7 +2343,49 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 6000,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQqCoiSWfxw9NSvOSxzOrsIl4HSbxJ-W7tYnoioA5qHm2wNys1a"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/cadena-fe-1_77ae91dd-d40c-45ee-b983-8a9f8174822e.png?v=1788325196",
+    "shades": [
+      {
+        "name": "Tono 1",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/cadena-fe-1_77ae91dd-d40c-45ee-b983-8a9f8174822e.png?v=1788325196"
+      },
+      {
+        "name": "Tono 2",
+        "hex": "#DB939D",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/cadena-fe-1_77ae91dd-d40c-45ee-b983-8a9f8174822e.png?v=1788325196"
+      },
+      {
+        "name": "Tono 3",
+        "hex": "#C9636E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/cadena-fe-1_77ae91dd-d40c-45ee-b983-8a9f8174822e.png?v=1788325196"
+      },
+      {
+        "name": "Tono 4",
+        "hex": "#BA4454",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/cadena-fe-1_77ae91dd-d40c-45ee-b983-8a9f8174822e.png?v=1788325196"
+      },
+      {
+        "name": "Tono 5",
+        "hex": "#A63044",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/cadena-fe-1_77ae91dd-d40c-45ee-b983-8a9f8174822e.png?v=1788325196"
+      },
+      {
+        "name": "Tono 6",
+        "hex": "#8B263F",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/cadena-fe-1_77ae91dd-d40c-45ee-b983-8a9f8174822e.png?v=1788325196"
+      },
+      {
+        "name": "Tono 7",
+        "hex": "#D98574",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/cadena-fe-1_77ae91dd-d40c-45ee-b983-8a9f8174822e.png?v=1788325196"
+      },
+      {
+        "name": "Tono 8",
+        "hex": "#B55B6E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/cadena-fe-1_77ae91dd-d40c-45ee-b983-8a9f8174822e.png?v=1788325196"
+      }
+    ]
   },
   {
     "id": "SUB_6ad9117ff9f143d182ee17a977d8e17a",
@@ -2079,7 +2396,19 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 7200,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS8MaXEWmOdj6DnqrJb4mEx4IGtPBRwoCXrRrXLVyE435JArur6"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/WhatsAppImage2026-06-17at4.06.27PM.jpg?v=1781791377",
+    "shades": [
+      {
+        "name": "Cherry",
+        "hex": "#BF2D42",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/p_ccb9af0c-0e64-4221-9bdf-b2cb7f42e775.jpg?v=1795708041"
+      },
+      {
+        "name": "Crystal",
+        "hex": "#F4EFF2",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/brillo-labial-hi-zis-crystal.png?v=1795767694"
+      }
+    ]
   },
   {
     "id": "SUB_ab74281668e240cc8d0028af0ec3e094",
@@ -2101,7 +2430,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 7200,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-9Ir-Kacma-apShrLDC9ENuYfZwXn_PU0A6W_h_EcZTt_Cg9H"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/6930249918320_ec274f7e-58ff-44f4-8730-c89fe798372c.jpg?v=1784312726"
   },
   {
     "id": "SUB_b73f589a94554e85aeb2775a9ac74732",
@@ -2112,7 +2441,69 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 7500,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_902235-MCO88458032956_072025-T.webp"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-81.jpg?v=1784142958",
+    "shades": [
+      {
+        "name": "Tono 01",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-82.jpg?v=1784142958"
+      },
+      {
+        "name": "Tono 02",
+        "hex": "#DB939D",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-82.jpg?v=1784142958"
+      },
+      {
+        "name": "Tono 03",
+        "hex": "#CF7C89",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-82.jpg?v=1784142958"
+      },
+      {
+        "name": "Tono 04",
+        "hex": "#C9636E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-82.jpg?v=1784142958"
+      },
+      {
+        "name": "Tono 05",
+        "hex": "#BA4454",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-82.jpg?v=1784142958"
+      },
+      {
+        "name": "Tono 06",
+        "hex": "#A63044",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-82.jpg?v=1784142958"
+      },
+      {
+        "name": "Tono 07",
+        "hex": "#8B263F",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-83.jpg?v=1784142958"
+      },
+      {
+        "name": "Tono 08",
+        "hex": "#7C4B42",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-83.jpg?v=1784142958"
+      },
+      {
+        "name": "Tono 09",
+        "hex": "#D98574",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-83.jpg?v=1784142958"
+      },
+      {
+        "name": "Tono 10",
+        "hex": "#B55B6E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-83.jpg?v=1784142958"
+      },
+      {
+        "name": "Tono 11",
+        "hex": "#D98574",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-83.jpg?v=1784142958"
+      },
+      {
+        "name": "Tono 12",
+        "hex": "#B55B6E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-83.jpg?v=1784142958"
+      }
+    ]
   },
   {
     "id": "SUB_dadc9aa4934147c2b261dd028c842063",
@@ -2178,7 +2569,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 3300,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXmgBpDLCcD1rebJ6TTQ-qU1MRXhRpfFGg1NCIFJsX6y4cwe8E"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/6924183308132_1.jpg?v=1790699479"
   },
   {
     "id": "SUB_65a42235bd4d48d096e570e5abe4056a",
@@ -2200,7 +2591,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 11000,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/KC245802_1.jpg?v=1756826668&width=1946"
+    "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/KC245802_1.jpg?v=1756826668&width=1000"
   },
   {
     "id": "SUB_80fe837e7f69474cac55b78a706c786c",
@@ -2211,7 +2602,39 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 19200,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9GS6tL2MI_v6PLBu1MH6WcADtxO6qfDDPlI5oxtPB0BOQN9dT"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/Paginaaa_3_37fe4f1a-eb85-4718-8407-c8d68862e5a0.png?v=1776634519",
+    "shades": [
+      {
+        "name": "517 Peach",
+        "hex": "#EB9576",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/Pagina_web_1020_x_1020_px_11.png?v=1776634519"
+      },
+      {
+        "name": "518 Cookie",
+        "hex": "#E1BA96",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/Pagina_web_1020_x_1020_px_13.png?v=1776634519"
+      },
+      {
+        "name": "519 Nude Glow",
+        "hex": "#D7AB86",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/1_5d5d2338-7b63-4378-b6d4-8e4df0077e31_1.webp?v=1776634519"
+      },
+      {
+        "name": "520 Soft Pink",
+        "hex": "#F1B2C2",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/Pagina_web_1020_x_1020_px_14.png?v=1776634519"
+      },
+      {
+        "name": "521 Passion Glow",
+        "hex": "#BF2D42",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/Pagina_web_1020_x_1020_px_15.png?v=1776634519"
+      },
+      {
+        "name": "522 Fruit Snack",
+        "hex": "#BE855D",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/Pagina_web_1020_x_1020_px_12.png?v=1776634519"
+      }
+    ]
   },
   {
     "id": "SUB_07883455eec24be08a721cfbe7e69247",
@@ -2222,7 +2645,39 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 4900,
     "category": "lips",
     "outOfStock": true,
-    "imageUrl": "https://www.brandymakeup.com/cdn/shop/files/9A3F82CC-BB37-488A-B087-4FC4C9BF7EFF.jpg?v=1765756163&width=2000"
+    "imageUrl": "https://www.brandymakeup.com/cdn/shop/files/9A3F82CC-BB37-488A-B087-4FC4C9BF7EFF.jpg?v=1765756163&width=1000",
+    "shades": [
+      {
+        "name": "Tono 1",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/FOTOS-Edith-82.png?v=1788325518"
+      },
+      {
+        "name": "Tono 2",
+        "hex": "#CF7C89",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/FOTOS-Edith-82.png?v=1788325518"
+      },
+      {
+        "name": "Tono 3",
+        "hex": "#BA4454",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/FOTOS-Edith-82.png?v=1788325518"
+      },
+      {
+        "name": "Tono 4",
+        "hex": "#A63044",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/FOTOS-Edith-82.png?v=1788325518"
+      },
+      {
+        "name": "Tono 5",
+        "hex": "#7C4B42",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/FOTOS-Edith-82.png?v=1788325518"
+      },
+      {
+        "name": "Tono 6",
+        "hex": "#B55B6E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/FOTOS-Edith-82.png?v=1788325518"
+      }
+    ]
   },
   {
     "id": "SUB_9cdd6a321659466fb4682a3ed7da4448",
@@ -2244,7 +2699,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 1300,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQuoxxMm5n2CeBg0C951HlBANObejKeBnCEi-eJTGEMngCi0jdu"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/6922946009388_8.jpg?v=1792706235"
   },
   {
     "id": "SUB_8667970e896b4699aeda77ea1172e47e",
@@ -2266,7 +2721,24 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 5500,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvGsQbuvSaaZgasSGvPEkp7ilJR5o4GbCahHytHcG4CANilRYt"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/6982758452482_a3f77daa-5120-4c86-91fe-c9a177a5e2cb.jpg?v=1795891924",
+    "shades": [
+      {
+        "name": "01 Rojo",
+        "hex": "#BF2D42",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/232-2.jpg?v=1784145703"
+      },
+      {
+        "name": "02 Rosado",
+        "hex": "#E57997",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/232-2.jpg?v=1784145703"
+      },
+      {
+        "name": "03 Morado",
+        "hex": "#7B469B",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/232-2.jpg?v=1784145703"
+      }
+    ]
   },
   {
     "id": "SUB_55d1c22b978d4fcd8f496f9ddd777b48",
@@ -2299,7 +2771,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 1800,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6PZkVmjOM4eRTlh9SAOG_q3UBayq8uh5fpqooO9ogKzbq7151"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/image00003_0288f160-94ad-477c-8d84-100f704c7bcd.jpg?v=1772209012"
   },
   {
     "id": "SUB_e80f3cdd2a664a1a9e27e78fc3543062",
@@ -2321,7 +2793,24 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 6700,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeHuRj7sGOD5kJoBI4CgBSOd6vfoH4OVqtjLRIMgBEAaUDIwcg"
+    "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/02/158625-1200-auto-1.webp",
+    "shades": [
+      {
+        "name": "Tono 101",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/02/158625-1200-auto-1.webp"
+      },
+      {
+        "name": "Tono 102",
+        "hex": "#A63044",
+        "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/02/158625-1200-auto-1.webp"
+      },
+      {
+        "name": "Tono 103",
+        "hex": "#B55B6E",
+        "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/02/158625-1200-auto-1.webp"
+      }
+    ]
   },
   {
     "id": "SUB_b737fde77ae6433997a9a1e45c88e48c",
@@ -2376,7 +2865,39 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 9800,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://cdn.quicksell.co/-MfPr_Uz0H4kQvQEjEL_/products/-OtFkvIsjNKv75LjhZrs.jpg"
+    "imageUrl": "https://cdn.quicksell.co/-MfPr_Uz0H4kQvQEjEL_/products/-OtFkvIsjNKv75LjhZrs.jpg",
+    "shades": [
+      {
+        "name": "Ref 1",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/VXFXVD.jpg?v=1781029946"
+      },
+      {
+        "name": "Ref 2",
+        "hex": "#CF7C89",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/VXFXVD.jpg?v=1781029946"
+      },
+      {
+        "name": "Ref 3",
+        "hex": "#BA4454",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/VXFXVD.jpg?v=1781029946"
+      },
+      {
+        "name": "Ref 4",
+        "hex": "#A63044",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/VXFXVD.jpg?v=1781029946"
+      },
+      {
+        "name": "Ref 5",
+        "hex": "#7C4B42",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/VXFXVD.jpg?v=1781029946"
+      },
+      {
+        "name": "Ref 6",
+        "hex": "#B55B6E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/VXFXVD.jpg?v=1781029946"
+      }
+    ]
   },
   {
     "id": "SUB_adee200812e540428a0f9cf80e9f8dec",
@@ -2387,7 +2908,34 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 27300,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://ateneaprofesional.com/cdn/shop/files/Frame_218.png?v=1765398502&width=1080"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/Atenea_Ecommerce_Oct_236234.jpg?v=1764256264",
+    "shades": [
+      {
+        "name": "Coralhaze",
+        "hex": "#E46D65",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/Atenea_Ecommerce_Oct_236231.jpg?v=1764256283"
+      },
+      {
+        "name": "COCO",
+        "hex": "#916147",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/Atenea_Ecommerce_Oct_236236.jpg?v=1764256264"
+      },
+      {
+        "name": "Coolice",
+        "hex": "#F4EFF2",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/Atenea_Ecommerce_Oct_236227.jpg?v=1764256283"
+      },
+      {
+        "name": "Brightpink",
+        "hex": "#D83B80",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/Atenea_Ecommerce_Oct_236240.jpg?v=1765398502"
+      },
+      {
+        "name": "Shellcoral",
+        "hex": "#BA4454",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/Atenea_Ecommerce_Oct_236234.jpg?v=1764256264"
+      }
+    ]
   },
   {
     "id": "SUB_810ac9962b2c43838fc7b2553884c3e4",
@@ -2398,7 +2946,39 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 9800,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://pandoramaquillaje.com/wp-content/uploads/2026/07/Photoroom_20260730_150715.jpg"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/IMG-DREAM-GLOSS-INDIVIDUAL-WEB.png?v=1786997446",
+    "shades": [
+      {
+        "name": "Tono 01",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/SWATCH-DRM66-GLOSS-TONO-01.png?v=1787008915"
+      },
+      {
+        "name": "Tono 02",
+        "hex": "#CF7C89",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/SWATCH-DRM66-GLOSS-TONO-02.png?v=1787008915"
+      },
+      {
+        "name": "Tono 03",
+        "hex": "#BA4454",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/SWATCH-DRM66-GLOSS-TONO-03.png?v=1787008916"
+      },
+      {
+        "name": "Tono 04",
+        "hex": "#A63044",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/SWATCH-DRM66-GLOSS-TONO-04.png?v=1787008915"
+      },
+      {
+        "name": "Tono 05",
+        "hex": "#7C4B42",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/SWATCH-DRM66-GLOSS-TONO-05.png?v=1787008916"
+      },
+      {
+        "name": "Tono 06",
+        "hex": "#B55B6E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/SWATCH-DRM66-GLOSS-TONO-06.png?v=1787008916"
+      }
+    ]
   },
   {
     "id": "SUB_3474e923b5be498ba4f135fe57434f88",
@@ -2409,7 +2989,24 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 21000,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://dreamoncosmetics.com/cdn/shop/files/DSC_2442.jpg?v=1782244866&width=1946"
+    "imageUrl": "https://dreamoncosmetics.com/cdn/shop/files/DSC_2442.jpg?v=1782244866&width=1000",
+    "shades": [
+      {
+        "name": "519 Nude Glow",
+        "hex": "#D7AB86",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/1_5d5d2338-7b63-4378-b6d4-8e4df0077e31_1.png?v=1785450106"
+      },
+      {
+        "name": "521 Passion Glow",
+        "hex": "#BF2D42",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/2_2ea9a646-542b-41e0-b70f-cb6e612be6be_1.png?v=1785450104"
+      },
+      {
+        "name": "522 Fruit Snack",
+        "hex": "#B55B6E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/3_ae21c3a7-62e3-4a69-acb2-889cbbc96c4d_1.png?v=1785450105"
+      }
+    ]
   },
   {
     "id": "SUB_6839fcb6c13b455d81fa20c358caf723",
@@ -2420,7 +3017,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 58500,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://ogmantra.co/cdn/shop/files/DSC_5817_b9b6bb90-6f85-4baa-8192-90a791544271.jpg?v=1765545408&width=1946"
+    "imageUrl": "https://ogmantra.co/cdn/shop/files/DSC_5817_b9b6bb90-6f85-4baa-8192-90a791544271.jpg?v=1765545408&width=1000"
   },
   {
     "id": "SUB_5ea90a58adf2499a931135457efa258c",
@@ -2431,7 +3028,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 4000,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRCQq8nhiPbTYWU_WPY4GogrtE-bYxAoSRwC5yP0EBi8hyE7GEO"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/KC246489_7.jpg?v=1758043839"
   },
   {
     "id": "SUB_74c8647cf52348ac81c71695d348b99f",
@@ -2442,7 +3039,49 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 4800,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_838401-CBT110656745958_052026-O.webp"
+    "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_838401-CBT110656745958_052026-O.webp",
+    "shades": [
+      {
+        "name": "Tono 1",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/cadena-fe-1_77ae91dd-d40c-45ee-b983-8a9f8174822e.png?v=1788325196"
+      },
+      {
+        "name": "Tono 2",
+        "hex": "#DB939D",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/cadena-fe-1_77ae91dd-d40c-45ee-b983-8a9f8174822e.png?v=1788325196"
+      },
+      {
+        "name": "Tono 3",
+        "hex": "#C9636E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/cadena-fe-1_77ae91dd-d40c-45ee-b983-8a9f8174822e.png?v=1788325196"
+      },
+      {
+        "name": "Tono 4",
+        "hex": "#BA4454",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/cadena-fe-1_77ae91dd-d40c-45ee-b983-8a9f8174822e.png?v=1788325196"
+      },
+      {
+        "name": "Tono 5",
+        "hex": "#A63044",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/cadena-fe-1_77ae91dd-d40c-45ee-b983-8a9f8174822e.png?v=1788325196"
+      },
+      {
+        "name": "Tono 6",
+        "hex": "#8B263F",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/cadena-fe-1_77ae91dd-d40c-45ee-b983-8a9f8174822e.png?v=1788325196"
+      },
+      {
+        "name": "Tono 7",
+        "hex": "#D98574",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/cadena-fe-1_77ae91dd-d40c-45ee-b983-8a9f8174822e.png?v=1788325196"
+      },
+      {
+        "name": "Tono 8",
+        "hex": "#B55B6E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/cadena-fe-1_77ae91dd-d40c-45ee-b983-8a9f8174822e.png?v=1788325196"
+      }
+    ]
   },
   {
     "id": "SUB_29f5704ebca24c27837b413f4ecd2c83",
@@ -2453,7 +3092,34 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 9400,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAQ8iLTHLLCKz21lBugliXvOfFv8gERc57-2bqAdVYqhrxqBZ2"
+    "imageUrl": "https://pintabonita.com/wp-content/uploads/2025/12/Ultraplump_purpure_tono_1_cb6bef.png",
+    "shades": [
+      {
+        "name": "Tono 01",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://pintabonita.com/wp-content/uploads/2025/12/Ultraplump_purpure_tono_1_cb6bef.png"
+      },
+      {
+        "name": "Tono 02",
+        "hex": "#CF7C89",
+        "imageUrl": "https://pintabonita.com/wp-content/uploads/2025/12/Ultraplump_purpure_tono_1_cb6bef.png"
+      },
+      {
+        "name": "Tono 03",
+        "hex": "#A63044",
+        "imageUrl": "https://pintabonita.com/wp-content/uploads/2025/12/Ultraplump_purpure_tono_1_cb6bef.png"
+      },
+      {
+        "name": "Tono 04",
+        "hex": "#7C4B42",
+        "imageUrl": "https://pintabonita.com/wp-content/uploads/2025/12/Ultraplump_purpure_tono_1_cb6bef.png"
+      },
+      {
+        "name": "Tono 05",
+        "hex": "#B55B6E",
+        "imageUrl": "https://pintabonita.com/wp-content/uploads/2025/12/Ultraplump_purpure_tono_1_cb6bef.png"
+      }
+    ]
   },
   {
     "id": "SUB_7198112871fd45bda79242362cbbdce1",
@@ -2464,7 +3130,64 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 7200,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://engolcollections.com/cdn/shop/files/glow-196.jpg?v=1784146080&width=800"
+    "imageUrl": "https://engolcollections.com/cdn/shop/files/glow-196.jpg?v=1784146080&width=1000",
+    "shades": [
+      {
+        "name": "Tono 01",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/engol-ms-b220-01.jpg?v=1795768731"
+      },
+      {
+        "name": "Tono 02",
+        "hex": "#DB939D",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/engol-ms-b220-02.jpg?v=1795768731"
+      },
+      {
+        "name": "Tono 03",
+        "hex": "#CF7C89",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/engol-ms-b220-03.jpg?v=1795768731"
+      },
+      {
+        "name": "Tono 04",
+        "hex": "#C9636E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/engol-ms-b220-04.jpg?v=1795768731"
+      },
+      {
+        "name": "Tono 05",
+        "hex": "#BA4454",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/engol-ms-b220-05.jpg?v=1795768731"
+      },
+      {
+        "name": "Tono 06",
+        "hex": "#A63044",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/engol-ms-b220-06.jpg?v=1795768731"
+      },
+      {
+        "name": "Tono 07",
+        "hex": "#8B263F",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/engol-ms-b220-07.jpg?v=1795768731"
+      },
+      {
+        "name": "Tono 08",
+        "hex": "#7C4B42",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/engol-ms-b220-08.jpg?v=1795768731"
+      },
+      {
+        "name": "Tono 09",
+        "hex": "#D98574",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/engol-ms-b220-09.jpg?v=1795768731"
+      },
+      {
+        "name": "Tono 10",
+        "hex": "#B55B6E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/engol-ms-b220-10.jpg?v=1795768731"
+      },
+      {
+        "name": "Tono 11",
+        "hex": "#B55B6E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/engol-ms-b220-11.jpg?v=1795768731"
+      }
+    ]
   },
   {
     "id": "SUB_cfe03aaefee84da09cf53e841dd9b7d4",
@@ -2486,7 +3209,69 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 4000,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://amanahamh.net/cdn/shop/files/5A9E2E9D-E35F-40B1-BC70-B105AC2E4454.jpg?v=1777055287&width=533"
+    "imageUrl": "https://amanahamh.net/cdn/shop/files/5A9E2E9D-E35F-40B1-BC70-B105AC2E4454.jpg?v=1777055287&width=1000",
+    "shades": [
+      {
+        "name": "Tono 12",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/COLECCION-15-JULIO-2026-08-05T101950.402.png?v=1788330450"
+      },
+      {
+        "name": "Tono 11",
+        "hex": "#DB939D",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/COLECCION-15-JULIO-2026-08-05T101950.402.png?v=1788330450"
+      },
+      {
+        "name": "Tono 10",
+        "hex": "#CF7C89",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/COLECCION-15-JULIO-2026-08-05T101950.402.png?v=1788330450"
+      },
+      {
+        "name": "Tono 09",
+        "hex": "#C9636E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/COLECCION-15-JULIO-2026-08-05T101950.402.png?v=1788330450"
+      },
+      {
+        "name": "Tono 08",
+        "hex": "#BA4454",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/COLECCION-15-JULIO-2026-08-05T101950.402.png?v=1788330450"
+      },
+      {
+        "name": "Tono 07",
+        "hex": "#A63044",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/COLECCION-15-JULIO-2026-08-05T101950.402.png?v=1788330450"
+      },
+      {
+        "name": "Tono 06",
+        "hex": "#8B263F",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/COLECCION-15-JULIO-2026-08-05T101950.402.png?v=1788330450"
+      },
+      {
+        "name": "Tono 05",
+        "hex": "#7C4B42",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/COLECCION-15-JULIO-2026-08-05T101950.402.png?v=1788330450"
+      },
+      {
+        "name": "Tono 04",
+        "hex": "#D98574",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/COLECCION-15-JULIO-2026-08-05T101950.402.png?v=1788330450"
+      },
+      {
+        "name": "Tono 03",
+        "hex": "#B55B6E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/COLECCION-15-JULIO-2026-08-05T101950.402.png?v=1788330450"
+      },
+      {
+        "name": "Tono 02",
+        "hex": "#D98574",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/COLECCION-15-JULIO-2026-08-05T101950.402.png?v=1788330450"
+      },
+      {
+        "name": "Tono 01",
+        "hex": "#B55B6E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/COLECCION-15-JULIO-2026-08-05T101950.402.png?v=1788330450"
+      }
+    ]
   },
   {
     "id": "SUB_8bc0d5934cde49a5a99684a9929c5a22",
@@ -2508,13 +3293,13 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 5700,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1CVYQ193nuqTiZkaYx5XJgPbyS3y0IjN6GCzqz4xAWDDsGVuG"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/KC1476_0.jpg?v=1792633771"
   },
   {
     "id": "SUB_2dcceab9127841ef96a85370ce6a1a79",
     "section": "ENGOL",
     "brand": "ENGOL",
-    "name": "Labial liquido matte no trasnfiere",
+    "name": "Labial liquido matte no transfiere",
     "price": 14000,
     "wholesalePrice": 7800,
     "category": "lips",
@@ -2530,18 +3315,85 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 2400,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://s.alicdn.com/@sc04/kf/Hb673653d4b944cefac125bd42be38002S/The-Latest-Nude-Matte-Lipstick-Makeup-Set-Is-a-Long-lasting-and-Durable-Lip-Gloss-Beauty-and-Cosmetic-Set-for-Lips.jpg_300x300.jpg"
+    "imageUrl": "https://s.alicdn.com/@sc04/kf/Hb673653d4b944cefac125bd42be38002S/The-Latest-Nude-Matte-Lipstick-Makeup-Set-Is-a-Long-lasting-and-Durable-Lip-Gloss-Beauty-and-Cosmetic-Set-for-Lips.jpg_1024x1024.jpg"
   },
   {
     "id": "SUB_a7b94ec86a8e465fa9c5825f255799cf",
     "section": "SAMY",
     "brand": "SAMY",
-    "name": "Llego labial humectante",
+    "name": "Labial humectante",
     "price": 10000,
     "wholesalePrice": 6100,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://d320eox725dcq1.cloudfront.net/upload/222/attachments/product/file_3d907e4d-9cdb-4562-a314-2cdc1b8137fa.webp"
+    "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/159469/labial-humectante-samy-01.jpg?v=639229267091270000",
+    "shades": [
+      {
+        "name": "Tono 06",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0707/7871/6474/files/06LABIALHUMECTANTESAMY.webp?v=1782849813"
+      },
+      {
+        "name": "Tono 13",
+        "hex": "#DB939D",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0707/7871/6474/files/13LABIALHUMECTANTESAMY.webp?v=1782849813"
+      },
+      {
+        "name": "Tono 27",
+        "hex": "#CF7C89",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0707/7871/6474/files/27LABIALHUMECTANTESAMY.webp?v=1782849813"
+      },
+      {
+        "name": "Tono 34",
+        "hex": "#C9636E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0707/7871/6474/files/34LABIALHUMECTANTESAMY.webp?v=1782849813"
+      },
+      {
+        "name": "Tono 36",
+        "hex": "#BA4454",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0707/7871/6474/files/36LABIALHUMECTANTESAMY.webp?v=1782849813"
+      },
+      {
+        "name": "Tono 42",
+        "hex": "#A63044",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0707/7871/6474/files/42LABIALHUMECTANTESAMY.webp?v=1782849813"
+      },
+      {
+        "name": "Tono 50",
+        "hex": "#8B263F",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0707/7871/6474/files/50LABIALHUMECTANTESAMY.webp?v=1782849813"
+      },
+      {
+        "name": "Tono 55",
+        "hex": "#7C4B42",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0707/7871/6474/files/55LABIALHUMECTANTESAMY.webp?v=1782849813"
+      },
+      {
+        "name": "Tono 215",
+        "hex": "#D98574",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0707/7871/6474/files/215LABIALHUMECTANTESAMY.webp?v=1782849814"
+      },
+      {
+        "name": "Tono 224",
+        "hex": "#B55B6E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0707/7871/6474/files/224LABIALHUMECTANTESAMY.webp?v=1782849813"
+      },
+      {
+        "name": "Tono 226",
+        "hex": "#D98574",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0707/7871/6474/files/226LABIALHUMECTANTESAMY.webp?v=1782849813"
+      },
+      {
+        "name": "Tono 227",
+        "hex": "#D98574",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0707/7871/6474/files/227LABIALHUMECTANTESAMY.webp?v=1782849813"
+      },
+      {
+        "name": "Tono 240",
+        "hex": "#B55B6E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0707/7871/6474/files/240_LABIAL_HUMECTANTE_SAMY.webp?v=1782850016"
+      }
+    ]
   },
   {
     "id": "SUB_bd9f2025ef784377afb424ae3d13c672",
@@ -2563,7 +3415,29 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 11100,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRf-zzrbJgIhT1UCvFZGPgzRDgvbHm3De-ftlWixHC-Wi4qx6I"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/IMG_3925_JPG.jpg?v=1778519139",
+    "shades": [
+      {
+        "name": "Ref Malva",
+        "hex": "#C67E90",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Labial-liquido-Hidratante.jpg?v=1778519175"
+      },
+      {
+        "name": "Ref Rosa",
+        "hex": "#E57997",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Labial-liquido-Hidratante.jpg?v=1778519175"
+      },
+      {
+        "name": "Ref Avellana",
+        "hex": "#916147",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Labial-liquido-Hidratante.jpg?v=1778519175"
+      },
+      {
+        "name": "Ref Carmesí",
+        "hex": "#BF2D42",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Labial-liquido-Hidratante.jpg?v=1778519175"
+      }
+    ]
   },
   {
     "id": "SUB_32f8da3045e24c1d9efd730122f58a31",
@@ -2574,7 +3448,29 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 9800,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://engolcollections.com/cdn/shop/files/glow-422-scaled.jpg?v=1784146846&width=2560"
+    "imageUrl": "https://engolcollections.com/cdn/shop/files/glow-422-scaled.jpg?v=1784146846&width=1000",
+    "shades": [
+      {
+        "name": "1 Frappe",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://www.lolastore.co/wp-content/uploads/Captura-de-pantalla-2026-04-22-230019.png"
+      },
+      {
+        "name": "2 Cinnamon",
+        "hex": "#AF7049",
+        "imageUrl": "https://www.lolastore.co/wp-content/uploads/Captura-de-pantalla-2026-04-22-230019.png"
+      },
+      {
+        "name": "3 Cappuccino",
+        "hex": "#8B263F",
+        "imageUrl": "https://www.lolastore.co/wp-content/uploads/Captura-de-pantalla-2026-04-22-230019.png"
+      },
+      {
+        "name": "4 Express",
+        "hex": "#B55B6E",
+        "imageUrl": "https://www.lolastore.co/wp-content/uploads/Captura-de-pantalla-2026-04-22-230019.png"
+      }
+    ]
   },
   {
     "id": "SUB_37b7eb4e1c2e43c8b32d70dab2fbf968",
@@ -2585,7 +3481,129 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 1200,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_809664-MCO94934248480_102025-O.webp"
+    "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_809664-MCO94934248480_102025-O.webp",
+    "shades": [
+      {
+        "name": "01 Black (negro)",
+        "hex": "#231E20",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-35-47.jpg?v=1784143759"
+      },
+      {
+        "name": "02 Dark Brown (cafe Oscuro)",
+        "hex": "#653D2D",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-35-47.jpg?v=1784143759"
+      },
+      {
+        "name": "03 Medium Brown (cafe Medio)",
+        "hex": "#C18B5E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-35-47.jpg?v=1784143759"
+      },
+      {
+        "name": "04 Chocolate",
+        "hex": "#916147",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-35-47.jpg?v=1784143759"
+      },
+      {
+        "name": "05 Silver (plateado)",
+        "hex": "#C2C7CE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-35-48.jpg?v=1784143760"
+      },
+      {
+        "name": "06 Light Brown (cafe Claro)",
+        "hex": "#ECD0B5",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-35-47.jpg?v=1784143759"
+      },
+      {
+        "name": "08 Verde Manzana",
+        "hex": "#6BA37C",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-35-48.jpg?v=1784143760"
+      },
+      {
+        "name": "10 Lagoon",
+        "hex": "#C9636E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-35-48.jpg?v=1784143760"
+      },
+      {
+        "name": "11 Beige",
+        "hex": "#D7AB86",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-35-48.jpg?v=1784143760"
+      },
+      {
+        "name": "12 Celeste",
+        "hex": "#4C8EC4",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-35-48.jpg?v=1784143760"
+      },
+      {
+        "name": "13 Gold Tint (dorado)",
+        "hex": "#CFA074",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-35-47.jpg?v=1784143759"
+      },
+      {
+        "name": "17 Pink Pearl (rosa Perla)",
+        "hex": "#F4EAE2",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-35-48.jpg?v=1784143760"
+      },
+      {
+        "name": "19 Magenta",
+        "hex": "#D83B80",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-35-48.jpg?v=1784143760"
+      },
+      {
+        "name": "25 Terracota",
+        "hex": "#AF7049",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-35-47.jpg?v=1784143759"
+      },
+      {
+        "name": "28 Cabernet",
+        "hex": "#7E2640",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-35-47.jpg?v=1784143759"
+      },
+      {
+        "name": "38 White (blanco)",
+        "hex": "#F9F8F6",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-35-48.jpg?v=1784143760"
+      },
+      {
+        "name": "40 China Red (rojo China)",
+        "hex": "#BF2D42",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-35-48.jpg?v=1784143760"
+      },
+      {
+        "name": "42 Navy Blue (azul Oscuro)",
+        "hex": "#7C4B42",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-35-47.jpg?v=1784143759"
+      },
+      {
+        "name": "14 Brown (cafe)",
+        "hex": "#D98574",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/no.2in1.jpg?v=1788534750"
+      },
+      {
+        "name": "16 Nude",
+        "hex": "#B55B6E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/no.2in1.jpg?v=1788534750"
+      },
+      {
+        "name": "18 Naked",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/no.2in1.jpg?v=1788534750"
+      },
+      {
+        "name": "29 Spring",
+        "hex": "#DB939D",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/no.2in1.jpg?v=1788534750"
+      },
+      {
+        "name": "30 Summer",
+        "hex": "#CF7C89",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/no.2in1.jpg?v=1788534750"
+      },
+      {
+        "name": "41 Matte",
+        "hex": "#B55B6E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/no.2in1.jpg?v=1788534750"
+      }
+    ]
   },
   {
     "id": "SUB_5e0ad41687b04e67b4b117837b0a000f",
@@ -2596,7 +3614,39 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 3200,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTJdF4Mm8SzK_jkJudgaMQYK_kZL2KXrY76_yKO9K6YSuLsSBI1"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/LapizdelabiosconsacapuntasSamy_2.jpg?v=1770323780",
+    "shades": [
+      {
+        "name": "Cereza",
+        "hex": "#BF2D42",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Lapiz-de-labios-con-sacapuntas-Samy-Cereza.jpg?v=1770323780"
+      },
+      {
+        "name": "Carmín",
+        "hex": "#DB939D",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Lapiz-de-labios-con-sacapuntas-Samy-Carmin.jpg?v=1770323780"
+      },
+      {
+        "name": "Palo de Rosa",
+        "hex": "#C67E90",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Lapiz-de-labios-con-sacapuntas-Samy-Palo-de-Rosa.jpg?v=1770323780"
+      },
+      {
+        "name": "Salmón",
+        "hex": "#E46D65",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Lapiz-de-labios-con-sacapuntas-Samy-Salmon.jpg?v=1770323780"
+      },
+      {
+        "name": "Canela",
+        "hex": "#AF7049",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Lapiz-de-labios-con-sacapuntas-Samy-Canela.jpg?v=1770323780"
+      },
+      {
+        "name": "Late",
+        "hex": "#916147",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Lapiz-de-labios-con-sacapuntas-Samy-Late.jpg?v=1770323780"
+      }
+    ]
   },
   {
     "id": "SUB_ede0e87ad0a04c05a658307203ce1439",
@@ -2618,7 +3668,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 7100,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtrkPEciRDwvqHjIGeZ1AvJoV0wBEK0caYonOUJWR6vF_c3pDv"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/WhatsApp_Image_2026-09-10_at_3.02.32_PM.jpg?v=1789070608"
   },
   {
     "id": "SUB_e737bbe2a0bf46e3998cd324c573ccdc",
@@ -2640,7 +3690,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 9800,
     "category": "eyes",
     "outOfStock": true,
-    "imageUrl": "https://bunk3r.co/cdn/shop/files/WhatsAppImage2023-10-20at9.37.43AM_1280x.jpg?v=1697814800"
+    "imageUrl": "https://bunk3r.co/cdn/shop/files/WhatsAppImage2023-10-20at9.37.43AM_1024x1024.jpg?v=1697814800"
   },
   {
     "id": "SUB_d882bc215b91453e9cbca164d3b35e11",
@@ -2662,7 +3712,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 16700,
     "category": "eyes",
     "outOfStock": false,
-    "imageUrl": "https://lignedor.com.co/wp-content/uploads/2021/02/Delineador-Plumon-con-caja.jpg"
+    "imageUrl": "https://lignedor.com.co/wp-content/uploads/2021/02/Delineador-Plumon.jpg"
   },
   {
     "id": "SUB_ea2e81a3e2254e6eb3bcce2e79038046",
@@ -2717,7 +3767,19 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 9100,
     "category": "eyes",
     "outOfStock": false,
-    "imageUrl": "https://ogmantra.co/cdn/shop/files/50.png?v=1760474336&width=1080"
+    "imageUrl": "https://ogmantra.co/cdn/shop/files/50.png?v=1760474336&width=1000",
+    "shades": [
+      {
+        "name": "Negro",
+        "hex": "#231E20",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/Paginaaa_6_b1704d81-31c9-4f95-b005-f1ca3b2990b7.png?v=1776799587"
+      },
+      {
+        "name": "Café",
+        "hex": "#653D2D",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/Paginaaa_7_babe5e37-43a1-4ecc-8fdf-a5a1a89c42b3.png?v=1776799946"
+      }
+    ]
   },
   {
     "id": "SUB_8d33e91c4d654e88ac559408adc454a7",
@@ -2728,7 +3790,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 13500,
     "category": "eyes",
     "outOfStock": true,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgPuAXIwBri2KzoKvGc2tzWl98KmpDppCZn9I2l0nXPh3KgrMk"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0550/3067/7670/files/IMG_1367.jpg?v=1795006421"
   },
   {
     "id": "SUB_a5845f4dca0a40089958ae7a1c830e4b",
@@ -2772,7 +3834,19 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 9200,
     "category": "eyes",
     "outOfStock": false,
-    "imageUrl": "https://pandoramaquillaje.com/wp-content/uploads/2024/12/Photoroom_20241215_111853.jpg"
+    "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/156099/220001-1.png?v=639192265910400000",
+    "shades": [
+      {
+        "name": "01. Blanco Mate",
+        "hex": "#F9F8F6",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/156099/220001-1.png?v=639192265910400000"
+      },
+      {
+        "name": "04. Negro",
+        "hex": "#231E20",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/156101/220004-1.png?v=639192265911170000"
+      }
+    ]
   },
   {
     "id": "SUB_e5d848a4f5004e1982fe7eaa5e3b6a16",
@@ -2805,7 +3879,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 16300,
     "category": "eyes",
     "outOfStock": false,
-    "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_634131-MLA86161731304_062025-O.webp"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/CA2285_d.jpg?v=1791559647"
   },
   {
     "id": "SUB_8aded3d3386a4e92b95092d03522a254",
@@ -2816,7 +3890,19 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 16300,
     "category": "eyes",
     "outOfStock": false,
-    "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_894428-MCO89277708891_082025-O.webp"
+    "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_894428-MCO89277708891_082025-O.webp",
+    "shades": [
+      {
+        "name": "Café (LAVABLE)",
+        "hex": "#653D2D",
+        "imageUrl": "https://tucatalogodemaquillaje.com/wp-content/uploads/2025/07/PESTANINA-CAFE-ANIK.jpg?v=1776347501"
+      },
+      {
+        "name": "Café (A PRUEBA DE AGUA)",
+        "hex": "#69493C",
+        "imageUrl": "https://tucatalogodemaquillaje.com/wp-content/uploads/2025/07/Pestanina-Cafe-Ani-K2.jpg?v=1752446480"
+      }
+    ]
   },
   {
     "id": "SUB_8bcff2f09efd42c5af41e983c937fb87",
@@ -2838,7 +3924,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 10200,
     "category": "eyes",
     "outOfStock": false,
-    "imageUrl": "https://cocopinkstore.com/cdn/shop/files/IMG_3034-2-compressed-scaled.jpg?v=1757110113&width=416"
+    "imageUrl": "https://cocopinkstore.com/cdn/shop/files/IMG_3034-2-compressed-scaled.jpg?v=1757110113&width=1000"
   },
   {
     "id": "SUB_cf03d3594a4c4e93a8e9812b300fcdd4",
@@ -2882,7 +3968,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 6400,
     "category": "eyes",
     "outOfStock": false,
-    "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/3895FC2F-6E4E-4E28-AC40-1EB73A6DA223.jpg?v=1728230206"
+    "imageUrl": "https://bioaqua.com.co/wp-content/uploads/2026/03/35.jpg"
   },
   {
     "id": "SUB_b5fcced3a4a74afc9a45a315f207d508",
@@ -2948,7 +4034,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 9800,
     "category": "eyes",
     "outOfStock": false,
-    "imageUrl": "https://cocopinkstore.com/cdn/shop/files/IMG_2470-2-compressed-scaled_d19dfd8f-014d-4916-b163-4ff13f1f17d7.jpg?v=1757111065&width=416"
+    "imageUrl": "https://cocopinkstore.com/cdn/shop/files/IMG_2470-2-compressed-scaled_d19dfd8f-014d-4916-b163-4ff13f1f17d7.jpg?v=1757111065&width=1000"
   },
   {
     "id": "SUB_3f2701fc5b87456585ca943e0dec4b34",
@@ -2992,7 +4078,44 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 13500,
     "category": "eyes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRePovzXCyFP_VS8ScUdOfi_W9GHRGosFAePwmq9H6DH-2cv4uE"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/Coleccion1Octubre-2026-10-23T153344.495.png?v=1793131208",
+    "shades": [
+      {
+        "name": "Pestañina Azul",
+        "hex": "#4C8EC4",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0872/0410/2422/files/AZUL.jpg?v=1789148140"
+      },
+      {
+        "name": "Maxi - Volumen",
+        "hex": "#69493C",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0872/0410/2422/files/MORADA.jpg?v=1789148155"
+      },
+      {
+        "name": "Profesional",
+        "hex": "#9E6B7E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0872/0410/2422/files/NEGRA.jpg?v=1789148170"
+      },
+      {
+        "name": "Profesional Silicon Cafe",
+        "hex": "#653D2D",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0872/0410/2422/files/CAFE.jpg?v=1789148181"
+      },
+      {
+        "name": "Micro Fibras",
+        "hex": "#7D5C8E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0872/0410/2422/files/GRIS.jpg?v=1789148196"
+      },
+      {
+        "name": "Profesional Silicon",
+        "hex": "#B5536C",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0872/0410/2422/files/GRIS_OSCURO.jpg?v=1789148210"
+      },
+      {
+        "name": "Maxi - Volumen Silicon",
+        "hex": "#4B7D6B",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0872/0410/2422/files/FUCSIA.jpg?v=1789148225"
+      }
+    ]
   },
   {
     "id": "SUB_a0d4e980552943dba8209e55f2f8b412",
@@ -3003,7 +4126,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 7100,
     "category": "eyes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQybck57RAf4axZ6pfa0rAukV-ttzfhZmqoutGiGZLeEKf17s9i"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/KC9019_9_8385a121-6676-4476-b77a-36c307819427.jpg?v=1757102477"
   },
   {
     "id": "SUB_f317ad3f56934f759848bd0a6173e06e",
@@ -3025,7 +4148,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 19300,
     "category": "eyes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRr1J6Br-dVVBYrN0gLWVaJJ6TeiO76j2JHJz3VNhCCdJsaz722"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/Gelgot2bconmodeloyfondoplateado.png?v=1795467609"
   },
   {
     "id": "SUB_ebe0e4ebd6ee422d9386708cc6f5909f",
@@ -3036,7 +4159,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 17600,
     "category": "eyes",
     "outOfStock": false,
-    "imageUrl": "https://mundobellezacolombia.com/wp-content/uploads/2025/06/Diseno-sin-titulo-3.png"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/AteneaECAbril_02365.jpg?v=1745347898"
   },
   {
     "id": "SUB_629dedaa1f8b4b079947dc7b4522633d",
@@ -3047,7 +4170,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 9200,
     "category": "eyes",
     "outOfStock": false,
-    "imageUrl": "https://exitocol.vtexassets.com/arquivos/ids/33623499/Pestanina-Gel-Cejas-Mascara-Brow-Lash-SAMY-9-gr-3523402_a.jpg?v=639160958526530000"
+    "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158918/BROW-GLUE--con-tapa--1200-x-1200.jpg?v=639192266384830000"
   },
   {
     "id": "SUB_09a2066354514b58a8c2086e6a8f2a20",
@@ -3058,7 +4181,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 10700,
     "category": "eyes",
     "outOfStock": false,
-    "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_611572-MCO97799957734_112025-O.webp"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0956/0083/6977/files/COSM02-UNIDAD.png?v=1762902840"
   },
   {
     "id": "SUB_a28fb16a888e488b84f7766fc5606294",
@@ -3080,7 +4203,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 14900,
     "category": "eyes",
     "outOfStock": false,
-    "imageUrl": "https://tiendasmartina.com/cdn/shop/files/Fijador_De_Cejas_Freeze_Babes_Anik_f91c4aef-11b4-44c8-95a2-65f31c873a34.jpg?v=1787025152"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/CA2481_c.jpg?v=1780327517"
   },
   {
     "id": "SUB_5919584d19814905a03a509dbd5fc325",
@@ -3102,7 +4225,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 4600,
     "category": "eyes",
     "outOfStock": false,
-    "imageUrl": "https://julietamakeup.com.co/cdn/shop/files/CATALOGOMAQUILLAJE_73.png?v=1789946853&width=1270"
+    "imageUrl": "https://julietamakeup.com.co/cdn/shop/files/CATALOGOMAQUILLAJE_73.png?v=1789946853&width=1000"
   },
   {
     "id": "SUB_0f1012422b5a4f09b8fce22681028ad2",
@@ -3135,7 +4258,24 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 6800,
     "category": "eyes",
     "outOfStock": false,
-    "imageUrl": "https://keepbeautymakeup.com/wp-content/uploads/2022/03/219361310_3038654976364330_103945134515656232_n.jpg"
+    "imageUrl": "https://lignedor.com.co/wp-content/uploads/2026/03/Rubio.jpg",
+    "shades": [
+      {
+        "name": "Castano Oscuro",
+        "hex": "#916147",
+        "imageUrl": "https://lignedor.com.co/wp-content/uploads/2026/03/Rubio.jpg"
+      },
+      {
+        "name": "Castano",
+        "hex": "#8A6C56",
+        "imageUrl": "https://lignedor.com.co/wp-content/uploads/2026/03/Castano.jpg"
+      },
+      {
+        "name": "Rubio",
+        "hex": "#BF2D42",
+        "imageUrl": "https://lignedor.com.co/wp-content/uploads/2026/03/Castano-Oscuro.jpg"
+      }
+    ]
   },
   {
     "id": "SUB_dbea165307f6435d8865708816db3255",
@@ -3190,7 +4330,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 1700,
     "category": "eyes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSC3IJlHfCjgJAeczPCvXg2YUjzip0EDIzCv2d64QC_nZj-QyT6"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/59486-47-01.jpg?v=1792247708"
   },
   {
     "id": "SUB_41048631a80e4612a941b963c6060bd8",
@@ -3201,7 +4341,19 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 9000,
     "category": "eyes",
     "outOfStock": false,
-    "imageUrl": "https://pandoramaquillaje.com/wp-content/uploads/2023/04/pomada-samy.jpg"
+    "imageUrl": "https://pandoramaquillaje.com/wp-content/uploads/2023/04/pomada-samy.jpg",
+    "shades": [
+      {
+        "name": "01 Claro",
+        "hex": "#ECD0B5",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0796/8699/2091/files/9C7F82A1-5608-4553-917E-D248F4FE348D.png?v=1788970803"
+      },
+      {
+        "name": "02 Medio",
+        "hex": "#C18B5E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0796/8699/2091/files/9C7F82A1-5608-4553-917E-D248F4FE348D.png?v=1788970803"
+      }
+    ]
   },
   {
     "id": "SUB_1a9f9b6b734d43ecbb515d9554e99dd0",
@@ -3212,7 +4364,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 26000,
     "category": "eyes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTWv3Vxqy1APvXBtC4TIVz9cYAHnfbwosvAuDYphZAF3Yp1JnsT"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0726/7729/4370/files/Delineador_en_gel_miau.webp?v=1742312293"
   },
   {
     "id": "SUB_f6d5bc2ad0e1490599834babf1cc9d67",
@@ -3245,7 +4397,39 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 6500,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://julietamakeup.com.co/cdn/shop/files/ROSAS-4.png?v=1788318132"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-35-38.jpg?v=1784140925",
+    "shades": [
+      {
+        "name": "Tono 01",
+        "hex": "#F5E0CE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-35-40.jpg?v=1784140925"
+      },
+      {
+        "name": "Tono 02",
+        "hex": "#E5BF9E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-35-40.jpg?v=1784140925"
+      },
+      {
+        "name": "Tono 03",
+        "hex": "#CD996F",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-35-40.jpg?v=1784140925"
+      },
+      {
+        "name": "Tono 04",
+        "hex": "#BD8459",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-35-40.jpg?v=1784140925"
+      },
+      {
+        "name": "Tono 05",
+        "hex": "#8E5634",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-35-40.jpg?v=1784140925"
+      },
+      {
+        "name": "Tono 06",
+        "hex": "#522D1A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-35-40.jpg?v=1784140925"
+      }
+    ]
   },
   {
     "id": "SUB_a07abcd93c30441f8ccf4ff83b0d17dc",
@@ -3278,7 +4462,49 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 17000,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzIR5LVGskD09MrxDSLL5nIvz3ETWXtipP1ZEGJRUY0a6E0MZe"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-4.jpg?v=1784141001",
+    "shades": [
+      {
+        "name": "Tono 01",
+        "hex": "#F5E0CE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-5.jpg?v=1784141001"
+      },
+      {
+        "name": "Tono 02",
+        "hex": "#EED1B7",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-5.jpg?v=1784141001"
+      },
+      {
+        "name": "Tono 03",
+        "hex": "#DAAC85",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-5.jpg?v=1784141001"
+      },
+      {
+        "name": "Tono 04",
+        "hex": "#CD996F",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-5.jpg?v=1784141001"
+      },
+      {
+        "name": "Tono 05",
+        "hex": "#BD8459",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-5.jpg?v=1784141001"
+      },
+      {
+        "name": "Tono 06",
+        "hex": "#A86D45",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-5.jpg?v=1784141001"
+      },
+      {
+        "name": "Tono 1.1",
+        "hex": "#6F3F24",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/mte-7.jpg?v=1785859011"
+      },
+      {
+        "name": "Tono 1.2",
+        "hex": "#522D1A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/mte-7.jpg?v=1785859011"
+      }
+    ]
   },
   {
     "id": "SUB_c59c5c3ebf2b46eea0939445de032cba",
@@ -3289,7 +4515,19 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 7600,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3V3TdaUCfmc1ZBytfbA8Fz2oL4YSYz-v-X6c_qEVcZ-tCxHnL"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-36.jpg?v=1784140912",
+    "shades": [
+      {
+        "name": "Ligh Tono 01",
+        "hex": "#F5E0CE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0796/8699/2091/files/IMG-7281.jpg?v=1782927401"
+      },
+      {
+        "name": "Medium Tono 02",
+        "hex": "#C18B5E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0796/8699/2091/files/IMG-7283.webp?v=1782927423"
+      }
+    ]
   },
   {
     "id": "SUB_e763615a145a4b32b2275842fcf4a405",
@@ -3300,7 +4538,54 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 34500,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://cocopinkstore.com/cdn/shop/files/baseatenea-1-1.jpg?v=1757107221&width=416"
+    "imageUrl": "https://cocopinkstore.com/cdn/shop/files/baseatenea-1-1.jpg?v=1757107221&width=1000",
+    "shades": [
+      {
+        "name": "Light",
+        "hex": "#ECD0B5",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/TONO_01.jpg?v=1792101133"
+      },
+      {
+        "name": "Porcelain",
+        "hex": "#F5DFCB",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/TONO_02.jpg?v=1792101133"
+      },
+      {
+        "name": "Cream",
+        "hex": "#E5BF9E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/TONO_03.jpg?v=1792101133"
+      },
+      {
+        "name": "Vainilla",
+        "hex": "#DAAC85",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/TONO_04.jpg?v=1792101133"
+      },
+      {
+        "name": "Almond",
+        "hex": "#CFA074",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/TONO_05.jpg?v=1792101133"
+      },
+      {
+        "name": "Olive",
+        "hex": "#C18B5E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/TONO_06.jpg?v=1792101133"
+      },
+      {
+        "name": "Temple",
+        "hex": "#8E5634",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/TONO_07.jpg?v=1792101133"
+      },
+      {
+        "name": "SAND",
+        "hex": "#E1BA96",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/TONO_08.jpg?v=1792101133"
+      },
+      {
+        "name": "Eboky",
+        "hex": "#522D1A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/TONO_09.jpg?v=1792101133"
+      }
+    ]
   },
   {
     "id": "SUB_cb4e887eca964db582c98c63ae84242c",
@@ -3311,7 +4596,54 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 44900,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_787941-MCO95817760308_102025-O.webp"
+    "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_787941-MCO95817760308_102025-O.webp",
+    "shades": [
+      {
+        "name": "Light",
+        "hex": "#ECD0B5",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/TONO_01.jpg?v=1792101133"
+      },
+      {
+        "name": "Porcelain",
+        "hex": "#F5DFCB",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/TONO_02.jpg?v=1792101133"
+      },
+      {
+        "name": "Cream",
+        "hex": "#E5BF9E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/TONO_03.jpg?v=1792101133"
+      },
+      {
+        "name": "Vainilla",
+        "hex": "#DAAC85",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/TONO_04.jpg?v=1792101133"
+      },
+      {
+        "name": "Almond",
+        "hex": "#CFA074",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/TONO_05.jpg?v=1792101133"
+      },
+      {
+        "name": "Olive",
+        "hex": "#C18B5E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/TONO_06.jpg?v=1792101133"
+      },
+      {
+        "name": "Temple",
+        "hex": "#8E5634",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/TONO_07.jpg?v=1792101133"
+      },
+      {
+        "name": "SAND",
+        "hex": "#E1BA96",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/TONO_08.jpg?v=1792101133"
+      },
+      {
+        "name": "Eboky",
+        "hex": "#522D1A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/TONO_09.jpg?v=1792101133"
+      }
+    ]
   },
   {
     "id": "SUB_3e4506fa037346f387395745be66f2bb",
@@ -3322,7 +4654,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 15600,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://www.diosabq.com/cdn/shop/files/ChatGPTImage16jun2026_11_33_43.png?v=1781628663&width=533"
+    "imageUrl": "https://www.diosabq.com/cdn/shop/files/ChatGPTImage16jun2026_11_33_43.png?v=1781628663&width=1000"
   },
   {
     "id": "SUB_34337f308ddd4ec290f5024f5a39bcba",
@@ -3344,7 +4676,74 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 39700,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://montoccosmetictools.com/cdn/shop/files/Elije_el_mejor_tono_para_tu_piel.jpg?v=1738184774&width=1200"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0726/7729/4370/files/Elije_el_mejor_tono_para_tu_piel.jpg?v=1738184774",
+    "shades": [
+      {
+        "name": "100",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0726/7729/4370/files/Base_1.jpg?v=1770232779"
+      },
+      {
+        "name": "200",
+        "hex": "#DB939D",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0726/7729/4370/files/Hidrata_tu_piel_con_la_base_de_maquillaje.jpg?v=1770232779"
+      },
+      {
+        "name": "250",
+        "hex": "#CF7C89",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0726/7729/4370/files/250_jpg.jpg?v=1770232779"
+      },
+      {
+        "name": "300",
+        "hex": "#C9636E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0726/7729/4370/files/tono300ok.jpg?v=1770232779"
+      },
+      {
+        "name": "350",
+        "hex": "#BA4454",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0726/7729/4370/files/350_jpg.jpg?v=1770232779"
+      },
+      {
+        "name": "400",
+        "hex": "#A63044",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0726/7729/4370/files/tono400ok.jpg?v=1770232779"
+      },
+      {
+        "name": "500",
+        "hex": "#8B263F",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0726/7729/4370/files/tono500ok.jpg?v=1770232779"
+      },
+      {
+        "name": "550",
+        "hex": "#7C4B42",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0726/7729/4370/files/550_jpg.jpg?v=1770232779"
+      },
+      {
+        "name": "600",
+        "hex": "#D98574",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0726/7729/4370/files/tono600ok.jpg?v=1770232779"
+      },
+      {
+        "name": "700",
+        "hex": "#B55B6E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0726/7729/4370/files/tono700_2.jpg?v=1770232779"
+      },
+      {
+        "name": "750",
+        "hex": "#D98574",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0726/7729/4370/files/750_jpg.jpg?v=1770232779"
+      },
+      {
+        "name": "800",
+        "hex": "#D98574",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0726/7729/4370/files/800_jpg.jpg?v=1770232779"
+      },
+      {
+        "name": "850",
+        "hex": "#B55B6E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0726/7729/4370/files/850_jpg.jpg?v=1770232779"
+      }
+    ]
   },
   {
     "id": "SUB_8bc44d060d5640a7a4b4378905d0c00f",
@@ -3366,7 +4765,54 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 44900,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://kromaspace.com/wp-content/uploads/2024/09/serum-foundation-atenea-8.jpg"
+    "imageUrl": "https://kromaspace.com/wp-content/uploads/2024/09/serum-foundation-atenea-8.jpg",
+    "shades": [
+      {
+        "name": "Light",
+        "hex": "#ECD0B5",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/TONO_01.jpg?v=1792101133"
+      },
+      {
+        "name": "Porcelain",
+        "hex": "#F5DFCB",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/TONO_02.jpg?v=1792101133"
+      },
+      {
+        "name": "Cream",
+        "hex": "#E5BF9E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/TONO_03.jpg?v=1792101133"
+      },
+      {
+        "name": "Vainilla",
+        "hex": "#DAAC85",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/TONO_04.jpg?v=1792101133"
+      },
+      {
+        "name": "Almond",
+        "hex": "#CFA074",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/TONO_05.jpg?v=1792101133"
+      },
+      {
+        "name": "Olive",
+        "hex": "#C18B5E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/TONO_06.jpg?v=1792101133"
+      },
+      {
+        "name": "Temple",
+        "hex": "#8E5634",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/TONO_07.jpg?v=1792101133"
+      },
+      {
+        "name": "SAND",
+        "hex": "#E1BA96",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/TONO_08.jpg?v=1792101133"
+      },
+      {
+        "name": "Eboky",
+        "hex": "#522D1A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/TONO_09.jpg?v=1792101133"
+      }
+    ]
   },
   {
     "id": "SUB_50defaff5e5c433c9b912a45558564bf",
@@ -3377,7 +4823,44 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 33500,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_743174-MCO80796161157_112024-O.webp"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/base_anik_tonos_6.jpg?v=1761998982",
+    "shades": [
+      {
+        "name": "00-Anne",
+        "hex": "#F5E0CE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/base_de_anik_00.jpg?v=1761229541"
+      },
+      {
+        "name": "01-Katy",
+        "hex": "#E5BF9E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/base_bonita_anik_tonos_1.jpg?v=1761229541"
+      },
+      {
+        "name": "02-Taylor",
+        "hex": "#DAAC85",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/base_anik_tono_02.jpg?v=1761229541"
+      },
+      {
+        "name": "03-Dua",
+        "hex": "#BD8459",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/base_anik_tono_3.jpg?v=1761229541"
+      },
+      {
+        "name": "04-Selena",
+        "hex": "#A86D45",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/base_anik_tono_04.jpg?v=1761229541"
+      },
+      {
+        "name": "05-Eva",
+        "hex": "#6F3F24",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/base_anik_tono_05.jpg?v=1761229541"
+      },
+      {
+        "name": "06-Naomi",
+        "hex": "#522D1A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/base_anik_tonos_6.jpg?v=1761998982"
+      }
+    ]
   },
   {
     "id": "SUB_066b765d231b47deae805f8d1013dc43",
@@ -3388,7 +4871,39 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 25200,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://d28is6opi8q8rl.cloudfront.net/hibeauty-co/products/gallery/xzbluluxcl53mt1d8lh1.png"
+    "imageUrl": "https://d28is6opi8q8rl.cloudfront.net/hibeauty-co/products/gallery/xzbluluxcl53mt1d8lh1.png",
+    "shades": [
+      {
+        "name": "T02",
+        "hex": "#F5E0CE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/foto_c7dcee17-9a2f-4ef0-8624-4692aae43ee8_1_-Photoroom.png?v=1785450112"
+      },
+      {
+        "name": "T03",
+        "hex": "#E5BF9E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/2_e0e5056f-e282-4913-9ae2-3b3dad739ab3.png?v=1785450108"
+      },
+      {
+        "name": "T04",
+        "hex": "#CD996F",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/5_7835dd41-c0de-417e-b4cf-21859a0d4f92_1.png?v=1785450114"
+      },
+      {
+        "name": "T4.5",
+        "hex": "#BD8459",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/3_6786c535-f2f9-4ef4-bc5c-f17b5457b18b.png?v=1785450109"
+      },
+      {
+        "name": "T05",
+        "hex": "#8E5634",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/6_a7f7fe67-974d-4482-9fc3-b3d9773a7b48_1.png?v=1785450113"
+      },
+      {
+        "name": "T06",
+        "hex": "#522D1A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/4_f67e96d2-b533-480d-8421-e3b763f7bc79.png?v=1785450111"
+      }
+    ]
   },
   {
     "id": "SUB_cbc524c6258641649218916831b734e6",
@@ -3399,7 +4914,44 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 28800,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://ogmantra.co/cdn/shop/files/23.png?v=1760465103&width=1080"
+    "imageUrl": "https://ogmantra.co/cdn/shop/files/23.png?v=1760465103&width=1000",
+    "shades": [
+      {
+        "name": "420",
+        "hex": "#F5E0CE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/21.png?v=1760465103"
+      },
+      {
+        "name": "425",
+        "hex": "#E5BF9E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/22.png?v=1760465103"
+      },
+      {
+        "name": "525",
+        "hex": "#DAAC85",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/23.png?v=1760465103"
+      },
+      {
+        "name": "620",
+        "hex": "#BD8459",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/25.png?v=1760465103"
+      },
+      {
+        "name": "625",
+        "hex": "#A86D45",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/26.png?v=1760465103"
+      },
+      {
+        "name": "630",
+        "hex": "#6F3F24",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/27.png?v=1760465103"
+      },
+      {
+        "name": "635",
+        "hex": "#522D1A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/28.png?v=1760465103"
+      }
+    ]
   },
   {
     "id": "SUB_96c1d4c23ef3407fbed08a11e3897762",
@@ -3432,7 +4984,24 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 12500,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7Jd4MvtFfbMSmvaSWXCxKCOrrvSjxdgJ3VrHnnJX5t_aPddkg"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/Enero-10-1.png?v=1788326411",
+    "shades": [
+      {
+        "name": "Tono 238",
+        "hex": "#F5E0CE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/Enero-10-1.png?v=1788326411"
+      },
+      {
+        "name": "Tono 230",
+        "hex": "#BD8459",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/Enero-10-1.png?v=1788326411"
+      },
+      {
+        "name": "Tono 220",
+        "hex": "#522D1A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/Enero-10-1.png?v=1788326411"
+      }
+    ]
   },
   {
     "id": "SUB_857d010da97e48d18bccc146f5cdcf82",
@@ -3443,7 +5012,29 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 25800,
     "category": "face",
     "outOfStock": true,
-    "imageUrl": "https://bonitaexpress.co/wp-content/uploads/2024/02/Base-My-Foundation-Bloomshell.jpg"
+    "imageUrl": "https://bonitaexpress.co/wp-content/uploads/2024/02/Base-My-Foundation-Bloomshell.jpg",
+    "shades": [
+      {
+        "name": "02 Natural",
+        "hex": "#E1BA96",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/28388c24-bd9c-4a0e-acfb-c6314ef72be3.jpg?v=1707523458"
+      },
+      {
+        "name": "03 Nude",
+        "hex": "#D7AB86",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/9bcaee75-62f5-4a9e-a1e9-de294e886e37.jpg?v=1707523458"
+      },
+      {
+        "name": "04 Almendra",
+        "hex": "#CFA074",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/IMG_3847.png?v=1707523458"
+      },
+      {
+        "name": "05 Medium Beige",
+        "hex": "#DAAC85",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/28c4d00a-c761-49bc-8b27-fc9379e9dcd0.jpg?v=1707523435"
+      }
+    ]
   },
   {
     "id": "SUB_d95de668cc114f13afc8b8d42eeb1629",
@@ -3454,7 +5045,54 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 31900,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_962505-MCO76422815685_052024-O.webp"
+    "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_962505-MCO76422815685_052024-O.webp",
+    "shades": [
+      {
+        "name": "Cutcrease",
+        "hex": "#F5E0CE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/Frame17_1080x1080_a020eecb-417c-4e9b-b912-adcb642d7243.webp?v=1785450219"
+      },
+      {
+        "name": "NUDE",
+        "hex": "#D7AB86",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/Frame17_1080x1080_a020eecb-417c-4e9b-b912-adcb642d7243.webp?v=1785450219"
+      },
+      {
+        "name": "Caramel",
+        "hex": "#AF7049",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/caramelcorrector.webp?v=1785450221"
+      },
+      {
+        "name": "Maple",
+        "hex": "#DAAC85",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/maplecorrcetor.webp?v=1785450223"
+      },
+      {
+        "name": "Cacao",
+        "hex": "#653D2D",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/cacaocorrector.webp?v=1785450232"
+      },
+      {
+        "name": "Beige",
+        "hex": "#BD8459",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/Frame17_1080x1080_a020eecb-417c-4e9b-b912-adcb642d7243.webp?v=1785450219"
+      },
+      {
+        "name": "Cinnamon",
+        "hex": "#A86D45",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/Frame17_1080x1080_a020eecb-417c-4e9b-b912-adcb642d7243.webp?v=1785450219"
+      },
+      {
+        "name": "Neutralizer",
+        "hex": "#6F3F24",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/Frame17_1080x1080_a020eecb-417c-4e9b-b912-adcb642d7243.webp?v=1785450219"
+      },
+      {
+        "name": "Vainilla",
+        "hex": "#ECD0B5",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/Frame17_1080x1080_a020eecb-417c-4e9b-b912-adcb642d7243.webp?v=1785450219"
+      }
+    ]
   },
   {
     "id": "SUB_e0880d6f5b2e42b6bff5581379c5fda9",
@@ -3476,7 +5114,39 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 16300,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_809772-MLU78795699487_082024-O.webp"
+    "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_809772-MLU78795699487_082024-O.webp",
+    "shades": [
+      {
+        "name": "Tono 0",
+        "hex": "#F5E0CE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0699/3520/2381/files/x16020-Corrector-Liquido-de-Ojeras-Ani-K---00-1_5ee16878-8c88-4512-a464-27509457fc8a.jpg?v=1774978358"
+      },
+      {
+        "name": "Tono 1",
+        "hex": "#E5BF9E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0699/3520/2381/files/x16021-Corrector-Liquido-de-Ojeras-Ani-K---01_e8dc3f7b-f86f-41e1-b801-841e4ac2cdd0.jpg?v=1774978358"
+      },
+      {
+        "name": "Tono 2",
+        "hex": "#CD996F",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0699/3520/2381/files/x16022-Corrector-Liquido-de-Ojeras-Ani-K---02_189c3290-3536-4b44-a90a-1d784f68a701.jpg?v=1774978358"
+      },
+      {
+        "name": "Tono 3",
+        "hex": "#BD8459",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0699/3520/2381/files/x16023-Corrector-Liquido-de-Ojeras-Ani-K---03_a8237ab5-7b46-4bf6-a11d-73f7facfeed3.jpg?v=1774978358"
+      },
+      {
+        "name": "Tono 4",
+        "hex": "#8E5634",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0699/3520/2381/files/x16024-Corrector-Liquido-de-Ojeras-Ani-K---04_5e19ec5a-4662-4144-9500-69dab32d83a9.jpg?v=1774978358"
+      },
+      {
+        "name": "Tono 5",
+        "hex": "#522D1A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0699/3520/2381/files/x16025-Corrector-Liquido-de-Ojeras-Ani-K---05-1_7fd45f54-46df-4a25-b317-aa0f15d68b4b.jpg?v=1774978358"
+      }
+    ]
   },
   {
     "id": "SUB_d92dbcf31c514537bcafbc67c35ab336",
@@ -3487,7 +5157,29 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 11100,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbAKv8DVMXnSi3vh9RRURLy_UpDj-Q4KciZXBlG3aMARaS_1Ef"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0707/7871/6474/files/CORRECTORLULA1.webp?v=1793048799",
+    "shades": [
+      {
+        "name": "#1",
+        "hex": "#F5E0CE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0788/8289/8197/files/Corrector-liquido-Lula-1.png?v=1779806089"
+      },
+      {
+        "name": "#2",
+        "hex": "#DAAC85",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0788/8289/8197/files/Corrector-liquido-Lula-2.png?v=1779806100"
+      },
+      {
+        "name": "#3",
+        "hex": "#A86D45",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0788/8289/8197/files/Corrector-liquido-Lula-3.png?v=1779806110"
+      },
+      {
+        "name": "#4",
+        "hex": "#522D1A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0788/8289/8197/files/Corrector-liquido-Lula-4.png?v=1779806120"
+      }
+    ]
   },
   {
     "id": "SUB_8bc5336e477b4896b08064b2996281d1",
@@ -3498,7 +5190,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 21700,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://samycosmetics.vtexassets.com/arquivos/ids/156369/004030-1.jpg?v=639192266092270000"
+    "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/156369/004030-1.jpg?v=639192266092270000"
   },
   {
     "id": "SUB_c58d4a3a5327474bb3b6b6a4607a6b69",
@@ -3520,7 +5212,89 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 16300,
     "category": "face",
     "outOfStock": true,
-    "imageUrl": "https://kymaquillate.com/wp-content/uploads/2024/12/Corrector-de-Ojeras-My-Concealer-06-Bloomshell.png"
+    "imageUrl": "https://kymaquillate.com/wp-content/uploads/2024/12/Corrector-de-Ojeras-My-Concealer-06-Bloomshell.png",
+    "shades": [
+      {
+        "name": "tono 00 Light",
+        "hex": "#ECD0B5",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/CORRECTOR-PEQUENO-BLOOMSHELL.jpg?v=1757116779"
+      },
+      {
+        "name": "tono 0.5 Warm Ivory",
+        "hex": "#EED1B7",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/CORRECTOR-PEQUENO-BLOOMSHELL.jpg?v=1757116779"
+      },
+      {
+        "name": "Tono 1 Natural",
+        "hex": "#E1BA96",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/CORRECTOR-PEQUENO-BLOOMSHELL.jpg?v=1757116779"
+      },
+      {
+        "name": "tono 2 Beige",
+        "hex": "#D7AB86",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/CORRECTOR-PEQUENO-BLOOMSHELL.jpg?v=1757116779"
+      },
+      {
+        "name": "tono 3 Vainilla",
+        "hex": "#CD996F",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/CORRECTOR-PEQUENO-BLOOMSHELL.jpg?v=1757116779"
+      },
+      {
+        "name": "tono 4 Ivory",
+        "hex": "#BD8459",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/CORRECTOR-PEQUENO-BLOOMSHELL.jpg?v=1757116779"
+      },
+      {
+        "name": "tono 4.5 Olive Beige",
+        "hex": "#A86D45",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/CORRECTOR-PEQUENO-BLOOMSHELL.jpg?v=1757116779"
+      },
+      {
+        "name": "tono 5 Espresso",
+        "hex": "#653D2D",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/CORRECTOR-PEQUENO-BLOOMSHELL.jpg?v=1757116779"
+      },
+      {
+        "name": "tono 5.5 Desert",
+        "hex": "#6F3F24",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/CORRECTOR-PEQUENO-BLOOMSHELL.jpg?v=1757116779"
+      },
+      {
+        "name": "tono 6 Orange",
+        "hex": "#EB9576",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/CORRECTOR-PEQUENO-BLOOMSHELL.jpg?v=1757116779"
+      },
+      {
+        "name": "tono 8 Cocoa",
+        "hex": "#F5E0CE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/CORRECTOR-PEQUENO-BLOOMSHELL.jpg?v=1757116779"
+      },
+      {
+        "name": "tono 9 Lila",
+        "hex": "#B991CE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/CORRECTOR-PEQUENO-BLOOMSHELL.jpg?v=1757116779"
+      },
+      {
+        "name": "tono 10 Yellow",
+        "hex": "#F3DB8E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Muestras_de_pintura_estrelladas_en_brazo.png?v=1793808649"
+      },
+      {
+        "name": "tono 11 Green",
+        "hex": "#6BA37C",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Muestras_de_pintura_estrelladas_en_brazo.png?v=1793808649"
+      },
+      {
+        "name": "tono 12 Blue",
+        "hex": "#4C8EC4",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Muestras_de_pintura_estrelladas_en_brazo.png?v=1793808649"
+      },
+      {
+        "name": "tono 13 White",
+        "hex": "#F9F8F6",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Muestras_de_pintura_estrelladas_en_brazo.png?v=1793808649"
+      }
+    ]
   },
   {
     "id": "SUB_34cfbc6aa62748a58582ad0b3309d1a3",
@@ -3559,12 +5333,12 @@ export const INITIAL_PRODUCTS = [
     "id": "SUB_e9ead8b1c4e548029d26ceb537ac8a16",
     "section": "SAMY",
     "brand": "SAMY",
-    "name": "Paleta de contornos y correctos",
+    "name": "Paleta de contornos y correctores",
     "price": 28000,
     "wholesalePrice": 21700,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEAAxBmQ9HxzFs-2Fh7mvJJ-I--T3n6-OBw6bEITEDlPLCjVcw"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0699/3520/2381/files/3119946-paleta-de-correctores-y-contornos-samy-x6g-1.jpg?v=1774041829"
   },
   {
     "id": "SUB_445bf345e638403999711baa9992d0ee",
@@ -3575,7 +5349,29 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 20400,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjmrw6Mpw2rU5cELda3Zw_oR65dv2S49zsFeh4QHpLySrmWcd3"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/contorno_liquido_04.jpg?v=1761999962",
+    "shades": [
+      {
+        "name": "01 Mocca Mami",
+        "hex": "#A58A72",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/contorno_liquido_01_d80ab0d6-1864-43d7-979a-1947edefce03.jpg?v=1761053667"
+      },
+      {
+        "name": "02 Hollywood Vibes",
+        "hex": "#70513E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/contorno_liquido_02_afd13d5a-6068-4cde-9f4b-e7fcc08d02a5.jpg?v=1761053667"
+      },
+      {
+        "name": "03 Goddes",
+        "hex": "#563B2D",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/contorno_liquido_03_67d3c6b4-95c9-4fbe-803f-8eb318bef353.jpg?v=1761053667"
+      },
+      {
+        "name": "04 Amber Dreams",
+        "hex": "#AF7049",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/contorno_liquido_04_9e2cb80a-aa51-4b59-ab22-5d602ed8ff00.jpg?v=1761053667"
+      }
+    ]
   },
   {
     "id": "SUB_4cd77be72eab40f9901bb0f3f0e9aa54",
@@ -3586,7 +5382,19 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 19200,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://dreamoncosmetics.com/cdn/shop/files/ay6c58ih.png?v=1777061353"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/58421234-E140-4FEB-BD0D-41A7A724D2A0.png?v=1785942421",
+    "shades": [
+      {
+        "name": "Tono 02",
+        "hex": "#A58A72",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/TONO_02_MANO.png?v=1776435162"
+      },
+      {
+        "name": "Tono 04",
+        "hex": "#241D1C",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/TONO_04_MANO.png?v=1776435162"
+      }
+    ]
   },
   {
     "id": "SUB_56d4b281a9d94f5ea44d2c451c855481",
@@ -3608,7 +5416,24 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 15600,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://tutiendaprama.com/wp-content/uploads/2026/03/01-2026-03-17T173227.348-300x300.jpg"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0976/2213/1060/files/Imagen_de_ChatGPT_28_sept_2026_05_14_06_p.m..png?v=1790633680",
+    "shades": [
+      {
+        "name": "Avellana Tostada",
+        "hex": "#916147",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0976/2213/1060/files/Cosmeticos_ShadeUp_en_rosa_pastel.png?v=1791559936"
+      },
+      {
+        "name": "Moca Intenso",
+        "hex": "#563B2D",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0976/2213/1060/files/Contorno_Shade_Up_sobre_rosa_brillante.png?v=1791559986"
+      },
+      {
+        "name": "Chocolate",
+        "hex": "#70513E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0976/2213/1060/files/Stick_de_Contorno_Rosa_Reflejado.png?v=1791560026"
+      }
+    ]
   },
   {
     "id": "SUB_1a71d961e6c1468581e96283be04ad0b",
@@ -3619,7 +5444,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 84500,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRV_xrC3yEw3EVTQFFFlfXuhYsZ9DaDSwyIdaBFnLUKPLqbGwXm"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/PALETACONTOR.EILUMIN.X9ATENEA1.png?v=1785450327"
   },
   {
     "id": "SUB_6629b24b96d24c57927c5e047665c03b",
@@ -3641,7 +5466,49 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 7800,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://lignedor.com.co/wp-content/uploads/2021/05/Tono-1-002.jpg"
+    "imageUrl": "https://lignedor.com.co/wp-content/uploads/2021/05/Tono-1-002.jpg",
+    "shades": [
+      {
+        "name": "Tono 1",
+        "hex": "#F5E0CE",
+        "imageUrl": "https://lignedor.com.co/wp-content/uploads/2021/05/Tono-1-002.jpg"
+      },
+      {
+        "name": "Tono 2",
+        "hex": "#EED1B7",
+        "imageUrl": "https://lignedor.com.co/wp-content/uploads/2021/05/Tono-1-002.jpg"
+      },
+      {
+        "name": "Tono 3",
+        "hex": "#DAAC85",
+        "imageUrl": "https://lignedor.com.co/wp-content/uploads/2021/05/Tono-1-002.jpg"
+      },
+      {
+        "name": "Tono 4",
+        "hex": "#CD996F",
+        "imageUrl": "https://lignedor.com.co/wp-content/uploads/2021/05/Tono-1-002.jpg"
+      },
+      {
+        "name": "Tono 5",
+        "hex": "#BD8459",
+        "imageUrl": "https://lignedor.com.co/wp-content/uploads/2021/05/Tono-1-002.jpg"
+      },
+      {
+        "name": "Tono 6",
+        "hex": "#A86D45",
+        "imageUrl": "https://lignedor.com.co/wp-content/uploads/2021/05/Tono-1-002.jpg"
+      },
+      {
+        "name": "Tono 7",
+        "hex": "#6F3F24",
+        "imageUrl": "https://lignedor.com.co/wp-content/uploads/2021/05/Tono-1-002.jpg"
+      },
+      {
+        "name": "Tono 8",
+        "hex": "#522D1A",
+        "imageUrl": "https://lignedor.com.co/wp-content/uploads/2021/05/Tono-1-002.jpg"
+      }
+    ]
   },
   {
     "id": "SUB_8e24cae0674e4c2eacd19e82e3975890",
@@ -3652,7 +5519,59 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 9700,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_955863-MCO112401440304_062026-O.webp"
+    "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/156425/190001-1.jpg?v=639192266111230000",
+    "shades": [
+      {
+        "name": "01. Natural",
+        "hex": "#E1BA96",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/156425/190001-1.jpg?v=639192266111230000"
+      },
+      {
+        "name": "02.Beige",
+        "hex": "#D7AB86",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/156426/190002-1.jpg?v=639192266111400000"
+      },
+      {
+        "name": "03. Arena",
+        "hex": "#E5BF9E",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/156427/190003-1.jpg?v=639192266111870000"
+      },
+      {
+        "name": "04. Almendra",
+        "hex": "#CFA074",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/156428/190004-1.jpg?v=639192266112330000"
+      },
+      {
+        "name": "05. Aceituna",
+        "hex": "#CD996F",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/156429/190005-1.jpg?v=639192266112470000"
+      },
+      {
+        "name": "06. Canela",
+        "hex": "#AF7049",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/156430/190006-1.jpg?v=639192266112630000"
+      },
+      {
+        "name": "07. Tostado",
+        "hex": "#A86D45",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/156431/190007-1.jpg?v=639192266112800000"
+      },
+      {
+        "name": "08. Moka",
+        "hex": "#653D2D",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/156432/190008-1.jpg?v=639192266112930000"
+      },
+      {
+        "name": "09. Ébano",
+        "hex": "#231E20",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/156433/190009-1.jpg?v=639192266113100000"
+      },
+      {
+        "name": "10. Ámbar",
+        "hex": "#522D1A",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/156434/190010-1.jpg?v=639192266113270000"
+      }
+    ]
   },
   {
     "id": "SUB_2182aa7d5c5248cc98ae63f996785e7b",
@@ -3663,7 +5582,59 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 4600,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://kromaspace.com/wp-content/uploads/2026/03/Polvos-compactos-Engol-.png"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-495-scaled.jpg?v=1784141092",
+    "shades": [
+      {
+        "name": "Tono 01",
+        "hex": "#F5E0CE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-496-scaled.jpg?v=1784141092"
+      },
+      {
+        "name": "Tono 02",
+        "hex": "#EED1B7",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-496-scaled.jpg?v=1784141092"
+      },
+      {
+        "name": "Tono 03",
+        "hex": "#E5BF9E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-496-scaled.jpg?v=1784141092"
+      },
+      {
+        "name": "Tono 04",
+        "hex": "#DAAC85",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-496-scaled.jpg?v=1784141092"
+      },
+      {
+        "name": "Tono 05",
+        "hex": "#CD996F",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-496-scaled.jpg?v=1784141092"
+      },
+      {
+        "name": "Tono 06",
+        "hex": "#BD8459",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-496-scaled.jpg?v=1784141092"
+      },
+      {
+        "name": "Tono 07",
+        "hex": "#A86D45",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-496-scaled.jpg?v=1784141092"
+      },
+      {
+        "name": "Tono 08",
+        "hex": "#8E5634",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-496-scaled.jpg?v=1784141092"
+      },
+      {
+        "name": "Tono 1.1",
+        "hex": "#6F3F24",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/pc908tn.jpg?v=1785853471"
+      },
+      {
+        "name": "Tono 1.2",
+        "hex": "#522D1A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/pc908tn.jpg?v=1785853471"
+      }
+    ]
   },
   {
     "id": "SUB_8ca690e0ddef4a3d8c987e85e25f7f0d",
@@ -3674,7 +5645,34 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 14300,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFnYNyoAW8kjJfD0CWbNQLpg7HikNRW3Ih-zYvd2r-RhBK9MLW"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0699/3520/2381/files/2426758-Polvo-Compacto-Raquel-Minerals-Calendula-x20g--1-Suave--1.jpg?v=1774041789",
+    "shades": [
+      {
+        "name": "1 Suave",
+        "hex": "#F5E0CE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0699/3520/2381/files/2426758-Polvo-Compacto-Raquel-Minerals-Calendula-x20g--1-Suave--1_7701353a-0bb2-4f69-86c4-dcc503322954.jpg?v=1774978703"
+      },
+      {
+        "name": "2 Perfecta",
+        "hex": "#E5BF9E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0699/3520/2381/files/2426759-Polvo-Compacto-Raquel-Minerals-Calendula-x20g--2-Perfecta--1_a319d2f5-e13b-46f9-8004-301400ddfa32.jpg?v=1774978703"
+      },
+      {
+        "name": "5 Gitano",
+        "hex": "#BD8459",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0699/3520/2381/files/2426762-Polvo-Compacto-Raquel-Minerals-Calendula-x20g--5-Gitano--1_c55572a7-2661-4f23-963c-2df449c6cb01.jpg?v=1774978703"
+      },
+      {
+        "name": "4 Sensación",
+        "hex": "#8E5634",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0699/3520/2381/files/2426761-Polvo-Compacto-Raquel-Minerals-Calendula-x20g--4-Sensacion--1_3c982952-565c-4977-8216-f30de479fd4f.jpg?v=1774978703"
+      },
+      {
+        "name": "3 Piel",
+        "hex": "#CE9B8A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0699/3520/2381/files/2426760-Polvo-Compacto-Raquel-Minerals-Calendula-x20g--3-Piel--1_26b5d949-d71b-4d15-be3a-b2e01b58dc06.jpg?v=1774978703"
+      }
+    ]
   },
   {
     "id": "SUB_a5690f0f01de4a7e8992a6542f55c090",
@@ -3685,7 +5683,29 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 28300,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9TpGqPMD15FeVBDBdCqjZiOs4Z5aiVhsLx7IFVepfi2npWKc0"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/polvos_anik.jpg?v=1765297534",
+    "shades": [
+      {
+        "name": "01 Carlota",
+        "hex": "#F5E0CE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/polvo_traslucido_anik.jpg?v=1768310359"
+      },
+      {
+        "name": "02 Scarlett",
+        "hex": "#BF2D42",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/polvo_suelto_anik.jpg?v=1768310291"
+      },
+      {
+        "name": "03 Confetti",
+        "hex": "#A86D45",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/polvo_rosado_anik.jpg?v=1768310291"
+      },
+      {
+        "name": "04 Cinnamon",
+        "hex": "#AF7049",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/polvo_cafe_anik.jpg?v=1768309343"
+      }
+    ]
   },
   {
     "id": "SUB_56523e78c13c4448b3ee18628ccc409b",
@@ -3696,7 +5716,24 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 17000,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzgJwfZzov8EOBXg5kA1VjO9zS-Tn5omkRaDYgkibE2Ze3UNiH"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/Polvo-Suelto-Minerals.jpg?v=1735080546",
+    "shades": [
+      {
+        "name": "Banana",
+        "hex": "#F3DB8E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/POLVO-SUELTO-MINERALS_1traslucido_720x_c6687e9f-63d2-40d8-b191-67399d65aa4a.webp?v=1735080651"
+      },
+      {
+        "name": "Miel",
+        "hex": "#CFA074",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/polvo-suelto-raquel-tono-2-miel.jpg?v=1735080654"
+      },
+      {
+        "name": "Translucido",
+        "hex": "#F3E5D8",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/Polvo-Suelto-Minerals.jpg?v=1735080546"
+      }
+    ]
   },
   {
     "id": "SUB_ea1ecf162a5346738bd5ba7e7af69513",
@@ -3707,7 +5744,24 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 15700,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://lignedor.com.co/wp-content/uploads/2021/02/Envase-y-Caja.jpg"
+    "imageUrl": "https://lignedor.com.co/wp-content/uploads/2021/02/Envase-y-Caja.jpg",
+    "shades": [
+      {
+        "name": "Rosa",
+        "hex": "#E57997",
+        "imageUrl": "https://lignedor.com.co/wp-content/uploads/2021/02/Textura-Traslucido-2.jpg"
+      },
+      {
+        "name": "Suelto Traslucido",
+        "hex": "#F3E5D8",
+        "imageUrl": "https://lignedor.com.co/wp-content/uploads/2021/02/Textura-Rosa-1.jpg"
+      },
+      {
+        "name": "Suelto Avellana",
+        "hex": "#916147",
+        "imageUrl": "https://lignedor.com.co/wp-content/uploads/2021/02/Textura-Avellana-1.jpg"
+      }
+    ]
   },
   {
     "id": "SUB_3e77ddd45e6f46f2b08cb43fb2e091ac",
@@ -3718,7 +5772,29 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 19700,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://cocopinkstore.com/cdn/shop/files/Polvo-BLOTTING-matificante-Samy-8-gr.jpg?v=1757117060&width=416"
+    "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/157804/POLVO-SUELTO-MATIFICANTE.jpg?v=639192266229570000",
+    "shades": [
+      {
+        "name": "01. Celestial",
+        "hex": "#F5E0CE",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158187/ILUMINADOR-SUELTO--01-CELESTIAL.jpg.jpg?v=639192266307630000"
+      },
+      {
+        "name": "02. Golden Hour",
+        "hex": "#CFA074",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158190/ILUMINADOR-SUELTO--02-GOLDEN-HOUR.jpg.jpg?v=639192266309570000"
+      },
+      {
+        "name": "03. Quartz Dream",
+        "hex": "#A86D45",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158193/ILUMINADOR-SUELTO--03-QUARTZ-DREAM.jpg.jpg?v=639192266310970000"
+      },
+      {
+        "name": "04. Love Potion",
+        "hex": "#BF2D42",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158196/ILUMINADOR-SUELTO--04-LOVE-POTION.jpg.jpg?v=639192266313000000"
+      }
+    ]
   },
   {
     "id": "SUB_692bb08d599b40b69ead42fbe18db79d",
@@ -3729,7 +5805,29 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 18100,
     "category": "face",
     "outOfStock": true,
-    "imageUrl": "https://samycosmetics.vtexassets.com/arquivos/ids/158525/POLVO-SUELTO--TRANSLUCENT-7g-VERSION-PEQUENA-.jpg?v=639192266115370000"
+    "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158527/POLVO-SUELTO--TRANSLUCENT--1200-X-1200.jpg?v=639192266115830000",
+    "shades": [
+      {
+        "name": "01. Celestial",
+        "hex": "#F5E0CE",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158187/ILUMINADOR-SUELTO--01-CELESTIAL.jpg.jpg?v=639192266307630000"
+      },
+      {
+        "name": "02. Golden Hour",
+        "hex": "#CFA074",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158190/ILUMINADOR-SUELTO--02-GOLDEN-HOUR.jpg.jpg?v=639192266309570000"
+      },
+      {
+        "name": "03. Quartz Dream",
+        "hex": "#A86D45",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158193/ILUMINADOR-SUELTO--03-QUARTZ-DREAM.jpg.jpg?v=639192266310970000"
+      },
+      {
+        "name": "04. Love Potion",
+        "hex": "#BF2D42",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158196/ILUMINADOR-SUELTO--04-LOVE-POTION.jpg.jpg?v=639192266313000000"
+      }
+    ]
   },
   {
     "id": "SUB_5ec337c83c6a4b3499b604a518c3fbc6",
@@ -3740,7 +5838,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 11700,
     "category": "face",
     "outOfStock": true,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTOOmLbDGsZ9B5bxJMwljCXWZLacYziAqtuo2hGYZnxu-1w-u7F"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Polvo-suelto-BANANA-Engol1.jpg?v=1757117075"
   },
   {
     "id": "SUB_994535edf1d14f22b3aaa29d88ab37a0",
@@ -3751,7 +5849,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 13700,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://cocopinkstore.com/cdn/shop/files/IMG_2464-compressed-scaled.jpg?v=1757111028&width=1946"
+    "imageUrl": "https://cocopinkstore.com/cdn/shop/files/IMG_2464-compressed-scaled.jpg?v=1757111028&width=1000"
   },
   {
     "id": "SUB_ae45abd1054141cf920a1ec29fe8ccb6",
@@ -3773,7 +5871,49 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 22000,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://cocopinkstore.com/cdn/shop/files/polvotraslucidofeels-1-compressed.jpg?v=1757107337"
+    "imageUrl": "https://cocopinkstore.com/cdn/shop/files/polvotraslucidofeels-1-compressed.jpg?v=1757107337",
+    "shades": [
+      {
+        "name": "PCO3",
+        "hex": "#F5E0CE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/PC03.webp?v=1789667650"
+      },
+      {
+        "name": "PC44",
+        "hex": "#EED1B7",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/PC044.webp?v=1789667670"
+      },
+      {
+        "name": "PCO5",
+        "hex": "#DAAC85",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/PC05.webp?v=1789667688"
+      },
+      {
+        "name": "Pco15",
+        "hex": "#CD996F",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/PC015.webp?v=1789667344"
+      },
+      {
+        "name": "Pco17",
+        "hex": "#BD8459",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/PC017.webp?v=1789667705"
+      },
+      {
+        "name": "Pco18",
+        "hex": "#A86D45",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/PC018.webp?v=1789667722"
+      },
+      {
+        "name": "Pco21",
+        "hex": "#6F3F24",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/PC021.webp?v=1789667735"
+      },
+      {
+        "name": "Pco45",
+        "hex": "#522D1A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/PC045.webp?v=1789667750"
+      }
+    ]
   },
   {
     "id": "SUB_4bb89c1724dc4161acbd62aa999324b8",
@@ -3795,7 +5935,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 22800,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://ogmantra.co/cdn/shop/files/polvo-suelto-1.png?v=1760474438&width=1081"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/F42FA580-82CD-4066-966D-8C03EFF1504D.png?v=1785946434"
   },
   {
     "id": "SUB_bc77aa7c17834276b9b9bca849203b7e",
@@ -3828,7 +5968,19 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 7000,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://www.cosmeticosalpormayor.com/cdn/shop/files/preview_images/4c2acbd6bff34768a0a2e5418eeb03e8.thumbnail.0000000000.jpg?crop=center&height=550&v=1776348858&width=550"
+    "imageUrl": "https://www.cosmeticosalpormayor.com/cdn/shop/files/preview_images/4c2acbd6bff34768a0a2e5418eeb03e8.thumbnail.0000000000.jpg?crop=center&height=550&v=1776348858&width=1000",
+    "shades": [
+      {
+        "name": "Tono 02",
+        "hex": "#F4B4C2",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/BLOOMSHELL-2026-06-05T080108.574.png?v=1788329210"
+      },
+      {
+        "name": "Tono 01",
+        "hex": "#9E4259",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/BLOOMSHELL-2026-06-05T080108.574.png?v=1788329210"
+      }
+    ]
   },
   {
     "id": "SUB_816468bbde6f4379b2e57b53008cfcce",
@@ -3839,7 +5991,29 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 17200,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://bonitaexpress.co/wp-content/uploads/2025/01/Rubor-Mineralizado-Anik.jpg"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/Rubormineralizado01Abierto1000x1000.jpg?v=1762000307",
+    "shades": [
+      {
+        "name": "01 Sweet",
+        "hex": "#C67E90",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/Rubormineralizado01Abierto1000x1000.jpg?v=1762000307"
+      },
+      {
+        "name": "02 Authentic",
+        "hex": "#CE9B8A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/Rubormineralizado02Abierto1000x1000.jpg?v=1761057888"
+      },
+      {
+        "name": "03 Cute",
+        "hex": "#E57997",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/Rubormineralizado03Abierto1000x1000.jpg?v=1761057888"
+      },
+      {
+        "name": "04 Lovely",
+        "hex": "#BF2D42",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/Rubormineralizado04Abierto1000x1000.jpg?v=1761057888"
+      }
+    ]
   },
   {
     "id": "SUB_f48eeeddc268471f85e200b44956547f",
@@ -3861,7 +6035,29 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 7200,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUxveWm0ihPgErwsDlcfDeDJH-yiCkg6FyUXV9BLuQ_EvqUdyL"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-242.jpg?v=1784146176",
+    "shades": [
+      {
+        "name": "Tono 01",
+        "hex": "#F4B4C2",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-243.jpg?v=1784146176"
+      },
+      {
+        "name": "Tono 02",
+        "hex": "#E58A82",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-243.jpg?v=1784146176"
+      },
+      {
+        "name": "Tono 03",
+        "hex": "#C35E7A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-243.jpg?v=1784146176"
+      },
+      {
+        "name": "Tono 04",
+        "hex": "#9E4259",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-243.jpg?v=1784146176"
+      }
+    ]
   },
   {
     "id": "SUB_b1e8728493254d4f9fd6cb423ae87fde",
@@ -3872,7 +6068,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 84500,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://ateneaprofesional.com/cdn/shop/files/PALETA_CREAMY_CHEEKS.jpg?v=1774027223&width=2048"
+    "imageUrl": "https://ateneaprofesional.com/cdn/shop/files/PALETA_CREAMY_CHEEKS.jpg?v=1774027223&width=1000"
   },
   {
     "id": "SUB_d51d69c08bfd42f2ae4dbef5b847f92d",
@@ -3883,7 +6079,29 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 5200,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQZ1E_mgc5Lj5d34EM5-qjFOtU5_iSMWIIfDMZet6XU6rB5nwiu"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/abril-43-1.png?v=1788321158",
+    "shades": [
+      {
+        "name": "Azul",
+        "hex": "#4C8EC4",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/abril-43-1.png?v=1788321158"
+      },
+      {
+        "name": "Naranja",
+        "hex": "#EB9576",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/abril-43-1.png?v=1788321158"
+      },
+      {
+        "name": "Rojo",
+        "hex": "#BF2D42",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/abril-43-1.png?v=1788321158"
+      },
+      {
+        "name": "Rosa Claro",
+        "hex": "#ECD0B5",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/abril-43-1.png?v=1788321158"
+      }
+    ]
   },
   {
     "id": "SUB_490bd8d55db8490493c40988b62a5725",
@@ -3894,7 +6112,29 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 8500,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrZctKmXAofGa7LLetCI6UC-7EcC3gohSMobzlCl2Hb7lkMXrM"
+    "imageUrl": "https://www.lolastore.co/wp-content/uploads/IMG_8083.JPG.jpeg",
+    "shades": [
+      {
+        "name": "Tono 1",
+        "hex": "#F4B4C2",
+        "imageUrl": "https://www.lolastore.co/wp-content/uploads/IMG_1873.jpg"
+      },
+      {
+        "name": "Tono 2",
+        "hex": "#E58A82",
+        "imageUrl": "https://www.lolastore.co/wp-content/uploads/4B114D60-1438-48DB-8CF1-B9AF8252BB10.jpeg"
+      },
+      {
+        "name": "Tono 3",
+        "hex": "#C35E7A",
+        "imageUrl": "https://www.lolastore.co/wp-content/uploads/IMG_1871.jpg"
+      },
+      {
+        "name": "Tono 4",
+        "hex": "#9E4259",
+        "imageUrl": "https://www.lolastore.co/wp-content/uploads/IMG_1872.jpg"
+      }
+    ]
   },
   {
     "id": "SUB_97d29fffe70144b4be375dd6d6fa9056",
@@ -3905,7 +6145,44 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 18200,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://ateneaprofesional.com/cdn/shop/files/AteneaEcommerceV27151.jpg?v=1743916113&width=2048"
+    "imageUrl": "https://ateneaprofesional.com/cdn/shop/files/AteneaEcommerceV27151.jpg?v=1743916113&width=1000",
+    "shades": [
+      {
+        "name": "Rosy Coral",
+        "hex": "#E46D65",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/AteneaEcommerceV27151_7ea2b3f1-e321-4a49-92f6-82dab358745c.webp?v=1763836514"
+      },
+      {
+        "name": "Dusk Petal",
+        "hex": "#F1B2C2",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/AteneaEcommerceV27157_5645b7e2-0174-4f30-a911-daf26c25f4ae.webp?v=1763836525"
+      },
+      {
+        "name": "Aurora",
+        "hex": "#E58A82",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/AteneaEcommerceV27154_a066fc95-22bc-4a82-b0e3-807cbcbd5ce1.webp?v=1763836538"
+      },
+      {
+        "name": "Smooth Pink",
+        "hex": "#E57997",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/SMOOTH_PINK_aa6fff9a-901f-4422-bb9b-1c0761294621.webp?v=1763836550"
+      },
+      {
+        "name": "Coral Glow",
+        "hex": "#CC6E68",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/CORAL_GLOW_e1384a16-9b9c-4781-9998-a093fe8fcbc2.webp?v=1763836559"
+      },
+      {
+        "name": "Radiant Rose",
+        "hex": "#C35E7A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/RADIANT_ROSE_2825dc8e-2a89-4c4c-b25b-c9d33ed442d7.webp?v=1763836571"
+      },
+      {
+        "name": "Peachy Keen",
+        "hex": "#EB9576",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/PEACHY_KEEN_f4bd56f5-4bdd-437e-8bc8-359e28c446de.webp?v=1763836580"
+      }
+    ]
   },
   {
     "id": "SUB_23e586428b1d4e22bff7aeee16e6c8d5",
@@ -3949,7 +6226,29 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 21500,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://tienda.magnacosmetics.co/wp-content/uploads/2025/05/0408aw-324x324.jpg"
+    "imageUrl": "https://tienda.magnacosmetics.co/wp-content/uploads/2025/05/0408aw-324x324.jpg",
+    "shades": [
+      {
+        "name": "Salmon",
+        "hex": "#E46D65",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/1_3e58a97e-8d34-4cdf-a1e7-db65b6478b36.webp?v=1756999307"
+      },
+      {
+        "name": "Peach Melba",
+        "hex": "#EB9576",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/2_c745dcaa-6a78-444a-ad00-da3a907b8c68.webp?v=1756999295"
+      },
+      {
+        "name": "Pink Pearl",
+        "hex": "#F4EAE2",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/4_3f8b3312-0dad-499a-8de3-ff45221f5112.webp?v=1756999308"
+      },
+      {
+        "name": "Dusty Rose",
+        "hex": "#C67E90",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/3_49c218a1-d2a9-4f1e-89e5-06e0d98374ec.webp?v=1756999296"
+      }
+    ]
   },
   {
     "id": "SUB_0c409bc41f3a472fbccc5fb6ae420a97",
@@ -3960,7 +6259,24 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 26000,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://pandoramaquillaje.com/wp-content/uploads/2026/06/Photoroom_20260626_155544.jpg"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/0.7-DAILYBLUSHMINERALIZADO-DOLL-1.png?v=1792431314",
+    "shades": [
+      {
+        "name": "01 Doll",
+        "hex": "#F1B2C2",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/0.7-DAILYBLUSHMINERALIZADO-DOLL-1.png?v=1792431314"
+      },
+      {
+        "name": "02 Peach",
+        "hex": "#EB9576",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/0.8-DAILYBLUSHMINERALIZADO-PEACH-2.png?v=1792431314"
+      },
+      {
+        "name": "03 Prunelle",
+        "hex": "#7E2640",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/0.9-DAILYBLUSHMINERALIZADO-PRUNELLE-3.png?v=1792431315"
+      }
+    ]
   },
   {
     "id": "SUB_5fe31ad333ec4e60aadd68613f50e7ad",
@@ -3982,7 +6298,49 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 7300,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_735488-MCO113562776663_062026-O.webp"
+    "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_735488-MCO113562776663_062026-O.webp",
+    "shades": [
+      {
+        "name": "6 Lady",
+        "hex": "#F4B4C2",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0699/3520/2381/files/3125667-rubor-individual-samy-mineral-blush-x4g-6-lady-1_31885219-38eb-48ae-b687-89ab0f01d5aa.jpg?v=1774978689"
+      },
+      {
+        "name": "8 Rosa",
+        "hex": "#E57997",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0699/3520/2381/files/3125673-rubor-individual-samy-mineral-blush-x4g-8-rosa-1_2112fc0f-6eeb-43bd-abb6-71fe5a0878a0.jpg?v=1774978689"
+      },
+      {
+        "name": "4 Salmón",
+        "hex": "#E46D65",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0699/3520/2381/files/3126279-rubor-individual-samy-mineral-blush-x4g-4-salmon-1_eae56743-9ccb-4cb6-925d-3cd60a92f5fa.jpg?v=1774978689"
+      },
+      {
+        "name": "7 Satín pink",
+        "hex": "#D8758E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0699/3520/2381/files/3125672-rubor-individual-samy-mineral-blush-x4g-7-satin-pink-1_b077ae9e-4af8-48d0-a228-6df9eb67a296.jpg?v=1774978689"
+      },
+      {
+        "name": "3 Blanco Intenso",
+        "hex": "#F9F8F6",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0699/3520/2381/files/3125658-rubor-individual-samy-mineral-blush-x4g-5-golden-rose-1.jpg?v=1774041819"
+      },
+      {
+        "name": "2 Vainity",
+        "hex": "#C35E7A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0699/3520/2381/files/313938-rubor-individual-samy-mineral-blush-x4g-2-vainity-1_85e48b2e-cc8f-45fc-9d81-e17037c8bc3e.jpg?v=1774978689"
+      },
+      {
+        "name": "9 Radiant Bronze",
+        "hex": "#AF7049",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0699/3520/2381/files/3125674-rubor-individual-samy-mineral-blush-x4g-9-radiant-bronze-2.jpg?v=1774978689"
+      },
+      {
+        "name": "5 Golden Rose",
+        "hex": "#CFA074",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0699/3520/2381/files/3125658-rubor-individual-samy-mineral-blush-x4g-5-golden-rose-1_7f88b1b6-860d-4145-b878-626aedbbf6af.jpg?v=1774978689"
+      }
+    ]
   },
   {
     "id": "SUB_1d4e67efd48742ccb2df8f4e3e69f7c9",
@@ -4004,7 +6362,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 19500,
     "category": "palettes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiNixlPIv8tMvYXCeRT9B1jc_F9n9yYewTdeyzsd_Ocg&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/p_9a939af3-4036-44bf-8e9f-1f53d7d1b5dd.jpg?v=1795707918"
   },
   {
     "id": "SUB_270a3b1b96b44e5092170ae2a1cd9807",
@@ -4015,7 +6373,29 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 20200,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_671506-MCO113516270123_062026-O.webp"
+    "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_671506-MCO113516270123_062026-O.webp",
+    "shades": [
+      {
+        "name": "02 Tan Line",
+        "hex": "#C18B5E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0707/7871/6474/files/02TANLINESERUMBLUSHANIK.webp?v=1793047079"
+      },
+      {
+        "name": "03 Toasty",
+        "hex": "#E58A82",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0707/7871/6474/files/03TOASTYSERUMBLUSHANIK.webp?v=1793047079"
+      },
+      {
+        "name": "04 That Girl",
+        "hex": "#C35E7A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0707/7871/6474/files/04THATGIRLBLUSHANIK.webp?v=1793047079"
+      },
+      {
+        "name": "05 Berry Me",
+        "hex": "#7E2640",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0707/7871/6474/files/05BERRYMEBLUSHANIK.webp?v=1793047079"
+      }
+    ]
   },
   {
     "id": "SUB_3a86d8aee2434a579ec566bca3ee9ffd",
@@ -4026,7 +6406,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 78000,
     "category": "palettes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSY9NlejiMJ6H4loV8zeOp8YE8LP96benCG1QSFh3JgvQ&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/FB03116B-9A36-47FA-A902-8A4533EA9F4C.jpg?v=1707868173"
   },
   {
     "id": "SUB_8602b54a71dd431fbf5da6192567af7b",
@@ -4037,7 +6417,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 62400,
     "category": "palettes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNRKqnvbMI6NyDTLGGMwVMDwT2kHB0c4K7hDVOdb4GhQ&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/AteneaEcommerceV27208.jpg?v=1743916179"
   },
   {
     "id": "SUB_183173bf4aea423085d4784a41f885a5",
@@ -4048,7 +6428,44 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 32500,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://burbay.co/cdn/shop/files/d7bb5498-5b8a-49dd-8e8e-d5301c149f83.jpg?v=1762895985&width=1946"
+    "imageUrl": "https://burbay.co/cdn/shop/files/d7bb5498-5b8a-49dd-8e8e-d5301c149f83.jpg?v=1762895985&width=1000",
+    "shades": [
+      {
+        "name": "Dusk Petal 02",
+        "hex": "#F1B2C2",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/p_cc9074cf-b347-40cb-9bfa-e59c4bdc32ff.jpg?v=1795626025"
+      },
+      {
+        "name": "Aurora 03",
+        "hex": "#E5BF9E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/AU.webp?v=1765573271"
+      },
+      {
+        "name": "Smooth Pink 04",
+        "hex": "#E57997",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/SMOOTH_PINK.webp?v=1770833968"
+      },
+      {
+        "name": "Coral Glow 05",
+        "hex": "#E46D65",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/CORAL_GLOW.webp?v=1770833968"
+      },
+      {
+        "name": "Radiant Rose 06",
+        "hex": "#CD996F",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/RADIANT_ROSE.webp?v=1770833968"
+      },
+      {
+        "name": "Peachy Keen 07",
+        "hex": "#EB9576",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/PEACHY_KEEN_1.webp?v=1770833968"
+      },
+      {
+        "name": "Rosy Coral 01",
+        "hex": "#A86D45",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/rubor-compacto-atenea-sublime-rosy-coral_d4a2f187-8175-4800-9ba8-4d71ae377c07.jpg?v=1795485598"
+      }
+    ]
   },
   {
     "id": "SUB_fc30433b580b45d68084afd96fa812ac",
@@ -4059,7 +6476,29 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 13700,
     "category": "palettes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPo8fQmWpVGevZNScrYDLTpPchUeWOYPb0-fY_M9pkNA&s"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-377.jpg?v=1784146747",
+    "shades": [
+      {
+        "name": "01 Influencer",
+        "hex": "#2A2326",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-379.jpg?v=1784146747"
+      },
+      {
+        "name": "02 Veterinaria",
+        "hex": "#9E6B7E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-380.jpg?v=1784146746"
+      },
+      {
+        "name": "03 Girlboss",
+        "hex": "#7D5C8E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-382.jpg?v=1784146746"
+      },
+      {
+        "name": "04 Artista",
+        "hex": "#4B7D6B",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-381.jpg?v=1784146746"
+      }
+    ]
   },
   {
     "id": "SUB_864fc2779ac4455084bf035f6e543f91",
@@ -4070,7 +6509,24 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 28600,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://pandoramaquillaje.com/wp-content/uploads/2026/03/Photoroom_20260325_165615.jpg"
+    "imageUrl": "https://pandoramaquillaje.com/wp-content/uploads/2026/03/Photoroom_20260325_165615.jpg",
+    "shades": [
+      {
+        "name": "Flirty",
+        "hex": "#E57997",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/FOTO-MODELO-01_1080x1080_513cc46f-905f-4a6b-8fab-8c78f028b4e0.webp?v=1727721087"
+      },
+      {
+        "name": "Russet Orange",
+        "hex": "#EB9576",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/FOTO-MODELO-03_1080x1080_bb4cab04-da9f-43d5-8d16-b11082948808.webp?v=1727721087"
+      },
+      {
+        "name": "Chilli & Hot",
+        "hex": "#9E4259",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/FOTO-MODELO-02_2_1080x1080_ac018cdb-5f07-446a-b6ad-3efc6ecf9fbc.webp?v=1727721089"
+      }
+    ]
   },
   {
     "id": "SUB_b5a590ddc9cb4cf29cafd01e19f24ee0",
@@ -4081,7 +6537,29 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 13700,
     "category": "palettes",
     "outOfStock": false,
-    "imageUrl": "https://engolcollections.com/cdn/shop/files/glow-380.jpg?v=1784146746&width=800"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-377.jpg?v=1784146747",
+    "shades": [
+      {
+        "name": "01 Influencer",
+        "hex": "#2A2326",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-379.jpg?v=1784146747"
+      },
+      {
+        "name": "02 Veterinaria",
+        "hex": "#9E6B7E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-380.jpg?v=1784146746"
+      },
+      {
+        "name": "03 Girlboss",
+        "hex": "#7D5C8E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-382.jpg?v=1784146746"
+      },
+      {
+        "name": "04 Artista",
+        "hex": "#4B7D6B",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-381.jpg?v=1784146746"
+      }
+    ]
   },
   {
     "id": "SUB_78fc5407099340baae975959d0c78040",
@@ -4103,7 +6581,34 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 28500,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://cocopinkstore.com/cdn/shop/files/ggxdfzd.jpg?v=1776370900&width=1445"
+    "imageUrl": "https://cocopinkstore.com/cdn/shop/files/ggxdfzd.jpg?v=1776370900&width=1000",
+    "shades": [
+      {
+        "name": "Piur",
+        "hex": "#F4B4C2",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0726/7729/4370/files/piur_ok.jpg?v=1717174930"
+      },
+      {
+        "name": "Sweet",
+        "hex": "#C67E90",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0726/7729/4370/products/MG_3241sweet-1.jpg?v=1705859832"
+      },
+      {
+        "name": "Cori",
+        "hex": "#CC6E68",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0726/7729/4370/files/cori_1e5fbe11-eee4-4db0-882e-b1c096022ae0.jpg?v=1717174922"
+      },
+      {
+        "name": "Leidisy",
+        "hex": "#C35E7A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0726/7729/4370/products/MG_3251-leidisy-1.jpg?v=1705859820"
+      },
+      {
+        "name": "Mati",
+        "hex": "#9E4259",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0726/7729/4370/products/MG_3217-matic-1.jpg?v=1705859820"
+      }
+    ]
   },
   {
     "id": "SUB_b7b617daeb39427b81b4a0cd17142034",
@@ -4114,7 +6619,19 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 13900,
     "category": "face",
     "outOfStock": true,
-    "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_616213-MLA108417654440_032026-O.webp"
+    "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_616213-MLA108417654440_032026-O.webp",
+    "shades": [
+      {
+        "name": "Tono 1",
+        "hex": "#F5E0CE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/BLOOMSHELL-2026-06-05T072446.428.png?v=1788318500"
+      },
+      {
+        "name": "Tono 6",
+        "hex": "#522D1A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/BLOOMSHELL-2026-06-05T072446.428.png?v=1788318500"
+      }
+    ]
   },
   {
     "id": "SUB_514c0c9b7c5f4781bef8869f202111e7",
@@ -4125,7 +6642,44 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 20500,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_803823-MCO78559650741_082024-O.webp"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/rubor_liquido_anik.jpg?v=1762000403",
+    "shades": [
+      {
+        "name": "01-Lily",
+        "hex": "#F4B4C2",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/RUBOR_LIQUIDO_TONO_1_1000X1000_92f4c77f-09cd-4b99-a0d6-22ae8e3bf9e9.jpg?v=1761054652"
+      },
+      {
+        "name": "02-Ellie",
+        "hex": "#EB96AA",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/2_dfc4cbba-5bfa-472c-a7e3-cff62c2b653a.jpg?v=1761054652"
+      },
+      {
+        "name": "03-Zoe",
+        "hex": "#E58A82",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/RUBOR_LIQUIDO_TONO_3_1000X1000_884682bd-fbc0-49b4-8043-f29e398a9c78.jpg?v=1761054652"
+      },
+      {
+        "name": "04-Rose",
+        "hex": "#E57997",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/RUBOR_LIQUIDO_TONO_4_1000X1000_fdf14b12-6d9b-4e3d-9ca5-ac8ebc534650.jpg?v=1761054652"
+      },
+      {
+        "name": "05-Pink Crush",
+        "hex": "#CC6E68",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/RUBOR_LIQUIDO_05_1000X1000_05cc79c6-0116-4736-995a-626f64b2760f.jpg?v=1761054652"
+      },
+      {
+        "name": "06-Martini",
+        "hex": "#B2526B",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/RUBOR_LIQUIDO_06_1000X1000_f4f06f1d-0d52-47cc-bd9a-8af55a7e2ce2.jpg?v=1761054652"
+      },
+      {
+        "name": "07-Sangria",
+        "hex": "#9E4259",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/1_05b00889-8a57-4e97-95c6-0b59afc14822.jpg?v=1761054652"
+      }
+    ]
   },
   {
     "id": "SUB_0375957ab1334bf59543d5db76cb7e0b",
@@ -4147,7 +6701,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 24700,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://pandoramaquillaje.com/wp-content/uploads/2026/06/RUBOR-QUEEN-416x416.jpg"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/F9B13253-A4A2-458B-9264-7C1807D7D0BA.png?v=1792702974"
   },
   {
     "id": "SUB_dcbbc5577df14954b771e5b34b3db22a",
@@ -4158,7 +6712,29 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 13700,
     "category": "palettes",
     "outOfStock": false,
-    "imageUrl": "https://engolcollections.com/cdn/shop/files/glow-381.jpg?v=1784146746&width=800"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-377.jpg?v=1784146747",
+    "shades": [
+      {
+        "name": "01 Influencer",
+        "hex": "#2A2326",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-379.jpg?v=1784146747"
+      },
+      {
+        "name": "02 Veterinaria",
+        "hex": "#9E6B7E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-380.jpg?v=1784146746"
+      },
+      {
+        "name": "03 Girlboss",
+        "hex": "#7D5C8E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-382.jpg?v=1784146746"
+      },
+      {
+        "name": "04 Artista",
+        "hex": "#4B7D6B",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-381.jpg?v=1784146746"
+      }
+    ]
   },
   {
     "id": "SUB_606737df35094296bd53a234545a9a70",
@@ -4169,7 +6745,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 65000,
     "category": "palettes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRo14C105ViaAWsoOUttAboQ6LscZ4kZFOsEKhSQf05VA&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/851e3b3a-ff4d-4b47-af29-c49941b03e94.jpg?v=1713568407"
   },
   {
     "id": "SUB_2a256e77d12b471db3f6abb0072bf6a7",
@@ -4180,7 +6756,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 62400,
     "category": "palettes",
     "outOfStock": false,
-    "imageUrl": "https://ateneaprofesional.com/cdn/shop/files/AteneaEcommerceV27215.jpg?v=1743916183&width=2048"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/AteneaEcommerceV27215.jpg?v=1743916183"
   },
   {
     "id": "SUB_c7c35fc76859470abdfe706b10b84c71",
@@ -4191,7 +6767,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 10400,
     "category": "palettes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4R2B2pPN9UCkWpX5nfgkpmy0qBUigiJy3VzxTOx1str1eRRUwMFSPX3wm&s=10"
+    "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/01/223-1-scaled-600x600-1.webp"
   },
   {
     "id": "SUB_aebf6e954b344287a7273f886945df5d",
@@ -4202,7 +6778,19 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 16300,
     "category": "palettes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgnxaraZBDYDHrIHgDKcMY-CBXNRxAPSr5pxqxy3zPpg&s=10"
+    "imageUrl": "https://cosmeticosraquel.co/wp-content/uploads/2022/10/Soft-Cream-Neon.jpg",
+    "shades": [
+      {
+        "name": "Dorado",
+        "hex": "#CFA074",
+        "imageUrl": "https://cosmeticosraquel.co/wp-content/uploads/2020/08/soft-cream-dorado-labios.jpg"
+      },
+      {
+        "name": "Plata",
+        "hex": "#C2C7CE",
+        "imageUrl": "https://cosmeticosraquel.co/wp-content/uploads/2020/08/soft-cream-plata-labios.jpg"
+      }
+    ]
   },
   {
     "id": "SUB_f9e246c6ce084b4697871dfec799c6ce",
@@ -4213,7 +6801,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 4600,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/712f46f2-2ce3-45ff-9c2e-7dd38c121232.webp?v=1706344650&width=533"
+    "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/712f46f2-2ce3-45ff-9c2e-7dd38c121232.webp?v=1706344650&width=1000"
   },
   {
     "id": "SUB_8a109bef4ff44a3d998975c0aae5060f",
@@ -4224,7 +6812,19 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 9400,
     "category": "palettes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU6YtmPZHEL2mHSKNTGi5xYU8MC6JgH13EM2mgsjM-W5y2N85-Y_zs9Aw&s=10"
+    "imageUrl": "https://cosmeticosraquel.co/wp-content/uploads/2022/10/Soft-Cream-Neon.jpg",
+    "shades": [
+      {
+        "name": "Dorado",
+        "hex": "#CFA074",
+        "imageUrl": "https://cosmeticosraquel.co/wp-content/uploads/2020/08/soft-cream-dorado-labios.jpg"
+      },
+      {
+        "name": "Plata",
+        "hex": "#C2C7CE",
+        "imageUrl": "https://cosmeticosraquel.co/wp-content/uploads/2020/08/soft-cream-plata-labios.jpg"
+      }
+    ]
   },
   {
     "id": "SUB_a1371517bb424c4aa35b23c8d3efdce5",
@@ -4246,7 +6846,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 36400,
     "category": "palettes",
     "outOfStock": false,
-    "imageUrl": "https://ateneaprofesional.com/cdn/shop/files/AteneaEcommerceV27236.jpg?v=1743916170&width=2048"
+    "imageUrl": "https://ateneaprofesional.com/cdn/shop/files/AteneaEcommerceV27236.jpg?v=1743916170&width=1000"
   },
   {
     "id": "SUB_63160c84b36b4f05a1c458ac7505ccec",
@@ -4257,7 +6857,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 62400,
     "category": "palettes",
     "outOfStock": false,
-    "imageUrl": "https://ateneaprofesional.com/cdn/shop/files/Atenea-Ecommerce-Feb10224-1080_f0cf03fe-b5af-4921-ac79-56e7f7fe5bb9.jpg?v=1743916182&width=2048"
+    "imageUrl": "https://ateneaprofesional.com/cdn/shop/files/Atenea-Ecommerce-Feb10224-1080_f0cf03fe-b5af-4921-ac79-56e7f7fe5bb9.jpg?v=1743916182&width=1000"
   },
   {
     "id": "SUB_e7a819c0128b4fd191828184bd39620c",
@@ -4268,7 +6868,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 5300,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/4X8A1015.jpg?v=1729190825&width=1445"
+    "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/4X8A1015.jpg?v=1729190825&width=1000"
   },
   {
     "id": "SUB_118d6e9131cc441ba811505d683f937e",
@@ -4301,7 +6901,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 5400,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZny1fSXQzEGD7ioXTxsRqRgzkOu70pRdc96T_jD9Y-vSHPoAx"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/10.png?v=1780869489"
   },
   {
     "id": "SUB_ba5518269a534a90bb9e2b15be1fb962",
@@ -4323,7 +6923,19 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 14900,
     "category": "palettes",
     "outOfStock": false,
-    "imageUrl": "https://becamcosmetics.com/cdn/shop/files/SetPaletaDeSombras15tonosx2AlmaBeauty.png?v=1783012700"
+    "imageUrl": "https://becamcosmetics.com/cdn/shop/files/SetPaletaDeSombras15tonosx2AlmaBeauty.png?v=1783012700",
+    "shades": [
+      {
+        "name": "Paleta B",
+        "hex": "#2A2326",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0976/2213/1060/files/Paletadesombrasentonoscalidos.png?v=1791052507"
+      },
+      {
+        "name": "Paleta A",
+        "hex": "#4B7D6B",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0976/2213/1060/files/Paletadesombrasrosavibrante.png?v=1791052507"
+      }
+    ]
   },
   {
     "id": "SUB_2e79c9154f174b65ae7b19266b6074c0",
@@ -4345,7 +6957,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 33200,
     "category": "palettes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaTh5bcCwYSN5yfKrX6nqUKFhVk2nAbXv9XWViZy8CGw&s=10"
+    "imageUrl": "https://lignedor.com.co/wp-content/uploads/2023/01/Glamour-Paleta.jpg"
   },
   {
     "id": "SUB_69e3a9a9b8d941ffa4d72eb521384771",
@@ -4378,7 +6990,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 97500,
     "category": "palettes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9cURFl_E2dj1NLLLGYZia8ij68r0_9apabNL7mNn5vw&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/AteneaECSesionNov_8775.jpg?v=1743915839"
   },
   {
     "id": "SUB_9f6c5a71add14cdbbd03e800fa29508a",
@@ -4389,7 +7001,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 7800,
     "category": "palettes",
     "outOfStock": false,
-    "imageUrl": "https://b2ctrendy.vtexassets.com/arquivos/ids/162861/STN-SPG1766-1.jpg?v=639104959174430000"
+    "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/162861/STN-SPG1766-1.jpg?v=639104959174430000"
   },
   {
     "id": "SUB_c443ad7469c04467b41ddfccd588cb24",
@@ -4400,7 +7012,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 62400,
     "category": "palettes",
     "outOfStock": false,
-    "imageUrl": "https://cocopinkstore.com/cdn/shop/files/IMG_0381-3-compressed-scaled.jpg?v=1757110851"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/6530-2.jpg?v=1743915988"
   },
   {
     "id": "SUB_11cbda4693e7468889528a85840f73b5",
@@ -4411,7 +7023,19 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 26000,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://dreamoncosmetics.com/cdn/shop/files/e0wt7v9j.png?v=1787436703&width=1946"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/0.1-DAILYGLOW-PEARL-1.png?v=1792431523",
+    "shades": [
+      {
+        "name": "01 Pearl",
+        "hex": "#F4EAE2",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/0.1-DAILYGLOW-PEARL-1.png?v=1792431523"
+      },
+      {
+        "name": "02 Golden Hour",
+        "hex": "#CFA074",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/0.2-DAILYGLOW-GOLDEN-HOUR-2.png?v=1792431524"
+      }
+    ]
   },
   {
     "id": "SUB_18747e01c8ce4567a52d73c16ef46ddf",
@@ -4422,7 +7046,39 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 13700,
     "category": "palettes",
     "outOfStock": true,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoxXo9c13M16wkBNGFrZBcDb-fRbl7lE27ivFVYjTeX1_2pBmagJv4H7Xs&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/Atenea_Ecommerce_Oct_236209.jpg?v=1755035671",
+    "shades": [
+      {
+        "name": "Tropicalb",
+        "hex": "#2A2326",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/Frame18_57682578-4f80-4774-a89b-be9bc14941be.png?v=1755035671"
+      },
+      {
+        "name": "Boreal",
+        "hex": "#69493C",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/boreal_092b43f1-8ff7-4bfa-9654-44e72703ba34.png?v=1743916067"
+      },
+      {
+        "name": "LILO",
+        "hex": "#C99B78",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/Frame16.png?v=1755035671"
+      },
+      {
+        "name": "Lanai",
+        "hex": "#526B8C",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/Frame19_341fd616-4a45-47af-93cb-42201a316cbf.png?v=1743916067"
+      },
+      {
+        "name": "Nakedmind",
+        "hex": "#B5536C",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/Frame20_09666e1f-cb1f-435b-a58e-043e1db30e7f.png?v=1755035671"
+      },
+      {
+        "name": "OKI",
+        "hex": "#4B7D6B",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/Frame17_92d59099-099c-4d82-8696-491279b6228e.png?v=1755035671"
+      }
+    ]
   },
   {
     "id": "SUB_dea5bd20fb5a480da43d9ec6a4c4bc4a",
@@ -4433,7 +7089,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 6000,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/20251013182407_834_12.png?v=1781529855&width=533"
+    "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/20251013182407_834_12.png?v=1781529855&width=1000"
   },
   {
     "id": "SUB_c787eda696554ed59f9e050d446dadf6",
@@ -4444,7 +7100,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 24500,
     "category": "palettes",
     "outOfStock": false,
-    "imageUrl": "https://www.diosabq.com/cdn/shop/files/WhatsAppImage2026-08-14at9.17.50AM.jpg?v=1786717175&width=1445"
+    "imageUrl": "https://www.diosabq.com/cdn/shop/files/WhatsAppImage2026-08-14at9.17.50AM.jpg?v=1786717175&width=1000"
   },
   {
     "id": "SUB_e0bd4c2893ec46f0a91600b80d6c6a89",
@@ -4488,7 +7144,29 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 10500,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://purpuremakeup.com/cdn/shop/files/TONOS_4fb3a3ed-1fb4-41c7-86bb-fe4a5b141a10.webp?v=1766507387&width=720"
+    "imageUrl": "https://purpuremakeup.com/cdn/shop/files/TONOS_4fb3a3ed-1fb4-41c7-86bb-fe4a5b141a10.webp?v=1766507387&width=1000",
+    "shades": [
+      {
+        "name": "Iluminador 01 Jelly",
+        "hex": "#F8F0E8",
+        "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/01/01_CRYSTAL-1.png"
+      },
+      {
+        "name": "Iluminador 02 Jelly",
+        "hex": "#EBC1B8",
+        "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/01/01_CRYSTAL-1.png"
+      },
+      {
+        "name": "Iluminador 03 Jelly",
+        "hex": "#E3BF84",
+        "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/01/01_CRYSTAL-1.png"
+      },
+      {
+        "name": "Iluminador 04 Jelly",
+        "hex": "#BE855D",
+        "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/01/01_CRYSTAL-1.png"
+      }
+    ]
   },
   {
     "id": "SUB_ffe1fe5376d64bc092144ad77f94ae9f",
@@ -4521,7 +7199,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 8500,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://b2ctrendy.vtexassets.com/arquivos/ids/161961/ESTANDAR-PH03_1.jpg?v=639172435150700000"
+    "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/161964/STN-PHM2166-1.jpg?v=639172430306130000"
   },
   {
     "id": "SUB_f5991b0391eb40888b9527b3cd02a4d5",
@@ -4598,7 +7276,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 2000,
     "category": "accessories",
     "outOfStock": false,
-    "imageUrl": "https://engolcollections.com/cdn/shop/files/glow-553-scaled.jpg?v=1784147567&width=2560"
+    "imageUrl": "https://engolcollections.com/cdn/shop/files/glow-553-scaled.jpg?v=1784147567&width=1000"
   },
   {
     "id": "SUB_1cc0a5f81b7c4468b08ee8c69449907e",
@@ -4609,7 +7287,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 3100,
     "category": "accessories",
     "outOfStock": false,
-    "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/image00090_f78a0726-b35a-444b-ae19-6b13ed1b2890.jpg?v=1774579621&width=533"
+    "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/image00090_f78a0726-b35a-444b-ae19-6b13ed1b2890.jpg?v=1774579621&width=1000"
   },
   {
     "id": "SUB_8c229e2f35804e5d84b7e1d76f8ac596",
@@ -4642,7 +7320,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 19500,
     "category": "accessories",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKic0WZwiEhQjku8nw55LhyTHWV6D64QcVR-u1h0J0aWnN5WufDnmLvGWQ&s=10"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/BrochatriangulardobleparaBaseyCorrectorElaya_1.jpg?v=1782489664"
   },
   {
     "id": "SUB_322870997f32458a816fe387309c14e9",
@@ -4719,7 +7397,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 14300,
     "category": "accessories",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtyXOcoPXlUMCSt01gr-Im5QkMC47TULzn6f9F7Ng_CtiWyqt0"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/MINI_IKONIK_BROCHA_1000x1000_6586c13c-3c2c-4fb1-91b1-d617d58c007f.jpg?v=1776265175"
   },
   {
     "id": "SUB_bae64820834642c6bfed01104ecb5be3",
@@ -4818,7 +7496,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 17600,
     "category": "accessories",
     "outOfStock": false,
-    "imageUrl": "https://miiscosmetics.com/cdn/shop/files/SHS08_-_UNIDAD_CAJA_DE_LADO.png?v=1770232857&width=1946"
+    "imageUrl": "https://miiscosmetics.com/cdn/shop/files/SHS08_-_UNIDAD_CAJA_DE_LADO.png?v=1770232857&width=1000"
   },
   {
     "id": "SUB_e6df6af471c54be596301b162189625b",
@@ -4829,7 +7507,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 8500,
     "category": "accessories",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSIrt8G4if9C7kHKkCaH9_F32mbahaczDq3GBvHv5EESfEcwV-F"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-449-scaled.jpg?v=1784142599"
   },
   {
     "id": "SUB_ead0f1166e774f2c8966ef0394bcdf7f",
@@ -4840,7 +7518,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 254000,
     "category": "accessories",
     "outOfStock": false,
-    "imageUrl": "https://ateneaprofesional.com/cdn/shop/files/Atenea_Ecommerce_Julio_247059.jpg?v=1743915953&width=2048"
+    "imageUrl": "https://ateneaprofesional.com/cdn/shop/files/Atenea_Ecommerce_Julio_247059.jpg?v=1743915953&width=1000"
   },
   {
     "id": "SUB_ee1b61f2e1364a049cf501e565fee899",
@@ -4851,7 +7529,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 253500,
     "category": "accessories",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRA2T9OhbjOqXym4OjW6y7KbjspdZYqlTCKvxrKz85WFEJcuH0"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/products/flawless.jpg?v=1674067817"
   },
   {
     "id": "SUB_8219e8d10b58457c9a573df5a36ed7a7",
@@ -4862,7 +7540,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 312000,
     "category": "accessories",
     "outOfStock": false,
-    "imageUrl": "https://ateneaprofesional.com/cdn/shop/files/Atenea-Ecommerce-Feb10250-1080.jpg?v=1743916189&width=2048"
+    "imageUrl": "https://ateneaprofesional.com/cdn/shop/files/Atenea-Ecommerce-Feb10250-1080.jpg?v=1743916189&width=1000"
   },
   {
     "id": "SUB_8b41bcfb3a3b4e409615118639d40dd6",
@@ -4884,7 +7562,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 299000,
     "category": "accessories",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSbTOOA1g3XLMoILv1GOGflI8E7-jrAaQQjpEbGY6tuBUKYV-5m"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/KitdebrochasprofesionalNegrox50RefLP672Montoc_2.png?v=1790362387"
   },
   {
     "id": "SUB_682320dc613345c08b226b6643bd0e6e",
@@ -4917,7 +7595,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 6300,
     "category": "accessories",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDjngV8d51yK6VjvWhMWmHqU29STUXQMkh5X3mu-NiBvV31NMe"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glo-440.jpg?v=1796160917"
   },
   {
     "id": "SUB_bd3b9ae72f604b63ba69c1b91ae818b4",
@@ -4928,7 +7606,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 2300,
     "category": "accessories",
     "outOfStock": false,
-    "imageUrl": "https://holycosmetics.com.co/cdn/shop/files/pinza-oro-rosa-para-pestanas-postizas-Holy-cosmetics.jpg?v=1758340358&width=1200"
+    "imageUrl": "https://holycosmetics.com.co/cdn/shop/files/pinza-oro-rosa-para-pestanas-postizas-Holy-cosmetics.jpg?v=1758340358&width=1000"
   },
   {
     "id": "SUB_d6f05f638fb04f0d9433f644dfa42207",
@@ -5005,7 +7683,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 3300,
     "category": "accessories",
     "outOfStock": false,
-    "imageUrl": "https://pandoramaquillaje.com/wp-content/uploads/2024/05/Photoroom_20260522_113515.jpg"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/hz70.jpg?v=1787937940"
   },
   {
     "id": "SUB_d1498e33224d4a76ac83de200d9f5f89",
@@ -5038,7 +7716,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 5900,
     "category": "accessories",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGgVajhSEj0U4U4WRy9iVTvsJWuMq7wpY5BPsWGhGLfLatA1qs"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/gst210.jpg?v=1786570489"
   },
   {
     "id": "SUB_1483222485414f03857cdfd80529c1d3",
@@ -5049,7 +7727,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 11900,
     "category": "accessories",
     "outOfStock": false,
-    "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_804436-CBT108589620679_032026-O.webp"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/E5ED6C40-42DB-459C-A8D5-48E58C24E05C.png?v=1796143920"
   },
   {
     "id": "SUB_ddcb266e2dc448cbbd2f41e05ff47d33",
@@ -5060,7 +7738,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 5000,
     "category": "accessories",
     "outOfStock": false,
-    "imageUrl": "https://engolcollections.com/cdn/shop/files/182-2.jpg?v=1784140938&width=2428"
+    "imageUrl": "https://engolcollections.com/cdn/shop/files/182-2.jpg?v=1784140938&width=1000"
   },
   {
     "id": "SUB_140143fc4b9c44faa280d86cd1e356d3",
@@ -5082,7 +7760,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 7600,
     "category": "accessories",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkXn9vtivGMhNZKLSdlAerS1Ln0O67K9QC85WdG2X0D_Y17rNE"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/p_c10b5a5b-1493-420c-be24-81b7d90001e0.jpg?v=1795626128"
   },
   {
     "id": "SUB_e2c46b71a3eb49febb7410307fbcb530",
@@ -5126,7 +7804,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 3800,
     "category": "accessories",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgU_f5HyAKF1bL94k5i6h4t1dKdTL5jvvK5nxwFqV_nSlWxm74"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/FF206-shopify-main-single-v14.jpg?v=1792247610"
   },
   {
     "id": "SUB_c7c19c3bcc5f4933b9d1ea2c8a7eb818",
@@ -5225,7 +7903,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 14500,
     "category": "accessories",
     "outOfStock": false,
-    "imageUrl": "https://www.freyadivinavanidad.com/cdn/shop/files/Dilusor-de-Pigmentos-1_1200x1200.webp?v=1736465431"
+    "imageUrl": "https://cosmeticosraquel.co/wp-content/uploads/2020/08/dilusor-de-pigmentos-1.png"
   },
   {
     "id": "SUB_21361459f96e4a31a416f6f3161dfea4",
@@ -5302,7 +7980,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 2000,
     "category": "accessories",
     "outOfStock": false,
-    "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/FullSizeRender136_a7b32b71-3d3b-491c-b405-649bd832ef9c.heic?v=1759840186&width=416"
+    "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/FullSizeRender136_a7b32b71-3d3b-491c-b405-649bd832ef9c.heic?v=1759840186&width=1000"
   },
   {
     "id": "SUB_7b9f2231660a4d9b948f5770fb6ec305",
@@ -5313,7 +7991,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 2000,
     "category": "accessories",
     "outOfStock": false,
-    "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/FullSizeRender96.heic?v=1759840593&width=1445"
+    "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/FullSizeRender96.heic?v=1759840593&width=1000"
   },
   {
     "id": "SUB_88cfdd99f24b438e9dc7fc55a63fa924",
@@ -5324,7 +8002,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 4600,
     "category": "accessories",
     "outOfStock": false,
-    "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_793135-CBT101641361998_122025-O.webp"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/wy-944.jpg?v=1796418802"
   },
   {
     "id": "SUB_685fd8039b3c47ca8b6ed2938c14d7c6",
@@ -5445,7 +8123,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 10400,
     "category": "accessories",
     "outOfStock": false,
-    "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_877512-MLA99601395094_122025-O.webp"
+    "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/162372/STN-KMA2156-1.jpg?v=639156653816230000"
   },
   {
     "id": "SUB_43e118b4b5aa4c4e9befa36569fca526",
@@ -5456,7 +8134,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 7800,
     "category": "accessories",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbhymxj6K60Ry7wAbzvKU6xt9G630-ckFqGpQPftbzQsNC9M6O"
+    "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/162220/DY2289-ARIEL-DY2289-1.jpg?v=638987338386000000"
   },
   {
     "id": "SUB_45e172299f814514961c9d89de3ab49d",
@@ -5467,7 +8145,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 18800,
     "category": "body",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDV8bPjlXW38Oem8Lqz6NLrJSWdT2vnsSogAk7aQYAZKVcseTv"
+    "imageUrl": "https://tucatalogodemaquillaje.com/wp-content/uploads/2026/09/Mantequilla-corporal-Purpure.jpg?v=1790190128"
   },
   {
     "id": "SUB_f5612bc53c634a5eb88b4cc529366019",
@@ -5478,7 +8156,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 19300,
     "category": "accessories",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTp54RNU0QBbBFQuxsvQGwiSYyEVgv1jwk4KCpC5yPAGF7nghAb"
+    "imageUrl": "https://tucatalogodemaquillaje.com/wp-content/uploads/2026/09/Mantequilla-corporal-Purpure.jpg?v=1790190128"
   },
   {
     "id": "SUB_2809b2902ad3476f932df79235aadb33",
@@ -5489,7 +8167,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 18200,
     "category": "body",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRImBl2IcPkz_Gi9oyeLscxDipccCnBFYkRwOEcYQwbGWZh3k6R"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Exfoliante-corporal-Coco-Dream-On-Cosmetics.jpg?v=1757117246"
   },
   {
     "id": "SUB_52a527ddb556468e88cc1529c6f924fb",
@@ -5500,7 +8178,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 19500,
     "category": "body",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQAW720b8TyDirYx2D5JWx_9tTzA1TpdhZhhbouAm6z_2cGsWl3"
+    "imageUrl": "https://prettymakeupcol.com/wp-content/uploads/2026/02/4762_1.webp"
   },
   {
     "id": "SUB_faf987777cbc48e7aeb6da6be165dd48",
@@ -5566,7 +8244,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 113400,
     "category": "body",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuPQj5cxlxGEF8pWc33QsC9DJEFbOZX29eoTF91BXl12Gqrvke"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/NUEVA-COLECCION-30.png?v=1788319280"
   },
   {
     "id": "SUB_4c2ee2a76082497b86743c8405331a2e",
@@ -5588,7 +8266,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 28000,
     "category": "body",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTaLOWxGHcp0GnWf92mi5Wk0S5HxPpKFBfafJATTgrpKMnkPTcO"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/Bronceador.png?v=1788326252"
   },
   {
     "id": "SUB_cb38051da6294a54b8a8b310d72e78e3",
@@ -5621,7 +8299,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 19300,
     "category": "body",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRd3dLq0iL8F5G_gz45Cuow8fEVZ_26naVtDA85suCNfmO1jtox"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0956/0083/6977/files/SHS09_-_UNIDAD.png?v=1770232857"
   },
   {
     "id": "SUB_ecab2f201e254ca2b050365e25b4e033",
@@ -5665,7 +8343,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 13100,
     "category": "body",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStKnX8YzJfaVuzuyNSpQe59YD7qMAm9Ert-pBaR6ntpGJxDQaF"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/FOTOS-Edith-73.png?v=1788325447"
   },
   {
     "id": "SUB_5a1a4603757547b7962ddcda41b50b99",
@@ -5687,7 +8365,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 13100,
     "category": "body",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNMuDOoU20abm56mQKMXuK83_5CJWtJgmSEJxzRW9yOJ6o0hdD"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/FOTOS-Edith-72.png?v=1788325440"
   },
   {
     "id": "SUB_0161947155034e63a9c13d1aa44a4920",
@@ -5731,7 +8409,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 7000,
     "category": "body",
     "outOfStock": false,
-    "imageUrl": "https://pandoramaquillaje.com/wp-content/uploads/2024/10/brilli_brilli_mini__4.webp"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0630/7833/4537/files/MINI_GRUPAL_FONDO_BLANCO.webp?v=1781889150"
   },
   {
     "id": "SUB_5eabeb00441a43bd86e17a180aa79aa5",
@@ -5764,7 +8442,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 10800,
     "category": "body",
     "outOfStock": false,
-    "imageUrl": "https://domun.co/default/image-tool-lambda?new-width=500&new-height=500&new-quality=50&url-image=https://assets.domun.co/prod/catalogue/b22442511705ae14af8503460f5855a5a8c0647e/1cc62b39-060e-48bb-bd9d-9773f5447448.jpg"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/WEB-SPLASH-100ML-COCO-1.png?v=1765589894"
   },
   {
     "id": "SUB_5984a56f927147339e9bdb16b5804a57",
@@ -5775,7 +8453,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 18500,
     "category": "body",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT21qHAb2NikQCb6pvi8J7LiEZY62BKik2fzE3fwKAALEzV75Si"
+    "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/163473/DSC00688.jpg?v=639137588783970000"
   },
   {
     "id": "SUB_b575fe789b404d4d8a9b49a3044b9f95",
@@ -5808,7 +8486,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 13000,
     "category": "body",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQDYLrJNquV7oIA7kt01XDX2g2dbhMOGbZowzuyMlzSWO_Watd7"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/WEB-MANTEQUILLA-CHERRY-1.webp?v=1764428204"
   },
   {
     "id": "SUB_250e570abd41414d88970822b0b146fb",
@@ -5819,7 +8497,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 34700,
     "category": "body",
     "outOfStock": false,
-    "imageUrl": "https://cocopinkstore.com/cdn/shop/files/ShampooparacabellograsodeAjiClickHair_2.png?v=1783348823&width=416"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0672/4222/9973/files/click-hair-shampoo-aji-1.png?v=1782154009"
   },
   {
     "id": "SUB_ba25dfeae53d4d4fb8fea3bb6f2deb3c",
@@ -5830,7 +8508,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 34700,
     "category": "body",
     "outOfStock": false,
-    "imageUrl": "https://media.falabella.com/falabellaCO/150225871_01/public?wid=200&hei=200&qlt=70&fmt=webp"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0672/4222/9973/files/Diseno_sin_titulo_40.png?v=1741028397"
   },
   {
     "id": "SUB_1cf8361f5cad4d2fbd73da10ed2569a6",
@@ -5841,7 +8519,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 33900,
     "category": "body",
     "outOfStock": false,
-    "imageUrl": "https://cocopinkstore.com/cdn/shop/files/AcondicionadorDEAJI4en1ClickHair_1.png?v=1783349640&width=416"
+    "imageUrl": "https://cocopinkstore.com/cdn/shop/files/AcondicionadorDEAJI4en1ClickHair_1.png?v=1783349640&width=1000"
   },
   {
     "id": "SUB_fc229515563047c2b8264d29608de02f",
@@ -5852,7 +8530,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 35200,
     "category": "body",
     "outOfStock": false,
-    "imageUrl": "https://cocopinkstore.com/cdn/shop/files/IMG_9442-compressed-scaled.jpg?v=1757111987&width=1946"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0672/4222/9973/files/energizante-capilar-cuidado-capilar__0_0_1.jpg?v=1715563547"
   },
   {
     "id": "SUB_1371abc3bfc04328926f62f46f63684b",
@@ -5863,7 +8541,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 48000,
     "category": "body",
     "outOfStock": false,
-    "imageUrl": "https://cocopinkstore.com/cdn/shop/files/Exfoliante-corporal-Click-Hair1.jpg?v=1757115910&width=416"
+    "imageUrl": "https://cocopinkstore.com/cdn/shop/files/Exfoliante-corporal-Click-Hair1.jpg?v=1757115910&width=1000"
   },
   {
     "id": "SUB_41b9e77d655346d1a5629f9f90bd3f6f",
@@ -5874,7 +8552,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 37800,
     "category": "body",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPips9UH9lMcqRyY_O0eeSO4R1U5cMjcGz8ZI4kO7H_HUwCyVC"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0274/7619/7428/files/CLICK-HAIR-TERMOPROTECTOR-DE-LECHE-Y-MIEL-Click-hair.png?v=1793431043"
   },
   {
     "id": "SUB_28f2e6e7a52f4bfa887869cb6e54ea4e",
@@ -5885,7 +8563,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 27550,
     "category": "body",
     "outOfStock": false,
-    "imageUrl": "https://tiendasmartina.com/cdn/shop/files/TonicocapilaranticaidaPelinexPEQUENO60MLClick_3.png?v=1786745950&width=1200"
+    "imageUrl": "https://tiendasmartina.com/cdn/shop/files/TonicocapilaranticaidaPelinexPEQUENO60MLClick_3.png?v=1786745950&width=1000"
   },
   {
     "id": "SUB_5852b356c9b24942b9542279ad91715e",
@@ -5896,7 +8574,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 50000,
     "category": "body",
     "outOfStock": false,
-    "imageUrl": "https://tiendasmartina.com/cdn/shop/files/Fotos_web-12_2_150x.jpg?v=1785450277"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0672/4222/9973/files/Fotos_web-06_1.jpg?v=1772555374"
   },
   {
     "id": "SUB_5bb933b668924ac7b1eec9b3e9b04137",
@@ -5907,7 +8585,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 46100,
     "category": "body",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVd_cNHSKjW9yCZlAM6-zLY7BlaaWAAjTxmysJ9-l8iGkdZbz6"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/COLECCION-1-AGOSTO-20_c75439af-cea5-4a5d-81a9-c413e74f7ddd.png?v=1788329982"
   },
   {
     "id": "SUB_7ff59c5de3a343f69d5bc41cdaf2e10a",
@@ -5918,7 +8596,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 30200,
     "category": "body",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1K_HHIwyGqbku8VKgmrXFPz8lKl4hw7YVTJdOQIWHRXpAi19Z"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/PerfumeparaelcabelloClickHair_4.png?v=1788363779"
   },
   {
     "id": "SUB_b6b85c1ec1854fd6b40000ff5f4db59e",
@@ -5929,7 +8607,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 40000,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTG8m7cesoPdpfTQlet0Madsn2EuJga4t26q3cmj0qTyR1i5d2t"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0803/1351/6262/files/jabon-cremoso-click-hair_2048.jpg?v=1794263746"
   },
   {
     "id": "SUB_924118ea19de4e039dd2935c1808ce00",
@@ -5951,7 +8629,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 26000,
     "category": "body",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkfx6jN2uiQw3zi8mjFxIbuGDxINxqfnKCTxUQKYl9guEReJSE"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/PerfumeparaelcabelloClickHair_4.png?v=1788363779"
   },
   {
     "id": "SUB_94eb79c1fb9947669844d05c863daec4",
@@ -5962,7 +8640,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 45300,
     "category": "body",
     "outOfStock": false,
-    "imageUrl": "https://clickhair.com.co/cdn/shop/files/Sin_titulo-1_Mesa_de_trabajo_1_1.jpg?v=1766158042&width=1080"
+    "imageUrl": "https://clickhair.com.co/cdn/shop/files/Sin_titulo-1_Mesa_de_trabajo_1_1.jpg?v=1766158042&width=1000"
   },
   {
     "id": "SUB_36bd2830c666403a93a05f13d48675dc",
@@ -5973,7 +8651,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 37000,
     "category": "body",
     "outOfStock": true,
-    "imageUrl": "https://cavallodimare.com/cdn/shop/files/17_106e628c-4b9d-4c06-a7fb-1701bd8d2452.jpg?v=1774735841&width=460"
+    "imageUrl": "https://cavallodimare.com/cdn/shop/files/17_106e628c-4b9d-4c06-a7fb-1701bd8d2452.jpg?v=1774735841&width=1000"
   },
   {
     "id": "SUB_cc6c41d2bcfb47e7a549ccc556c8bf4f",
@@ -5984,7 +8662,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 39300,
     "category": "body",
     "outOfStock": false,
-    "imageUrl": "https://clickhair.com.co/cdn/shop/files/WhatsApp_Image_2025-02-11_at_08.22.58_2.jpg?v=1754151062&width=1080"
+    "imageUrl": "https://clickhair.com.co/cdn/shop/files/WhatsApp_Image_2025-02-11_at_08.22.58_2.jpg?v=1754151062&width=1000"
   },
   {
     "id": "SUB_f2dabdfed002485f827b68604b82bbe3",
@@ -6028,7 +8706,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 28000,
     "category": "body",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcusciOPBTvk0I6KUxFal9y8BY7OPGl_OwinT2NsiEhik2gXhm"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/IMG_4047_JPG.jpg?v=1778605846"
   },
   {
     "id": "SUB_62b0377a9db74a158a0485b2b2ef75a7",
@@ -6050,7 +8728,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 13200,
     "category": "body",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVUXRVnFLoAzU2Q4r-8e5e9AGAI0Jmy2-Nh47GbuSsTk9Q7AoL"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Duo-mini-perfumes-Ritual-Botanico.jpg?v=1761826969"
   },
   {
     "id": "SUB_693b129ed1d84598a011e3722d915522",
@@ -6105,7 +8783,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 2700,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/MOC2413.jpg?v=1786171186&width=533"
+    "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/MOC2413.jpg?v=1786171186&width=1000"
   },
   {
     "id": "SUB_d77c0754c06e4edf80cdebc128bd9203",
@@ -6116,7 +8794,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 13300,
     "category": "palettes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQjpXYTUwlZUc6ZtR9WHwaR_SSsREIagXeL3lgjgbi4JTufXDs"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/20260323181926_5041_12.jpg?v=1789303367"
   },
   {
     "id": "SUB_9dc2ba6a50c34f259fd26bc9165010a0",
@@ -6149,7 +8827,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 8600,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/40.jpg?v=1784732808&width=533"
+    "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/40.jpg?v=1784732808&width=1000"
   },
   {
     "id": "SUB_ec01d1c06cc942e398750932cbe754fc",
@@ -6182,7 +8860,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 5300,
     "category": "accessories",
     "outOfStock": false,
-    "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/image07018.jpg?v=1776470846&width=533"
+    "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/image07018.jpg?v=1776470846&width=1000"
   },
   {
     "id": "SUB_793c1247bcae42ff976c1dc0c309a0c1",
@@ -6204,7 +8882,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 5400,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyw7-eD4d8BUFa9dxqwsz6Rhb9KWMvl86bNrZcrWy7RO0RLoHM"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/Expositorlavandadeiluminadores.png?v=1796657505"
   },
   {
     "id": "SUB_07c4f88a8e2e4f3fb9ce695c21eae823",
@@ -6380,7 +9058,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 34000,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_897882-CBT112528354516_062026-O.webp"
+    "imageUrl": "https://bioaqua.com.co/wp-content/uploads/2024/05/Kit-rejuvenecimiento-arroz-blanco-Photoroom.webp"
   },
   {
     "id": "SUB_d6008310534046a892cf231c927599b1",
@@ -6391,7 +9069,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 34000,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSO6p8Abdvp_fmGjV1sxcxd_EjefhDMy9v0Svq6j1cc-RRWrXL7"
+    "imageUrl": "https://bioaqua.com.co/wp-content/uploads/2024/07/Kit-centella-asiatica-2.webp"
   },
   {
     "id": "SUB_ca661592cdf0464d9e1eb73adb8d7700",
@@ -6402,7 +9080,34 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 18000,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3mfUO2XO-YrPDd7R7dcvUq-cVCZkZerz50Bar3s9mEtbHbmSr"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/products/image_3ca71fb3-c4eb-49a8-9fc3-6c9484ab5346.heic?v=1673371676",
+    "shades": [
+      {
+        "name": "Rosado Brillante",
+        "hex": "#E57997",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/products/image_3ca71fb3-c4eb-49a8-9fc3-6c9484ab5346.heic?v=1673371676"
+      },
+      {
+        "name": "Menta",
+        "hex": "#6BA37C",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/products/image_82ac120c-568f-4595-9729-1d26fc3525a3.heic?v=1673372179"
+      },
+      {
+        "name": "Sandia",
+        "hex": "#E46D65",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/products/image_7f319b68-cf10-4a28-8f3c-5d9aa99bce2c.heic?v=1673372455"
+      },
+      {
+        "name": "Uva",
+        "hex": "#7B469B",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/products/image_48b5382e-b289-4289-8640-4f452b674ae2.heic?v=1673372636"
+      },
+      {
+        "name": "Coral",
+        "hex": "#BA4454",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/1C46E8D5-DDC0-4B79-ACDC-20EC36F3958D.heic?v=1702840200"
+      }
+    ]
   },
   {
     "id": "SUB_0ca66177f19f433fbe38bd9dc5d38976",
@@ -6413,7 +9118,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 24000,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://cocopinkstore.com/cdn/shop/files/PrimerMinimizadordePorosTOTALBLURPRIMERNARANJALAColors.png?v=1783014422&width=416"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/1_424dcf64-8a5a-4bba-9f95-0d93a4167c0c.jpg?v=1781823356"
   },
   {
     "id": "SUB_2b52281af32440f1b3ad0d12dc5e5c90",
@@ -6424,7 +9129,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 14000,
     "category": "eyes",
     "outOfStock": false,
-    "imageUrl": "https://maquillajeimportadocolombia.com/wp-content/uploads/2023/02/L.A.COLORS_CAD469_GELLIPANDEYELINERDISPLAY180UNITS.9_600x.webp"
+    "imageUrl": "https://maquillajeimportadocolombia.com/wp-content/uploads/2023/02/L.A.COLORS_CAD469_GELLIPANDEYELINERDISPLAY180UNITS.9_1024x1024.webp"
   },
   {
     "id": "SUB_e087ff4e671a4edebfa6803837862274",
@@ -6435,7 +9140,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 20800,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://cocopinkstore.com/cdn/shop/files/BalsamoDesmaquillanteMELTINGMAKEUPCleansingBalmLAColors.png?v=1783100382"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/pngnuevoslanzamientos2000x2000-29.png?v=1782256624"
   },
   {
     "id": "SUB_82ef5d34d71e4979b415d5771603852b",
@@ -6457,7 +9162,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 18000,
     "category": "eyes",
     "outOfStock": false,
-    "imageUrl": "https://cocopinkstore.com/cdn/shop/files/PegadepestanasconpincelDRAMATILASHCLEARTRANSPARENTELAColors_2.png?v=1783016720"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/CBEL940_2.jpg?v=1773336443"
   },
   {
     "id": "SUB_88fadc9405a2458f97b7c66593569baa",
@@ -6468,18 +9173,90 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 32500,
     "category": "body",
     "outOfStock": false,
-    "imageUrl": "https://pandoramaquillaje.com/wp-content/uploads/2025/07/REFRESH-HIDRA.webp"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/CSS339.jpg?v=1773160767"
   },
   {
     "id": "SUB_6a49168f7dee45cfa5d26356ae6660ed",
     "section": "LA.COLORS",
     "brand": "LA.COLORS",
-    "name": "Base trulu mate natutal",
+    "name": "Base Truly Matte Natural",
     "price": 30000,
     "wholesalePrice": 24700,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTyEdoJhH7NFMwTNXtGEE3M6UpzDtP-ttuhPcLCbTfV-jqChe6X"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/CLM351.jpg?v=1773158578",
+    "shades": [
+      {
+        "name": "Clm351 Porcelain",
+        "hex": "#F5DFCB",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/CLM351.jpg?v=1773158578"
+      },
+      {
+        "name": "Clm352 Natural",
+        "hex": "#E1BA96",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/CLM352.jpg?v=1773158578"
+      },
+      {
+        "name": "Clm353 Nude",
+        "hex": "#D7AB86",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/CLM353.jpg?v=1773158578"
+      },
+      {
+        "name": "Clm354 Soft Beige",
+        "hex": "#DAAC85",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/CLM354.jpg?v=1773158578"
+      },
+      {
+        "name": "Clm355 Medium Beige",
+        "hex": "#CD996F",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/CLM355.jpg?v=1773158578"
+      },
+      {
+        "name": "Clm356 Sand",
+        "hex": "#BD8459",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/CLM356.jpg?v=1773158712"
+      },
+      {
+        "name": "Clm357 Golden Beige",
+        "hex": "#A86D45",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/CLM357.jpg?v=1773158712"
+      },
+      {
+        "name": "Clm358 Warm Honey",
+        "hex": "#CFA074",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/CLM358.jpg?v=1773158712"
+      },
+      {
+        "name": "Clm359 Cool Beige",
+        "hex": "#6F3F24",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/CLM359.jpg?v=1773158578"
+      },
+      {
+        "name": "Clm360 Cafe",
+        "hex": "#653D2D",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/CLM360.jpg?v=1773158578"
+      },
+      {
+        "name": "Clm361 Deep Tan",
+        "hex": "#C18B5E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/CLM361.jpg?v=1773158578"
+      },
+      {
+        "name": "Clm362 Warm Caramel",
+        "hex": "#EED1B7",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/CLM362.jpg?v=1773158578"
+      },
+      {
+        "name": "Clm363 Cappuccino",
+        "hex": "#E5BF9E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/CLM363.jpg?v=1773158578"
+      },
+      {
+        "name": "Clm364 Mahogany",
+        "hex": "#522D1A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/CLM364.jpg?v=1773158578"
+      }
+    ]
   },
   {
     "id": "SUB_e8cdfb3753094e3f95d6ca0e5f9112e5",
@@ -6501,7 +9278,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 21000,
     "category": "eyes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhLa1x01rXdbp7zT3Tb-AD_HfdUwF4dkFwWdP7NuOte7UsjYzu"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/PaletaDiosaBQ_fondogrisclasico-11.png?v=1796406796"
   },
   {
     "id": "SUB_edc1e4b3058c42ada01bcdc33ccf5501",
@@ -6512,7 +9289,19 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 21000,
     "category": "eyes",
     "outOfStock": false,
-    "imageUrl": "https://lacolorscolombia.com/cdn/shop/files/CBBP782_jpg.jpg?v=1783539495&width=1214"
+    "imageUrl": "https://lacolorscolombia.com/cdn/shop/files/CBBP782_jpg.jpg?v=1783539495&width=1000",
+    "shades": [
+      {
+        "name": "Cbbp781 Soft Brown",
+        "hex": "#916147",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/CBBP781_2.jpg?v=1773250723"
+      },
+      {
+        "name": "Cbbp782 Dark Brown",
+        "hex": "#653D2D",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/CBBP782_2.jpg?v=1773261686"
+      }
+    ]
   },
   {
     "id": "SUB_9b7b74294abc459f957de88a557a16f1",
@@ -6523,7 +9312,24 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 17000,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRxlwUP6xAHuy-DAfE5H0wfk3BVLzi6bGSuWturQBYHGOx1Xi7K"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/4_2.jpg?v=1782337511",
+    "shades": [
+      {
+        "name": "Cblp304 Natural",
+        "hex": "#E1BA96",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/4_2.jpg?v=1782337511"
+      },
+      {
+        "name": "Cblp305 Medium Translucent",
+        "hex": "#F3E5D8",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/5_2.jpg?v=1782337511"
+      },
+      {
+        "name": "Cblp470 Tan",
+        "hex": "#C18B5E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/CBLP470N_pkg_front.png?v=1782339690"
+      }
+    ]
   },
   {
     "id": "SUB_1c37888b8e0f4f7b9e6b561e548b56dc",
@@ -6556,7 +9362,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 18800,
     "category": "body",
     "outOfStock": false,
-    "imageUrl": "https://cdn.quicksell.co/-MfPr_Uz0H4kQvQEjEL_/products/-OpjB6v0fm_0vJ8m15ds.jpg"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0630/7833/4537/files/PRETTY_BLUSH.png?v=1791924962"
   },
   {
     "id": "SUB_5e8376262d7e44f7a707bbbf7fe326bd",
@@ -6567,7 +9373,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 32800,
     "category": "eyes",
     "outOfStock": false,
-    "imageUrl": "https://purpuremakeup.com/cdn/shop/files/CRUSHKIT_2.webp?v=1791645049&width=600"
+    "imageUrl": "https://purpuremakeup.com/cdn/shop/files/CRUSHKIT_2.webp?v=1791645049&width=1000"
   },
   {
     "id": "SUB_7b369aba3cd148108fb3ca14b5da880d",
@@ -6578,7 +9384,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 4000,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSIbPjh211tHyz2fE7J533uL8K6-t7lyK1X2xds_Xki3Pb1kDtE"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/NUEVA-COLECCION-2026-06-15T160832.359.png?v=1788329264"
   },
   {
     "id": "SUB_eb8276b807894964a5877b547c94967e",
@@ -6589,7 +9395,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 2900,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQr0fUHzZXrnF7yC1Mj_UXucRn-ZDAS0pAxjltxsSCoeCGeRmdr"
+    "imageUrl": "https://bioaqua.com.co/wp-content/uploads/2025/03/Contorno-ojos-hidratacion-intensiva-ha-bioaqua-1.png"
   },
   {
     "id": "SUB_4ef2fe59bc5a4a5685351be20dffc71a",
@@ -6633,7 +9439,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 13700,
     "category": "accessories",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRD77X1oOIaQayor9cCTuXeyrB655r0mBGkYFkelgNuxTL42mJo"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/IMG_5609_JPG_c4f70023-5239-4928-9eeb-ea3541b6541f.webp?v=1787592800"
   },
   {
     "id": "SUB_92b5b999a34c4e8494394aa21161643e",
@@ -6644,7 +9450,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 25000,
     "category": "accessories",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSd8--iQo13kI94yl1EEoc9f1BeOH5qPetOc4iEAK4-lmwhOetL"
+    "imageUrl": "https://cosmeticosraquel.co/wp-content/uploads/2020/08/Aceite-Botanico-4-Oleos.jpg"
   },
   {
     "id": "SUB_7576aff0ed954099a7640a8e885e8b39",
@@ -6666,7 +9472,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 5100,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTeTqkOuDMh6n4WjAZUecLj0z7wxWK37LeJXx4EfFVvULG4hBcA"
+    "imageUrl": "https://keepbeautymakeup.com/wp-content/uploads/2026/10/GEL-ALOE-VERA-BIOAQUA.png"
   },
   {
     "id": "SUB_69206b12cf934300aa0de108d95b9ada",
@@ -6699,7 +9505,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 45500,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQj3IqG4tt4Rbi_LfIVYwVWvkbPE9axI7g8-w28KXyhFQfcIbdK"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/ProtectorSolarDreamOnCosmetics_3.png?v=1788799169"
   },
   {
     "id": "SUB_88420f138447432b8e691ba4dd85d4a9",
@@ -6732,7 +9538,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 50700,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-mE5d66u9IHQCusTBdm3oD6FAe9SDAax85m_JagqHxeuFm9lv"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0872/0410/2422/files/EDITADA1.webp?v=1787591854"
   },
   {
     "id": "SUB_defd42ff3c43437b87c00a519852caa6",
@@ -6743,7 +9549,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 29000,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://media.falabella.com/falabellaCO/73702452_1/w=1500,h=1500,fit=cover"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0726/7729/4370/files/DixiMinimini_jpg.jpg?v=1772551316"
   },
   {
     "id": "SUB_c3080fef84bc491daf84b26c5be823b9",
@@ -6798,7 +9604,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 18200,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmIPgC15nlhoOGiY-ZO2qRmJfsWr-bTW9eMH165P7-pR5-2C7_"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/AA92028D-FED8-4ADB-8B89-6D15473CCA54.jpg?v=1707866601"
   },
   {
     "id": "SUB_a30661f946624bd5bee60d37a9469312",
@@ -6809,7 +9615,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 24700,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://cocopinkstore.com/cdn/shop/files/FijadorapruebadetodoDreamOnCosmetics_1.jpg?v=1772474085"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/7703378341371_1_FIJADOR-DE-MAQUILLAJE-SAMY-X-80ML-1.webp?v=1741473425"
   },
   {
     "id": "SUB_5fcfdf640d6e42c18f06a90177e45b17",
@@ -6853,7 +9659,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 19000,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_808061-MCO93526725166_102025-O.webp"
+    "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/156108/063000-1.jpg?v=639192265914770000"
   },
   {
     "id": "SUB_70eb310642604aa688d05938b4e62458",
@@ -6864,7 +9670,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 8500,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://cocopinkstore.com/cdn/shop/files/aguamicelarsamy-2-compressed.jpg?v=1757107039&width=1946"
+    "imageUrl": "https://cocopinkstore.com/cdn/shop/files/aguamicelarsamy-2-compressed.jpg?v=1757107039&width=1000"
   },
   {
     "id": "SUB_ca674f75e0084def890083be5ef9677b",
@@ -6886,7 +9692,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 9100,
     "category": "accessories",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgZlLkMabv6NtYxd23aoJ-KcVyroyg-wXLTrJTgXJa6JrKS5Rq"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0707/7871/6474/files/ENCRESPADORANIK.webp?v=1793047872"
   },
   {
     "id": "SUB_facec963ff98403b8128802c45a07ede",
@@ -6908,7 +9714,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 4300,
     "category": "accessories",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpWrlse5wJ2gSbdCjMYDfU6op-9Jfgb5WFr5L_Uro-7i1VRd5F"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/FF206-shopify-main-single-v14.jpg?v=1792247610"
   },
   {
     "id": "SUB_8d168a21a6bd408b90fcdfcd8fc85487",
@@ -6963,7 +9769,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 12400,
     "category": "accessories",
     "outOfStock": false,
-    "imageUrl": "https://pandoramaquillaje.com/wp-content/uploads/2025/05/Photoroom_20250526_161152-416x416.jpg"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-512-scaled.jpg?v=1784141195"
   },
   {
     "id": "SUB_6df4cfdf0a3748ee89d2fb5f0b148d93",
@@ -7007,7 +9813,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 1200,
     "category": "accessories",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRUuxx89TzXxAgogcDRiyMfSP3Pfs4IWHTrQXRzZzhu8U4yICn"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-528-scaled.jpg?v=1784147355"
   },
   {
     "id": "SUB_696897d7bfa44f7192e6c3a7c4c322a7",
@@ -7018,7 +9824,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 1600,
     "category": "accessories",
     "outOfStock": false,
-    "imageUrl": "https://tubeautystore.co/cdn/shop/products/CORTA-CUTICULA-AMOE-EX-TU-beauty-store_540x.webp?v=1738050777"
+    "imageUrl": "https://tubeautystore.co/cdn/shop/products/CORTA-CUTICULA-AMOE-EX-TU-beauty-store_1024x1024.webp?v=1738050777"
   },
   {
     "id": "SUB_7c69324134c54d908a442e545a1753c5",
@@ -7029,7 +9835,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 11700,
     "category": "accessories",
     "outOfStock": false,
-    "imageUrl": "https://prettymakeupcol.com/wp-content/uploads/2025/08/4709_1-350x350.webp"
+    "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/161422/ESTANDAR-ET01-1.jpg?v=639223149689030000"
   },
   {
     "id": "SUB_53a9f460b3b844e5bf79f0240baf4ad0",
@@ -7040,7 +9846,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 11700,
     "category": "accessories",
     "outOfStock": false,
-    "imageUrl": "https://kromaspace.com/wp-content/uploads/2025/10/Formato-PW-no-usar-2025-10-18T101759.085.png"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-584-scaled.jpg?v=1784147760"
   },
   {
     "id": "SUB_3ac1a89cf96640d197c40e75df68415f",
@@ -7117,7 +9923,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 13500,
     "category": "body",
     "outOfStock": false,
-    "imageUrl": "https://cocopinkstore.com/cdn/shop/files/SplashimportadoPEQUENO100mlPurpure_2.png?v=1782412233&width=1445"
+    "imageUrl": "https://cocopinkstore.com/cdn/shop/files/SplashimportadoPEQUENO100mlPurpure_2.png?v=1782412233&width=1000"
   },
   {
     "id": "SUB_d1324226b22841a7b1864c51e647bc8a",
@@ -7128,7 +9934,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 15800,
     "category": "body",
     "outOfStock": false,
-    "imageUrl": "https://purpuremakeup.com/cdn/shop/files/SUBLIME.webp?v=1791899514&width=720"
+    "imageUrl": "https://purpuremakeup.com/cdn/shop/files/SUBLIME.webp?v=1791899514&width=1000"
   },
   {
     "id": "SUB_6a4c257f66204bb0b90f1de77ed97054",
@@ -7139,7 +9945,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 21700,
     "category": "body",
     "outOfStock": false,
-    "imageUrl": "https://purpuremakeup.com/cdn/shop/files/SUBLIME.webp?v=1791899514&width=720"
+    "imageUrl": "https://purpuremakeup.com/cdn/shop/files/SUBLIME.webp?v=1791899514&width=1000"
   },
   {
     "id": "SUB_c12dc88d91b744c3a9fbe87f7d474e3a",
@@ -7150,7 +9956,54 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 19200,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRfclgucvEqqMjMj1XBijScMGeXflja4xAp8LIgVMl5xGwPTStH"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/B396A152-7549-4904-B121-BFB0D8634142.png?v=1785942191",
+    "shades": [
+      {
+        "name": "N.1",
+        "hex": "#F5E0CE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/8_6c1decbf-ca22-4c59-a18f-e3c1cbe77464.png?v=1760465503"
+      },
+      {
+        "name": "N.2",
+        "hex": "#EED1B7",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/9_4fcfc93a-9a9c-40a2-ad08-f1686ca26606.png?v=1760465503"
+      },
+      {
+        "name": "N.3",
+        "hex": "#E5BF9E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/10_39521e9d-733b-4582-8b9c-8ec706e9a0fc.png?v=1760465503"
+      },
+      {
+        "name": "N.4",
+        "hex": "#DAAC85",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/11_142de59a-a740-4e5c-aac1-4b5346632f94.png?v=1760465503"
+      },
+      {
+        "name": "N.5",
+        "hex": "#BD8459",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/12_25d4bb01-932b-42e1-b289-7ebb2e99f2d8.png?v=1760465503"
+      },
+      {
+        "name": "N.6",
+        "hex": "#A86D45",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/13_5e512ebb-b9a2-4010-ad29-a3cf8ec0b434.png?v=1760465503"
+      },
+      {
+        "name": "N.7",
+        "hex": "#8E5634",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/14_40d6e9bf-6f28-456f-a8fa-e583795012fe.png?v=1760465503"
+      },
+      {
+        "name": "N.9",
+        "hex": "#6F3F24",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/15_3fa0c475-f7dc-4d62-94de-aeccf62ecd52.png?v=1760465503"
+      },
+      {
+        "name": "N.11",
+        "hex": "#522D1A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/16_f292ce89-afb2-4f9d-8f3f-5387af0165c5.png?v=1760465503"
+      }
+    ]
   },
   {
     "id": "SUB_5d818bb69426485d96ce9a0adc20dfb6",
@@ -7183,7 +10036,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 17600,
     "category": "body",
     "outOfStock": false,
-    "imageUrl": "https://purpuremakeup.com/cdn/shop/files/BEARMIST.webp?v=1791899821&width=720"
+    "imageUrl": "https://purpuremakeup.com/cdn/shop/files/BEARMIST.webp?v=1791899821&width=1000"
   },
   {
     "id": "SUB_1a8221fc8821426f936376aaaaf3bdb0",
@@ -7194,7 +10047,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 11800,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOW2FWL8pKWwPPGe8GPXN_H8T72j45eOehMn9Vx14EWAC-Rgul"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/1Kit-VIAJERO-de-arroz-Bioaqua.jpg?v=1757117499"
   },
   {
     "id": "SUB_482871b0042145658b2275cd53553ad9",
@@ -7249,7 +10102,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 13700,
     "category": "accessories",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTVjIQBxd2gJW_L-XGl-9P-vmJH2yZUbxwv2njYld0Z0Wvy1GmQ"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/E5ED6C40-42DB-459C-A8D5-48E58C24E05C.png?v=1796143920"
   },
   {
     "id": "SUB_1bac034c301544ce9c7adea2c60aa085",
@@ -7260,7 +10113,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 12300,
     "category": "accessories",
     "outOfStock": false,
-    "imageUrl": "https://ogmantra.co/cdn/shop/files/WhatsApp_Image_2026-01-27_at_1.25.40_PM.jpg?v=1769543713&width=853"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/E5ED6C40-42DB-459C-A8D5-48E58C24E05C.png?v=1796143920"
   },
   {
     "id": "SUB_7dac92b9815e4c33b67b5b9e93c8d1f2",
@@ -7271,7 +10124,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 22500,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_T0bVIiXfB0pIGyaaH1dzclqM5k81omwwslEzZalu63GkVlDc"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0803/1351/6262/files/Rubor-Hello-Kitty-MIIS-COSMETICS.jpg?v=1793829937"
   },
   {
     "id": "SUB_0d4539f6b6404426841e42cb746f1834",
@@ -7293,7 +10146,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 17200,
     "category": "eyes",
     "outOfStock": false,
-    "imageUrl": "https://miiscosmetics.com/cdn/shop/files/HKC01-3_-_UNIDADES_DESTAPADA_2.jpg?v=1781795795&width=1946"
+    "imageUrl": "https://miiscosmetics.com/cdn/shop/files/HKC01-3_-_UNIDADES_DESTAPADA_2.jpg?v=1781795795&width=1000"
   },
   {
     "id": "SUB_b5800b2879964f69ab998cac752a7f54",
@@ -7304,7 +10157,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 23600,
     "category": "palettes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTE9iMVFWEVucXAzXmgAEkiylMkH6jU9_ZnzCIKBRRnheL23OU"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0803/1351/6262/files/Sombra-Hello-Kitty-MIIS-COSMETICS.jpg?v=1793829933"
   },
   {
     "id": "SUB_a954f307bb0240c58eb9a517dd02d47b",
@@ -7315,7 +10168,34 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 8600,
     "category": "palettes",
     "outOfStock": false,
-    "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_628917-MCO110665437329_042026-P.webp"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0956/0083/6977/files/SLMC01UNIDADES.png?v=1763052122",
+    "shades": [
+      {
+        "name": "Adhara",
+        "hex": "#2A2326",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0956/0083/6977/files/SLMC01-ADHARA-UNIDADABIERTA.png?v=1763052122"
+      },
+      {
+        "name": "Alpha",
+        "hex": "#9E6B7E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0956/0083/6977/files/SLMC01-ALPHA-UNIDADABIERTA_4ed805dc-c074-47ff-8ab8-2d9425a5098f.png?v=1763052122"
+      },
+      {
+        "name": "Orion",
+        "hex": "#526B8C",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0956/0083/6977/files/SLMC01-ORION-UNIDADABIERTA.png?v=1763052122"
+      },
+      {
+        "name": "Bianca",
+        "hex": "#7D5C8E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0956/0083/6977/files/SLMC01-BIANCA-UNIDADABIERTA.png?v=1763052122"
+      },
+      {
+        "name": "Andrómeda",
+        "hex": "#4B7D6B",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0956/0083/6977/files/SLMC01-ANDROMEDA-UNIDADABIERTA_dbd48e0e-6527-4333-abda-8dfb65e606a2.png?v=1763052122"
+      }
+    ]
   },
   {
     "id": "SUB_a46746cd97a0490d9481d7e19d002e1e",
@@ -7337,7 +10217,19 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 26000,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyCuhUJQVo4HjdA1yjTgDdWYwdu8xExFUMN4wo0_DGxxexozDi"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/Paginaaa_12_7d8a85ec-6768-4aad-a2e2-4bfc996c28c1.png?v=1776884085",
+    "shades": [
+      {
+        "name": "N.01",
+        "hex": "#F5E0CE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/2_a924a72f-a4f5-4923-810c-82a1ca01ea08.webp?v=1776884184"
+      },
+      {
+        "name": "N.03",
+        "hex": "#522D1A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/3_5b039d2f-3d4b-4b30-9c23-2da96879e3a0.webp?v=1776884161"
+      }
+    ]
   },
   {
     "id": "SUB_51ee0e14a556415fa0f01388400581b8",
@@ -7348,7 +10240,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 2400,
     "category": "accessories",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUjAzhET5tLVP3RdoUn48PmHvzTyIENJG9CoXPswLNalSg5Iok"
+    "imageUrl": "https://www.lolastore.co/wp-content/uploads/Captura-de-pantalla-2026-08-19-174409.png"
   },
   {
     "id": "SUB_36dc4bbe62944319bfa8640d7ba0c62d",
@@ -7370,7 +10262,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 29700,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTBoMMVFYxPFjEz6Dxj0te2MGAxypFnHYKJCnuRedfJLxXy-Wa8"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0788/8289/8197/files/fijador.png?v=1771623921"
   },
   {
     "id": "SUB_7df5a81a055f47f29d296bea0562b369",
@@ -7381,7 +10273,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 21900,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTEZQz2iD2-1uQUwJCEFX9MnKDyOv1Ro0ZlpWmcnQnQpp5M8qxT"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0788/8289/8197/files/fijador.png?v=1771623921"
   },
   {
     "id": "SUB_c055d4d024384a73819f01e27f19faee",
@@ -7392,7 +10284,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 19400,
     "category": "eyes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5qpnKY0EkVDHCdXWI2fhH1j6Di5fSuf4tbbdhx9W1Ab9H6rJ2"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0979/0685/2024/files/WhatsApp-Image-2025-11-24-at-2.22.12-PM-3.jpg?v=1788358186"
   },
   {
     "id": "SUB_3dbde4c2bc23470ba8ea05e1852b096d",
@@ -7403,7 +10295,24 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 16300,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://tienda.magnacosmetics.co/wp-content/uploads/2026/10/ab0875-324x324.jpg"
+    "imageUrl": "https://tienda.magnacosmetics.co/wp-content/uploads/2026/10/ab0875-324x324.jpg",
+    "shades": [
+      {
+        "name": "01 Perla",
+        "hex": "#F4EAE2",
+        "imageUrl": "https://keepbeautymakeup.com/wp-content/uploads/2026/10/01-PERLA-BLOOM.png"
+      },
+      {
+        "name": "02 Rose",
+        "hex": "#E57997",
+        "imageUrl": "https://keepbeautymakeup.com/wp-content/uploads/2026/10/02-ROSE-BLOOM.png"
+      },
+      {
+        "name": "03 Bronzy",
+        "hex": "#BE855D",
+        "imageUrl": "https://keepbeautymakeup.com/wp-content/uploads/2026/10/03-BRONZY-BLOOM.png"
+      }
+    ]
   },
   {
     "id": "SUB_ef0741c474764f33a728b75845e6d38a",
@@ -7414,7 +10323,19 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 14900,
     "category": "palettes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTedTD7OOXv4GRSSQtnVHhKapMzqDt8PpwlhfsT1Bhf_3Zfd9Fi"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/p_5cceff2a-4b2f-4be3-9548-5cb5911361d7.jpg?v=1795642202",
+    "shades": [
+      {
+        "name": "Tono 01 Paleta",
+        "hex": "#2A2326",
+        "imageUrl": "https://pintabonita.com/wp-content/uploads/2025/12/glow-31-2.webp"
+      },
+      {
+        "name": "Tono 02 Paleta",
+        "hex": "#4B7D6B",
+        "imageUrl": "https://pintabonita.com/wp-content/uploads/2025/12/glow-32-1.webp"
+      }
+    ]
   },
   {
     "id": "SUB_02ad01a4ae724eec986600f65a5ac080",
@@ -7436,7 +10357,39 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 16300,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://www.lolastore.co/wp-content/uploads/IMG_7940.jpg"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0749/8963/3719/files/Lipglaze-Uranus.jpg?v=1780322832",
+    "shades": [
+      {
+        "name": "Andromeda",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0749/8963/3719/files/Lipglaze-andromeda.jpg?v=1780322832"
+      },
+      {
+        "name": "Kuiper",
+        "hex": "#CF7C89",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0749/8963/3719/files/Lipglaze-kuiper.jpg?v=1780322832"
+      },
+      {
+        "name": "Uranus",
+        "hex": "#BA4454",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0749/8963/3719/files/Lipglaze-Uranus.jpg?v=1780322832"
+      },
+      {
+        "name": "Orion",
+        "hex": "#A63044",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0749/8963/3719/files/Lip_glaze_Orion_30850c1d-99aa-4098-ae16-b5b3e14ee868.jpg?v=1783189365"
+      },
+      {
+        "name": "Galaxy",
+        "hex": "#7C4B42",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0749/8963/3719/files/Lip_glaze_galaxy_65a45877-8b2b-4bd4-bed9-b3ca6f3db287.jpg?v=1783189385"
+      },
+      {
+        "name": "Jupiter",
+        "hex": "#B55B6E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0749/8963/3719/files/Lip_glaze_Jupiter_6acf5d60-6036-455f-917d-3e6f7a4d8b24.jpg?v=1783189404"
+      }
+    ]
   },
   {
     "id": "SUB_089a9a89028748219f17ce89673517be",
@@ -7447,7 +10400,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 15600,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS7NJgNtHAMi43GKbG0JLpDvfpTjxvEhEjNrQrCUwMCi1eVwUpc"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0749/8963/3719/files/Liprepairkiaka2.jpg?v=1783530635"
   },
   {
     "id": "SUB_db1c49927b424fc6866e9704dc9a3e20",
@@ -7458,7 +10411,34 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 9700,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmfL7eq_mm_7m2fY6xkbEmZZxS5LhbZYMLupoxw9rXs77-tztw"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0749/8963/3719/files/Lipliner-Rosa.jpg?v=1780322832",
+    "shades": [
+      {
+        "name": "Rosa",
+        "hex": "#E57997",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0749/8963/3719/files/Lipliner-Rosa.jpg?v=1780322832"
+      },
+      {
+        "name": "Orquídea",
+        "hex": "#B991CE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0749/8963/3719/files/Lipliner-orquidea.jpg?v=1780322832"
+      },
+      {
+        "name": "Hortensia",
+        "hex": "#A63044",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0749/8963/3719/files/Lapiz_labios_hortensia.jpg?v=1783195715"
+      },
+      {
+        "name": "Tulipan",
+        "hex": "#7C4B42",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0749/8963/3719/files/Lapiz_labios_tulipan.jpg?v=1783195758"
+      },
+      {
+        "name": "Sakura",
+        "hex": "#B55B6E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0749/8963/3719/files/Lapiz_labios_sakura.jpg?v=1783195779"
+      }
+    ]
   },
   {
     "id": "SUB_2d9bf7402a5543eca409e57f2e2df1e6",
@@ -7469,7 +10449,29 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 20800,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRpqBFBBL-nRyveNNgPqLphePDwGTk8X8XyMHx8vtxcmrhA3ydN"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0749/8963/3719/files/Blush_Bloody_Mary_2.jpg?v=1783191925",
+    "shades": [
+      {
+        "name": "Bloody Mary",
+        "hex": "#7E2640",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0749/8963/3719/files/Blush_Bloody_Mary_2.jpg?v=1783191925"
+      },
+      {
+        "name": "Clover Club",
+        "hex": "#BF2D42",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0749/8963/3719/files/Blush_clover_club_2.jpg?v=1783192017"
+      },
+      {
+        "name": "Gluhwein",
+        "hex": "#C35E7A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0749/8963/3719/files/Blush_gluhwein_2.jpg?v=1783192097"
+      },
+      {
+        "name": "Bellini",
+        "hex": "#9E4259",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0749/8963/3719/files/Blush_Bellini_2.jpg?v=1783192137"
+      }
+    ]
   },
   {
     "id": "SUB_4b54e4f61f1745e392ddb6d923c9d8eb",
@@ -7480,7 +10482,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 25900,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQepc1FcAvDE_bPbgHxyKPOfmUayVPkJwDTL70yFW8mQkVffMGd"
+    "imageUrl": "https://tucatalogodemaquillaje.com/wp-content/uploads/2026/10/Bloom-OMG-Charm-Box-Bloomshell.jpg?v=1793122109"
   },
   {
     "id": "SUB_17e645d32eff4fd398e7c039756739bf",
@@ -7502,7 +10504,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 14200,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKWOxe9o2SCrNqz3bxwYh_2kIJKOB0a4ae-8a6GCbTqmoG1jpP"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Cajanegrademaquillajesobremarmolrosa.png?v=1793133431"
   },
   {
     "id": "SUB_590d0c5d57b7470280ca3ef2bcaabe8f",
@@ -7601,7 +10603,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 14900,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS8GrfqZEyNXC8at1Ng0COg4XbEHMcEX01c1fExyNIewGKzj9Q_"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/IMG_3889_JPG.jpg?v=1778521000"
   },
   {
     "id": "SUB_a18f6ab8aace4e7792a655c069a1627d",
@@ -7612,7 +10614,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 32400,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://samycosmetics.vtexassets.com/arquivos/ids/157425-800-auto?v=639192266116300000&width=800&height=auto&aspect=true"
+    "imageUrl": "https://samycosmetics.vtexassets.com/arquivos/ids/157425-800-auto?v=639192266116300000&width=1000&height=auto&aspect=true"
   },
   {
     "id": "SUB_a4e1bba254bd45de92f9bc1f35b9d3ab",
@@ -7634,7 +10636,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 9100,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_70rQBL4eD4WA2EHV58oI-RhTQ2fTJIc6VJGgSOjiJn6BbnSG"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0707/7871/6474/files/PARCHESPUNTOSNEGROSLULA.webp?v=1789421173"
   },
   {
     "id": "SUB_cfd67c00c7c74a39ac1760d6b6cb5b7f",
@@ -7645,7 +10647,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 18200,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbjI62DIbA6DwnHWknqrWP0TP3db-ZumM4-INERdRzQp1VLKn1"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0803/1351/6262/files/prebase-mate-elaya_2048.jpg?v=1794263227"
   },
   {
     "id": "SUB_8f08f85f9069441b98ccbcea1f13b009",
@@ -7722,7 +10724,29 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 13700,
     "category": "face",
     "outOfStock": true,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5KQeWZiM-mt5sOMqwpTOKgWUEZzRB4kYGCLgOl5NBvIEWm1oC"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0803/1351/6262/files/rubor-mousse-01-elaya_2048.jpg?v=1794263583",
+    "shades": [
+      {
+        "name": "Mousse Fresia",
+        "hex": "#F4B4C2",
+        "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/05/rubor-mousse-2026-1.png"
+      },
+      {
+        "name": "Mousse Gerbera",
+        "hex": "#E58A82",
+        "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/05/rubor-mousse-2026-1.png"
+      },
+      {
+        "name": "Mousse Lirio",
+        "hex": "#C35E7A",
+        "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/05/rubor-mousse-2026-1.png"
+      },
+      {
+        "name": "Mousse Tulipan",
+        "hex": "#9E4259",
+        "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/05/rubor-mousse-2026-1.png"
+      }
+    ]
   },
   {
     "id": "SUB_1f72e4bbcae94c6591b153441b5b076a",
@@ -7744,7 +10768,29 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 11000,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6RO2cB9wT9Y_kFyxKG_2Jfhrhy4jzglQ39Xc8WMJhr5lkhMHg"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/RuborllaveroperritoEngol_2_be928cb5-c0b3-49ae-95d1-334fe28afc76.png?v=1789560607",
+    "shades": [
+      {
+        "name": "Ref 1",
+        "hex": "#F4B4C2",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/RuborllaveroperritoEngol_1_261ae91e-790a-4be5-aabf-37aaed264f9e.jpg?v=1789560607"
+      },
+      {
+        "name": "Ref 2",
+        "hex": "#E58A82",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/RuborllaveroperritoEngol_1_261ae91e-790a-4be5-aabf-37aaed264f9e.jpg?v=1789560607"
+      },
+      {
+        "name": "Ref 3",
+        "hex": "#C35E7A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/RuborllaveroperritoEngol_1_261ae91e-790a-4be5-aabf-37aaed264f9e.jpg?v=1789560607"
+      },
+      {
+        "name": "Ref 4",
+        "hex": "#9E4259",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/RuborllaveroperritoEngol_1_261ae91e-790a-4be5-aabf-37aaed264f9e.jpg?v=1789560607"
+      }
+    ]
   },
   {
     "id": "SUB_f58bd8b2e22e4421a5c47228a1ed88e5",
@@ -7766,7 +10812,29 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 4600,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEu8RD6XYt8OAa5Yf6kPijxlBP1FcLwRC08MLzAROvZjlAZs0h"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/abril-43-1.png?v=1788321158",
+    "shades": [
+      {
+        "name": "Azul",
+        "hex": "#4C8EC4",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/abril-43-1.png?v=1788321158"
+      },
+      {
+        "name": "Naranja",
+        "hex": "#EB9576",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/abril-43-1.png?v=1788321158"
+      },
+      {
+        "name": "Rojo",
+        "hex": "#BF2D42",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/abril-43-1.png?v=1788321158"
+      },
+      {
+        "name": "Rosa Claro",
+        "hex": "#ECD0B5",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/abril-43-1.png?v=1788321158"
+      }
+    ]
   },
   {
     "id": "SUB_c6608b7c57d54fce8c6e82fc6f71536d",
@@ -7777,7 +10845,29 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 20800,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtqbML3j9CUSwJ9HGKdRMXYzlh-JOI4tMfugBKcveTEPXHVaCu"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Rubor-en-barra-Kiaka.jpg?v=1757115416",
+    "shades": [
+      {
+        "name": "ref 1 Clover Club",
+        "hex": "#BF2D42",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/7Rubor-en-barra-Kiaka.jpg?v=1757115416"
+      },
+      {
+        "name": "ref 2 Bloody Mary",
+        "hex": "#7E2640",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/3Rubor-en-barra-Kiaka.jpg?v=1757115416"
+      },
+      {
+        "name": "ref 3 Gluhwein",
+        "hex": "#C35E7A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/5Rubor-en-barra-Kiaka.jpg?v=1757115416"
+      },
+      {
+        "name": "ref 4 Bellini",
+        "hex": "#9E4259",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/1Rubor-en-barra-Kiaka.jpg?v=1757115416"
+      }
+    ]
   },
   {
     "id": "SUB_fed0fbcd8ac14952841c926ad47fb611",
@@ -7788,7 +10878,24 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 11100,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIClsUZ5vFiUSPMbDRjOUK26amzwdxjP2fCqAfQR5HT-jJhPzp"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/rubor-hi-zis-producto_2ecd85fc-7a93-4e1d-acf8-bfec9ed45a1d.jpg?v=1795721532",
+    "shades": [
+      {
+        "name": "Peach Terracota",
+        "hex": "#AF7049",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/p_ba6e38ec-f72a-4576-8b87-377f408e3d1d.jpg?v=1795642202"
+      },
+      {
+        "name": "Rose Coral",
+        "hex": "#E46D65",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/p_170d9088-7759-4e5e-a668-7d487a0c790b.jpg?v=1795721708"
+      },
+      {
+        "name": "Crush Rosado Intenso",
+        "hex": "#E57997",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/p_566e7f1d-68a5-4f15-af99-52a8bcd4b4c6.jpg?v=1795721708"
+      }
+    ]
   },
   {
     "id": "SUB_7981622ed320491d98b49709fcaf7448",
@@ -7799,7 +10906,19 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 22800,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQSwfKbpEd1mSMqkD5RCp5QcjU_8TDv_w4qaoQna5pa8fBRIOC"
+    "imageUrl": "https://keepbeautymakeup.com/wp-content/uploads/2025/12/Mia-Blush-Trendy-scaled.webp",
+    "shades": [
+      {
+        "name": "Tono 1",
+        "hex": "#F4B4C2",
+        "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/164432/MRM2730-1_1.jpg?v=639265488707930000"
+      },
+      {
+        "name": "Tono 2",
+        "hex": "#9E4259",
+        "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/164438/MRM2730-2_1.jpg?v=639265488708570000"
+      }
+    ]
   },
   {
     "id": "SUB_4a6f948624254effad9f922906231c63",
@@ -7821,7 +10940,39 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 19000,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://mubescosmetics.com/cdn/shop/files/RUBOR_LIQUIDO_PINK_PEARL_MUBES_COSMETICS_PALMIRA.webp?v=1771002223&width=533"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-351.jpg?v=1784143587",
+    "shades": [
+      {
+        "name": "Tono 01",
+        "hex": "#F4B4C2",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-91.jpg?v=1784143587"
+      },
+      {
+        "name": "Tono 02",
+        "hex": "#EB96AA",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-91.jpg?v=1784143587"
+      },
+      {
+        "name": "Tono 03",
+        "hex": "#D8758E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-91.jpg?v=1784143587"
+      },
+      {
+        "name": "Tono 04",
+        "hex": "#CC6E68",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-91.jpg?v=1784143587"
+      },
+      {
+        "name": "Tono 05",
+        "hex": "#B2526B",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-91.jpg?v=1784143587"
+      },
+      {
+        "name": "Tono 06",
+        "hex": "#9E4259",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-91.jpg?v=1784143587"
+      }
+    ]
   },
   {
     "id": "SUB_83ff92288f504db6a1fb92e6c50425d3",
@@ -7843,7 +10994,19 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 14300,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSo7192m5mdjMKXYZ57EhZI5nNqV29IGb9dmmHAhqCOOMBpappx"
+    "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/05/iluminador-duo-nuevo-01-1.png",
+    "shades": [
+      {
+        "name": "Iluminador Arena Lunar",
+        "hex": "#F4EAE2",
+        "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/05/iluminador-duo-nuevo-01-1.png"
+      },
+      {
+        "name": "Iluminador Polvo De Estrella",
+        "hex": "#BE855D",
+        "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/05/iluminador-duo-nuevo-03-1.png"
+      }
+    ]
   },
   {
     "id": "SUB_97ff215f933645908b41aee50d1b2f84",
@@ -7865,7 +11028,24 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 16300,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPKCux58UYUaPQe3FaO-5U55EnqONEPZv2871mPtvIU5pkY5bX"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/IluminadorLiquidoDewyBloomBloomshell_1.png?v=1793739797",
+    "shades": [
+      {
+        "name": "01 Perla",
+        "hex": "#F4EAE2",
+        "imageUrl": "https://tucatalogodemaquillaje.com/wp-content/uploads/2026/11/Bloom-Dewy-Iluminador-Liquido-Bloomshell.jpg?v=1793832180"
+      },
+      {
+        "name": "02 Rose",
+        "hex": "#E57997",
+        "imageUrl": "https://tucatalogodemaquillaje.com/wp-content/uploads/2026/11/Bloom-Dewy-Iluminador-Liquido-Bloomshell-1.jpg?v=1793832264"
+      },
+      {
+        "name": "03 Bronzy",
+        "hex": "#BE855D",
+        "imageUrl": "https://tucatalogodemaquillaje.com/wp-content/uploads/2026/11/Bloom-Dewy-Iluminador-Liquido-Bloomshell-2.jpg?v=1793832280"
+      }
+    ]
   },
   {
     "id": "SUB_fb38f2bef6794ae8b0ac4309225de005",
@@ -7898,7 +11078,19 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 45500,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQ1gOKR7DmZjyw4t6Pdemq1XO5Z3_RL7f6UbHNk6YLS2-B418K"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0796/8699/2091/files/IMG-9158.png?v=1784324717",
+    "shades": [
+      {
+        "name": "Traslucidos",
+        "hex": "#F3E5D8",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/POLVOSOFTPOWDER30GR.webp?v=1763829410"
+      },
+      {
+        "name": "Banana Traslucidos",
+        "hex": "#F3DB8E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/POLVOSOFTPOWDER30GR_3.webp?v=1763829409"
+      }
+    ]
   },
   {
     "id": "SUB_45250f25efb34c6092ea171695270729",
@@ -7909,7 +11101,64 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 22100,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRTa8Dk_0UiOHE03CfvwRIz0EQ08_VvbK9gBBkFWoh7zxdxts0"
+    "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/161732/C05-TONO-00-C05-1.jpg?v=638941715586530000",
+    "shades": [
+      {
+        "name": "Tono 0",
+        "hex": "#F5E0CE",
+        "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/161732/C05-TONO-00-C05-1.jpg?v=638941715586530000"
+      },
+      {
+        "name": "Tono 1",
+        "hex": "#EED1B7",
+        "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/161738/C05-TONO-01-C05-1.jpg?v=638941715831130000"
+      },
+      {
+        "name": "Tono 2",
+        "hex": "#E5BF9E",
+        "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/161756/C05-TONO-02-C05-1.jpg?v=638941716951730000"
+      },
+      {
+        "name": "Tono 3",
+        "hex": "#DAAC85",
+        "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/161750/C05-TONO-03-C05-1.jpg?v=638941716068330000"
+      },
+      {
+        "name": "Tono 4",
+        "hex": "#CD996F",
+        "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/161762/C05-TONO-04-C05-1.jpg?v=638941717121070000"
+      },
+      {
+        "name": "Tono 5",
+        "hex": "#BD8459",
+        "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/161768/C05-TONO-05-C05-1.jpg?v=638941717222600000"
+      },
+      {
+        "name": "Tono 6",
+        "hex": "#A86D45",
+        "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/161774/C05-TONO-06-C05-1.jpg?v=638941717364500000"
+      },
+      {
+        "name": "Tono 7",
+        "hex": "#8E5634",
+        "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/161780/C05-TONO-07-C05-1.jpg?v=638941717495970000"
+      },
+      {
+        "name": "Tono 8",
+        "hex": "#6F3F24",
+        "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/161786/C05-TONO-08-C05-1.jpg?v=638941717634870000"
+      },
+      {
+        "name": "Tono 9",
+        "hex": "#522D1A",
+        "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/161792/C05-TONO-09-C05-1.jpg?v=638941717900370000"
+      },
+      {
+        "name": "Tono 10",
+        "hex": "#522D1A",
+        "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/161798/C05-TONO-10-C05-1.jpg?v=638941718059400000"
+      }
+    ]
   },
   {
     "id": "SUB_57020d7724454562a05f70deec4ee436",
@@ -7920,7 +11169,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 18000,
     "category": "eyes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAKKhj2-pblpw2G3jpskap8KwfEyfVLGFRTrQU07AI44sK83st"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/image-Photoroom-2026-08-07T233217.603.png?v=1786163560"
   },
   {
     "id": "SUB_3a22866b98c54136a2e8ebebe04d2403",
@@ -7942,7 +11191,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 25400,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://cocopinkstore.com/cdn/shop/files/Polvo-doble-Jack-Ref-banana-Trendy2.jpg?v=1757114554&width=416"
+    "imageUrl": "https://cocopinkstore.com/cdn/shop/files/Polvo-doble-Jack-Ref-banana-Trendy2.jpg?v=1757114554&width=1000"
   },
   {
     "id": "SUB_25de580802924900a6d54b5248f5a0ee",
@@ -7953,7 +11202,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 18000,
     "category": "eyes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3uauosXlZ_ZDKiKvAk0QP_xsgANM8Afcud3K5tFNX1itCLv3R"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/1B64A870-8F8D-4C9B-AEB6-E5B19B9E07F4.png?v=1785940070"
   },
   {
     "id": "SUB_769aa2361c214159bec3e5cf02531c55",
@@ -7964,7 +11213,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 4500,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWEd_Pcy7pEVc5erm-R1XS-rFbjjbKwEiAVRbgpAOCjvxhzscm"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/ES5057-shopify-main-display-v1.png?v=1796288400"
   },
   {
     "id": "SUB_458d86b660054daba431bbc3887c79cf",
@@ -7975,7 +11224,19 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 19100,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQh337nOTbNtdBAwiZD8OiY6yYfIs7G3NrDtnnjNqnzWH6ycCHS"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0796/8699/2091/files/IMG-9158.png?v=1784324717",
+    "shades": [
+      {
+        "name": "Traslucidos",
+        "hex": "#F3E5D8",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/POLVOSOFTPOWDER30GR.webp?v=1763829410"
+      },
+      {
+        "name": "Banana Traslucidos",
+        "hex": "#F3DB8E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/POLVOSOFTPOWDER30GR_3.webp?v=1763829409"
+      }
+    ]
   },
   {
     "id": "SUB_8dea1eedaffa473594e2182e6cc2aa79",
@@ -7997,7 +11258,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 5900,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://lolybeautyshop.com/cdn/shop/files/9728578101219_849a383e-5ef1-4d5a-8324-99f1c9afdc95.jpg?v=1776189503&width=1280"
+    "imageUrl": "https://lolybeautyshop.com/cdn/shop/files/9728578101219_849a383e-5ef1-4d5a-8324-99f1c9afdc95.jpg?v=1776189503&width=1000"
   },
   {
     "id": "SUB_6c557a7c3945403eaf3f5a75a7becea8",
@@ -8019,7 +11280,24 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 7200,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS16lCtyaLJfVL_d-BsPLvnAhFHT6GnRiZdgjpz8wJeE6wKGr8Q"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/thumbnail.webp?v=1764023207",
+    "shades": [
+      {
+        "name": "Banana",
+        "hex": "#F3DB8E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/s2114064-av-41-zoom.webp?v=1764023197"
+      },
+      {
+        "name": "Pound Cake 20G",
+        "hex": "#BD8459",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/s2114064-av-41-zoom.webp?v=1764023197"
+      },
+      {
+        "name": "Cherry Blosson Cake 20G",
+        "hex": "#BF2D42",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/s2114064-av-41-zoom.webp?v=1764023197"
+      }
+    ]
   },
   {
     "id": "SUB_65e95364d1694be49e588d8c9bafc256",
@@ -8052,7 +11330,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 22000,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR6vNClWthHZBfA77kWSUNqpfYorF-Q7GYhAPXMvYvEN0sOmfTV"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0550/3067/7670/files/Capturadepantalla2026-02-23ala_s_2.00.32p.m..png?v=1771873268"
   },
   {
     "id": "SUB_b0180d89b9734564a91025f528c335fe",
@@ -8063,7 +11341,19 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 22100,
     "category": "eyes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ2gLvEVsvgyObkJJd2if0r13_SO0EKnezNCS2OVeImCOVSzkBV"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0726/7729/4370/files/O1A9786ig.jpg?v=1790112418",
+    "shades": [
+      {
+        "name": "Café",
+        "hex": "#653D2D",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0726/7729/4370/files/O1A0306ig.jpg?v=1790112418"
+      },
+      {
+        "name": "Negro",
+        "hex": "#231E20",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0726/7729/4370/files/O1A0352ig.jpg?v=1790112418"
+      }
+    ]
   },
   {
     "id": "SUB_49061ab9d63142f098107ba56b1aed27",
@@ -8074,7 +11364,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 16300,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNNHdOcoVUHKdFvHQ3J4tIooAgxs-Jv-_2ZtmtR9GL4roMSMmv"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/white-Photoroom_59.jpg?v=1758751349"
   },
   {
     "id": "SUB_fc02f005535b459db556b23081d92b8d",
@@ -8085,7 +11375,84 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 14900,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSbUVFGpJO2GnJ-hJ0v6b0rLWfRfiaIXSMgVXv69CrY6Z53dE8k"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/CC905.jpg?v=1773158828",
+    "shades": [
+      {
+        "name": "Cc905 Porcelain",
+        "hex": "#F5DFCB",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/CC905.jpg?v=1773158828"
+      },
+      {
+        "name": "Cc906 Vanilla",
+        "hex": "#ECD0B5",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/CC906.jpg?v=1773158828"
+      },
+      {
+        "name": "Cc907 Natural",
+        "hex": "#E1BA96",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/CC907.jpg?v=1773158828"
+      },
+      {
+        "name": "Cc908 Neutral",
+        "hex": "#E5BF9E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/CC908.jpg?v=1773158828"
+      },
+      {
+        "name": "Cc909 Nude",
+        "hex": "#D7AB86",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/CC909.png?v=1773158828"
+      },
+      {
+        "name": "Cc910 Beige",
+        "hex": "#BD8459",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/CC910.jpg?v=1773158828"
+      },
+      {
+        "name": "Cc911 Peachy Beige",
+        "hex": "#A86D45",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/CC911_1.jpg?v=1773158828"
+      },
+      {
+        "name": "Cc912 Cool Beige",
+        "hex": "#8E5634",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/CC912.png?v=1773158828"
+      },
+      {
+        "name": "Cc914 Golden",
+        "hex": "#CFA074",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/CC914.jpg?v=1773158828"
+      },
+      {
+        "name": "Cc916 Honey",
+        "hex": "#522D1A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/CC916.jpg?v=1773158828"
+      },
+      {
+        "name": "Cc917 Almond",
+        "hex": "#F5E0CE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/CC917.png?v=1773158828"
+      },
+      {
+        "name": "Cc918 Caramel",
+        "hex": "#AF7049",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/CC918.jpg?v=1773158828"
+      },
+      {
+        "name": "Cc922 Cafe",
+        "hex": "#653D2D",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/CC922.jpg?v=1773158828"
+      },
+      {
+        "name": "Cc902 Green",
+        "hex": "#6BA37C",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/CC902.jpg?v=1773158828"
+      },
+      {
+        "name": "Cc903 Orange",
+        "hex": "#EB9576",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/CC903.jpg?v=1773158828"
+      }
+    ]
   },
   {
     "id": "SUB_73a8ac4aecce49f491af4b74a806681b",
@@ -8096,7 +11463,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 12400,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBOfRT--Aj2iZwRuKfj-mX2vfyOjJ2p6rdZmt0RNzp7TeJSYSb"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-190.jpg?v=1784143951"
   },
   {
     "id": "SUB_45bd858bf3404544ba11f13898319edf",
@@ -8118,7 +11485,54 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 19200,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRf7yanSv3jd63JE5F5OAADiDmXtDEDGiiIY5L6BzEDWBv9fYDY"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/B396A152-7549-4904-B121-BFB0D8634142.png?v=1785942191",
+    "shades": [
+      {
+        "name": "N.1",
+        "hex": "#F5E0CE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/8_6c1decbf-ca22-4c59-a18f-e3c1cbe77464.png?v=1760465503"
+      },
+      {
+        "name": "N.2",
+        "hex": "#EED1B7",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/9_4fcfc93a-9a9c-40a2-ad08-f1686ca26606.png?v=1760465503"
+      },
+      {
+        "name": "N.3",
+        "hex": "#E5BF9E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/10_39521e9d-733b-4582-8b9c-8ec706e9a0fc.png?v=1760465503"
+      },
+      {
+        "name": "N.4",
+        "hex": "#DAAC85",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/11_142de59a-a740-4e5c-aac1-4b5346632f94.png?v=1760465503"
+      },
+      {
+        "name": "N.5",
+        "hex": "#BD8459",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/12_25d4bb01-932b-42e1-b289-7ebb2e99f2d8.png?v=1760465503"
+      },
+      {
+        "name": "N.6",
+        "hex": "#A86D45",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/13_5e512ebb-b9a2-4010-ad29-a3cf8ec0b434.png?v=1760465503"
+      },
+      {
+        "name": "N.7",
+        "hex": "#8E5634",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/14_40d6e9bf-6f28-456f-a8fa-e583795012fe.png?v=1760465503"
+      },
+      {
+        "name": "N.9",
+        "hex": "#6F3F24",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/15_3fa0c475-f7dc-4d62-94de-aeccf62ecd52.png?v=1760465503"
+      },
+      {
+        "name": "N.11",
+        "hex": "#522D1A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/16_f292ce89-afb2-4f9d-8f3f-5387af0165c5.png?v=1760465503"
+      }
+    ]
   },
   {
     "id": "SUB_afb12d2e0509427d8c2ba75338b9da40",
@@ -8129,7 +11543,24 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 19500,
     "category": "face",
     "outOfStock": true,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS11rkzXVoPZRp6bm73xmAPfs-B5ykB1_ggQCuX9HCwRh6JPJQA"
+    "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/159690/PMT1741-TONO-01-PMT1741-1.jpg.jpg?v=639172430667800000",
+    "shades": [
+      {
+        "name": "Tono 1",
+        "hex": "#F5E0CE",
+        "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/159690/PMT1741-TONO-01-PMT1741-1.jpg.jpg?v=639172430667800000"
+      },
+      {
+        "name": "Tono 2",
+        "hex": "#BD8459",
+        "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/159694/PMT1741-TONO-02-PMT1741-1.jpg.jpg?v=639172432115330000"
+      },
+      {
+        "name": "Tono 3",
+        "hex": "#522D1A",
+        "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/159698/PMT1741-TONO-03-PMT1741-1.jpg.jpg?v=639172432115800000"
+      }
+    ]
   },
   {
     "id": "SUB_ac0b246f84704ab5b2a4eecd5cdef100",
@@ -8140,7 +11571,24 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 17000,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4VxsmWsvQoK_WAHyiiccIaa0KP42QpmHuC0gbj_59xklmNrvW"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/Polvo-Suelto-Minerals.jpg?v=1735080546",
+    "shades": [
+      {
+        "name": "Banana",
+        "hex": "#F3DB8E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/POLVO-SUELTO-MINERALS_1traslucido_720x_c6687e9f-63d2-40d8-b191-67399d65aa4a.webp?v=1735080651"
+      },
+      {
+        "name": "Miel",
+        "hex": "#CFA074",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/polvo-suelto-raquel-tono-2-miel.jpg?v=1735080654"
+      },
+      {
+        "name": "Translucido",
+        "hex": "#F3E5D8",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/Polvo-Suelto-Minerals.jpg?v=1735080546"
+      }
+    ]
   },
   {
     "id": "SUB_4f52f067109e415baffae23094710a00",
@@ -8151,7 +11599,34 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 40000,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7Upo6DAl7JsjrxQA4VYLpPNuNZn0S0Ocu9FjZcHQlL1BQTiVc"
+    "imageUrl": "https://tucatalogodemaquillaje.com/wp-content/uploads/2025/07/Corrector-HUMIDE-Montoc.jpg?v=1751906942",
+    "shades": [
+      {
+        "name": "#900 Warm Honey",
+        "hex": "#CFA074",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/CORRECTOR_Tono_900.webp?v=1785449875"
+      },
+      {
+        "name": "#700 Medium Coconut",
+        "hex": "#C18B5E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/CORRECTOR_Tono_700.webp?v=1785449879"
+      },
+      {
+        "name": "#300 Very Natural",
+        "hex": "#E1BA96",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/CORRECTOR_Tono300.webp?v=1785449876"
+      },
+      {
+        "name": "#500 Sand Creamy",
+        "hex": "#ECD0B5",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/CORRECTOR_Tono_500.webp?v=1785449878"
+      },
+      {
+        "name": "#100 Swee Porcelain",
+        "hex": "#F5DFCB",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/CORRECTOR_Tono_100.webp?v=1785449877"
+      }
+    ]
   },
   {
     "id": "SUB_af156596a7134ec98fa635bc44bfe68d",
@@ -8162,7 +11637,49 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 12400,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTdOgHuEFM5v_oZkW5vpQXXZwTut0auOkTVierZLyk29fMc6wEs"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/Green-Beige-Pink-Illustrated-Mystery-Box-Instagram-Post-2025-05-08T234807.238.jpg?v=1784140898",
+    "shades": [
+      {
+        "name": "Tono 01",
+        "hex": "#F5E0CE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/Green-Beige-Pink-Illustrated-Mystery-Box-Instagram-Post-2025-05-09T003320.429.jpg?v=1784140898"
+      },
+      {
+        "name": "Tono 02",
+        "hex": "#EED1B7",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/Green-Beige-Pink-Illustrated-Mystery-Box-Instagram-Post-2025-05-09T003320.429.jpg?v=1784140898"
+      },
+      {
+        "name": "Tono 03",
+        "hex": "#DAAC85",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/Green-Beige-Pink-Illustrated-Mystery-Box-Instagram-Post-2025-05-09T003320.429.jpg?v=1784140898"
+      },
+      {
+        "name": "Tono 04",
+        "hex": "#CD996F",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/Green-Beige-Pink-Illustrated-Mystery-Box-Instagram-Post-2025-05-09T003320.429.jpg?v=1784140898"
+      },
+      {
+        "name": "Tono 05",
+        "hex": "#BD8459",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/Green-Beige-Pink-Illustrated-Mystery-Box-Instagram-Post-2025-05-09T003320.429.jpg?v=1784140898"
+      },
+      {
+        "name": "Tono 06",
+        "hex": "#A86D45",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/Green-Beige-Pink-Illustrated-Mystery-Box-Instagram-Post-2025-05-09T003320.429.jpg?v=1784140898"
+      },
+      {
+        "name": "Tono 07",
+        "hex": "#6F3F24",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/Green-Beige-Pink-Illustrated-Mystery-Box-Instagram-Post-2025-05-09T003320.429.jpg?v=1784140898"
+      },
+      {
+        "name": "Tono 08",
+        "hex": "#522D1A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/Green-Beige-Pink-Illustrated-Mystery-Box-Instagram-Post-2025-05-09T003320.429.jpg?v=1784140898"
+      }
+    ]
   },
   {
     "id": "SUB_3c87156bbbb34e48b79fdf0a49b0f1fa",
@@ -8184,7 +11701,19 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 13000,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRKUAlIsBtP8vpoMBT3u1HzRKvdILmE75SUjw2jM5kZluUssZO6"
+    "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/163699/DYT2675-.DYT2675--1-1jpg.jpg?v=639181658139830000",
+    "shades": [
+      {
+        "name": "Tono 01",
+        "hex": "#2A2326",
+        "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/163699/DYT2675-.DYT2675--1-1jpg.jpg?v=639181658139830000"
+      },
+      {
+        "name": "Tono 03",
+        "hex": "#4B7D6B",
+        "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/163922/DYT2675-.DYT2675--3-1.jpg?v=639181658140130000"
+      }
+    ]
   },
   {
     "id": "SUB_823e138a531841d28a10ea6ab8498af9",
@@ -8206,7 +11735,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 4800,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT42uxQf6AKreRFjRGJwqS-ldqQy1YbVi6QjE-jnKpK2170lTWo"
+    "imageUrl": "https://prettymakeupcol.com/wp-content/uploads/2023/03/NQfzDTwOnuAeuSjDQZ.jpg"
   },
   {
     "id": "SUB_c731a370fb6c447d8b895b67e336167d",
@@ -8217,7 +11746,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 13000,
     "category": "eyes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQg3AQ6wG5liYxvl_ah-HU-5ZriU3Yn9PztvsdwZKsOuWVZZMkG"
+    "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/158375/SERUMDEPESTAÑAS-1.jpg?v=638641952482170000"
   },
   {
     "id": "SUB_4cac243b10944a2d9e01bd592d9be382",
@@ -8239,7 +11768,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 22800,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQscAO4cKsqVT9ul3H41YPS5hCqotRBUJwj4a5kGyd3Upp9HTfv"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/F42FA580-82CD-4066-966D-8C03EFF1504D.png?v=1785946434"
   },
   {
     "id": "SUB_8c733f49a7e0479f92e06130d5a442b5",
@@ -8250,7 +11779,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 10500,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcrMWPWBP1vjqBc9R6fg29_DGa8wcY20mFPmyikR_wT4eVvYIi"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/Lac50214-1.jpg?v=1796121677"
   },
   {
     "id": "SUB_dd5397579e8240bd80262413a6377117",
@@ -8261,7 +11790,54 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 44900,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTW9ntG7ThaRYUxO11JFle8FpcjdK2hYEIiPeanEpBDZgMF80B2"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/PRODUCTO_f5841425-5f9b-42a1-a010-c5f744aeef19.jpg?v=1792505135",
+    "shades": [
+      {
+        "name": "Light",
+        "hex": "#ECD0B5",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/PRODUCTO_f5841425-5f9b-42a1-a010-c5f744aeef19.jpg?v=1792505135"
+      },
+      {
+        "name": "Porcelain",
+        "hex": "#F5DFCB",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/TONO_2_f545ecec-8b7f-476b-8f4c-46d1196353ef.jpg?v=1792505135"
+      },
+      {
+        "name": "Cream",
+        "hex": "#CF7C89",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/TONO_3_2b0005a5-dd05-4cc8-a7fd-f1457e44166c.jpg?v=1792505135"
+      },
+      {
+        "name": "Vainilla",
+        "hex": "#C9636E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/TONO_4_f481ba09-5c61-48c6-b7ea-8179bec216f8.jpg?v=1792505135"
+      },
+      {
+        "name": "Almond",
+        "hex": "#CFA074",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/TONO_5_30aca75c-406d-47ea-a296-b77a633b8cfb.jpg?v=1792505135"
+      },
+      {
+        "name": "Olive",
+        "hex": "#C18B5E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/TONO_6_660047f7-7594-41b3-a48f-0344989a8d38.jpg?v=1792505134"
+      },
+      {
+        "name": "Temple",
+        "hex": "#7C4B42",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/TONO_7.jpg?v=1792505135"
+      },
+      {
+        "name": "SAND",
+        "hex": "#E1BA96",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/TONO_8_92e8ef24-dc68-4f09-bd2c-7f20e8512e2c.jpg?v=1792505135"
+      },
+      {
+        "name": "Eboky",
+        "hex": "#B55B6E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/TONO_9.jpg?v=1792505135"
+      }
+    ]
   },
   {
     "id": "SUB_b1bdb6cd63ac40fc822da77bea07385e",
@@ -8272,7 +11848,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 17600,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStb0JYBnwJAIJ1qwHijr2Jh7xSEMhvxFSznA8nc1bnJLuuSiSx"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0803/1351/6262/files/CorrectorJumboTono2.5Elaya.jpg?v=1793288962"
   },
   {
     "id": "SUB_0ccc6527961949a7b096f5918fe8c949",
@@ -8283,7 +11859,74 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 39700,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFFluclZnSOyQ0vy_eCnroG-6KUB4bPLy2cMksZRXsymgClFtt"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0726/7729/4370/files/Elije_el_mejor_tono_para_tu_piel.jpg?v=1738184774",
+    "shades": [
+      {
+        "name": "100",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0726/7729/4370/files/Base_1.jpg?v=1770232779"
+      },
+      {
+        "name": "200",
+        "hex": "#DB939D",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0726/7729/4370/files/Hidrata_tu_piel_con_la_base_de_maquillaje.jpg?v=1770232779"
+      },
+      {
+        "name": "250",
+        "hex": "#CF7C89",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0726/7729/4370/files/250_jpg.jpg?v=1770232779"
+      },
+      {
+        "name": "300",
+        "hex": "#C9636E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0726/7729/4370/files/tono300ok.jpg?v=1770232779"
+      },
+      {
+        "name": "350",
+        "hex": "#BA4454",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0726/7729/4370/files/350_jpg.jpg?v=1770232779"
+      },
+      {
+        "name": "400",
+        "hex": "#A63044",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0726/7729/4370/files/tono400ok.jpg?v=1770232779"
+      },
+      {
+        "name": "500",
+        "hex": "#8B263F",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0726/7729/4370/files/tono500ok.jpg?v=1770232779"
+      },
+      {
+        "name": "550",
+        "hex": "#7C4B42",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0726/7729/4370/files/550_jpg.jpg?v=1770232779"
+      },
+      {
+        "name": "600",
+        "hex": "#D98574",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0726/7729/4370/files/tono600ok.jpg?v=1770232779"
+      },
+      {
+        "name": "700",
+        "hex": "#B55B6E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0726/7729/4370/files/tono700_2.jpg?v=1770232779"
+      },
+      {
+        "name": "750",
+        "hex": "#D98574",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0726/7729/4370/files/750_jpg.jpg?v=1770232779"
+      },
+      {
+        "name": "800",
+        "hex": "#D98574",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0726/7729/4370/files/800_jpg.jpg?v=1770232779"
+      },
+      {
+        "name": "850",
+        "hex": "#B55B6E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0726/7729/4370/files/850_jpg.jpg?v=1770232779"
+      }
+    ]
   },
   {
     "id": "SUB_530c11a9f85c484a8c90b91e4924d469",
@@ -8294,7 +11937,54 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 22100,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWYbHD_Fqb4KRCjmDn2ynKPWX0uDMmxpzhQG-nkZB9RlbwP8qr"
+    "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/164345/Bat2272--BAT2272--0-1.jpg?v=639247441920000000",
+    "shades": [
+      {
+        "name": "Tono 0",
+        "hex": "#F5E0CE",
+        "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/164345/Bat2272--BAT2272--0-1.jpg?v=639247441920000000"
+      },
+      {
+        "name": "Tono 1",
+        "hex": "#EED1B7",
+        "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/164350/Bat2272--BAT2272--0-1.jpg?v=639247441920330000"
+      },
+      {
+        "name": "Tono 2",
+        "hex": "#E5BF9E",
+        "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/164355/Bat2272--BAT2272--2-1.jpg?v=639247441920500000"
+      },
+      {
+        "name": "Tono 2.5",
+        "hex": "#DAAC85",
+        "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/164360/Bat2272--BAT2272--2.5-1.jpg?v=639247441920800000"
+      },
+      {
+        "name": "Tono 3",
+        "hex": "#BD8459",
+        "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/164365/Bat2272--BAT2272--3-1.jpg?v=639247441920930000"
+      },
+      {
+        "name": "Tono 4",
+        "hex": "#A86D45",
+        "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/164370/Bat2272--BAT2272--4-1.jpg?v=639247441921270000"
+      },
+      {
+        "name": "Tono 5",
+        "hex": "#8E5634",
+        "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/164375/Bat2272--BAT2272--5-1.jpg?v=639247441921400000"
+      },
+      {
+        "name": "Tono 6",
+        "hex": "#6F3F24",
+        "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/164380/Bat2272--BAT2272--6-1.jpg?v=639247441921570000"
+      },
+      {
+        "name": "Tono 7",
+        "hex": "#522D1A",
+        "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/164385/Bat2272--BAT2272--7-1.jpg?v=639247441921730000"
+      }
+    ]
   },
   {
     "id": "SUB_f2ce71636356441197f51b20195bb671",
@@ -8316,7 +12006,19 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 15600,
     "category": "eyes",
     "outOfStock": false,
-    "imageUrl": "https://tiendasmartina.com/cdn/shop/files/156502-1200-auto.webp?v=1785450232"
+    "imageUrl": "https://tiendasmartina.com/cdn/shop/files/156502-1200-auto.webp?v=1785450232",
+    "shades": [
+      {
+        "name": "08 Cafe",
+        "hex": "#653D2D",
+        "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/156502/AC30-08-CAFE-AC30-1.jpg?v=638615838218570000"
+      },
+      {
+        "name": "01 Negro",
+        "hex": "#231E20",
+        "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/162797/AC30-Tono-01-Negro-1.jpg?v=639136109192130000"
+      }
+    ]
   },
   {
     "id": "SUB_9ddbe4ac995e4af1a5053c3417224d65",
@@ -8327,7 +12029,19 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 23400,
     "category": "eyes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuzU2lpCfmTDOMby8dof0h-KYVpKgLhDUEluYPw3CRGU3_P7eQ"
+    "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/161419/DY2081-1.jpg?v=638902941272970000",
+    "shades": [
+      {
+        "name": "Tono 1",
+        "hex": "#2A2326",
+        "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/163005/KDL1765-KDL1765-TONO-4-1.jpg?v=639172425936970000"
+      },
+      {
+        "name": "Tono 4",
+        "hex": "#4B7D6B",
+        "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/162585/KDL1765-KDL1765-TONO-4-1.jpg?v=639172425937430000"
+      }
+    ]
   },
   {
     "id": "SUB_dcb62e1d490d47aabca939a104047bba",
@@ -8349,7 +12063,34 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 15600,
     "category": "eyes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNR3pmNLdflsHb_uLvA9Ugm6rsRtpb3WgZH4IbrRjL1wNaETaF"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0749/8963/3719/files/Lipliner-Rosa.jpg?v=1780322832",
+    "shades": [
+      {
+        "name": "Rosa",
+        "hex": "#E57997",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0749/8963/3719/files/Lipliner-Rosa.jpg?v=1780322832"
+      },
+      {
+        "name": "Orquídea",
+        "hex": "#B991CE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0749/8963/3719/files/Lipliner-orquidea.jpg?v=1780322832"
+      },
+      {
+        "name": "Hortensia",
+        "hex": "#526B8C",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0749/8963/3719/files/Lapiz_labios_hortensia.jpg?v=1783195715"
+      },
+      {
+        "name": "Tulipan",
+        "hex": "#7D5C8E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0749/8963/3719/files/Lapiz_labios_tulipan.jpg?v=1783195758"
+      },
+      {
+        "name": "Sakura",
+        "hex": "#4B7D6B",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0749/8963/3719/files/Lapiz_labios_sakura.jpg?v=1783195779"
+      }
+    ]
   },
   {
     "id": "SUB_8a56f37c8329421db2786b5de49d1727",
@@ -8426,7 +12167,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 21000,
     "category": "palettes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQDqa3c6O8HB230s2Ayx7kGAvIdMpLlo8GO6YwLSFtnWYWVHjxP"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/39a4aa7991fb84672b6a975c80120bad.jpg?v=1728248224"
   },
   {
     "id": "SUB_c007bfcb20ef48c6bfa87090e5fb0970",
@@ -8470,7 +12211,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 14900,
     "category": "palettes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSL5X35SbKk0PV5hnWo42kyhMLQo-WKXN1WFIQYnrqn9QCVagkY"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/6930249957626_1.jpg?v=1792626932"
   },
   {
     "id": "SUB_f35e2ac7204149d2ab82d6a4dc98a96c",
@@ -8525,7 +12266,29 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 31900,
     "category": "palettes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRG_zrB-Ie-p6AT9rkdF-7Z9JuB68QmklEH2WEU0dgyKY9MWpFD"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-377.jpg?v=1784146747",
+    "shades": [
+      {
+        "name": "01 Influencer",
+        "hex": "#2A2326",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-379.jpg?v=1784146747"
+      },
+      {
+        "name": "02 Veterinaria",
+        "hex": "#9E6B7E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-380.jpg?v=1784146746"
+      },
+      {
+        "name": "03 Girlboss",
+        "hex": "#7D5C8E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-382.jpg?v=1784146746"
+      },
+      {
+        "name": "04 Artista",
+        "hex": "#4B7D6B",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-381.jpg?v=1784146746"
+      }
+    ]
   },
   {
     "id": "SUB_85ee4a370fd54cb4b2b2029dd6640220",
@@ -8547,7 +12310,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 21900,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVKHjY-rG8atwXjh3TavtbslLzciRI2PyPqPNJFDF8X_uWYbpv"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0979/0685/2024/files/Pagina-web-2-7_71da1808-2cae-4643-8635-ee0aea3fb5a5.png?v=1788327400"
   },
   {
     "id": "SUB_eeed8e1b2765463abdab10b362f17d20",
@@ -8591,7 +12354,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 19500,
     "category": "accessories",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpicCbuW24CM6FttMjOl2ITuoJQxvyxyZMDKqX9VFmW0QHSxJa"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/D1CC071F-25C1-4F20-839A-19DCD637A492.png?v=1787604431"
   },
   {
     "id": "SUB_e7fae524ff3c4d24a1defa2d30bbf48f",
@@ -8602,7 +12365,39 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 16300,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQo_C9DdUlhX31EoR-gXj4z39e17U646NpTrgGFCX-lecqOCoQm"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/2Lip-Glaze-Kiaka.jpg?v=1757115439",
+    "shades": [
+      {
+        "name": "Andromeda",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0749/8963/3719/files/Lipglaze-andromeda.jpg?v=1780322832"
+      },
+      {
+        "name": "Kuiper",
+        "hex": "#CF7C89",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0749/8963/3719/files/Lipglaze-kuiper.jpg?v=1780322832"
+      },
+      {
+        "name": "Uranus",
+        "hex": "#BA4454",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0749/8963/3719/files/Lipglaze-Uranus.jpg?v=1780322832"
+      },
+      {
+        "name": "Orion",
+        "hex": "#A63044",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0749/8963/3719/files/Lip_glaze_Orion_30850c1d-99aa-4098-ae16-b5b3e14ee868.jpg?v=1783189365"
+      },
+      {
+        "name": "Galaxy",
+        "hex": "#7C4B42",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0749/8963/3719/files/Lip_glaze_galaxy_65a45877-8b2b-4bd4-bed9-b3ca6f3db287.jpg?v=1783189385"
+      },
+      {
+        "name": "Jupiter",
+        "hex": "#B55B6E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0749/8963/3719/files/Lip_glaze_Jupiter_6acf5d60-6036-455f-917d-3e6f7a4d8b24.jpg?v=1783189404"
+      }
+    ]
   },
   {
     "id": "SUB_c646459f56334f7f9b42de3cd2588bbc",
@@ -8613,7 +12408,34 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 18000,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://lacolorscolombia.com/cdn/shop/files/CLG468.jpg?v=1773337244&width=1920"
+    "imageUrl": "https://lacolorscolombia.com/cdn/shop/files/CLG468.jpg?v=1773337244&width=1000",
+    "shades": [
+      {
+        "name": "Rosado Brillante",
+        "hex": "#E57997",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/products/image_3ca71fb3-c4eb-49a8-9fc3-6c9484ab5346.heic?v=1673371676"
+      },
+      {
+        "name": "Menta",
+        "hex": "#6BA37C",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/products/image_82ac120c-568f-4595-9729-1d26fc3525a3.heic?v=1673372179"
+      },
+      {
+        "name": "Sandia",
+        "hex": "#E46D65",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/products/image_7f319b68-cf10-4a28-8f3c-5d9aa99bce2c.heic?v=1673372455"
+      },
+      {
+        "name": "Uva",
+        "hex": "#7B469B",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/products/image_48b5382e-b289-4289-8640-4f452b674ae2.heic?v=1673372636"
+      },
+      {
+        "name": "Coral",
+        "hex": "#BA4454",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/1C46E8D5-DDC0-4B79-ACDC-20EC36F3958D.heic?v=1702840200"
+      }
+    ]
   },
   {
     "id": "SUB_1ddc62456cca4cb29f18a51bf6cb3f04",
@@ -8624,7 +12446,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 15600,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7Zxarkxv_WFkzZfr2XjjZBFgx93P9ykGhTjh0M4Z8yv0JDYtf"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/1Lip-repair-Kiaka.jpg?v=1757115447"
   },
   {
     "id": "SUB_872afe2cbeee468db801a1c2cb59617f",
@@ -8668,7 +12490,64 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 6500,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJiSR4YsBwIxcKaieORssFv8c1QwBiNnz5k-yMqM8iS_l1H3dH"
+    "imageUrl": "https://www.lolastore.co/wp-content/uploads/Captura-de-pantalla-2026-04-22-230450.png",
+    "shades": [
+      {
+        "name": "Tono 1",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://www.lolastore.co/wp-content/uploads/Captura-de-pantalla-2026-04-22-230450.png"
+      },
+      {
+        "name": "Tono 2",
+        "hex": "#DB939D",
+        "imageUrl": "https://www.lolastore.co/wp-content/uploads/Captura-de-pantalla-2026-04-22-230450.png"
+      },
+      {
+        "name": "Tono 3",
+        "hex": "#CF7C89",
+        "imageUrl": "https://www.lolastore.co/wp-content/uploads/Captura-de-pantalla-2026-04-22-230450.png"
+      },
+      {
+        "name": "Tono 4",
+        "hex": "#C9636E",
+        "imageUrl": "https://www.lolastore.co/wp-content/uploads/Captura-de-pantalla-2026-04-22-230450.png"
+      },
+      {
+        "name": "Tono 6",
+        "hex": "#BA4454",
+        "imageUrl": "https://www.lolastore.co/wp-content/uploads/Captura-de-pantalla-2026-04-22-230450.png"
+      },
+      {
+        "name": "Tono 7",
+        "hex": "#A63044",
+        "imageUrl": "https://www.lolastore.co/wp-content/uploads/Captura-de-pantalla-2026-04-22-230450.png"
+      },
+      {
+        "name": "Tono 8",
+        "hex": "#8B263F",
+        "imageUrl": "https://www.lolastore.co/wp-content/uploads/Captura-de-pantalla-2026-04-22-230450.png"
+      },
+      {
+        "name": "Tono 9",
+        "hex": "#7C4B42",
+        "imageUrl": "https://www.lolastore.co/wp-content/uploads/Captura-de-pantalla-2026-04-22-230450.png"
+      },
+      {
+        "name": "Tono 10",
+        "hex": "#D98574",
+        "imageUrl": "https://www.lolastore.co/wp-content/uploads/Captura-de-pantalla-2026-04-22-230450.png"
+      },
+      {
+        "name": "Tono 11",
+        "hex": "#B55B6E",
+        "imageUrl": "https://www.lolastore.co/wp-content/uploads/Captura-de-pantalla-2026-04-22-230450.png"
+      },
+      {
+        "name": "Tono 12",
+        "hex": "#B55B6E",
+        "imageUrl": "https://www.lolastore.co/wp-content/uploads/Captura-de-pantalla-2026-04-22-230450.png"
+      }
+    ]
   },
   {
     "id": "SUB_9fda70e99d5f433ebc9f443c92944d66",
@@ -8679,7 +12558,29 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 3700,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR5dAse_r2qbeQ-2iAl-dXxHsEvR2lEiGYOQV6WGDOPAV46h4eJ"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/71998-47-01.jpg?v=1792247731",
+    "shades": [
+      {
+        "name": "Tono 04",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/NUEVA-COLECCION-2026-06-16T080940.834.png?v=1788329355"
+      },
+      {
+        "name": "Tono 03",
+        "hex": "#C9636E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/NUEVA-COLECCION-2026-06-16T080940.834.png?v=1788329355"
+      },
+      {
+        "name": "Tono 02",
+        "hex": "#8B263F",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/NUEVA-COLECCION-2026-06-16T080940.834.png?v=1788329355"
+      },
+      {
+        "name": "Tono 01",
+        "hex": "#B55B6E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/NUEVA-COLECCION-2026-06-16T080940.834.png?v=1788329355"
+      }
+    ]
   },
   {
     "id": "SUB_6bcca28b61da4097b167b85d2adbf951",
@@ -8690,7 +12591,94 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 3200,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://cocopinkstore.com/cdn/shop/files/Lapiz-de-labios-con-sacapuntas-Samy-Salmon.jpg?v=1770323780&width=1445"
+    "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158180/Lapiz-Delineador-con-Sacapuntas-Late-CABERNET.jpg.jpg?v=639221590134100000",
+    "shades": [
+      {
+        "name": "02. Cabernet",
+        "hex": "#7E2640",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158180/Lapiz-Delineador-con-Sacapuntas-Late-CABERNET.jpg.jpg?v=639221590134100000"
+      },
+      {
+        "name": "03. Café 02",
+        "hex": "#653D2D",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158179/Lapiz-Delineador-con-Sacapuntas-Late-CAFE-02-.jpg.jpg?v=639221590135000000"
+      },
+      {
+        "name": "04. Choco Mate",
+        "hex": "#CF7C89",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158178/Lapiz-Delineador-con-Sacapuntas-Late-CHOCO-MATE.jpg.jpg?v=639221590135500000"
+      },
+      {
+        "name": "06. Negro",
+        "hex": "#231E20",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158177/Lapiz-Delineador-con-Sacapuntas-Late-NEGRO.jpg.jpg?v=639221590136100000"
+      },
+      {
+        "name": "07. Tabaco",
+        "hex": "#BA4454",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158176/Lapiz-Delineador-con-Sacapuntas-Late-TABACO.jpg.jpg?v=639221590136730000"
+      },
+      {
+        "name": "08. Terracota",
+        "hex": "#AF7049",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158175/Lapiz-Delineador-con-Sacapuntas-Late-TERRACOTA.jpg.jpg?v=639221590137200000"
+      },
+      {
+        "name": "09. Plata",
+        "hex": "#C2C7CE",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158174/Lapiz-Delineador-con-Sacapuntas-Late-PLATA.jpg.jpg?v=639221590137500000"
+      },
+      {
+        "name": "17. Índigo",
+        "hex": "#4C8EC4",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158173/Lapiz-Delineador-con-Sacapuntas-Late-INDIGO.jpg.jpg?v=639221590137830000"
+      },
+      {
+        "name": "19. Cereza",
+        "hex": "#BF2D42",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158172/Lapiz-Delineador-con-Sacapuntas-Late-CEREZA.jpg.jpg?v=639221590138000000"
+      },
+      {
+        "name": "20. Carmín",
+        "hex": "#B55B6E",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158171/Lapiz-Delineador-con-Sacapuntas-Late-CARMIN.jpg.jpg?v=639221590138300000"
+      },
+      {
+        "name": "23. Carmesí",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158170/Lapiz-Delineador-con-Sacapuntas-Late-CARMESI.jpg.jpg?v=639221590138730000"
+      },
+      {
+        "name": "24. Palo De Rosa",
+        "hex": "#C67E90",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158169/Lapiz-Delineador-con-Sacapuntas-Late-PALO-DE-ROSA.jpg.jpg?v=639221590139030000"
+      },
+      {
+        "name": "01. Blanco",
+        "hex": "#F9F8F6",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158181/Lapiz-Delineador-con-Sacapuntas-Late-BLANCO-----.jpg.jpg?v=639221590139970000"
+      },
+      {
+        "name": "29. Beige",
+        "hex": "#D7AB86",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158203/LAPIZ-CON-SACAPUNTAS-BEIGE.jpg.jpg?v=639221590140400000"
+      },
+      {
+        "name": "30. Salmón",
+        "hex": "#E46D65",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158205/LAPIZ-CON-SACAPUNTAS-SALMON.jpg.jpg?v=639221590140830000"
+      },
+      {
+        "name": "31.Canela",
+        "hex": "#A63044",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158206/LAPIZ-CON-SACAPUNTAS-CANELA.jpg.jpg?v=639221590141170000"
+      },
+      {
+        "name": "32. Late",
+        "hex": "#916147",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158207/LAPIZ-CON-SACAPUNTA-LATE.jpg.jpg?v=639221590141470000"
+      }
+    ]
   },
   {
     "id": "SUB_dd1edb585d3d4b5bbc7b3b6abb474967",
@@ -8712,7 +12700,29 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 3300,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0d_da7Tb4ZFm0vk_7srSzKqY55X5SJeGqsm3NT-ff_Bf52J_Z"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/FOTOS-TRENDY-LOCURA-55-1.png?v=1788326002",
+    "shades": [
+      {
+        "name": "Tono 1",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/FOTOS-TRENDY-LOCURA-55-1.png?v=1788326002"
+      },
+      {
+        "name": "Tono 2",
+        "hex": "#C9636E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/FOTOS-TRENDY-LOCURA-55-1.png?v=1788326002"
+      },
+      {
+        "name": "Tono 3",
+        "hex": "#8B263F",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/FOTOS-TRENDY-LOCURA-55-1.png?v=1788326002"
+      },
+      {
+        "name": "Tono 4",
+        "hex": "#B55B6E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/FOTOS-TRENDY-LOCURA-55-1.png?v=1788326002"
+      }
+    ]
   },
   {
     "id": "SUB_21c01b0303b341408dbc41151b52cb71",
@@ -8723,7 +12733,19 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 14000,
     "category": "eyes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1sMyRkBPSFpGi8S0orfudM6NcQ0NADUzYSssJXSF_rNoMUYJx"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/ChatGPTImage19may2026_01_28_18p.m..png?v=1779217566",
+    "shades": [
+      {
+        "name": "Cbbp775 Medium Brown",
+        "hex": "#C18B5E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/png_nuevos_lanzamientos_2000_x_2000-11.png?v=1782169757"
+      },
+      {
+        "name": "Cbbp776 Dark Brown",
+        "hex": "#653D2D",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/png_nuevos_lanzamientos_2000_x_2000-13.png?v=1782169777"
+      }
+    ]
   },
   {
     "id": "SUB_2499334411664402bb80b0ec65dc2146",
@@ -8734,7 +12756,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 5800,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTuI5EkpIKfH8XzVAL4WDDokfHvIgVmKK9dXJtJXf6jN-mI8Oa"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0630/7833/4537/files/CANDYTINT.webp?v=1763598176"
   },
   {
     "id": "SUB_b7931d6a5c424d5992aff469dfd6a563",
@@ -8756,7 +12778,69 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 7200,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3LUVdqMFwrfDDV8K1LMWT7AqAaVqje5Hy5x_YwROySA6EvEGI"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-324.jpg?v=1784146614",
+    "shades": [
+      {
+        "name": "Tono 13",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-322-1.jpg?v=1784146614"
+      },
+      {
+        "name": "Tono 14",
+        "hex": "#DB939D",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-322-1.jpg?v=1784146614"
+      },
+      {
+        "name": "Tono 15",
+        "hex": "#CF7C89",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-322-1.jpg?v=1784146614"
+      },
+      {
+        "name": "Tono 16",
+        "hex": "#C9636E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-322-1.jpg?v=1784146614"
+      },
+      {
+        "name": "Tono 17",
+        "hex": "#BA4454",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-322-1.jpg?v=1784146614"
+      },
+      {
+        "name": "Tono 18",
+        "hex": "#A63044",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-322-1.jpg?v=1784146614"
+      },
+      {
+        "name": "Tono 19",
+        "hex": "#8B263F",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-325.jpg?v=1784146614"
+      },
+      {
+        "name": "Tono 20",
+        "hex": "#7C4B42",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-325.jpg?v=1784146614"
+      },
+      {
+        "name": "Tono 21",
+        "hex": "#D98574",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-325.jpg?v=1784146614"
+      },
+      {
+        "name": "Tono 22",
+        "hex": "#B55B6E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-325.jpg?v=1784146614"
+      },
+      {
+        "name": "Tono 23",
+        "hex": "#D98574",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-325.jpg?v=1784146614"
+      },
+      {
+        "name": "Tono 24",
+        "hex": "#B55B6E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-325.jpg?v=1784146614"
+      }
+    ]
   },
   {
     "id": "SUB_979a2cbc4f394172a3cb09307d050003",
@@ -8767,7 +12851,19 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 7700,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://pandoramaquillaje.com/wp-content/uploads/2024/10/IMG_9705.jpg"
+    "imageUrl": "https://pandoramaquillaje.com/wp-content/uploads/2024/10/IMG_9705.jpg",
+    "shades": [
+      {
+        "name": "Tono 01",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/07/26d4c15b-0c49-4616-b162-d873f022.png"
+      },
+      {
+        "name": "Tono 02",
+        "hex": "#B55B6E",
+        "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/07/Lip-Balm.webp"
+      }
+    ]
   },
   {
     "id": "SUB_76dd30a14e7148879f098924d627a2e3",
@@ -8778,7 +12874,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 35200,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxnQ3Tfjw5bawRyDCVps2-EsgFIMfyH8lluOM08L0h2vIOFD0H"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0672/4222/9973/files/energizante-capilar-cuidado-capilar__0_0_1.jpg?v=1715563547"
   },
   {
     "id": "SUB_bd5e72406a024990a9e9edab0fd1a6c6",
@@ -8789,7 +12885,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 30400,
     "category": "body",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQpGnCo7r5ZNrBAv43M2Ib2ncEuVX0h0QF7-YcChFTrQLtoOdjT"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0672/4222/9973/files/suero-reconstructor-capilar-cuidado-capilar__0_1.jpg?v=1715562342"
   },
   {
     "id": "SUB_153981534f134c08a4b89cf8460b3305",
@@ -8800,7 +12896,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 48000,
     "category": "body",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUxGYP20nahKLSbPZXyEf5aeDB1P2RNo9vvK4VSY8H-y1a42jl"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0550/3067/7670/files/producto-para-hidratar-la-piel.jpg?v=1755802470"
   },
   {
     "id": "SUB_ae7a26adec744c5eb970c65b626bd0f2",
@@ -8822,7 +12918,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 17600,
     "category": "accessories",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9pD6DiINhw04u4X1geYFQyteoF5wPmfU9odvolJd85r99Kmxz"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0956/0083/6977/files/SHS08_-_UNIDAD.png?v=1770232856"
   },
   {
     "id": "SUB_e8a0e486b5b142559887c133d0d90842",
@@ -8844,7 +12940,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 28600,
     "category": "accessories",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxPMVNPEaP6Ra51PjX0VukZjAJnBj2Q0hgHA&s"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/WhatsAppImage2025-04-12at8.59.59AM.jpg?v=1744466825"
   },
   {
     "id": "SUB_f896d1d17a244449bd8649047ce3bf60",
@@ -8855,7 +12951,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 15600,
     "category": "accessories",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxB-_aQnb-b3ONle6eOLuW-LOoIyxmPgJIZi6Q8UbSj18QHbg2"
+    "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/161288/STN-KBL2274-1.jpg?v=638902200701570000"
   },
   {
     "id": "SUB_c0c94d1aed754a27923caeb5894e909b",
@@ -8910,7 +13006,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 31200,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtW89sro96Hdd3JOeMsY1pNoitBbwBTEO742XslOj-95VrKkbA"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/MascarillaJaleaRealRitualBotanico_1.png?v=1795091761"
   },
   {
     "id": "SUB_d16be1c504ea48af926267e96302f97a",
@@ -8921,7 +13017,19 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 13900,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ5_N3RIgJ6-e8s6OEugI22bu_xaSbQpoRWUEUxMq7cyNznc1Xz"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0699/3520/2381/files/X14855-Rubor-Compacto-Ani-K-x8g--5--1.jpg?v=1774041706",
+    "shades": [
+      {
+        "name": "Tono 5",
+        "hex": "#F4B4C2",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0699/3520/2381/files/X14855-Rubor-Compacto-Ani-K-x8g--5--1_4ecaee75-d731-4f6c-9dd6-77e99ce0f0bd.jpg?v=1774978753"
+      },
+      {
+        "name": "Tono 6",
+        "hex": "#9E4259",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0699/3520/2381/files/X14856-Rubor-Compacto-Ani-K-x8g--6--1_0a5ef388-6ff9-4bf8-8a04-8c7e74609da7.jpg?v=1774978753"
+      }
+    ]
   },
   {
     "id": "SUB_2025ebba351d4485bb96fb964158ef97",
@@ -8932,7 +13040,24 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 14900,
     "category": "eyes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQWQ3f9c1M3YldaPQokuMWhola9aUaCm41FVUaGAYDwE7zmmhqN"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/Kit_de_cejas_01_1000_x_1000.jpg?v=1761058973",
+    "shades": [
+      {
+        "name": "01 Light Brown",
+        "hex": "#ECD0B5",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/Kit_de_cejas_01_1000_x_1000.jpg?v=1761058973"
+      },
+      {
+        "name": "02 Medium Brown",
+        "hex": "#C18B5E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/Kit_de_cejas_01_1000_x_1000.jpg?v=1761058973"
+      },
+      {
+        "name": "03 Dark Brown",
+        "hex": "#653D2D",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/kIT_de_cejas_03_1000_x_1000.jpg?v=1761058973"
+      }
+    ]
   },
   {
     "id": "SUB_e14b6b67f8c649798754f4bce350e3fb",
@@ -8943,7 +13068,24 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 11100,
     "category": "eyes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRY-QquwkP3MSR68MAddPVqLAIrIwLptTLSrA&s"
+    "imageUrl": "https://keepbeautymakeup.com/wp-content/uploads/2026/08/LAPIZ-CEJAS.jpg",
+    "shades": [
+      {
+        "name": "01 Light",
+        "hex": "#ECD0B5",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/CA1481_01_a.jpg?v=1791301850"
+      },
+      {
+        "name": "02 Medium",
+        "hex": "#C18B5E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/CA1481_02_a.jpg?v=1791301868"
+      },
+      {
+        "name": "03 Dark",
+        "hex": "#653D2D",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/CA1481_03_a.jpg?v=1791301891"
+      }
+    ]
   },
   {
     "id": "SUB_30e0fcf3aa1043f4b3c4a60ccf9b4ccc",
@@ -8954,7 +13096,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 39000,
     "category": "palettes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdlx0xz7tJhcgYplmjKsjOtDZPYmvcJXbk6c-INDDueCRV-lMw"
+    "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/162858/STN-PD08-1.jpg?v=639153427915800000"
   },
   {
     "id": "SUB_696c8e94f4984dc5a00ecf69124d006f",
@@ -8965,7 +13107,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 16500,
     "category": "palettes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-Othn4PotBvco2lZtYt8wsWZb2Ag_vn0d-HqqScMXKgNSp5Rb"
+    "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/162740/STN-OT10-1.jpg?v=639032407193830000"
   },
   {
     "id": "SUB_12d7e88fe29e406d8a09e9713f8ccbb4",
@@ -8987,7 +13129,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 10400,
     "category": "accessories",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQlhNvTYpww9qBQ0_unYdX37I_t5gpI9pVF0C8NbjGpuOjBnBPi"
+    "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/157816/STN-KPB1850-1.jpg?v=639223152154070000"
   },
   {
     "id": "SUB_01ad2fe698fe4786a152bf05e47b2c80",
@@ -8998,7 +13140,19 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 13000,
     "category": "lips",
     "outOfStock": true,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjTTM3dcemhkUxHYxaEvE5dxd3oJFznd8_88955hCkD_SZxlP0"
+    "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/162595/KSB2285-FRESA-KSB2285-1.jpg?v=639014072056500000",
+    "shades": [
+      {
+        "name": "Sandía",
+        "hex": "#E46D65",
+        "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/162595/KSB2285-FRESA-KSB2285-1.jpg?v=639014072056500000"
+      },
+      {
+        "name": "Uva",
+        "hex": "#7B469B",
+        "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/162589/KSB2285-UVA-KSB2285-1.jpg?v=639012383766500000"
+      }
+    ]
   },
   {
     "id": "SUB_6c2c8782e2214c539c2e64cf27870659",
@@ -9031,7 +13185,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 13000,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbutcoOsYfJe-H6_Em_XEOUxee6otTga9bgQ&s"
+    "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/164484/STN-PAP2484-1.jpg?v=639295869466000000"
   },
   {
     "id": "SUB_55be083d02ff4b0b8c415714790584b1",
@@ -9053,7 +13207,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 22100,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfg2PTJTyu144nEuysoNc_Cp2opsQ-OmPleA&s"
+    "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/162724/STN-ICT1971-1.jpg?v=639032305446670000"
   },
   {
     "id": "SUB_ad55e006153f47678a48e2465d232d4f",
@@ -9064,18 +13218,18 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 19500,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT9vea7WZgUC-7jEXWCkqWVy1somSKXHK4nlQy1djQnqCkNva9b"
+    "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/162322/ESTANDAR-CN09-1.jpg?v=639172434789230000"
   },
   {
     "id": "SUB_1d0eba86172e46d68efb2b55ef1ba50f",
     "section": "TRENDY",
     "brand": "TRENDY",
-    "name": "Polvo suelto bob esponj",
+    "name": "Polvo suelto Bob Esponja",
     "price": 15000,
     "wholesalePrice": 10500,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcnOf0iZgR_Zicf68fdD_6PTNTjPirFXWcAQ&s"
+    "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/164319/STN-PSA2483-1.jpg?v=639246730426670000"
   },
   {
     "id": "SUB_04d59d35ede44f048f2b4aad2dc62394",
@@ -9086,7 +13240,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 10400,
     "category": "eyes",
     "outOfStock": false,
-    "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_723262-MCO118587817289_102026-O.webp"
+    "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/162295/STN-CBG2167-1.jpg?v=639172427760370000"
   },
   {
     "id": "SUB_7b62ce27131a4c6da226900ec6b38e15",
@@ -9103,7 +13257,7 @@ export const INITIAL_PRODUCTS = [
     "id": "SUB_d78444fce32c4d319c69c7e1d71f4333",
     "section": "TRENDY",
     "brand": "TRENDY",
-    "name": "Voluminuzador bumper",
+    "name": "Voluminizador bumper",
     "price": 12000,
     "wholesalePrice": 7800,
     "category": "lips",
@@ -9119,7 +13273,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 11100,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvieapYI23MNM2xxwYY3lH46Ojgo_Ob1fSk_sv2FphzEPqMFon"
+    "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/161955/STN-SFC1760-1.jpg?v=639014121574830000"
   },
   {
     "id": "SUB_8b8ae669784e473d89671adc4bbf3b3e",
@@ -9130,7 +13284,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 11700,
     "category": "palettes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDUAbQ-WRVfjuztH3zlOcZ1HW6IqmEf5iutwCe_CGnHCqS8ldz"
+    "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/162744/ESTANDAR-C06-09COCO-1.jpg?v=639153428593230000"
   },
   {
     "id": "SUB_41df90901c9e4a97a843d252c7d73fe2",
@@ -9141,7 +13295,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 7300,
     "category": "eyes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkfF-mCab63h1S-xK3h8fKIg2miGDF2GpXDA&s"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/COLECCION-15-AGOSTO-21.png?v=1788330842"
   },
   {
     "id": "SUB_0c5120445f77470787ae635ee8ef5665",
@@ -9152,7 +13306,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 8500,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://b2ctrendy.vtexassets.com/arquivos/ids/162715/STN-PBB1462-1.jpg?v=639172436738630000"
+    "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/160816/DSC03966.jpg.jpg?v=638786800852530000"
   },
   {
     "id": "SUB_4f2d24d9538e4c488c248469907f27b3",
@@ -9174,7 +13328,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 10400,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSU2cyvKKAFoifQaglI3aKwk0oiDdFqrxJuzQ&s"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0872/0410/2422/files/TONICOAGUADEROSASTRENDY114MLMUBESCOSMETICSPALMIRA_1.webp?v=1771345817"
   },
   {
     "id": "SUB_5706095e42d1430194bf698f6174e560",
@@ -9185,7 +13339,29 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 7200,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyvWfXW1SqFHVHSxrGEuE8PFa-pFZIm5ygoyhV5l2pOmFVjkB3"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/LipGlossCoffeeEditionEngol_3.png?v=1785868606",
+    "shades": [
+      {
+        "name": "Tono 1",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://www.lolastore.co/wp-content/uploads/IMG_3633.jpg"
+      },
+      {
+        "name": "Tono 2",
+        "hex": "#C9636E",
+        "imageUrl": "https://www.lolastore.co/wp-content/uploads/IMG_3633.jpg"
+      },
+      {
+        "name": "Tono 5",
+        "hex": "#8B263F",
+        "imageUrl": "https://www.lolastore.co/wp-content/uploads/IMG_3633.jpg"
+      },
+      {
+        "name": "Tono 6",
+        "hex": "#B55B6E",
+        "imageUrl": "https://www.lolastore.co/wp-content/uploads/IMG_3633.jpg"
+      }
+    ]
   },
   {
     "id": "SUB_ea0a8ef2207d48a3b59037ac14b7fca4",
@@ -9196,7 +13372,19 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 6500,
     "category": "eyes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkqZp7iLva_aAyB8ZCvITb7qJaUram6Po6HA&s"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-268.jpg?v=1784146319",
+    "shades": [
+      {
+        "name": "Negro",
+        "hex": "#231E20",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-22.jpg?v=1784144253"
+      },
+      {
+        "name": "Blanco",
+        "hex": "#F9F8F6",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/5-2-scaled.jpg?v=1784144253"
+      }
+    ]
   },
   {
     "id": "SUB_6118f89e335044aa8f3d22a0907fd554",
@@ -9207,7 +13395,29 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 14900,
     "category": "palettes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQestHqzW3YAXHk3Klh4E7ab5SMzRwmx58d32ArQxLjJxX5QU2U"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-377.jpg?v=1784146747",
+    "shades": [
+      {
+        "name": "01 Influencer",
+        "hex": "#2A2326",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-379.jpg?v=1784146747"
+      },
+      {
+        "name": "02 Veterinaria",
+        "hex": "#9E6B7E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-380.jpg?v=1784146746"
+      },
+      {
+        "name": "03 Girlboss",
+        "hex": "#7D5C8E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-382.jpg?v=1784146746"
+      },
+      {
+        "name": "04 Artista",
+        "hex": "#4B7D6B",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-381.jpg?v=1784146746"
+      }
+    ]
   },
   {
     "id": "SUB_6f25a01675dc4e1ba679b3169c5c3b7a",
@@ -9229,7 +13439,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 5900,
     "category": "accessories",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLYfTSTpAGd2dBB90teuyrzsGUgJjKwcyLlFPPrpuLSHv8nB7s"
+    "imageUrl": "https://www.lolastore.co/wp-content/uploads/IMG_3555.jpg"
   },
   {
     "id": "SUB_a49081f25afc46b4acbb533b7832d411",
@@ -9361,7 +13571,19 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 7600,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQU4KCArZHwtDmYuJ2PHHEolT51IJzc5V5DPViqyWRAbpt3N3NI"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-36.jpg?v=1784140912",
+    "shades": [
+      {
+        "name": "Ligh Tono 01",
+        "hex": "#F5E0CE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0796/8699/2091/files/IMG-7281.jpg?v=1782927401"
+      },
+      {
+        "name": "Medium Tono 02",
+        "hex": "#C18B5E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0796/8699/2091/files/IMG-7283.webp?v=1782927423"
+      }
+    ]
   },
   {
     "id": "SUB_732f09fa1ca5485d97f0cade9119884a",
@@ -9372,7 +13594,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 21500,
     "category": "palettes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLO_Nuy_uxgokr7E0E9xSBCaOROVJCqtoYhlW2qnTbJM4xeRFK"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0707/7871/6474/files/ejecafeteropaletadesombras2.webp?v=1776610881"
   },
   {
     "id": "SUB_69c28a6bc5c84a9c9723bc863e0bf100",
@@ -9383,7 +13605,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 22800,
     "category": "palettes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxEFkVJNR-OFAYRnJj7iqMFgtaxlYAkILiGjHasU7-61EJmtwJ"
+    "imageUrl": "https://www.lolastore.co/wp-content/uploads/Captura-de-pantalla-2026-08-19-174834.png"
   },
   {
     "id": "SUB_2ad76be2465a4e77b3a52c8852b5fe50",
@@ -9394,7 +13616,69 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 5900,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcReYeBIOpSJBEA9WsDImCA16afcubQPllwzv47giAXX6b85Iu2G"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-427-scaled.jpg?v=1784143205",
+    "shades": [
+      {
+        "name": "Tono 01",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-461-scaled.jpg?v=1784143205"
+      },
+      {
+        "name": "Tono 02",
+        "hex": "#DB939D",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-461-scaled.jpg?v=1784143205"
+      },
+      {
+        "name": "Tono 03",
+        "hex": "#CF7C89",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-461-scaled.jpg?v=1784143205"
+      },
+      {
+        "name": "Tono 04",
+        "hex": "#C9636E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-461-scaled.jpg?v=1784143205"
+      },
+      {
+        "name": "Tono 05",
+        "hex": "#BA4454",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-461-scaled.jpg?v=1784143205"
+      },
+      {
+        "name": "Tono 06",
+        "hex": "#A63044",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-461-scaled.jpg?v=1784143205"
+      },
+      {
+        "name": "Tono 07",
+        "hex": "#8B263F",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-460-scaled.jpg?v=1784143205"
+      },
+      {
+        "name": "Tono 08",
+        "hex": "#7C4B42",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-460-scaled.jpg?v=1784143205"
+      },
+      {
+        "name": "Tono 09",
+        "hex": "#D98574",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-460-scaled.jpg?v=1784143205"
+      },
+      {
+        "name": "Tono 10",
+        "hex": "#B55B6E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-460-scaled.jpg?v=1784143205"
+      },
+      {
+        "name": "Tono 11",
+        "hex": "#D98574",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-460-scaled.jpg?v=1784143205"
+      },
+      {
+        "name": "Tono 12",
+        "hex": "#B55B6E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-460-scaled.jpg?v=1784143205"
+      }
+    ]
   },
   {
     "id": "SUB_d5279082d4c84c64bfaaa20b91646f1f",
@@ -9416,7 +13700,64 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 5200,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSwxuXXoOAcZasK6USY0ucyLTW-qRvikfTHyNIzDC5phw4kB6yq"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/p9-msb220.jpg?v=1796590954",
+    "shades": [
+      {
+        "name": "Tono 01",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/engol-ms-b220-01.jpg?v=1795768731"
+      },
+      {
+        "name": "Tono 02",
+        "hex": "#DB939D",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/engol-ms-b220-02.jpg?v=1795768731"
+      },
+      {
+        "name": "Tono 03",
+        "hex": "#CF7C89",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/engol-ms-b220-03.jpg?v=1795768731"
+      },
+      {
+        "name": "Tono 04",
+        "hex": "#C9636E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/engol-ms-b220-04.jpg?v=1795768731"
+      },
+      {
+        "name": "Tono 05",
+        "hex": "#BA4454",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/engol-ms-b220-05.jpg?v=1795768731"
+      },
+      {
+        "name": "Tono 06",
+        "hex": "#A63044",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/engol-ms-b220-06.jpg?v=1795768731"
+      },
+      {
+        "name": "Tono 07",
+        "hex": "#8B263F",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/engol-ms-b220-07.jpg?v=1795768731"
+      },
+      {
+        "name": "Tono 08",
+        "hex": "#7C4B42",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/engol-ms-b220-08.jpg?v=1795768731"
+      },
+      {
+        "name": "Tono 09",
+        "hex": "#D98574",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/engol-ms-b220-09.jpg?v=1795768731"
+      },
+      {
+        "name": "Tono 10",
+        "hex": "#B55B6E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/engol-ms-b220-10.jpg?v=1795768731"
+      },
+      {
+        "name": "Tono 11",
+        "hex": "#B55B6E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/engol-ms-b220-11.jpg?v=1795768731"
+      }
+    ]
   },
   {
     "id": "SUB_57d8f4da5631473985d8d29fd0c91d4d",
@@ -9449,7 +13790,44 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 20500,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTE_mv6BO4suAzaIIpstDcDN4qDuX1QYRgVSpUoLvBmdh782H73"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/rubor_liquido_anik.jpg?v=1762000403",
+    "shades": [
+      {
+        "name": "01-Lily",
+        "hex": "#F4B4C2",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/RUBOR_LIQUIDO_TONO_1_1000X1000_92f4c77f-09cd-4b99-a0d6-22ae8e3bf9e9.jpg?v=1761054652"
+      },
+      {
+        "name": "02-Ellie",
+        "hex": "#EB96AA",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/2_dfc4cbba-5bfa-472c-a7e3-cff62c2b653a.jpg?v=1761054652"
+      },
+      {
+        "name": "03-Zoe",
+        "hex": "#E58A82",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/RUBOR_LIQUIDO_TONO_3_1000X1000_884682bd-fbc0-49b4-8043-f29e398a9c78.jpg?v=1761054652"
+      },
+      {
+        "name": "04-Rose",
+        "hex": "#E57997",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/RUBOR_LIQUIDO_TONO_4_1000X1000_fdf14b12-6d9b-4e3d-9ca5-ac8ebc534650.jpg?v=1761054652"
+      },
+      {
+        "name": "05-Pink Crush",
+        "hex": "#CC6E68",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/RUBOR_LIQUIDO_05_1000X1000_05cc79c6-0116-4736-995a-626f64b2760f.jpg?v=1761054652"
+      },
+      {
+        "name": "06-Martini",
+        "hex": "#B2526B",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/RUBOR_LIQUIDO_06_1000X1000_f4f06f1d-0d52-47cc-bd9a-8af55a7e2ce2.jpg?v=1761054652"
+      },
+      {
+        "name": "07-Sangria",
+        "hex": "#9E4259",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/1_05b00889-8a57-4e97-95c6-0b59afc14822.jpg?v=1761054652"
+      }
+    ]
   },
   {
     "id": "SUB_70bbdcfd64c240bba9c387d2ae8b09d5",
@@ -9460,7 +13838,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 7800,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTg8oKkAW55rBDLHPwFXKxS_W04oUl48_h_HFVmc_-8zaLJjIsP"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/WhatsAppImage2026-07-03at4.09.25PM.jpg?v=1783113010"
   },
   {
     "id": "SUB_b0985f70f0d64b94aa4431b501248591",
@@ -9471,7 +13849,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 5000,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTySt1zGO-DwD4U5eTUazTZd5Gq6Vo0dB_KbA&s"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/O1CN01S1gTCe29ziVbCcrRu__3023378139-0-cib.jpg?v=1741048107"
   },
   {
     "id": "SUB_cceb4a910ca14142a3a6ec19563c1119",
@@ -9482,7 +13860,59 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 9700,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://beta1.cruzverde.com.co/on/demandware.static/-/Sites-masterCatalog_Colombia/default/dwe78bb814/images/large/564964_1_POLVO_COMPACTO_SIN_ESPEJO_SAMY___02_BEIGE.jpg"
+    "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/156425/190001-1.jpg?v=639192266111230000",
+    "shades": [
+      {
+        "name": "01. Natural",
+        "hex": "#E1BA96",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/156425/190001-1.jpg?v=639192266111230000"
+      },
+      {
+        "name": "02.Beige",
+        "hex": "#D7AB86",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/156426/190002-1.jpg?v=639192266111400000"
+      },
+      {
+        "name": "03. Arena",
+        "hex": "#E5BF9E",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/156427/190003-1.jpg?v=639192266111870000"
+      },
+      {
+        "name": "04. Almendra",
+        "hex": "#CFA074",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/156428/190004-1.jpg?v=639192266112330000"
+      },
+      {
+        "name": "05. Aceituna",
+        "hex": "#CD996F",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/156429/190005-1.jpg?v=639192266112470000"
+      },
+      {
+        "name": "06. Canela",
+        "hex": "#AF7049",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/156430/190006-1.jpg?v=639192266112630000"
+      },
+      {
+        "name": "07. Tostado",
+        "hex": "#A86D45",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/156431/190007-1.jpg?v=639192266112800000"
+      },
+      {
+        "name": "08. Moka",
+        "hex": "#653D2D",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/156432/190008-1.jpg?v=639192266112930000"
+      },
+      {
+        "name": "09. Ébano",
+        "hex": "#231E20",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/156433/190009-1.jpg?v=639192266113100000"
+      },
+      {
+        "name": "10. Ámbar",
+        "hex": "#522D1A",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/156434/190010-1.jpg?v=639192266113270000"
+      }
+    ]
   },
   {
     "id": "SUB_57b86e646eb6461e932f912741b07dbe",
@@ -9493,7 +13923,39 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 3000,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTy7a3_weBidzgq3U_a_abWgBbJFU_F2EylJQ&s"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/LapizdelabiosconsacapuntasSamy_2.jpg?v=1770323780",
+    "shades": [
+      {
+        "name": "Cereza",
+        "hex": "#BF2D42",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Lapiz-de-labios-con-sacapuntas-Samy-Cereza.jpg?v=1770323780"
+      },
+      {
+        "name": "Carmín",
+        "hex": "#DB939D",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Lapiz-de-labios-con-sacapuntas-Samy-Carmin.jpg?v=1770323780"
+      },
+      {
+        "name": "Palo de Rosa",
+        "hex": "#C67E90",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Lapiz-de-labios-con-sacapuntas-Samy-Palo-de-Rosa.jpg?v=1770323780"
+      },
+      {
+        "name": "Salmón",
+        "hex": "#E46D65",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Lapiz-de-labios-con-sacapuntas-Samy-Salmon.jpg?v=1770323780"
+      },
+      {
+        "name": "Canela",
+        "hex": "#AF7049",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Lapiz-de-labios-con-sacapuntas-Samy-Canela.jpg?v=1770323780"
+      },
+      {
+        "name": "Late",
+        "hex": "#916147",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Lapiz-de-labios-con-sacapuntas-Samy-Late.jpg?v=1770323780"
+      }
+    ]
   },
   {
     "id": "SUB_b770d5dc786646d2b7bf2903111550d8",
@@ -9504,7 +13966,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 21700,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://samycosmetics.vtexassets.com/arquivos/ids/156369-300-300?v=639192266092270000&width=300&height=300&aspect=true"
+    "imageUrl": "https://samycosmetics.vtexassets.com/arquivos/ids/156369-300-300?v=639192266092270000&width=1000&height=300&aspect=true"
   },
   {
     "id": "SUB_ca31fb77e164409682260f77f5974cb7",
@@ -9515,7 +13977,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 25600,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-Dbje4in3lXAEt9MT_Hu1U2_KZVpXcJQG-JzZfKFZFpCotl1arpU0u_C5GBA"
+    "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/159036/PALETA-DE-CONTORNO-TAPA.jpg?v=639192266093070000"
   },
   {
     "id": "SUB_372bce2a23a94cb8b49a02d9742ab6e6",
@@ -9526,7 +13988,29 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 13600,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTe6ldhurxSLmoV-iWxtgUlIb8mZCls44A-u2CZj6Xb0RssZB1y"
+    "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/159593/Lip-tint-01-Blood-kiss.jpg?v=639256895245500000",
+    "shades": [
+      {
+        "name": "01. Blood Kiss",
+        "hex": "#7E2640",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/159593/Lip-tint-01-Blood-kiss.jpg?v=639256895245500000"
+      },
+      {
+        "name": "02. Passion Kiss",
+        "hex": "#BF2D42",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/159594/Lip-tint-02-Passion-kiss.jpg?v=639256895247400000"
+      },
+      {
+        "name": "03. Eternal Kiss",
+        "hex": "#C67E90",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/159595/Lip-tint-03-Eternal-kiss.jpg?v=639256895247870000"
+      },
+      {
+        "name": "04. Honey Kiss",
+        "hex": "#CFA074",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/159597/Lip tint tapa de lado Cafe.jpg?v=639256895249100000"
+      }
+    ]
   },
   {
     "id": "SUB_a4dfb07c93504a1eaac3de57d412c2a3",
@@ -9548,7 +14032,19 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 12400,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzWJ2v_0mH_cnjNOQGOWZulUKaioP-UArEdQ&s"
+    "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158755/Contorno-en-barra--1.jpg?v=639192266366600000",
+    "shades": [
+      {
+        "name": "01.Brave",
+        "hex": "#A58A72",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158755/Contorno-en-barra--1.jpg?v=639192266366600000"
+      },
+      {
+        "name": "02.Fierce",
+        "hex": "#241D1C",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158756/Contorno-en-barra--2.jpg?v=639192266366730000"
+      }
+    ]
   },
   {
     "id": "SUB_29626d6be86043ccab7ef87e2a29c0c7",
@@ -9559,7 +14055,29 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 12000,
     "category": "eyes",
     "outOfStock": false,
-    "imageUrl": "https://beta1.cruzverde.com.co/on/demandware.static/-/Sites-masterCatalog_Colombia/default/dwb82e45d0/images/large/293570_3_PESTANINA_MASCARA_3D_SAMY___04__NEGRA.jpg"
+    "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/156393/052001-1.png?v=639222379459100000",
+    "shades": [
+      {
+        "name": "01. Azul",
+        "hex": "#4C8EC4",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/156393/052001-1.png?v=639222379459100000"
+      },
+      {
+        "name": "02. Café",
+        "hex": "#653D2D",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/156394/052002-1.jpg?v=639222379460500000"
+      },
+      {
+        "name": "03. Transparente",
+        "hex": "#F4EFF2",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/156395/052003-1.png?v=639222379461430000"
+      },
+      {
+        "name": "04. Negra",
+        "hex": "#4B7D6B",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/157769/PESTAÑINA-3D_Mesa-de-trabajo-1-copia.jpg?v=639222379462700000"
+      }
+    ]
   },
   {
     "id": "SUB_e071c159a2bf46818de8f1801dc8fb88",
@@ -9570,7 +14088,29 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 12900,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://cocopinkstore.com/cdn/shop/files/PolvotranslucidomatteTouchSamy8gr_1.jpg?v=1771014739&width=416"
+    "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158549/POLVO-SUELTO--GLOWY-FILTER-EFFECT-1200-x-1200-.jpg?v=639192266363530000",
+    "shades": [
+      {
+        "name": "01. Celestial",
+        "hex": "#F5E0CE",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158187/ILUMINADOR-SUELTO--01-CELESTIAL.jpg.jpg?v=639192266307630000"
+      },
+      {
+        "name": "02. Golden Hour",
+        "hex": "#CFA074",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158190/ILUMINADOR-SUELTO--02-GOLDEN-HOUR.jpg.jpg?v=639192266309570000"
+      },
+      {
+        "name": "03. Quartz Dream",
+        "hex": "#A86D45",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158193/ILUMINADOR-SUELTO--03-QUARTZ-DREAM.jpg.jpg?v=639192266310970000"
+      },
+      {
+        "name": "04. Love Potion",
+        "hex": "#BF2D42",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158196/ILUMINADOR-SUELTO--04-LOVE-POTION.jpg.jpg?v=639192266313000000"
+      }
+    ]
   },
   {
     "id": "SUB_917783d79aef46ee980ebc9ade882e41",
@@ -9603,7 +14143,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 18600,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRuxYUDwKNns5AJSSW05mCAIJoWhAM9EE6-a-UmmDkmggffI4yK"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/ABIERTO_3_5b2cc18b-1f0c-4340-b200-f7e774a47556.webp?v=1794591024"
   },
   {
     "id": "SUB_d730b9d407234239842ee2cb6403db13",
@@ -9614,7 +14154,24 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 14100,
     "category": "eyes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRfL0UWseBzKLg1auy-scTMZW3z6urZpedmbFyQJIGznxoESRRL"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/cadena-fe-24.png?v=1788322383",
+    "shades": [
+      {
+        "name": "Melu #1",
+        "hex": "#2A2326",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/gelti4.png?v=1785450318"
+      },
+      {
+        "name": "Melu #2",
+        "hex": "#526B8C",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/gelti5.png?v=1785450321"
+      },
+      {
+        "name": "Melu #3",
+        "hex": "#4B7D6B",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/gelti3-1.png?v=1785450313"
+      }
+    ]
   },
   {
     "id": "SUB_c13ff3d27f9e4f709f58714420d78ebf",
@@ -9658,7 +14215,29 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 16000,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_799497-MCO79679074669_092024-O.webp"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/FEVER.webp?v=1785951123",
+    "shades": [
+      {
+        "name": "En Crema Linea Rosa Fever",
+        "hex": "#ECD0B5",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/FEVER.webp?v=1785951123"
+      },
+      {
+        "name": "En Crema Linea Rosa Lonely",
+        "hex": "#DB939D",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/LONELY.webp?v=1785951137"
+      },
+      {
+        "name": "En Crema Linea Rosa Memories",
+        "hex": "#CF7C89",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/MEMORIES.webp?v=1785951152"
+      },
+      {
+        "name": "En Crema Linea Rosa Cold",
+        "hex": "#C9636E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/COLD.webp?v=1785951165"
+      }
+    ]
   },
   {
     "id": "SUB_891c843484554bc88f7b6538d11aee68",
@@ -9669,7 +14248,24 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 17000,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSp_XSKqFMvaExXpBTjIxll98e8-Rz9Ml9M8_tF4LhmwXnWeMuFRdxAVxEbnu0"
+    "imageUrl": "https://cosmeticosraquel.co/wp-content/uploads/2020/08/Polvo-Suelto-Minerals.jpg",
+    "shades": [
+      {
+        "name": "Banana",
+        "hex": "#F3DB8E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/POLVO-SUELTO-MINERALS_1traslucido_720x_c6687e9f-63d2-40d8-b191-67399d65aa4a.webp?v=1735080651"
+      },
+      {
+        "name": "Miel",
+        "hex": "#CFA074",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/polvo-suelto-raquel-tono-2-miel.jpg?v=1735080654"
+      },
+      {
+        "name": "Translucido",
+        "hex": "#F3E5D8",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/Polvo-Suelto-Minerals.jpg?v=1735080546"
+      }
+    ]
   },
   {
     "id": "SUB_d008e21109184d47bba123f25dc72356",
@@ -9680,7 +14276,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 20800,
     "category": "palettes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiihiO83EKlhbCREeywlQclYP5EDPtC2n0jPA2ss8gpFCg1ia1"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/p_9a939af3-4036-44bf-8e9f-1f53d7d1b5dd.jpg?v=1795707918"
   },
   {
     "id": "SUB_29b06bfc00b346c296de9493c832cd3e",
@@ -9691,7 +14287,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 11000,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmJX3v9jb1gcEeP-6EjLjXJwuwv6i8MF0gUA&s"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/CorrectorHZExtraCuteenfondoluminoso.png?v=1796053276"
   },
   {
     "id": "SUB_9013bf7279024aa396c6e46d7c9155a4",
@@ -9702,7 +14298,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 11000,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRosNtc_WsPXDOLZ6-aIb-6gGBH9pwOfyNQvg&s"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/CatalogodeiluminadoresHIZIS.png?v=1792615342"
   },
   {
     "id": "SUB_353465f195344c7bab2f02e69fd2b388",
@@ -9713,7 +14309,19 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 7200,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmlVll5unG1VS8-u4NjtxC--2CeuPx9FfYmNr8H0bdZJzEg1gc"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/WhatsAppImage2026-06-17at4.06.27PM.jpg?v=1781791377",
+    "shades": [
+      {
+        "name": "Cherry",
+        "hex": "#BF2D42",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/p_ccb9af0c-0e64-4221-9bdf-b2cb7f42e775.jpg?v=1795708041"
+      },
+      {
+        "name": "Crystal",
+        "hex": "#F4EFF2",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/brillo-labial-hi-zis-crystal.png?v=1795767694"
+      }
+    ]
   },
   {
     "id": "SUB_992770e23cdd47bba6aa3e39f7beac90",
@@ -9724,7 +14332,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 6500,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTQAepRlv191PaY4lHThGNZebYQjNC0dme7RqPwhWZ0K1HiTxA"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/Productosalineadosenestudioblanco-4.png?v=1796663646"
   },
   {
     "id": "SUB_6d65bc9c56f74fadad493402f52feebc",
@@ -9746,7 +14354,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 13000,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWN9PDiqF6Cxx2q99Pidt0ShSztK5J4XxSKw&s"
+    "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/05/136eb168-25f3-4d10-868b-1f4d9d68.png"
   },
   {
     "id": "SUB_09da0e08d62f4114919459a2c355a123",
@@ -9757,7 +14365,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 15600,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjN7JAEoqgZN275oc8C5ASAYVYQJWrX2s0vQ&s"
+    "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/05/92f29bc9-5ba3-4bbb-816e-2cb32ee4.png"
   },
   {
     "id": "SUB_008ab38810a24bdcafc63215282b49ed",
@@ -9779,7 +14387,29 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 25000,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkZsGSCJlyKBu7Poyb3NQk9rtKx-GB8wtKiUnVtm0AIINEdQLy"
+    "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/01/9b654203-0de2-4e13-9075-974b638f.png",
+    "shades": [
+      {
+        "name": "Tono Shine Sis Blue Hizis",
+        "hex": "#4C8EC4",
+        "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/01/9b654203-0de2-4e13-9075-974b638f.png"
+      },
+      {
+        "name": "Tono Soft Pink Hizis",
+        "hex": "#F1B2C2",
+        "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/01/9b654203-0de2-4e13-9075-974b638f.png"
+      },
+      {
+        "name": "Tono Soul Made Hizis",
+        "hex": "#A86D45",
+        "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/01/9b654203-0de2-4e13-9075-974b638f.png"
+      },
+      {
+        "name": "Tono Twins Nude Hizis",
+        "hex": "#D7AB86",
+        "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/01/9b654203-0de2-4e13-9075-974b638f.png"
+      }
+    ]
   },
   {
     "id": "SUB_69a67243b5d04579bca3b48377beb667",
@@ -9801,7 +14431,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 16300,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQu0-mvjMfnGwkqObY1dNrRxyjr1Dovpa960jeHE7NTk8_zM3-y"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/p_e6459391-7ace-4d68-8ff5-7656dac55290.jpg?v=1795625814"
   },
   {
     "id": "SUB_768191c63d5d40c7b8f011074e131db9",
@@ -9834,6 +14464,93 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 9100,
     "category": "eyes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQl0qxxKlZ-mS45IgDHso_bc0BZUdv7P5kyJcvQ4CFsbD3iY4THY04oT6oYDNA"
+    "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158180/Lapiz-Delineador-con-Sacapuntas-Late-CABERNET.jpg.jpg?v=639221590134100000",
+    "shades": [
+      {
+        "name": "02. Cabernet",
+        "hex": "#7E2640",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158180/Lapiz-Delineador-con-Sacapuntas-Late-CABERNET.jpg.jpg?v=639221590134100000"
+      },
+      {
+        "name": "03. Café 02",
+        "hex": "#653D2D",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158179/Lapiz-Delineador-con-Sacapuntas-Late-CAFE-02-.jpg.jpg?v=639221590135000000"
+      },
+      {
+        "name": "04. Choco Mate",
+        "hex": "#9E6B7E",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158178/Lapiz-Delineador-con-Sacapuntas-Late-CHOCO-MATE.jpg.jpg?v=639221590135500000"
+      },
+      {
+        "name": "06. Negro",
+        "hex": "#231E20",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158177/Lapiz-Delineador-con-Sacapuntas-Late-NEGRO.jpg.jpg?v=639221590136100000"
+      },
+      {
+        "name": "07. Tabaco",
+        "hex": "#526B8C",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158176/Lapiz-Delineador-con-Sacapuntas-Late-TABACO.jpg.jpg?v=639221590136730000"
+      },
+      {
+        "name": "08. Terracota",
+        "hex": "#AF7049",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158175/Lapiz-Delineador-con-Sacapuntas-Late-TERRACOTA.jpg.jpg?v=639221590137200000"
+      },
+      {
+        "name": "09. Plata",
+        "hex": "#C2C7CE",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158174/Lapiz-Delineador-con-Sacapuntas-Late-PLATA.jpg.jpg?v=639221590137500000"
+      },
+      {
+        "name": "17. Índigo",
+        "hex": "#4C8EC4",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158173/Lapiz-Delineador-con-Sacapuntas-Late-INDIGO.jpg.jpg?v=639221590137830000"
+      },
+      {
+        "name": "19. Cereza",
+        "hex": "#BF2D42",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158172/Lapiz-Delineador-con-Sacapuntas-Late-CEREZA.jpg.jpg?v=639221590138000000"
+      },
+      {
+        "name": "20. Carmín",
+        "hex": "#69493C",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158171/Lapiz-Delineador-con-Sacapuntas-Late-CARMIN.jpg.jpg?v=639221590138300000"
+      },
+      {
+        "name": "23. Carmesí",
+        "hex": "#BF2D42",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158170/Lapiz-Delineador-con-Sacapuntas-Late-CARMESI.jpg.jpg?v=639221590138730000"
+      },
+      {
+        "name": "24. Palo De Rosa",
+        "hex": "#C67E90",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158169/Lapiz-Delineador-con-Sacapuntas-Late-PALO-DE-ROSA.jpg.jpg?v=639221590139030000"
+      },
+      {
+        "name": "01. Blanco",
+        "hex": "#F9F8F6",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158181/Lapiz-Delineador-con-Sacapuntas-Late-BLANCO-----.jpg.jpg?v=639221590139970000"
+      },
+      {
+        "name": "29. Beige",
+        "hex": "#D7AB86",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158203/LAPIZ-CON-SACAPUNTAS-BEIGE.jpg.jpg?v=639221590140400000"
+      },
+      {
+        "name": "30. Salmón",
+        "hex": "#E46D65",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158205/LAPIZ-CON-SACAPUNTAS-SALMON.jpg.jpg?v=639221590140830000"
+      },
+      {
+        "name": "31.Canela",
+        "hex": "#4B7D6B",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158206/LAPIZ-CON-SACAPUNTAS-CANELA.jpg.jpg?v=639221590141170000"
+      },
+      {
+        "name": "32. Late",
+        "hex": "#916147",
+        "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158207/LAPIZ-CON-SACAPUNTA-LATE.jpg.jpg?v=639221590141470000"
+      }
+    ]
   }
 ];

@@ -29,6 +29,19 @@ export const formatCOP = (num) => {
   return '$ ' + Math.round(Number(num) || 0).toLocaleString('es-CO');
 };
 
+export function makeCartKey(productId, shadeName = '') {
+  return shadeName ? `${productId}::${shadeName}` : productId;
+}
+
+export function parseCartKey(cartKey) {
+  const idx = String(cartKey).indexOf('::');
+  if (idx === -1) return { productId: cartKey, shadeName: '' };
+  return {
+    productId: cartKey.slice(0, idx),
+    shadeName: cartKey.slice(idx + 2)
+  };
+}
+
 export default function CartDrawer({
   isOpen,
   onClose,
@@ -53,11 +66,16 @@ export default function CartDrawer({
   if (!isOpen) return null;
 
   const cartEntries = Object.entries(cart)
-    .filter(([id, qty]) => qty > 0 && productsById[id])
-    .map(([id, qty]) => ({
-      product: productsById[id],
-      qty
-    }));
+    .map(([cartKey, qty]) => {
+      const { productId, shadeName } = parseCartKey(cartKey);
+      const product = productsById[productId];
+      if (!product || qty <= 0) return null;
+      const shadeObj = shadeName
+        ? (product.shades || []).find((s) => s.name === shadeName) || { name: shadeName, hex: '#c48b9f', imageUrl: '' }
+        : null;
+      return { cartKey, product, shadeObj, qty };
+    })
+    .filter(Boolean);
 
   const totalAmount = cartEntries.reduce((acc, { product, qty }) => acc + product.price * qty, 0);
   const totalItems = cartEntries.reduce((acc, { qty }) => acc + qty, 0);
@@ -78,9 +96,10 @@ export default function CartDrawer({
       'Hola, quiero realizar el siguiente pedido en Attréa (Bogotá):',
       ''
     ];
-    cartEntries.forEach(({ product, qty }) => {
-      const brandTxt = product.brand && product.brand !== 'Varios' ? ` (${product.brand})` : '';
-      lines.push(`• ${qty}x *${product.name}*${brandTxt} — ${formatCOP(product.price * qty)}`);
+    cartEntries.forEach(({ product, shadeObj, qty }) => {
+      const brandTxt = product.brand && product.brand !== 'Varios' && product.brand !== 'OTROS' ? ` (${product.brand})` : '';
+      const shadeTxt = shadeObj ? ` [Tono: ${shadeObj.name}]` : '';
+      lines.push(`• ${qty}x *${product.name}*${brandTxt}${shadeTxt} — ${formatCOP(product.price * qty)}`);
     });
     lines.push('');
     lines.push(`*Total estimado:* ${formatCOP(totalAmount)} (${totalItems} productos)`);
@@ -88,7 +107,7 @@ export default function CartDrawer({
     lines.push(`*Método de pago:* ${paymentMethod}`);
     lines.push(`*Ciudad:* Bogotá`);
     lines.push('');
-    lines.push('Quedo atenta para confirmar disponibilidad y acordar los tonos.');
+    lines.push('Quedo atenta para confirmar disponibilidad y entrega en Bogotá.');
     return lines.join('\n');
   };
 
@@ -143,7 +162,7 @@ export default function CartDrawer({
           </span>
           <span style={{ display: 'inline-flex', alignItems: 'center', gap: 4, fontSize: 11, color: 'var(--text-muted)' }}>
             <Sparkles size={12} color="var(--secondary)" />
-            Tonos por WhatsApp
+            Confirmación por WhatsApp
           </span>
         </div>
 
@@ -155,25 +174,34 @@ export default function CartDrawer({
                 Tu bolsa está vacía
               </strong>
               <p style={{ margin: 0, fontSize: 13 }}>
-                Selecciona tus productos del catálogo para enviar tu pedido por WhatsApp en Bogotá.
+                Selecciona tus productos y tonos favoritos del catálogo para enviar tu pedido por WhatsApp en Bogotá.
               </p>
             </div>
           ) : (
-            cartEntries.map(({ product, qty }) => (
-              <div className="cart-row" key={product.id}>
-                <img src={getProductImage(product)} alt={product.name} loading="lazy" />
+            cartEntries.map(({ cartKey, product, shadeObj, qty }) => (
+              <div className="cart-row" key={cartKey}>
+                <img src={getProductImage(product, shadeObj)} alt={product.name} loading="lazy" />
                 <div className="cart-row-info">
                   <div className="cart-row-title">{product.name}</div>
                   <div className="cart-row-sub">
                     {product.brand} · {formatCOP(product.price)} c/u
                   </div>
+                  {shadeObj && (
+                    <div className="cart-shade-pill">
+                      <span
+                        className="cart-shade-dot"
+                        style={{ backgroundColor: shadeObj.hex || '#c48b9f' }}
+                      />
+                      <span>Tono: {shadeObj.name}</span>
+                    </div>
+                  )}
                   <div className="cart-row-price">{formatCOP(product.price * qty)}</div>
                 </div>
                 <div style={{ display: 'flex', alignItems: 'center', gap: 4 }}>
                   <button
                     className="icon-close-btn"
                     style={{ width: 26, height: 26 }}
-                    onClick={() => onUpdateQty(product.id, qty - 1)}
+                    onClick={() => onUpdateQty(cartKey, qty - 1)}
                     type="button"
                     aria-label="Disminuir cantidad"
                   >
@@ -185,7 +213,7 @@ export default function CartDrawer({
                   <button
                     className="icon-close-btn"
                     style={{ width: 26, height: 26 }}
-                    onClick={() => onUpdateQty(product.id, qty + 1)}
+                    onClick={() => onUpdateQty(cartKey, qty + 1)}
                     type="button"
                     aria-label="Aumentar cantidad"
                   >
@@ -194,7 +222,7 @@ export default function CartDrawer({
                   <button
                     className="icon-close-btn"
                     style={{ width: 26, height: 26, color: 'var(--text-muted)' }}
-                    onClick={() => onUpdateQty(product.id, 0)}
+                    onClick={() => onUpdateQty(cartKey, 0)}
                     type="button"
                     title="Eliminar"
                     aria-label="Eliminar producto"

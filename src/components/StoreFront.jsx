@@ -19,7 +19,7 @@ import {
 } from 'lucide-react';
 import { CATEGORIES, CATEGORY_MAP, DEFAULT_WHATSAPP } from '../data/initialProducts';
 import { getProductImage } from '../lib/supabase';
-import CartDrawer, { formatCOP } from './CartDrawer';
+import CartDrawer, { formatCOP, makeCartKey, parseCartKey } from './CartDrawer';
 import QuickViewModal, { productHasShades } from './QuickViewModal';
 
 export default function StoreFront({
@@ -69,6 +69,11 @@ export default function StoreFront({
 
   const [isCartOpen, setIsCartOpen] = useState(false);
   const [quickViewItem, setQuickViewItem] = useState(null);
+  const [selectedShades, setSelectedShades] = useState({});
+
+  const handleSelectShade = (productId, shadeIndex) => {
+    setSelectedShades((prev) => ({ ...prev, [productId]: shadeIndex }));
+  };
 
   const productsById = useMemo(() => {
     const map = {};
@@ -101,19 +106,20 @@ export default function StoreFront({
     return counts;
   }, [products]);
 
-  const updateCartQty = (productId, nextQty) => {
+  const updateCartQty = (cartKey, nextQty) => {
     setCart((prev) => {
       const copy = { ...prev };
       if (nextQty <= 0) {
-        delete copy[productId];
+        delete copy[cartKey];
       } else {
-        copy[productId] = nextQty;
+        copy[cartKey] = nextQty;
       }
       localStorage.setItem('glam_cart_v1', JSON.stringify(copy));
       return copy;
     });
-    if (nextQty === 1 && !cart[productId]) {
-      showToast('Agregado a tu bolsa Attréa');
+    if (nextQty === 1 && !cart[cartKey]) {
+      const { shadeName } = parseCartKey(cartKey);
+      showToast(shadeName ? `Agregado tono "${shadeName}" a tu bolsa` : 'Agregado a tu bolsa Attréa');
     }
   };
 
@@ -146,7 +152,8 @@ export default function StoreFront({
       if (onlyAvailable && p.outOfStock) return false;
       if (onlyFavorites && !favorites[p.id]) return false;
       if (q) {
-        const haystack = `${p.name} ${p.brand} ${p.section} ${CATEGORY_MAP[p.category]?.label || ''}`.toLowerCase();
+        const shadeNames = (p.shades || []).map((s) => s.name).join(' ');
+        const haystack = `${p.name} ${p.brand} ${p.section} ${shadeNames} ${CATEGORY_MAP[p.category]?.label || ''}`.toLowerCase();
         if (!haystack.includes(q)) return false;
       }
       return true;
@@ -174,8 +181,9 @@ export default function StoreFront({
   const cartSummary = useMemo(() => {
     let totalQty = 0;
     let totalPrice = 0;
-    Object.entries(cart).forEach(([id, qty]) => {
-      const item = productsById[id];
+    Object.entries(cart).forEach(([cartKey, qty]) => {
+      const { productId } = parseCartKey(cartKey);
+      const item = productsById[productId];
       if (item && qty > 0) {
         totalQty += qty;
         totalPrice += item.price * qty;
@@ -226,18 +234,24 @@ export default function StoreFront({
     }
   };
 
-  const handleQuickProductWa = (product) => {
+  const handleQuickProductWa = (product, activeShade = null) => {
+    const shadeTxt = activeShade ? ` (Tono: ${activeShade.name})` : '';
     const msg = product.outOfStock
-      ? `Hola, vi *${product.name}* (${product.brand}) como Agotado en el catálogo de Attréa Bogotá. ¿Sabes cuándo vuelve a estar disponible?`
-      : `Hola, estoy en Bogotá y me interesa pedir de Attréa: *${product.name}* (${product.brand}) — ${formatCOP(product.price)}.`;
+      ? `Hola, vi *${product.name}* (${product.brand})${shadeTxt} como Agotado en el catálogo de Attréa Bogotá. ¿Sabes cuándo vuelve a estar disponible?`
+      : `Hola, estoy en Bogotá y me interesa pedir de Attréa: *${product.name}* (${product.brand})${shadeTxt} — ${formatCOP(product.price)}.`;
     window.open(`https://wa.me/${DEFAULT_WHATSAPP}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
   };
 
   const renderProductCard = (product) => {
-    const qty = cart[product.id] || 0;
+    const shades = Array.isArray(product.shades) ? product.shades : [];
+    const activeShadeIdx = shades.length > 0 ? Math.min(selectedShades[product.id] || 0, shades.length - 1) : 0;
+    const activeShade = shades.length > 0 ? shades[activeShadeIdx] : null;
+    const cartKey = makeCartKey(product.id, activeShade?.name || '');
+    const qty = cart[cartKey] || 0;
     const isFav = Boolean(favorites[product.id]);
     const catMeta = CATEGORY_MAP[product.category];
-    const hasShades = productHasShades(product);
+    const hasShadesHint = shades.length === 0 && productHasShades(product);
+    const activeImageSrc = getProductImage(product, activeShade);
 
     return (
       <article
@@ -245,7 +259,11 @@ export default function StoreFront({
         className={`product-card ${product.outOfStock ? 'out-of-stock' : ''}`}
       >
         <div className="card-media" onClick={() => setQuickViewItem(product)}>
-          <img src={getProductImage(product)} alt={product.name} loading="lazy" />
+          <img
+            src={activeImageSrc}
+            alt={activeShade ? `${product.name} - ${activeShade.name}` : product.name}
+            loading="lazy"
+          />
           {product.outOfStock ? (
             <span className="card-badge-out">Agotado</span>
           ) : (
@@ -274,9 +292,56 @@ export default function StoreFront({
             {product.name}
           </div>
 
+          {shades.length > 0 && (
+            <div className="card-shades-block">
+              <div className="card-shade-label" title={activeShade?.name}>
+                <span>Tono:</span> <strong>{activeShade?.name}</strong>
+              </div>
+              <div className="swatch-row">
+                {shades.slice(0, 7).map((shade, idx) => {
+                  const isActive = idx === activeShadeIdx;
+                  return (
+                    <button
+                      key={`${shade.name}-${idx}`}
+                      type="button"
+                      className={`swatch-dot ${isActive ? 'active' : ''}`}
+                      style={{ backgroundColor: shade.hex || '#c48b9f' }}
+                      title={shade.name}
+                      aria-label={`Seleccionar tono ${shade.name}`}
+                      aria-pressed={isActive}
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        handleSelectShade(product.id, idx);
+                      }}
+                    />
+                  );
+                })}
+                {shades.length > 7 && (
+                  <button
+                    type="button"
+                    className="swatch-more-btn"
+                    title={`Ver todos los ${shades.length} tonos`}
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      setQuickViewItem(product);
+                    }}
+                  >
+                    +{shades.length - 7}
+                  </button>
+                )}
+              </div>
+            </div>
+          )}
+
           <div className="card-price-row">
             <span className="card-price">{formatCOP(product.price)}</span>
-            {hasShades && <span className="card-tone-hint">Tonos por WA</span>}
+            {shades.length > 0 ? (
+              <span className="card-tone-hint">
+                {shades.length} {shades.length === 1 ? 'tono' : 'tonos'}
+              </span>
+            ) : (
+              hasShadesHint && <span className="card-tone-hint">Tonos por WA</span>
+            )}
           </div>
 
           <div className="card-actions">
@@ -286,11 +351,11 @@ export default function StoreFront({
               </button>
             ) : qty > 0 ? (
               <div className="qty-control">
-                <button type="button" onClick={() => updateCartQty(product.id, qty - 1)}>
+                <button type="button" onClick={() => updateCartQty(cartKey, qty - 1)}>
                   −
                 </button>
                 <span>{qty} en bolsa</span>
-                <button type="button" onClick={() => updateCartQty(product.id, qty + 1)}>
+                <button type="button" onClick={() => updateCartQty(cartKey, qty + 1)}>
                   +
                 </button>
               </div>
@@ -298,7 +363,7 @@ export default function StoreFront({
               <button
                 className="btn-add-bag"
                 type="button"
-                onClick={() => updateCartQty(product.id, 1)}
+                onClick={() => updateCartQty(cartKey, 1)}
               >
                 <ShoppingBag size={13} /> Agregar
               </button>
@@ -307,7 +372,7 @@ export default function StoreFront({
             <button
               className="btn-direct-wa"
               type="button"
-              onClick={() => handleQuickProductWa(product)}
+              onClick={() => handleQuickProductWa(product, activeShade)}
               title="Consultar o pedir directo por WhatsApp"
               aria-label="Pedir por WhatsApp"
             >
@@ -786,8 +851,10 @@ export default function StoreFront({
       {/* Quick View Modal */}
       <QuickViewModal
         product={quickViewItem}
+        selectedShadeIndex={quickViewItem ? selectedShades[quickViewItem.id] || 0 : 0}
+        onSelectShade={handleSelectShade}
         onClose={() => setQuickViewItem(null)}
-        qtyInCart={quickViewItem ? cart[quickViewItem.id] || 0 : 0}
+        cart={cart}
         onUpdateQty={updateCartQty}
         isFav={quickViewItem ? Boolean(favorites[quickViewItem.id]) : false}
         onToggleFav={toggleFavorite}

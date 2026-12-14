@@ -2,10 +2,15 @@ import React, { useEffect } from 'react';
 import { X, ShoppingBag, Heart, MessageCircle, Sparkles, Plus, Minus } from 'lucide-react';
 import { getProductImage } from '../lib/supabase';
 import { CATEGORY_MAP, DEFAULT_WHATSAPP } from '../data/initialProducts';
-import { formatCOP } from './CartDrawer';
+import { formatCOP, makeCartKey } from './CartDrawer';
 
 export function productHasShades(product) {
+  if (Array.isArray(product.shades) && product.shades.length > 0) return true;
+  if (['skincare', 'body', 'accessories'].includes(product.category)) return false;
   const n = (product.name || '').toLowerCase();
+  if (/gel fijador de cejas|gel de cejas|fijador de cejas|fijador cejas|sin color|transparente/.test(n)) {
+    return false;
+  }
   return /base|corrector|polvo|rubor|blush|labial|lip|gloss|tinta|sombra|delineador|lápiz|lapiz|ceja|contorno|iluminador|bronzer|paleta|color|tono/.test(
     n
   );
@@ -13,8 +18,10 @@ export function productHasShades(product) {
 
 export default function QuickViewModal({
   product,
+  selectedShadeIndex = 0,
+  onSelectShade,
   onClose,
-  qtyInCart,
+  cart,
   onUpdateQty,
   isFav,
   onToggleFav
@@ -31,12 +38,18 @@ export default function QuickViewModal({
   if (!product) return null;
 
   const catInfo = CATEGORY_MAP[product.category];
-  const hasShades = productHasShades(product);
+  const shades = Array.isArray(product.shades) ? product.shades : [];
+  const activeShade = shades.length > 0 ? shades[Math.min(selectedShadeIndex, shades.length - 1)] : null;
+  const hasShadesHint = shades.length === 0 && productHasShades(product);
+
+  const cartKey = makeCartKey(product.id, activeShade?.name || '');
+  const qtyInCart = cart[cartKey] || 0;
 
   const handleDirectWhatsApp = () => {
+    const shadeTxt = activeShade ? ` (Tono: ${activeShade.name})` : '';
     const msg = product.outOfStock
-      ? `Hola, vi *${product.name}* (${product.brand}) en el catálogo de Attréa Bogotá como Agotado. ¿Sabes cuándo vuelve a llegar?`
-      : `Hola, estoy en Bogotá y quiero pedir en Attréa: *${product.name}* (${product.brand}) — ${formatCOP(product.price)}.`;
+      ? `Hola, vi *${product.name}* (${product.brand})${shadeTxt} en el catálogo de Attréa Bogotá como Agotado. ¿Sabes cuándo vuelve a llegar?`
+      : `Hola, estoy en Bogotá y quiero pedir en Attréa: *${product.name}* (${product.brand})${shadeTxt} — ${formatCOP(product.price)}.`;
     window.open(`https://wa.me/${DEFAULT_WHATSAPP}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
   };
 
@@ -60,7 +73,20 @@ export default function QuickViewModal({
         </button>
 
         <div className="quickview-media">
-          <img src={getProductImage(product)} alt={product.name} />
+          <img
+            key={getProductImage(product, activeShade)}
+            src={getProductImage(product, activeShade)}
+            alt={activeShade ? `${product.name} - ${activeShade.name}` : product.name}
+          />
+          {activeShade && (
+            <div className="quickview-shade-overlay">
+              <span
+                className="swatch-dot-mini"
+                style={{ backgroundColor: activeShade.hex || '#c48b9f' }}
+              />
+              <span>{activeShade.name}</span>
+            </div>
+          )}
         </div>
 
         <div className="quickview-details">
@@ -91,7 +117,34 @@ export default function QuickViewModal({
             {product.outOfStock ? 'Actualmente agotado' : 'Disponible para entrega en Bogotá'}
           </div>
 
-          {hasShades && (
+          {/* Interactive Shade Selector Circles */}
+          {shades.length > 0 && (
+            <div className="qv-shades-section">
+              <div className="qv-shades-header">
+                <span>Tono seleccionado:</span>
+                <strong>{activeShade?.name}</strong>
+              </div>
+              <div className="qv-swatch-grid">
+                {shades.map((shade, idx) => {
+                  const isActive = idx === selectedShadeIndex;
+                  return (
+                    <button
+                      key={`${shade.name}-${idx}`}
+                      type="button"
+                      className={`swatch-dot swatch-dot-lg ${isActive ? 'active' : ''}`}
+                      style={{ backgroundColor: shade.hex || '#c48b9f' }}
+                      title={shade.name}
+                      aria-label={`Seleccionar tono ${shade.name}`}
+                      aria-pressed={isActive}
+                      onClick={() => onSelectShade(product.id, idx)}
+                    />
+                  );
+                })}
+              </div>
+            </div>
+          )}
+
+          {hasShadesHint && (
             <div
               style={{
                 background: 'var(--bg)',
@@ -119,11 +172,13 @@ export default function QuickViewModal({
             {!product.outOfStock && (
               qtyInCart > 0 ? (
                 <div className="qty-control" style={{ padding: 4 }}>
-                  <button type="button" onClick={() => onUpdateQty(product.id, qtyInCart - 1)}>
+                  <button type="button" onClick={() => onUpdateQty(cartKey, qtyInCart - 1)}>
                     <Minus size={14} />
                   </button>
-                  <span style={{ fontSize: 13 }}>{qtyInCart} en tu bolsa</span>
-                  <button type="button" onClick={() => onUpdateQty(product.id, qtyInCart + 1)}>
+                  <span style={{ fontSize: 13 }}>
+                    {qtyInCart} en bolsa{activeShade ? ` (${activeShade.name})` : ''}
+                  </span>
+                  <button type="button" onClick={() => onUpdateQty(cartKey, qtyInCart + 1)}>
                     <Plus size={14} />
                   </button>
                 </div>
@@ -131,11 +186,11 @@ export default function QuickViewModal({
                 <button
                   className="btn-add-bag"
                   style={{ padding: '11px 16px', fontSize: 12.5 }}
-                  onClick={() => onUpdateQty(product.id, 1)}
+                  onClick={() => onUpdateQty(cartKey, 1)}
                   type="button"
                 >
                   <ShoppingBag size={15} />
-                  Agregar a mi bolsa
+                  {activeShade ? `Agregar tono "${activeShade.name}"` : 'Agregar a mi bolsa'}
                 </button>
               )
             )}

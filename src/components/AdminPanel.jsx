@@ -137,13 +137,17 @@ export default function AdminPanel({
       category: 'lips',
       price: 20000,
       outOfStock: false,
-      imageUrl: ''
+      imageUrl: '',
+      shades: []
     });
   };
 
   const openEditModal = (product) => {
     setIsCreatingNew(false);
-    setEditingItem({ ...product });
+    setEditingItem({
+      ...product,
+      shades: Array.isArray(product.shades) ? product.shades.map((s) => ({ ...s })) : []
+    });
   };
 
   const handleSaveModal = async (e) => {
@@ -153,12 +157,22 @@ export default function AdminPanel({
       return;
     }
     try {
+      const cleanShades = Array.isArray(editingItem.shades)
+        ? editingItem.shades
+            .filter((s) => s.name && s.name.trim())
+            .map((s) => ({
+              name: s.name.trim(),
+              hex: s.hex || '#c48b9f',
+              imageUrl: (s.imageUrl || '').trim()
+            }))
+        : [];
       const cleanItem = {
         ...editingItem,
         name: editingItem.name.trim(),
         brand: editingItem.brand.trim() || 'Varios',
         section: editingItem.section || editingItem.brand.trim() || 'OTROS',
-        price: Number(editingItem.price) || 0
+        price: Number(editingItem.price) || 0,
+        shades: cleanShades
       };
       const { savedToCloud } = await saveProductChanges(cleanItem, isCreatingNew);
       await onProductsUpdated();
@@ -265,7 +279,7 @@ export default function AdminPanel({
         <div>
           <div style={{ display: 'flex', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}>
             <h1 className="font-youth" style={{ margin: 0, fontSize: 24 }}>
-              Administrar Catálogo Glam
+              Administrar Catálogo Attréa
             </h1>
             <span
               className="youth-tag"
@@ -470,6 +484,28 @@ export default function AdminPanel({
                   <span className="youth-tag" style={{ fontSize: 10, padding: '2px 8px' }}>
                     {CATEGORIES.find((c) => c.id === product.category)?.label || product.category}
                   </span>
+                  {Array.isArray(product.shades) && product.shades.length > 0 && (
+                    <>
+                      <span>·</span>
+                      <span style={{ display: 'inline-flex', alignItems: 'center', gap: 4 }}>
+                        {product.shades.slice(0, 5).map((s, idx) => (
+                          <span
+                            key={idx}
+                            style={{
+                              width: 10,
+                              height: 10,
+                              borderRadius: '50%',
+                              backgroundColor: s.hex || '#c48b9f',
+                              border: '1px solid rgba(0,0,0,0.18)',
+                              display: 'inline-block'
+                            }}
+                            title={s.name}
+                          />
+                        ))}
+                        <span>{product.shades.length} tonos</span>
+                      </span>
+                    </>
+                  )}
                 </div>
               </div>
             </div>
@@ -594,7 +630,9 @@ export default function AdminPanel({
             role="dialog"
             aria-modal="true"
             style={{
-              width: 'min(480px, 100%)',
+              width: 'min(580px, 100%)',
+              maxHeight: '90vh',
+              overflowY: 'auto',
               background: 'var(--surface)',
               borderRadius: 24,
               border: '2px solid var(--border)',
@@ -711,6 +749,112 @@ export default function AdminPanel({
                     />
                   </label>
                 </div>
+              </div>
+
+              {/* Shades Editor */}
+              <div className="checkout-field">
+                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 6 }}>
+                  <label style={{ margin: 0 }}>
+                    Tonos / Variantes ({(editingItem.shades || []).length})
+                  </label>
+                  <button
+                    type="button"
+                    className="pill-btn"
+                    style={{ padding: '3px 10px', fontSize: 11 }}
+                    onClick={() =>
+                      setEditingItem((prev) => ({
+                        ...prev,
+                        shades: [...(prev.shades || []), { name: '', hex: '#c48b9f', imageUrl: '' }]
+                      }))
+                    }
+                  >
+                    <Plus size={12} /> Agregar tono
+                  </button>
+                </div>
+
+                {Array.isArray(editingItem.shades) && editingItem.shades.length > 0 && (
+                  <div className="admin-shades-box">
+                    {editingItem.shades.map((shade, idx) => (
+                      <div key={idx} className="admin-shade-row">
+                        <input
+                          type="color"
+                          className="admin-shade-color"
+                          value={shade.hex || '#c48b9f'}
+                          title="Color del círculo"
+                          onChange={(e) => {
+                            const next = [...editingItem.shades];
+                            next[idx] = { ...next[idx], hex: e.target.value };
+                            setEditingItem({ ...editingItem, shades: next });
+                          }}
+                        />
+                        <input
+                          type="text"
+                          className="checkout-input"
+                          style={{ padding: '6px 8px', fontSize: 11.5 }}
+                          placeholder="Nombre o # del tono"
+                          value={shade.name || ''}
+                          onChange={(e) => {
+                            const next = [...editingItem.shades];
+                            next[idx] = { ...next[idx], name: e.target.value };
+                            setEditingItem({ ...editingItem, shades: next });
+                          }}
+                        />
+                        <input
+                          type="text"
+                          className="checkout-input"
+                          style={{ padding: '6px 8px', fontSize: 11.5 }}
+                          placeholder="URL foto del tono"
+                          value={shade.imageUrl || ''}
+                          onChange={(e) => {
+                            const next = [...editingItem.shades];
+                            next[idx] = { ...next[idx], imageUrl: e.target.value };
+                            setEditingItem({ ...editingItem, shades: next });
+                          }}
+                        />
+                        <label
+                          className="pill-btn"
+                          style={{ padding: '5px 7px', cursor: 'pointer' }}
+                          title="Subir foto para este tono"
+                        >
+                          <Camera size={12} />
+                          <input
+                            type="file"
+                            accept="image/*"
+                            style={{ display: 'none' }}
+                            onChange={async (e) => {
+                              const file = e.target.files?.[0];
+                              if (!file) return;
+                              try {
+                                showToast('Subiendo foto del tono...');
+                                const { url } = await uploadProductPhoto(`${editingItem.id}-shade-${idx}`, file);
+                                setEditingItem((prev) => {
+                                  const next = [...(prev.shades || [])];
+                                  if (next[idx]) next[idx] = { ...next[idx], imageUrl: url };
+                                  return { ...prev, shades: next };
+                                });
+                                showToast('Foto del tono lista');
+                              } catch (err) {
+                                showToast('Error: ' + err.message);
+                              }
+                            }}
+                          />
+                        </label>
+                        <button
+                          type="button"
+                          className="pill-btn"
+                          style={{ padding: '5px 7px', color: 'var(--text-muted)' }}
+                          title="Quitar tono"
+                          onClick={() => {
+                            const next = editingItem.shades.filter((_, i) => i !== idx);
+                            setEditingItem({ ...editingItem, shades: next });
+                          }}
+                        >
+                          <Trash2 size={12} />
+                        </button>
+                      </div>
+                    ))}
+                  </div>
+                )}
               </div>
 
               <div style={{ display: 'flex', gap: 10, marginTop: 8 }}>

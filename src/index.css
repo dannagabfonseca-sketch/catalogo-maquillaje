@@ -614,7 +614,7 @@ a {
 .card-media {
   position: relative;
   aspect-ratio: 1 / 1;
-  background-color: var(--bg-soft);
+  background-color: #ffffff;
   overflow: hidden;
   cursor: pointer;
 }
@@ -622,8 +622,10 @@ a {
 .card-media img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  transition: transform 0.4s ease;
+  object-fit: contain;
+  padding: 6px;
+  transition: transform 0.35s ease, opacity 0.2s ease;
+  image-rendering: auto;
 }
 
 .product-card:hover .card-media img {
@@ -1095,15 +1097,235 @@ a {
 }
 
 .quickview-media {
-  background-color: var(--bg-soft);
-  min-height: 260px;
+  position: relative;
+  background-color: #ffffff;
+  min-height: 280px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .quickview-media img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  max-height: 440px;
+  object-fit: contain;
+  padding: 12px;
   display: block;
+}
+
+.quickview-shade-overlay {
+  position: absolute;
+  left: 12px;
+  bottom: 12px;
+  background-color: rgba(43, 29, 34, 0.86);
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0.03em;
+  padding: 5px 11px;
+  border-radius: var(--radius-pill);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  max-width: calc(100% - 24px);
+}
+
+.quickview-shade-overlay span:last-child {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.swatch-dot-mini {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  flex: none;
+}
+
+/* Interactive Shade Swatches (Product Cards, Quick View & Cart) */
+.card-shades-block {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 4px 0 2px;
+}
+
+.card-shade-label {
+  font-size: 11px;
+  color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  line-height: 1.3;
+}
+
+.card-shade-label strong {
+  color: var(--text);
+  font-weight: 500;
+}
+
+.swatch-row {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+.swatch-dot {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(43, 29, 34, 0.16);
+  padding: 0;
+  cursor: pointer;
+  transition: transform 0.14s ease, box-shadow 0.14s ease, border-color 0.14s ease;
+  flex: none;
+  position: relative;
+}
+
+.swatch-dot:hover {
+  transform: scale(1.16);
+  border-color: var(--secondary);
+}
+
+.swatch-dot.active {
+  border-color: var(--surface);
+  box-shadow: 0 0 0 2px var(--secondary);
+  transform: scale(1.12);
+}
+
+.swatch-dot-lg {
+  width: 26px;
+  height: 26px;
+}
+
+.swatch-more-btn {
+  height: 18px;
+  padding: 0 6px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border);
+  background-color: var(--bg-soft);
+  color: var(--secondary);
+  font-size: 9.5px;
+  font-weight: 500;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.swatch-more-btn:hover {
+  background-color: var(--primary);
+  color: #ffffff;
+  border-color: var(--primary);
+}
+
+.qv-shades-section {
+  background-color: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.qv-shades-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 11.5px;
+  color: var(--text-muted);
+}
+
+.qv-shades-header strong {
+  color: var(--secondary);
+  font-weight: 500;
+  text-align: right;
+}
+
+.qv-swatch-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  max-height: 118px;
+  overflow-y: auto;
+  padding: 3px 2px;
+}
+
+.cart-shade-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin: 3px 0;
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  background-color: var(--primary-light);
+  color: var(--secondary);
+  font-size: 10.5px;
+  font-weight: 500;
+  max-width: 100%;
+}
+
+.cart-shade-pill span:last-child {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.cart-shade-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  border: 1px solid rgba(43, 29, 34, 0.2);
+  flex: none;
+}
+
+/* Admin Shade Editor */
+.admin-shades-box {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 10px;
+  background-color: var(--bg);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 210px;
+  overflow-y: auto;
+}
+
+.admin-shade-row {
+  display: grid;
+  grid-template-columns: 34px 1fr 1.2fr auto auto;
+  gap: 6px;
+  align-items: center;
+}
+
+.admin-shade-color {
+  width: 30px;
+  height: 30px;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  padding: 0;
+  background: transparent;
+  cursor: pointer;
+  overflow: hidden;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.admin-shade-color::-webkit-color-swatch-wrapper {
+  padding: 0;
+}
+
+.admin-shade-color::-webkit-color-swatch {
+  border: none;
+  border-radius: 50%;
 }
 
 .quickview-details {

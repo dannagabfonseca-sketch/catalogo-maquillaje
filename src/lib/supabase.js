@@ -14,17 +14,23 @@ const LOCAL_OVERRIDES_KEY = 'glam_catalog_overrides_v1';
 const LOCAL_CUSTOM_ITEMS_KEY = 'glam_catalog_custom_items_v1';
 const LOCAL_DELETED_IDS_KEY = 'glam_catalog_deleted_ids_v1';
 
-// Helper to get product fallback image by category
-export function getProductImage(product) {
+// Helper to get product fallback image by category (or selected shade image)
+export function getProductImage(product, activeShade = null) {
+  if (activeShade && activeShade.imageUrl && activeShade.imageUrl.trim() !== '') {
+    return activeShade.imageUrl;
+  }
   if (product.imageUrl && product.imageUrl.trim() !== '') {
     return product.imageUrl;
+  }
+  if (Array.isArray(product.shades) && product.shades[0]?.imageUrl) {
+    return product.shades[0].imageUrl;
   }
   const cat = CATEGORY_MAP[product.category];
   return cat?.img || '/images/hero.jpg';
 }
 
 // Compress image client-side before uploading to Supabase Storage (saves bandwidth & storage!)
-export function compressImageFile(file, maxWidth = 800, quality = 0.82) {
+export function compressImageFile(file, maxWidth = 1000, quality = 0.86) {
   return new Promise((resolve, reject) => {
     const reader = new FileReader();
     reader.onload = () => {
@@ -54,7 +60,6 @@ export function compressImageFile(file, maxWidth = 800, quality = 0.82) {
   });
 }
 
-// Local overrides fallback so Admin works immediately even before adding Supabase env keys
 function getLocalOverrides() {
   try {
     return JSON.parse(localStorage.getItem(LOCAL_OVERRIDES_KEY) || '{}');
@@ -89,7 +94,7 @@ export function mergeWithInitialProducts(dbRows = []) {
     if (row.deleted) {
       deletedIds.add(row.id);
     } else {
-      dbMap.set(row.id, {
+      const entry = {
         id: row.id,
         section: row.section || row.brand || 'OTROS',
         name: row.name,
@@ -98,7 +103,11 @@ export function mergeWithInitialProducts(dbRows = []) {
         category: row.category || 'accessories',
         outOfStock: Boolean(row.out_of_stock ?? row.outOfStock),
         imageUrl: row.image_url ?? row.imageUrl ?? ''
-      });
+      };
+      if (Array.isArray(row.shades) && row.shades.length > 0) {
+        entry.shades = row.shades;
+      }
+      dbMap.set(row.id, entry);
     }
   });
 
@@ -127,10 +136,25 @@ export function mergeWithInitialProducts(dbRows = []) {
     if (deletedIds.has(baseItem.id)) return;
     const fromDb = dbMap.get(baseItem.id) || {};
     const fromLocal = overrides[baseItem.id] || {};
+    // Preserve upgraded HD image from INITIAL_PRODUCTS if DB still has an old blurry gstatic thumbnail
+    const dbImg = fromDb.imageUrl || '';
+    const baseImg = baseItem.imageUrl || '';
+    const bestImg =
+      fromLocal.imageUrl ||
+      (dbImg && !dbImg.includes('gstatic.com') ? dbImg : '') ||
+      baseImg ||
+      dbImg;
+
     merged.push({
       ...baseItem,
       ...fromDb,
-      ...fromLocal
+      ...fromLocal,
+      imageUrl: bestImg,
+      shades:
+        (Array.isArray(fromLocal.shades) && fromLocal.shades.length ? fromLocal.shades : null) ||
+        (Array.isArray(fromDb.shades) && fromDb.shades.length ? fromDb.shades : null) ||
+        baseItem.shades ||
+        []
     });
   });
 
@@ -140,9 +164,7 @@ export function mergeWithInitialProducts(dbRows = []) {
 export async function fetchAllProducts() {
   if (isSupabaseConfigured && supabase) {
     try {
-      const { data, error } = await supabase
-        .from('products')
-        .select('*');
+      const { data, error } = await supabase.from('products').select('*');
       if (!error && Array.isArray(data)) {
         return mergeWithInitialProducts(data);
       }
@@ -154,11 +176,14 @@ export async function fetchAllProducts() {
 }
 
 export async function saveProductChanges(product, isNew = false) {
-  // Always save locally as immediate backup
+  const cleanShades = Array.isArray(product.shades)
+    ? product.shades.filter((s) => s && s.name && s.name.trim() !== '')
+    : [];
+
   if (isNew) {
     const custom = getLocalCustomItems();
     const filtered = custom.filter((x) => x.id !== product.id);
-    filtered.unshift(product);
+    filtered.unshift({ ...product, shades: cleanShades });
     try {
       localStorage.setItem(LOCAL_CUSTOM_ITEMS_KEY, JSON.stringify(filtered));
     } catch (e) {
@@ -173,7 +198,8 @@ export async function saveProductChanges(product, isNew = false) {
       section: product.section || product.brand,
       category: product.category,
       outOfStock: Boolean(product.outOfStock),
-      imageUrl: product.imageUrl || ''
+      imageUrl: product.imageUrl || '',
+      shades: cleanShades
     };
     try {
       localStorage.setItem(LOCAL_OVERRIDES_KEY, JSON.stringify(overrides));
@@ -182,9 +208,8 @@ export async function saveProductChanges(product, isNew = false) {
     }
   }
 
-  // Save to Supabase if configured
   if (isSupabaseConfigured && supabase) {
-    const payload = {
+    const basePayload = {
       id: product.id,
       name: product.name,
       price: Number(product.price),
@@ -195,8 +220,22 @@ export async function saveProductChanges(product, isNew = false) {
       image_url: product.imageUrl || '',
       updated_at: new Date().toISOString()
     };
-    const { error } = await supabase.from('products').upsert(payload, { onConflict: 'id' });
-    if (error) throw error;
+
+    const { error } = await supabase
+      .from('products')
+      .upsert({ ...basePayload, shades: cleanShades }, { onConflict: 'id' });
+
+    if (error) {
+      // Fallback if the user hasn't added the `shades` column to Supabase yet
+      if (String(error.message || '').toLowerCase().includes('shades')) {
+        const { error: retryErr } = await supabase
+          .from('products')
+          .upsert(basePayload, { onConflict: 'id' });
+        if (retryErr) throw retryErr;
+        return { savedToCloud: true };
+      }
+      throw error;
+    }
     return { savedToCloud: true };
   }
 
@@ -219,7 +258,7 @@ export async function deleteProductById(productId) {
 }
 
 export async function uploadProductPhoto(productId, file) {
-  const { blob, dataUrl } = await compressImageFile(file, 800, 0.82);
+  const { blob, dataUrl } = await compressImageFile(file, 1000, 0.86);
 
   if (isSupabaseConfigured && supabase) {
     const cleanId = productId.replace(/[^a-zA-Z0-9_-]/g, '_');
@@ -241,33 +280,47 @@ export async function uploadProductPhoto(productId, file) {
     return { url: data.publicUrl, isCloud: true };
   }
 
-  // Fallback to compressed WebP DataURL if Supabase isn't connected yet
   return { url: dataUrl, isCloud: false };
 }
 
-// Seed all 817 initial products to Supabase with 1 click from Admin
 export async function syncAllInitialProductsToSupabase(products) {
   if (!isSupabaseConfigured || !supabase) {
     throw new Error('Supabase aún no está conectado en las variables de entorno.');
   }
-  const rows = products.map((p) => ({
-    id: p.id,
-    name: p.name,
-    price: Number(p.price),
-    brand: p.brand,
-    section: p.section || p.brand,
-    category: p.category,
-    out_of_stock: Boolean(p.outOfStock),
-    image_url: p.imageUrl || '',
-    deleted: false,
-    updated_at: new Date().toISOString()
-  }));
+  const makeRows = (includeShades) =>
+    products.map((p) => {
+      const row = {
+        id: p.id,
+        name: p.name,
+        price: Number(p.price),
+        brand: p.brand,
+        section: p.section || p.brand,
+        category: p.category,
+        out_of_stock: Boolean(p.outOfStock),
+        image_url: p.imageUrl || '',
+        deleted: false,
+        updated_at: new Date().toISOString()
+      };
+      if (includeShades) {
+        row.shades = Array.isArray(p.shades) ? p.shades : [];
+      }
+      return row;
+    });
 
-  // Upload in batches of 200
-  for (let i = 0; i < rows.length; i += 200) {
-    const chunk = rows.slice(i, i + 200);
+  let includeShades = true;
+  for (let i = 0; i < products.length; i += 200) {
+    const chunk = makeRows(includeShades).slice(i, i + 200);
     const { error } = await supabase.from('products').upsert(chunk, { onConflict: 'id' });
-    if (error) throw error;
+    if (error) {
+      if (includeShades && String(error.message || '').toLowerCase().includes('shades')) {
+        includeShades = false;
+        const retryChunk = makeRows(false).slice(i, i + 200);
+        const { error: retryErr } = await supabase.from('products').upsert(retryChunk, { onConflict: 'id' });
+        if (retryErr) throw retryErr;
+      } else {
+        throw error;
+      }
+    }
   }
-  return rows.length;
+  return products.length;
 }
