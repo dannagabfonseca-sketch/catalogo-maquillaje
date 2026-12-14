@@ -7105,62 +7105,82 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 16300,
     "category": "face",
     "outOfStock": true,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/MY_CONCEALER_BIG_20ML_BLOOMSHELL.jpg?v=1785450059",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0979/0685/2024/files/323-1-1.png?v=1788325031",
     "shades": [
       {
-        "name": "00 Ligth",
+        "name": "00 Light",
         "hex": "#F5E0CE",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/00light.png?v=1785450066"
-      },
-      {
-        "name": "0.5 Warm Ivory",
-        "hex": "#ECD0B5",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/238-1.png?v=1785450060"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0979/0685/2024/files/323-1-1.png?v=1788325031"
       },
       {
         "name": "01 Natural",
-        "hex": "#E1BA96",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/01NATURAL.png?v=1785450068"
+        "hex": "#E8C6A7",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0979/0685/2024/files/327-1.png?v=1788325038"
       },
       {
         "name": "02 Beige",
-        "hex": "#D7AB86",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/02BEIGE.png?v=1785450070"
+        "hex": "#DFB690",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0979/0685/2024/files/329.png?v=1788325046"
       },
       {
         "name": "03 Vainilla",
-        "hex": "#CD996F",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/03VAINILLA.png?v=1785450066"
+        "hex": "#D8A97F",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0979/0685/2024/files/331.png?v=1788325053"
       },
       {
         "name": "04 Ivory",
-        "hex": "#BD8459",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/04IVORY.png?v=1785450064"
-      },
-      {
-        "name": "4.5 Olive Beige",
-        "hex": "#A86D45",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/239-2.png?v=1785450063"
+        "hex": "#CE9B70",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0979/0685/2024/files/333.png?v=1788325060"
       },
       {
         "name": "05 Espresso",
-        "hex": "#653D2D",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/Pagina-web-1-48_f3700399-b719-4bef-b210-a789f9fc052f.png?v=1789961265"
+        "hex": "#8F5B3C",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0979/0685/2024/files/337.png?v=1788325067"
+      },
+      {
+        "name": "5.5 Desert",
+        "hex": "#A8714B",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0979/0685/2024/files/339-1.png?v=1788325504"
       },
       {
         "name": "06 Orange",
-        "hex": "#EB9576",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/322.png?v=1785450062"
-      },
-      {
-        "name": "07 Rosé",
-        "hex": "#E57997",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/07ROSE.png?v=1785450067"
+        "hex": "#E37A55",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0979/0685/2024/files/341.png?v=1788325075"
       },
       {
         "name": "08 Cocoa",
         "hex": "#653D2D",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/Pagina-web-1-51.png?v=1789961312"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0979/0685/2024/files/345.png?v=1788325089"
+      },
+      {
+        "name": "09 Lila",
+        "hex": "#B991CE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0979/0685/2024/files/347.png?v=1788325097"
+      },
+      {
+        "name": "9.5 Caviar",
+        "hex": "#4B2E22",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0979/0685/2024/files/PAGINAWEBDETALCONINFORMACIONLEGALSOLICITADA_91.png?v=1792096378"
+      },
+      {
+        "name": "10 Yellow",
+        "hex": "#F3DB8E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0979/0685/2024/files/Pagina-web-2-90_69dd64a0-e63a-48aa-b12b-20667003424c.png?v=1788327112"
+      },
+      {
+        "name": "11 Green",
+        "hex": "#6BA37C",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0979/0685/2024/files/Pagina-web-2-91.png?v=1788327120"
+      },
+      {
+        "name": "12 Blue",
+        "hex": "#4C8EC4",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0979/0685/2024/files/Pagina-web-2-92.png?v=1788327127"
+      },
+      {
+        "name": "13 White",
+        "hex": "#F7F5F2",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0979/0685/2024/files/PAGINAWEBDETALCONINFORMACIONLEGALSOLICITADA_90.png?v=1792096263"
       }
     ],
     "description": "My Concealer es un producto pensado en las necesidades que debe cumplir un corrector pero también con el extra de cuidar la piel, haciéndola lucir sana y sin imperfecciones a la vista."
