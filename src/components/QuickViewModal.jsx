@@ -117,6 +117,10 @@ export default function QuickViewModal({
             {product.outOfStock ? 'Actualmente agotado' : 'Disponible para entrega en Bogotá'}
           </div>
 
+          {product.description && (
+            <p className="quickview-desc">{product.description}</p>
+          )}
+
           {/* Interactive Shade Selector Circles */}
           {shades.length > 0 && (
             <div className="qv-shades-section">

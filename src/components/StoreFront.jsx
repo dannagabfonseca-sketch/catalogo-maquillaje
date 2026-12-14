@@ -15,7 +15,6 @@ import {
   ShieldCheck,
   ChevronLeft,
   ChevronRight,
-  ChevronDown,
   LayoutGrid,
   Home,
   Sparkles,
@@ -48,10 +47,6 @@ export default function StoreFront({
   const [onlyFavorites, setOnlyFavorites] = useState(false);
   const [sortBy, setSortBy] = useState('brand');
 
-  // Progressive rendering limits
-  const [visibleBrandsCount, setVisibleBrandsCount] = useState(8);
-  const [visibleFlatCount, setVisibleFlatCount] = useState(48);
-
   const catStripRef = useRef(null);
   const brandStripRef = useRef(null);
   const catalogStartRef = useRef(null);
@@ -60,11 +55,6 @@ export default function StoreFront({
 
   const [isSearchOpen, setIsSearchOpen] = useState(false);
   const [isBrandsOpen, setIsBrandsOpen] = useState(false);
-
-  useEffect(() => {
-    setVisibleBrandsCount(8);
-    setVisibleFlatCount(48);
-  }, [searchQuery, selectedCat, selectedBrand, onlyAvailable, onlyFavorites, sortBy]);
 
   useEffect(() => {
     const handleClickOutside = (e) => {
@@ -345,6 +335,16 @@ export default function StoreFront({
           >
             {product.name}
           </div>
+
+          {product.description && (
+            <p
+              className="card-desc"
+              onClick={() => setQuickViewItem(product)}
+              title={product.description}
+            >
+              {product.description}
+            </p>
+          )}
 
           {shades.length > 0 && (
             <div className="card-shades-block">
@@ -1014,7 +1014,7 @@ export default function StoreFront({
           </div>
         ) : groupedOrSorted.mode === 'grouped' ? (
           <>
-            {groupedOrSorted.groups.slice(0, visibleBrandsCount).map(([brandName, items]) => (
+            {groupedOrSorted.groups.map(([brandName, items]) => (
               <section key={brandName} className="brand-section">
                 <div className="section-header">
                   <h2 className="font-youth">
@@ -1033,51 +1033,13 @@ export default function StoreFront({
                 <div className="product-grid">{items.map(renderProductCard)}</div>
               </section>
             ))}
-
-            {visibleBrandsCount < groupedOrSorted.groups.length && (
-              <div style={{ textAlign: 'center', marginTop: 32, display: 'flex', gap: 10, justifyContent: 'center', flexWrap: 'wrap' }}>
-                <button
-                  type="button"
-                  className="pill-btn pill-btn-primary"
-                  style={{ padding: '11px 22px', fontSize: 13 }}
-                  onClick={() => setVisibleBrandsCount((prev) => prev + 10)}
-                >
-                  <ChevronDown size={15} />
-                  Mostrar más marcas ({groupedOrSorted.groups.length - visibleBrandsCount} restantes)
-                </button>
-                <button
-                  type="button"
-                  className="pill-btn"
-                  style={{ padding: '11px 20px', fontSize: 13 }}
-                  onClick={() => setVisibleBrandsCount(groupedOrSorted.groups.length)}
-                >
-                  Ver todas las marcas
-                </button>
-              </div>
-            )}
           </>
         ) : (
-          <>
-            <section className="brand-section">
-              <div className="product-grid">
-                {groupedOrSorted.items.slice(0, visibleFlatCount).map(renderProductCard)}
-              </div>
-            </section>
-
-            {visibleFlatCount < groupedOrSorted.items.length && (
-              <div style={{ textAlign: 'center', marginTop: 32 }}>
-                <button
-                  type="button"
-                  className="pill-btn pill-btn-primary"
-                  style={{ padding: '11px 24px', fontSize: 13 }}
-                  onClick={() => setVisibleFlatCount((prev) => prev + 60)}
-                >
-                  <ChevronDown size={15} />
-                  Mostrar más productos ({groupedOrSorted.items.length - visibleFlatCount} restantes)
-                </button>
-              </div>
-            )}
-          </>
+          <section className="brand-section">
+            <div className="product-grid">
+              {groupedOrSorted.items.map(renderProductCard)}
+            </div>
+          </section>
         )}
       </main>
 

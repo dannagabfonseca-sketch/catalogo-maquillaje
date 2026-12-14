@@ -12,13 +12,15 @@ create table if not exists public.products (
   category text default 'accessories',
   out_of_stock boolean default false,
   image_url text default '',
+  description text default '',
   shades jsonb default '[]'::jsonb,
   deleted boolean default false,
   updated_at timestamptz default now()
 );
 
--- Si ya creaste la tabla antes, esta línea añade la columna de tonos sin borrar tus datos:
+-- Si ya creaste la tabla antes, estas líneas añaden tonos y descripción sin borrar tus datos:
 alter table public.products add column if not exists shades jsonb default '[]'::jsonb;
+alter table public.products add column if not exists description text default '';
 
 -- 2. Habilitar permisos de lectura y edición desde el panel Admin
 alter table public.products enable row level security;

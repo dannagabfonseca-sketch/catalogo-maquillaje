@@ -138,6 +138,7 @@ export default function AdminPanel({
       price: 20000,
       outOfStock: false,
       imageUrl: '',
+      description: '',
       shades: []
     });
   };
@@ -146,6 +147,7 @@ export default function AdminPanel({
     setIsCreatingNew(false);
     setEditingItem({
       ...product,
+      description: product.description || '',
       shades: Array.isArray(product.shades) ? product.shades.map((s) => ({ ...s })) : []
     });
   };
@@ -172,6 +174,7 @@ export default function AdminPanel({
         brand: editingItem.brand.trim() || 'Varios',
         section: editingItem.section || editingItem.brand.trim() || 'OTROS',
         price: Number(editingItem.price) || 0,
+        description: (editingItem.description || '').trim(),
         shades: cleanShades
       };
       const { savedToCloud } = await saveProductChanges(cleanItem, isCreatingNew);
@@ -716,6 +719,18 @@ export default function AdminPanel({
                     <option value="out">Agotado</option>
                   </select>
                 </div>
+              </div>
+
+              <div className="checkout-field">
+                <label>Descripción / Función del producto</label>
+                <textarea
+                  className="checkout-input"
+                  rows={2}
+                  style={{ resize: 'vertical', lineHeight: 1.45 }}
+                  placeholder="Ej. Base líquida de cobertura modulable con acabado mate natural..."
+                  value={editingItem.description || ''}
+                  onChange={(e) => setEditingItem({ ...editingItem, description: e.target.value })}
+                />
               </div>
 
               <div className="checkout-field">

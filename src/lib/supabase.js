@@ -104,6 +104,9 @@ export function mergeWithInitialProducts(dbRows = []) {
         outOfStock: Boolean(row.out_of_stock ?? row.outOfStock),
         imageUrl: row.image_url ?? row.imageUrl ?? ''
       };
+      if (row.description && String(row.description).trim() !== '') {
+        entry.description = String(row.description).trim();
+      }
       if (Array.isArray(row.shades) && row.shades.length > 0) {
         entry.shades = row.shades;
       }
@@ -150,6 +153,11 @@ export function mergeWithInitialProducts(dbRows = []) {
       ...fromDb,
       ...fromLocal,
       imageUrl: bestImg,
+      description:
+        (fromLocal.description && fromLocal.description.trim()) ||
+        (fromDb.description && fromDb.description.trim()) ||
+        baseItem.description ||
+        '',
       shades:
         (Array.isArray(fromLocal.shades) && fromLocal.shades.length ? fromLocal.shades : null) ||
         (Array.isArray(fromDb.shades) && fromDb.shades.length ? fromDb.shades : null) ||
@@ -199,6 +207,7 @@ export async function saveProductChanges(product, isNew = false) {
       category: product.category,
       outOfStock: Boolean(product.outOfStock),
       imageUrl: product.imageUrl || '',
+      description: (product.description || '').trim(),
       shades: cleanShades
     };
     try {
@@ -223,11 +232,19 @@ export async function saveProductChanges(product, isNew = false) {
 
     const { error } = await supabase
       .from('products')
-      .upsert({ ...basePayload, shades: cleanShades }, { onConflict: 'id' });
+      .upsert(
+        {
+          ...basePayload,
+          description: (product.description || '').trim(),
+          shades: cleanShades
+        },
+        { onConflict: 'id' }
+      );
 
     if (error) {
-      // Fallback if the user hasn't added the `shades` column to Supabase yet
-      if (String(error.message || '').toLowerCase().includes('shades')) {
+      const msg = String(error.message || '').toLowerCase();
+      // Fallback if the user hasn't added `shades` or `description` columns to Supabase yet
+      if (msg.includes('shades') || msg.includes('description')) {
         const { error: retryErr } = await supabase
           .from('products')
           .upsert(basePayload, { onConflict: 'id' });
@@ -287,7 +304,7 @@ export async function syncAllInitialProductsToSupabase(products) {
   if (!isSupabaseConfigured || !supabase) {
     throw new Error('Supabase aún no está conectado en las variables de entorno.');
   }
-  const makeRows = (includeShades) =>
+  const makeRows = (includeExtras) =>
     products.map((p) => {
       const row = {
         id: p.id,
@@ -301,19 +318,21 @@ export async function syncAllInitialProductsToSupabase(products) {
         deleted: false,
         updated_at: new Date().toISOString()
       };
-      if (includeShades) {
+      if (includeExtras) {
         row.shades = Array.isArray(p.shades) ? p.shades : [];
+        row.description = (p.description || '').trim();
       }
       return row;
     });
 
-  let includeShades = true;
+  let includeExtras = true;
   for (let i = 0; i < products.length; i += 200) {
-    const chunk = makeRows(includeShades).slice(i, i + 200);
+    const chunk = makeRows(includeExtras).slice(i, i + 200);
     const { error } = await supabase.from('products').upsert(chunk, { onConflict: 'id' });
     if (error) {
-      if (includeShades && String(error.message || '').toLowerCase().includes('shades')) {
-        includeShades = false;
+      const msg = String(error.message || '').toLowerCase();
+      if (includeExtras && (msg.includes('shades') || msg.includes('description'))) {
+        includeExtras = false;
         const retryChunk = makeRows(false).slice(i, i + 200);
         const { error: retryErr } = await supabase.from('products').upsert(retryChunk, { onConflict: 'id' });
         if (retryErr) throw retryErr;
