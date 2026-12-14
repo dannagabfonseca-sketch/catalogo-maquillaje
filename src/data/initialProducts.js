@@ -1,4 +1,4 @@
-// Catálogo oficial Attréa (882 productos con fotos HD, tonos verificados y descripciones)
+// Catálogo oficial Attréa (882 productos con fotos HD, tonos verificados y descripciones por marca)
 export const DEFAULT_WHATSAPP = "573115582507";
 
 export const CATEGORIES = [
@@ -144,7 +144,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://dcdn-us.mitiendanube.com/stores/001/608/513/products/wps58-69e77d36982c85085817822498535772-480-0.webp",
-    "description": "Sérum facial concentrado de rápida absorción para hidratar y revitalizar la piel."
+    "description": "Serum sea fennel de BIOAQUA: sérum facial concentrado de rápida absorción para hidratar y revitalizar la piel. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_a896cbb39d8c41818aa0470e77cc1b18",
@@ -156,7 +156,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/9_83bd8267-09c5-4ddf-8481-8794e11bdc05.jpg?v=1758972510",
-    "description": "Sérum facial concentrado de rápida absorción para hidratar y revitalizar la piel ideal para piel con imperfecciones y control de grasa."
+    "description": "Serum salicilico acne de BIOAQUA: sérum facial concentrado de rápida absorción para hidratar y revitalizar la piel ideal para piel con imperfecciones y control de grasa. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_a7cf996ea8194093b6fd73acb534fb7a",
@@ -168,7 +168,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrKImF7p4baERMrarBBWIXS-BSaSnopZdCtzHzD-_R_g&s=10",
-    "description": "Sérum facial concentrado de rápida absorción para hidratar y revitalizar la piel con extracto de frutos rojos de acción antioxidante."
+    "description": "Serum arandanos de BIOAQUA: sérum facial concentrado de rápida absorción para hidratar y revitalizar la piel con extracto de frutos rojos de acción antioxidante. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_8c14a1942cd64cf585a3b0254828091a",
@@ -180,7 +180,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": true,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdvfw0rJLnmI2iputY_iPzR6vUsiQgknO9PuKlD3dggA&s=10",
-    "description": "Sérum facial concentrado de rápida absorción para hidratar y revitalizar la piel con extracto de rosas de efecto refrescante y tonificante."
+    "description": "Serum rosas ah de BIOAQUA: sérum facial concentrado de rápida absorción para hidratar y revitalizar la piel con extracto de rosas de efecto refrescante y tonificante. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_71449398eb444e71aa4c8c8cd7531bf0",
@@ -192,7 +192,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/SerumfacialaloeveraLula_2.jpg?v=1763472785",
-    "description": "Sérum facial concentrado de rápida absorción para hidratar y revitalizar la piel con aloe vera refrescante y calmante."
+    "description": "Hidratación y calma en cada gota ."
   },
   {
     "id": "SUB_0d3c77dc00a143e6926870c302df0d3c",
@@ -204,7 +204,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": true,
     "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/02/OT_00200825_EC_LULA_AGOSTO06769-1.png",
-    "description": "Cuidado facial práctico para mantener tu piel limpia, hidratada y saludable."
+    "description": "Hidratación y glow en un solo paso ."
   },
   {
     "id": "SUB_9c39d125e9b142f39f0623381c9ea479",
@@ -216,7 +216,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/FOTOS-TRENDY-LOCURA-94.png?v=1788326079",
-    "description": "Sérum facial concentrado de rápida absorción para hidratar y revitalizar la piel con aloe vera refrescante y calmante."
+    "description": "Un serum ligero y refrescante que hidrata, calma y deja tu piel suave y luminosa . Ideal para todo tipo de piel, perfecto para usar a diario y lograr un look natural, fresco y saludable."
   },
   {
     "id": "SUB_b5056a1711f64d3e88e8a1ed794d62d6",
@@ -228,7 +228,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/SerumacidohialuronicoElaya_3.jpg?v=1770838388",
-    "description": "Sérum facial concentrado de rápida absorción para hidratar y revitalizar la piel con ácido hialurónico para una hidratación profunda."
+    "description": "Hidrata y revitaliza tu piel profundamente con el poder del ácido hialurónico , dejando el rostro más suave, luminoso y fresco desde la primera aplicación."
   },
   {
     "id": "SUB_e8bddfc33378425c8f225da0dc8a9a59",
@@ -240,7 +240,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/WhatsAppImage2026-07-03at4.09.25PM.jpg?v=1783113010",
-    "description": "Sérum facial concentrado de rápida absorción para hidratar y revitalizar la piel con extracto de arroz para suavizar e iluminar el rostro."
+    "description": "Este suero combina el poder del Extracto de Arroz para iluminar y suavizar, con el Ácido Hialurónico para una hidratación intensiva y profunda. Su presentación innovadora en jeringa y sobre de 10g lo hace ideal para un uso fresco y fácil."
   },
   {
     "id": "SUB_7c5c7fb1f2814a94a1bbb047c0f208c9",
@@ -252,7 +252,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://www.lolastore.co/wp-content/uploads/Captura-de-pantalla-2026-02-26-173336.png",
-    "description": "Limpia suavemente el rostro eliminando suciedad y exceso de sebo."
+    "description": "Limpiador de BLOOMSHELL: limpia suavemente el rostro eliminando suciedad y exceso de sebo. Parte de la colección Bloomshell, reconocida por fórmulas suaves de fácil difuminado y excelente fijación."
   },
   {
     "id": "SUB_7ceb5a2a559448a589514c5cdf6e2e56",
@@ -264,7 +264,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/SerumfacialconceramidasLula_1.jpg?v=1763476715",
-    "description": "Sérum facial concentrado de rápida absorción para hidratar y revitalizar la piel."
+    "description": "Equilibra, unifica y perfecciona tu piel ."
   },
   {
     "id": "SUB_fadc6d2bfc6a40c3a56ef23da5f88332",
@@ -276,7 +276,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/WEB-SERUM-HIALURONICO-1.png?v=1787101138",
-    "description": "Sérum facial concentrado de rápida absorción para hidratar y revitalizar la piel con ácido hialurónico para una hidratación profunda."
+    "description": "El Sérum Facial Antiedad de Dream On Cosmetics combina el poder del colágeno y el ácido hialurónico para combatir los signos del envejecimiento, mejorando la firmeza, suavidad y elasticidad de la piel."
   },
   {
     "id": "SUB_29823040a46b41b09537780db2ead6b0",
@@ -288,7 +288,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/WEB-SERUM-HIALURONICO-1.png?v=1787101138",
-    "description": "Sérum facial concentrado de rápida absorción para hidratar y revitalizar la piel con ácido hialurónico para una hidratación profunda."
+    "description": "El Sérum Facial Antiedad de Dream On Cosmetics combina el poder del colágeno y el ácido hialurónico para combatir los signos del envejecimiento, mejorando la firmeza, suavidad y elasticidad de la piel."
   },
   {
     "id": "SUB_d0ffee9f368f4e03a2806841350a1a2c",
@@ -300,7 +300,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Serum-de-vitamina-C-y-acido-tranexamico-Dream-On-Cosmetics.jpg?v=1754709724",
-    "description": "Sérum facial concentrado de rápida absorción para hidratar y revitalizar la piel enriquecido con vitamina C para aportar luminosidad."
+    "description": "Serum vitamina c de DREAM ON: sérum facial concentrado de rápida absorción para hidratar y revitalizar la piel enriquecido con vitamina C para aportar luminosidad. Edición de Dream On pensada para ofrecer textura confortable, buena pigmentación y una experiencia práctica de uso."
   },
   {
     "id": "SUB_9449e18ff2294232916a5f8d7ed9f961",
@@ -312,7 +312,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/Capturadepantalla2026-08-28120013.png?v=1787936819",
-    "description": "Cuidado facial práctico para mantener tu piel limpia, hidratada y saludable."
+    "description": "El Gel Hidratante Facial/Corporal con Aloe Vera Girly es un producto de cuidado diario diseñado para ayudar a mantener la piel hidratada, fresca y suave."
   },
   {
     "id": "SUB_d18215b63e8e47e2a4e9efdbed04357b",
@@ -324,7 +324,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0872/0410/2422/files/SERUMFACIALCONRETINOLBIOAQUAMUBESCOSMETICSPALMIRA_11zon.webp?v=1771344543",
-    "description": "Sérum facial concentrado de rápida absorción para hidratar y revitalizar la piel con retinol para renovar y suavizar la piel."
+    "description": "Serum retinol de BIOAQUA: sérum facial concentrado de rápida absorción para hidratar y revitalizar la piel con retinol para renovar y suavizar la piel. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_70ba4c4d7de34be5a8964d6562b577fc",
@@ -336,7 +336,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/14E13325-21BF-483B-B90F-9F52EE12C24A.png?v=1792702041",
-    "description": "Sérum facial concentrado de rápida absorción para hidratar y revitalizar la piel."
+    "description": "Sérum de Niacinamida – Piel equilibrada, fresca y luminosa. Formulado para controlar la grasa y reducir la apariencia de los poros , este sérum mejora la textura y uniformidad de tu piel con cada uso."
   },
   {
     "id": "SUB_99133e07e64c4d4aabc8c63e290fedab",
@@ -348,7 +348,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMlDvQAjMkAKt7Scd5viVmXPiKo4sVSMFQPg8rqy50Uw&s=10",
-    "description": "Sérum facial concentrado de rápida absorción para hidratar y revitalizar la piel."
+    "description": "Sérum aqua smooth de OG: sérum facial concentrado de rápida absorción para hidratar y revitalizar la piel. Fórmula de OG enfocada en texturas sedosas y acabado moderno pensado para adaptarse a pieles latinas."
   },
   {
     "id": "SUB_bc1d2fb9fee040db9161a6b34e82c387",
@@ -360,7 +360,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaEIlmlYk4k_15ElWL5i0Hwh9k1a45V9RAKlfL-MfVXQ&s=10",
-    "description": "Sérum facial concentrado de rápida absorción para hidratar y revitalizar la piel ideal para piel con imperfecciones y control de grasa."
+    "description": "Serum acne azul de BIOAQUA: sérum facial concentrado de rápida absorción para hidratar y revitalizar la piel ideal para piel con imperfecciones y control de grasa. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_676aab5ba1804fb1b4f13cf3463a8d09",
@@ -372,7 +372,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSB23TPA6N-U2u9X-MvmIf3N-0vaqPDKS-A30Z96tGdAA&s=10",
-    "description": "Sérum facial concentrado de rápida absorción para hidratar y revitalizar la piel."
+    "description": "Serum aguacate de BIOAQUA: sérum facial concentrado de rápida absorción para hidratar y revitalizar la piel. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_3fd5d7d3e732469ca0ee0e92e3cb0e38",
@@ -384,7 +384,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnM9JMdehZXBCdlDxsqkwpiJtL-HOGErDPdFEqbc9jog&s=10",
-    "description": "Sérum facial concentrado de rápida absorción para hidratar y revitalizar la piel."
+    "description": "Serum ceramide de BIOAQUA: sérum facial concentrado de rápida absorción para hidratar y revitalizar la piel. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_f999f6d9e4844e2aa592508a169013ab",
@@ -396,7 +396,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/WhatsAppImage2026-07-03at11.01.07AM_1.jpg?v=1783096361",
-    "description": "Hidrata y cuida la zona delicada del contorno de ojos ayudando a lucir una mirada descansada con extracto de arroz para suavizar e iluminar el rostro."
+    "description": "Beneficios del arroz blanco son innumerable pero los más notorio es que remueve la piel muerta que se acumula en los poros, dejando que los aceites naturales del cuerpo hidraten y le den vida a la dermis."
   },
   {
     "id": "SUB_099888fc7e1c446fbb57509e7be13fe3",
@@ -408,7 +408,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2CVXsGmGch7InCu3wQprimHItWWUBsoSF3N2HBA9P5Q&s=10",
-    "description": "Hidrata y cuida la zona delicada del contorno de ojos ayudando a lucir una mirada descansada ideal para piel con imperfecciones y control de grasa."
+    "description": "Contorno acne azul de BIOAQUA: hidrata y cuida la zona delicada del contorno de ojos ayudando a lucir una mirada descansada ideal para piel con imperfecciones y control de grasa. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_6017905a254442e4a466f4c068245ca2",
@@ -420,7 +420,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/WhatsAppImage2026-07-03at10.52.06AM.jpg?v=1783096587",
-    "description": "Hidrata y cuida la zona delicada del contorno de ojos ayudando a lucir una mirada descansada con centella asiática de acción calmante y reparadora."
+    "description": "Contorno centella asiatica de BIOAQUA: hidrata y cuida la zona delicada del contorno de ojos ayudando a lucir una mirada descansada con centella asiática de acción calmante y reparadora. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_fbbb9e4e667d46d1b385d43fe6ce60d9",
@@ -432,7 +432,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwUt0KqKXQFCax-R1eHuSlGoRNeQscZ7mcyK5xRGTWig&s=10",
-    "description": "Hidrata y cuida la zona delicada del contorno de ojos ayudando a lucir una mirada descansada ideal para piel con imperfecciones y control de grasa."
+    "description": "Contorno salicilico de BIOAQUA: hidrata y cuida la zona delicada del contorno de ojos ayudando a lucir una mirada descansada ideal para piel con imperfecciones y control de grasa. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_1dd0c2981cca4486bf910685ea213427",
@@ -444,7 +444,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScF72imvBNd2ZXlWbdbj1ZkW18sfC_KbkUYV9n96bR6w&s=10",
-    "description": "Hidrata y cuida la zona delicada del contorno de ojos ayudando a lucir una mirada descansada con extracto de frutos rojos de acción antioxidante."
+    "description": "Contorno arandanos de BIOAQUA: hidrata y cuida la zona delicada del contorno de ojos ayudando a lucir una mirada descansada con extracto de frutos rojos de acción antioxidante. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_cad27b2b2051418da4808f8cb2f19615",
@@ -456,7 +456,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSndEeVDA3geTiz58B-Y8rjBw9YwZUdqGzev3p1hzIyFA&s=10",
-    "description": "Hidrata y cuida la zona delicada del contorno de ojos ayudando a lucir una mirada descansada."
+    "description": "Contorno ve+b5 de BIOAQUA: hidrata y cuida la zona delicada del contorno de ojos ayudando a lucir una mirada descansada. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_18acda630da1421abe4a80af41679e96",
@@ -468,7 +468,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/1-ABRIL-BLOOMSHEL-1.png?v=1788320950",
-    "description": "Tratamiento nutritivo que fortalece y cuida el crecimiento natural de pestañas y cejas."
+    "description": "Estimula los folículos pilosos para el crecimiento de las pestañas, cejas, barba y bigote proporcionando nutrientes esenciales. Sin componentes dañinos, sin efectos secundarios."
   },
   {
     "id": "SUB_8003028c84d14c24bdd6ba3f07712f59",
@@ -480,7 +480,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/67DBE44D-C577-4833-9DE8-567834B21A76.png?v=1792702096",
-    "description": "Hidrata y cuida la zona delicada del contorno de ojos ayudando a lucir una mirada descansada."
+    "description": "Contorno de Ojos con Niacinamida – Mirada fresca, piel descansada. Reduce visiblemente las ojeras oscuras , mejora la textura y firmeza de la piel, y atenúa los signos de cansancio con su fórmula ligera e hidratante."
   },
   {
     "id": "SUB_5b9c34b08af6449bafb690ae2cd77ec9",
@@ -492,7 +492,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-Ht8An24luGUDGshamcNMYBERyK-FZUXOxRh23e8mbA&s",
-    "description": "Hidrata y cuida la zona delicada del contorno de ojos ayudando a lucir una mirada descansada."
+    "description": "Contorno curcuma de BIOAQUA: hidrata y cuida la zona delicada del contorno de ojos ayudando a lucir una mirada descansada. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_428fdec8e3ec48b9a02f8e75fab101fb",
@@ -504,7 +504,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/07040n.jpg?v=1743201287",
-    "description": "Hidrata y cuida la zona delicada del contorno de ojos ayudando a lucir una mirada descansada."
+    "description": "El Contorno de Ojos Hidratante de Arroz Bioaqua es un tratamiento nutritivo que ayuda a mejorar la apariencia de la piel alrededor de los ojos."
   },
   {
     "id": "SUB_b077b50d38c94332beccda91bae6d0f4",
@@ -516,7 +516,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://bioaqua.com.co/wp-content/uploads/2025/03/Contorno-ojos-hidratacion-intensiva-ha-bioaqua-1.png",
-    "description": "Hidrata y cuida la zona delicada del contorno de ojos ayudando a lucir una mirada descansada con ácido hialurónico para una hidratación profunda."
+    "description": "Devuelve el volumen perdido en la zona, eliminando los surcos de las ojeras. Por esta razón el ácido hialurónico también ayuda a corregir otras líneas de expresión en el rostro."
   },
   {
     "id": "SUB_03901604cb6945b89e19ec97dc2de35b",
@@ -528,7 +528,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/WhatsAppImage2026-07-03at10.52.05AM_1.jpg?v=1783096628",
-    "description": "Hidrata y cuida la zona delicada del contorno de ojos ayudando a lucir una mirada descansada con extracto de rosas de efecto refrescante y tonificante."
+    "description": "Contorno rosas ha de BIOAQUA: hidrata y cuida la zona delicada del contorno de ojos ayudando a lucir una mirada descansada con extracto de rosas de efecto refrescante y tonificante. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_tonico_aloe_vera_bioaqua",
@@ -540,7 +540,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/2970A745-2FF6-4109-BB0B-EB36D44B7471.jpg?v=1708028940",
-    "description": "Refresca, equilibra el pH y prepara la piel antes de la hidratación o el maquillaje con aloe vera refrescante y calmante."
+    "description": "Un elixir ligero y sensorial con extracto de trufa blanca conocido por su poder iluminador y regenerador. Revitaliza, equilibra y despierta la piel con cada bruma."
   },
   {
     "id": "SUB_b955806c586548bb9b3512cfb4308cba",
@@ -552,7 +552,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/2970A745-2FF6-4109-BB0B-EB36D44B7471.jpg?v=1708028940",
-    "description": "Refresca, equilibra el pH y prepara la piel antes de la hidratación o el maquillaje con aloe vera refrescante y calmante."
+    "description": "Un elixir ligero y sensorial con extracto de trufa blanca conocido por su poder iluminador y regenerador. Revitaliza, equilibra y despierta la piel con cada bruma."
   },
   {
     "id": "SUB_ffb043ce16004fed8f84e6a9c6d03f0c",
@@ -564,7 +564,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0872/0410/2422/files/TONICOVITAMINACBIOAQUAMUBESCOSMETICSPALMIRA_11zon.webp?v=1771346097",
-    "description": "Refresca, equilibra el pH y prepara la piel antes de la hidratación o el maquillaje enriquecido con vitamina C para aportar luminosidad."
+    "description": "Tonico vitamina c de BIOAQUA: refresca, equilibra el pH y prepara la piel antes de la hidratación o el maquillaje enriquecido con vitamina C para aportar luminosidad. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_ba47f199c5c34a50994fbc65a644729c",
@@ -576,7 +576,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0872/0410/2422/files/TONICOVITAMINACBIOAQUAMUBESCOSMETICSPALMIRA_11zon.webp?v=1771346097",
-    "description": "Refresca, equilibra el pH y prepara la piel antes de la hidratación o el maquillaje enriquecido con vitamina C para aportar luminosidad."
+    "description": "Tonico vitamina c de BIOAQUA: refresca, equilibra el pH y prepara la piel antes de la hidratación o el maquillaje enriquecido con vitamina C para aportar luminosidad. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_dbc9d0ba4e384385958479b5bf7ff2fe",
@@ -588,7 +588,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/3Tonico-facial-de-camellias-Bioaqua.jpg?v=1757115051",
-    "description": "Refresca, equilibra el pH y prepara la piel antes de la hidratación o el maquillaje."
+    "description": "Tonico camellias de BIOAQUA: refresca, equilibra el pH y prepara la piel antes de la hidratación o el maquillaje. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_4e90e02f6f3b49a7a122220d25d7c687",
@@ -600,7 +600,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/6_d2d95d84-01f1-44b4-ba28-47b83b51a6ce.jpg?v=1763945484",
-    "description": "Refresca, equilibra el pH y prepara la piel antes de la hidratación o el maquillaje."
+    "description": "Tonico curcuma de BIOAQUA: refresca, equilibra el pH y prepara la piel antes de la hidratación o el maquillaje. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_e093151a76274857a7a28a3c2d524217",
@@ -612,7 +612,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAdE8h0e9m2PYJkfRovsQfhv2AtP6orG_EIDDzuoGRkQ&s=10",
-    "description": "Refresca, equilibra el pH y prepara la piel antes de la hidratación o el maquillaje con extracto de caracol reparador e hidratante."
+    "description": "Tonico caracol de BIOAQUA: refresca, equilibra el pH y prepara la piel antes de la hidratación o el maquillaje con extracto de caracol reparador e hidratante. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_f8c13100f1364c04b65ef818ad5b79f3",
@@ -624,7 +624,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/Nueva-Coleccion-100-1.png?v=1788329457",
-    "description": "Hidrata y nutre la piel del cuerpo dejándola suave, luminosa y suavemente perfumada con extracto de arroz para suavizar e iluminar el rostro."
+    "description": "Locion corporal enriquecida con extracto de arroz, su fórmula ayuda a nutrir profundamente la piel, aportando hidratación prolongada y una sensación de frescura y suavidad al instante ."
   },
   {
     "id": "SUB_f4e54b48ad0e4262a87610b5d15de252",
@@ -636,7 +636,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIqYS-C1L9eZFkipld8-s7c-yoJ1RaXjOUuuLn3XlpIg&s=10",
-    "description": "Refresca, equilibra el pH y prepara la piel antes de la hidratación o el maquillaje."
+    "description": "Tonico ve+b5 de BIOAQUA: refresca, equilibra el pH y prepara la piel antes de la hidratación o el maquillaje. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_b3c706e16f25445487af7640696d73e0",
@@ -648,7 +648,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/05/136eb168-25f3-4d10-868b-1f4d9d68.png",
-    "description": "Refresca, equilibra el pH y prepara la piel antes de la hidratación o el maquillaje."
+    "description": "Refresca, hidrata y tonifica tu piel con la suavidad de las rosas , dejando el rostro más fresco, luminoso y revitalizado ."
   },
   {
     "id": "SUB_cee06a62d89f4d1183cac726b5f03cef",
@@ -660,7 +660,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/6_25ef06d3-cd24-49ed-b865-fab61cee1275.jpg?v=1749923565",
-    "description": "Hidrata y protege la piel del rostro con textura ligera de uso diario."
+    "description": "Crema curcuma de BIOAQUA: hidrata y protege la piel del rostro con textura ligera de uso diario. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_965efb5ab2d646689bb1e7dd50f66173",
@@ -672,7 +672,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/WhatsAppImage2026-07-03at10.52.06AM_2.jpg?v=1783097280",
-    "description": "Hidrata y protege la piel del rostro con textura ligera de uso diario enriquecido con vitamina C para aportar luminosidad."
+    "description": "Crema vitamina c blanca de BIOAQUA: hidrata y protege la piel del rostro con textura ligera de uso diario enriquecido con vitamina C para aportar luminosidad. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_0dfe86db26db4772bf39c2b1a4799e3b",
@@ -684,7 +684,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/3Crema-de-rosas-y-acido-hialuronico-Bioaqua.jpg?v=1757115079",
-    "description": "Hidrata y protege la piel del rostro con textura ligera de uso diario con ácido hialurónico para una hidratación profunda."
+    "description": "Crema facial hidratante con ácido hialurónico, diseñada para ayudar a mantener la piel suave, hidratada y fresca. Su fórmula ayuda a mejorar la apariencia de la piel, aportando humectación y elasticidad."
   },
   {
     "id": "SUB_c6e32cb67d574438a6ad9163e1bef319",
@@ -696,7 +696,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/WhatsAppImage2026-07-03at11.44.51AM_1.jpg?v=1783097196",
-    "description": "Hidrata y protege la piel del rostro con textura ligera de uso diario con centella asiática de acción calmante y reparadora."
+    "description": "Crema centella asiatica de BIOAQUA: hidrata y protege la piel del rostro con textura ligera de uso diario con centella asiática de acción calmante y reparadora. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_c5609a31ca0a4b49bc370562dd0caeed",
@@ -708,7 +708,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/2Crema-facial-de-camellias-Bioaqua.jpg?v=1757115044",
-    "description": "Hidrata y protege la piel del rostro con textura ligera de uso diario."
+    "description": "Crema camellias de BIOAQUA: hidrata y protege la piel del rostro con textura ligera de uso diario. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_8a20ef7cfc794108b17e00a156207325",
@@ -720,7 +720,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/6942349718809_148d3e55-8354-471d-afaa-4ce4a7b44b14.jpg?v=1755019234",
-    "description": "Hidrata y protege la piel del rostro con textura ligera de uso diario con retinol para renovar y suavizar la piel."
+    "description": "Crema retinol de BIOAQUA: hidrata y protege la piel del rostro con textura ligera de uso diario con retinol para renovar y suavizar la piel. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_9aa0815bdaa344f290cc061091b3639d",
@@ -732,7 +732,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpY3-z1dQS2cyW_DxI8d5XOzMycelPlnbyz_e1Bz20rA&s=10",
-    "description": "Hidrata y protege la piel del rostro con textura ligera de uso diario."
+    "description": "Crema niacina skin de OG: hidrata y protege la piel del rostro con textura ligera de uso diario. Fórmula de OG enfocada en texturas sedosas y acabado moderno pensado para adaptarse a pieles latinas."
   },
   {
     "id": "SUB_f4d3d407f27a426688f2daa6c457c671",
@@ -744,7 +744,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQG0C7Pvk46wubQS8gOKURKwyl-9XjAOo0IfAt6UnvBpw&s=10",
-    "description": "Hidrata y protege la piel del rostro con textura ligera de uso diario."
+    "description": "Crema Hydromontoc de MONTOC: hidrata y protege la piel del rostro con textura ligera de uso diario. Desarrollado por Montoc pensando en resultados de nivel profesional, alta suavidad y comodidad durante toda la jornada."
   },
   {
     "id": "SUB_ae472f7fed594cbdbb414b39aba470cf",
@@ -756,7 +756,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/CremafacialhidratanteavanzadaElaya_1.jpg?v=1770838429",
-    "description": "Hidrata y protege la piel del rostro con textura ligera de uso diario."
+    "description": "Hidrata y revitaliza tu piel profundamente , dejando el rostro suave, fresco y luminoso sin sensación grasosa."
   },
   {
     "id": "SUB_13f1bef78f694db9abaa574eb540d925",
@@ -768,7 +768,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjWVfT28_zyTFBZZWCmkwIq4CysyK_IzarCOnlHJGUMQ&s=10",
-    "description": "Hidrata y protege la piel del rostro con textura ligera de uso diario."
+    "description": "Crema mini hidratante para arrugas de BIOAQUA: hidrata y protege la piel del rostro con textura ligera de uso diario. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_e3c9c198c057475fa737d8c38bea45df",
@@ -780,7 +780,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-RPei3LKUkl94T6z1Bl4AQH9Ww4_Kwdvb9kHGBn2_-w&s=10",
-    "description": "Hidrata y protege la piel del rostro con textura ligera de uso diario."
+    "description": "Crema aqua smooth de OG: hidrata y protege la piel del rostro con textura ligera de uso diario. Fórmula de OG enfocada en texturas sedosas y acabado moderno pensado para adaptarse a pieles latinas."
   },
   {
     "id": "SUB_d7233cd153944793a6040629c2e14a56",
@@ -792,7 +792,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0786/5758/5265/files/Limpiador-facial-anti-acne-centella-asiatica-by-Bioaqua-opti.webp?v=1791588239",
-    "description": "Limpia suavemente el rostro eliminando suciedad y exceso de sebo con centella asiática de acción calmante y reparadora."
+    "description": "Limpiador centella asiatica de BIOAQUA: limpia suavemente el rostro eliminando suciedad y exceso de sebo con centella asiática de acción calmante y reparadora. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_a56b937f9bec4a858a744f32b2dcc329",
@@ -804,7 +804,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/1_6d2ec77f-1a5e-4098-816c-421f86a4f5cc.jpg?v=1751812595",
-    "description": "Limpia suavemente el rostro eliminando suciedad y exceso de sebo."
+    "description": "Limpiador de aguacate de BIOAQUA: limpia suavemente el rostro eliminando suciedad y exceso de sebo. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_4c7429b533dd4c7a8a003bdcdfa1876d",
@@ -816,7 +816,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/O1CN01b4wMmM1F8U5LJ9CTW__974410442-0-cib.jpg?v=1741048132",
-    "description": "Limpia suavemente el rostro eliminando suciedad y exceso de sebo con ácido hialurónico para una hidratación profunda."
+    "description": "Limpiador acido hialuronico de BIOAQUA: limpia suavemente el rostro eliminando suciedad y exceso de sebo con ácido hialurónico para una hidratación profunda. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_d5c4d2961c534a0c85e5f609225af96b",
@@ -828,7 +828,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8ZXW4HGrlbcQ3VQwZVD7xJh62hL2R_OAK5A0IxDbcVA&s=10",
-    "description": "Limpia suavemente el rostro eliminando suciedad y exceso de sebo."
+    "description": "Limpiador perilla de BIOAQUA: limpia suavemente el rostro eliminando suciedad y exceso de sebo. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_b07eed5c2b72419a8acafaca9ab0b490",
@@ -840,7 +840,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/O1CN01b4wMmM1F8U5LJ9CTW__974410442-0-cib.jpg?v=1741048132",
-    "description": "Limpia suavemente el rostro eliminando suciedad y exceso de sebo con ácido hialurónico para una hidratación profunda."
+    "description": "Limpiador acido hialuronico de BIOAQUA: limpia suavemente el rostro eliminando suciedad y exceso de sebo con ácido hialurónico para una hidratación profunda. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_189e86f51bda4f9eb376552d25b1a4f2",
@@ -852,7 +852,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/6942581714874.jpg?v=1793471679",
-    "description": "Limpia suavemente el rostro eliminando suciedad y exceso de sebo con retinol para renovar y suavizar la piel."
+    "description": "Limpiador retinol de BIOAQUA: limpia suavemente el rostro eliminando suciedad y exceso de sebo con retinol para renovar y suavizar la piel. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_70a96e542a7e4001a1374281af036efe",
@@ -864,7 +864,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtJtHY6XVPAxG2pjZqJ9OWTRnhwD9sj52e5T3z3Aencw&s=10",
-    "description": "Limpia suavemente el rostro eliminando suciedad y exceso de sebo con extracto de rosas de efecto refrescante y tonificante."
+    "description": "Limpiador rosas ha de BIOAQUA: limpia suavemente el rostro eliminando suciedad y exceso de sebo con extracto de rosas de efecto refrescante y tonificante. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_81e0540aa9644eecbbba128710aee7ae",
@@ -876,7 +876,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/6942581714867_2.jpg?v=1793471679",
-    "description": "Limpia suavemente el rostro eliminando suciedad y exceso de sebo enriquecido con vitamina C para aportar luminosidad."
+    "description": "Limpiador vitamina c de BIOAQUA: limpia suavemente el rostro eliminando suciedad y exceso de sebo enriquecido con vitamina C para aportar luminosidad. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_546297020e324367adb96abad9316ee9",
@@ -888,7 +888,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/6_9fce3ea5-82e8-4a50-bf7b-eaf162a1b5f5.jpg?v=1749924275",
-    "description": "Limpia suavemente el rostro eliminando suciedad y exceso de sebo."
+    "description": "Limpiador curcuma de BIOAQUA: limpia suavemente el rostro eliminando suciedad y exceso de sebo. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_2e95c903bffd4c8cb5797199587ace66",
@@ -900,7 +900,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/100g.jpg?v=1749924690",
-    "description": "Limpia suavemente el rostro eliminando suciedad y exceso de sebo ideal para piel con imperfecciones y control de grasa."
+    "description": "El ácido salicílico es un exfoliante que penetra en los poros, eliminando el exceso de grasa y células muertas. Ayuda a prevenir la formación de nuevos brotes de acné."
   },
   {
     "id": "SUB_74066a9ee49740f59779278bc6e883d4",
@@ -912,7 +912,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/8_104ab83f-8cb2-4e61-8d54-54aec3a498ff.jpg?v=1749924852",
-    "description": "Limpia suavemente el rostro eliminando suciedad y exceso de sebo."
+    "description": "Limpiador ve+b5 de BIOAQUA: limpia suavemente el rostro eliminando suciedad y exceso de sebo. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_7043e3fe1033407298f33b9261fb00b0",
@@ -924,7 +924,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://bioaqua.com.co/wp-content/uploads/2026/06/Jabon-de-niacinamida.webp",
-    "description": "Limpia profundamente los poros retirando exceso de grasa e impurezas diarias con niacinamida para mejorar textura y luminosidad."
+    "description": "Controla el exceso de grasa. Unifica el tono de la piel."
   },
   {
     "id": "SUB_1e63459978f54399ae94332a8e3f940c",
@@ -936,7 +936,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/6_1b236f91-125f-4f52-9a0c-a87d765dfe59.jpg?v=1749924329",
-    "description": "Limpia suavemente el rostro eliminando suciedad y exceso de sebo con extracto de caracol reparador e hidratante."
+    "description": "Limpiador caracol de BIOAQUA: limpia suavemente el rostro eliminando suciedad y exceso de sebo con extracto de caracol reparador e hidratante. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_328484f5362143ce8419aa7eece65dcf",
@@ -948,7 +948,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmZnV042iM_vUgXD7YBhyrN03eSUicSoZWZjLvuXoaBA&s=10",
-    "description": "Limpia suavemente el rostro eliminando suciedad y exceso de sebo."
+    "description": "Limpiador ceramide de BIOAQUA: limpia suavemente el rostro eliminando suciedad y exceso de sebo. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_7052480d199145c8893a1cd52465c668",
@@ -960,7 +960,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEiqdgTQCZ-v5VmucJthv2bcSR8ccAWHoiW-LDZNWiTQ&s",
-    "description": "Limpia suavemente el rostro eliminando suciedad y exceso de sebo."
+    "description": "Limpiador camellias de BIOAQUA: limpia suavemente el rostro eliminando suciedad y exceso de sebo. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_1d9990dcc248498a8d5f0781626fa2bf",
@@ -972,7 +972,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtrHHXx7UHyj4CmeV576BEiLqtgpS2ngr_e_6wc-Q-xg&s=10",
-    "description": "Limpiador en espuma suave que elimina grasa e impurezas sin resecar el rostro con aloe vera refrescante y calmante."
+    "description": "Espuma limpiadora aloe vera de ELAYA: limpiador en espuma suave que elimina grasa e impurezas sin resecar el rostro con aloe vera refrescante y calmante. Producto de Elaya diseñado con textura agradable y aplicación sencilla para complementar tu rutina diaria de belleza."
   },
   {
     "id": "SUB_60dba9e1d8cb44168dd047c2bcb1efc5",
@@ -984,7 +984,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-60.jpg?v=1784141835",
-    "description": "Limpiador en espuma suave que elimina grasa e impurezas sin resecar el rostro."
+    "description": "Con cepillo facial integrado y dispensador de espuma podrás obtener la solución con un solo push en segundos. ¿Por qué lo necesitas?"
   },
   {
     "id": "SUB_20b95c1e08b240408efb3f62d3277452",
@@ -996,7 +996,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZcNQT6mWe_ZtMba1grSYUfpf-NfE91zO-aC2gZJHUqw&s=10",
-    "description": "Limpiador en espuma suave que elimina grasa e impurezas sin resecar el rostro."
+    "description": "Espuma facial amino acid de BIOAQUA: limpiador en espuma suave que elimina grasa e impurezas sin resecar el rostro. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_9a747e4d79a6456e8a4ce6e919bef8ab",
@@ -1008,7 +1008,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/05/2cfea553-11d4-44ee-a9b6-306cfc7e.png",
-    "description": "Limpiador en espuma suave que elimina grasa e impurezas sin resecar el rostro."
+    "description": "Limpia y refresca tu piel con una suave espuma que elimina impurezas y exceso de grasa , dejando el rostro más limpio, suave y revitalizado ."
   },
   {
     "id": "SUB_a1c32c2cb358499abfb87e1be1f81dee",
@@ -1020,7 +1020,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/WhatsAppImage2026-07-16at3.26.32PM_1.jpg?v=1784298600",
-    "description": "Limpiador en espuma suave que elimina grasa e impurezas sin resecar el rostro."
+    "description": "Espuma Limpiadora Facial Niacinamida – Limpieza profunda, piel fresca y luminosa. Diseñada para purificar, equilibrar y revitalizar , esta espuma elimina impurezas, controla el exceso de grasa y ayuda a minimizar los poros sin resecar la piel."
   },
   {
     "id": "SUB_c2c68752c37f478a8eb7788138361b28",
@@ -1032,7 +1032,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDnUJVFiBmkEMVUfd53rCMz4mPn33ZI2Z-lrjDHgGVSA&s",
-    "description": "Limpiador en espuma suave que elimina grasa e impurezas sin resecar el rostro."
+    "description": "Espuma aqua smooth de OG: limpiador en espuma suave que elimina grasa e impurezas sin resecar el rostro. Fórmula de OG enfocada en texturas sedosas y acabado moderno pensado para adaptarse a pieles latinas."
   },
   {
     "id": "SUB_3bc506809aae4315888bcb7873cd6861",
@@ -1044,7 +1044,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/05/92f29bc9-5ba3-4bbb-816e-2cb32ee4.png",
-    "description": "Retira eficazmente el maquillaje e impurezas respetando la suavidad de la piel."
+    "description": "Retira el maquillaje fácilmente mientras cuidas tu piel . Su fórmula bifásica elimina incluso maquillaje waterproof dejando el rostro limpio, fresco y suave ."
   },
   {
     "id": "SUB_602cf26c85b94ff78ade2dbff9652ae9",
@@ -1056,7 +1056,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": true,
     "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/06/STN-DBB2485-1-1.webp",
-    "description": "Disuelve maquillaje de larga duración y a prueba de agua cuidando ojos y labios."
+    "description": "El Desmaquillante Bifásico Bob Esponja TRENDY elimina fácilmente el maquillaje, incluso el resistente al agua, gracias a su fórmula de doble fase que limpia profundamente sin resecar la piel."
   },
   {
     "id": "SUB_3be444b406b04d3d9f7504556f6a6d30",
@@ -1068,7 +1068,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://lignedor.com.co/wp-content/uploads/2021/02/Bifasico-Nuevo.jpg",
-    "description": "Disuelve maquillaje de larga duración y a prueba de agua cuidando ojos y labios."
+    "description": "Con Coenzima Q10 brinda protección Antiedad , elimina por completo el maquillaje de larga duración, limpia y elimina impurezas sin residuos grasos ."
   },
   {
     "id": "SUB_2889aaa765e74a75a7629e7dfe6b1701",
@@ -1080,7 +1080,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/156108/063000-1.jpg?v=639192265914770000",
-    "description": "Retira eficazmente el maquillaje e impurezas respetando la suavidad de la piel."
+    "description": "Desmaquilladora dual con extracto de aloe que remueve suave y efectivamente el maquillaje de rostro y labios dejando la piel limpia y fresca. Retira fácilmente el maquillaje a prueba de agua."
   },
   {
     "id": "SUB_debd09a3e0694882a41267cb979dc37b",
@@ -1092,7 +1092,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/AguamicelarLula_2.jpg?v=1763477264",
-    "description": "Limpia y remueve maquillaje a prueba de agua sin dejar sensación grasosa."
+    "description": "Agua micelar y agua bifásica de LULA: limpia y remueve maquillaje a prueba de agua sin dejar sensación grasosa. Fórmula práctica de Lula ideal para llevar en el bolso y lograr retoques rápidos con acabado fresco."
   },
   {
     "id": "SUB_0b6cb82ae1c842649f5efb0864233d24",
@@ -1104,7 +1104,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0726/7729/4370/files/MILKY.png?v=1719610391",
-    "description": "Disuelve maquillaje de larga duración y a prueba de agua cuidando ojos y labios."
+    "description": "Milky Rose - Tu aliado perfecto para una piel limpia y cuidada. Descubre Milky Rose , el desmaquillante bifásico formulado especialmente para cuidar la delicada piel del rostro ."
   },
   {
     "id": "SUB_25ce89f00eb24db2bca1507c83d2a8ee",
@@ -1116,7 +1116,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0630/7833/4537/files/Desmaquillante_Bifasico-600x600.webp?v=1740785540",
-    "description": "Disuelve maquillaje de larga duración y a prueba de agua cuidando ojos y labios."
+    "description": "DESMAQUILLANTE BIFÁSICO – PURPURE . Retira tu maquillaje de forma fácil y delicada con el Desmaquillante Bifásico Purpure ."
   },
   {
     "id": "SUB_c06159ba590d4f7bb9233abfd80be463",
@@ -1128,7 +1128,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158521/RUTINA-NOCHE-PIEL-GRASA.jpg?v=639192266190970000",
-    "description": "Limpia impurezas y retira el maquillaje suavemente sin necesidad de enjuague."
+    "description": "La rutina para piel mixta a grasa nocturna incluye: agua micelar desmaquillante 125 ml, espuma facial limpiadora, mist hidratante, sérum reparador."
   },
   {
     "id": "SUB_095c5b93f93843cd958064e9e77b1cff",
@@ -1140,7 +1140,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-15.jpg?v=1784142127",
-    "description": "Limpia impurezas y retira el maquillaje suavemente sin necesidad de enjuague."
+    "description": "Agua Micelar Bifásica: desmaquilla, limpia y nutre tu rostro. Es perfecta para eliminar el maquillaje a prueba de agua. La fórmula del agua micelar bifásica permite limpiar la piel sin irritarla."
   },
   {
     "id": "SUB_d02dfb5be81447409f5cd7d1390865a7",
@@ -1152,7 +1152,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/web-agua-micelar-bifasica-1.png?v=1764723476",
-    "description": "Limpia y remueve maquillaje a prueba de agua sin dejar sensación grasosa."
+    "description": "Nuestra Agua Micelar Bifásica Dream On está diseñada para remover eficazmente el maquillaje más resistente, incluso productos waterproof, sin maltratar la piel."
   },
   {
     "id": "SUB_f53f6bbdf6a4479fb4dd31a5884462c8",
@@ -1164,7 +1164,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/web-agua-micelar-bifasica-1.png?v=1764723476",
-    "description": "Limpia impurezas y retira el maquillaje suavemente sin necesidad de enjuague."
+    "description": "Nuestra Agua Micelar Bifásica Dream On está diseñada para remover eficazmente el maquillaje más resistente, incluso productos waterproof, sin maltratar la piel."
   },
   {
     "id": "SUB_26dd2ca25104438c966a25f9fb1b192a",
@@ -1176,7 +1176,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0630/7833/4537/files/aguamicelar-600x600.webp?v=1740785767",
-    "description": "Limpia impurezas y retira el maquillaje suavemente sin necesidad de enjuague."
+    "description": "Limpia, desmaquilla y cuida tu piel en un solo paso con nuestra agua micelar enriquecida con niacinamida. Su fórmula suave, pero eficaz elimina impurezas, residuos de maquillaje e incluso partículas de contaminación sin necesidad de enjuague."
   },
   {
     "id": "SUB_f0fa818adb814cbeb2f27e95ddee1df3",
@@ -1188,7 +1188,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/ChatGPTImage9jun2026_10_38_33.png?v=1781019527",
-    "description": "Retira eficazmente el maquillaje e impurezas respetando la suavidad de la piel."
+    "description": "Este aceite limpiador está formulado para retirar maquillaje (incluso a prueba de agua), protector solar y suciedad acumulada durante el día, sin agredir la piel ni dejar sensación pesada."
   },
   {
     "id": "SUB_2eb53da5dbc5429eba6db3e2655160bd",
@@ -1200,7 +1200,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Gel-Limpiador-facial-con-niacinamida-GRANDE-240-ml-Dream-On-Cosmetics.jpg?v=1757117214",
-    "description": "Limpia suavemente el rostro eliminando suciedad y exceso de sebo."
+    "description": "El Jabón Facial en Gel con Niacinamida y Aloe Vera de Dream On Cosmetics es una solución innovadora para limpiar y revitalizar la piel de manera efectiva."
   },
   {
     "id": "SUB_09030a758d6145b18a2ec0cf7afd4a09",
@@ -1212,7 +1212,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Gel-Limpiador-facial-con-niacinamida-GRANDE-240-ml-Dream-On-Cosmetics.jpg?v=1757117214",
-    "description": "Limpia suavemente el rostro eliminando suciedad y exceso de sebo."
+    "description": "El Jabón Facial en Gel con Niacinamida y Aloe Vera de Dream On Cosmetics es una solución innovadora para limpiar y revitalizar la piel de manera efectiva."
   },
   {
     "id": "SUB_8f90b6195ec84ba183165075383eb9cd",
@@ -1224,7 +1224,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": true,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMEcHwNp51yBQsINcJihU8cjrxfDyuUgvMeJm2TZxb3g&s=10",
-    "description": "Refresca, equilibra el pH y prepara la piel antes de la hidratación o el maquillaje con extracto de rosas de efecto refrescante y tonificante."
+    "description": "Tónico de rosas de ENGOL: refresca, equilibra el pH y prepara la piel antes de la hidratación o el maquillaje con extracto de rosas de efecto refrescante y tonificante. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_c39b6ce1d1e343e986df9623fda9ddd5",
@@ -1236,7 +1236,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/Tamanopaginaweb_a70757c0-c20a-47e7-851c-9e31d18c7ddf.png?v=1779564608",
-    "description": "Retira eficazmente el maquillaje e impurezas respetando la suavidad de la piel."
+    "description": "El aceite desmaquillante y para el crecimiento de pestañas de Prosa es un tratamiento nutritivo que desmaquilla suavemente mientras fortalece y acondiciona las pestañas."
   },
   {
     "id": "SUB_3509f13f311e4a76bfa5c23de78fc414",
@@ -1248,7 +1248,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSz1NoIXCn5ppXBOw9PhLHG4k33zFELCmKDGbRJAotRVA&s=10",
-    "description": "Cuidado facial práctico para mantener tu piel limpia, hidratada y saludable."
+    "description": "Pañitos de latica de ENGOL: cuidado facial práctico para mantener tu piel limpia, hidratada y saludable. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_e7b01ba1c0ec47769276a938dde80561",
@@ -1260,7 +1260,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/NUEVA-COLECCION-96.png?v=1788321185",
-    "description": "Toallitas suaves para retirar maquillaje e impurezas de forma rápida y práctica."
+    "description": "Con extracto de rosas, aloe vera o pepino, suaves y delicadas toallitas para desmaquillar. Incluye (30) unidades . Retira tu maquillaje, y cuidad tu piel."
   },
   {
     "id": "SUB_f38150b5f71746de8591da46c0a498aa",
@@ -1272,7 +1272,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/NUEVA-COLECCION-57_e73a60c5-d571-4a9b-896e-c7d0a2d2e4d0.png?v=1788320232",
-    "description": "Toallitas suaves para retirar maquillaje e impurezas de forma rápida y práctica."
+    "description": "Nuestro paquete de toallas desmaquillantes (x10 unidades) está formulado con extractos que no solo eliminan el maquillaje, sino que también cuidan y refrescan tu piel ."
   },
   {
     "id": "SUB_63a24e8cc30e4aac8daacfef2352fadc",
@@ -1284,7 +1284,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/D4687E0C-CBCC-4DAF-B550-B14580E63D6E.jpg?v=1708031948",
-    "description": "Cuidado facial práctico para mantener tu piel limpia, hidratada y saludable."
+    "description": "Mascarilla facial en velo diseñada para complementar el cuidado de pieles con tendencia a imperfecciones y brotes . Su fórmula hidratante ayuda a mantener la piel confortable mientras aporta una sensación fresca y calmante."
   },
   {
     "id": "SUB_b5d20d5113fc4a7c9793839aee4106aa",
@@ -1296,7 +1296,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/80-Sachet-mascarilla-aloe-vera-Bioaqua.jpg?v=1757114991",
-    "description": "Aporta hidratación y cuidado intensivo para dejar la piel fresca y luminosa con aloe vera refrescante y calmante."
+    "description": "Mascarilla liquida aloe vera de BIOAQUA: aporta hidratación y cuidado intensivo para dejar la piel fresca y luminosa con aloe vera refrescante y calmante. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_6c8c19fa5a63417cb805742649a08bfd",
@@ -1308,7 +1308,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_829175-MCO111076850832_052026-O.webp",
-    "description": "Cuidado facial práctico para mantener tu piel limpia, hidratada y saludable con colágeno para aportar firmeza y elasticidad."
+    "description": "La solución efectiva para hidratar, nutrir y combatir las arrugas en el área de los ojos. Este producto también ayuda a aclarar y tensar visualmente la piel, dejándola más suave y elástica."
   },
   {
     "id": "SUB_0e2817a2213247eca8e76dbea646fb4a",
@@ -1320,7 +1320,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/ABRIL-15-8.png?v=1788321027",
-    "description": "Cuidado facial práctico para mantener tu piel limpia, hidratada y saludable con colágeno para aportar firmeza y elasticidad."
+    "description": "Colágeno Nutritivo e hidratante Nutre la piel de los labios, refresca, da firmeza y elasticidad a los labios, haciéndolos suaves y brillantes."
   },
   {
     "id": "SUB_52465f111afe48f9bfd642ef08c403ca",
@@ -1332,7 +1332,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/1345-47E.jpg?v=1776169530",
-    "description": "Aporta hidratación y cuidado intensivo para dejar la piel fresca y luminosa."
+    "description": "Mascarilla facial de KARITE: aporta hidratación y cuidado intensivo para dejar la piel fresca y luminosa. Opción práctica de Karité pensada para aportar buena cobertura y color duradero en tu maquillaje cotidiano."
   },
   {
     "id": "SUB_69e8685c27044e90bfa2d89b4069af56",
@@ -1344,7 +1344,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/1345-47E.jpg?v=1776169530",
-    "description": "Aporta hidratación y cuidado intensivo para dejar la piel fresca y luminosa."
+    "description": "Mascarilla facial de KARITE: aporta hidratación y cuidado intensivo para dejar la piel fresca y luminosa. Opción práctica de Karité pensada para aportar buena cobertura y color duradero en tu maquillaje cotidiano."
   },
   {
     "id": "SUB_814bbf91cbb143edb41a7e867d356f66",
@@ -1356,7 +1356,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://bioaqua.com.co/wp-content/uploads/2024/07/Kit-centella-asiatica-2.webp",
-    "description": "Cuidado facial práctico para mantener tu piel limpia, hidratada y saludable con centella asiática de acción calmante y reparadora."
+    "description": "Con extracto de centella asiática, que tiene propiedades antiinflamatorias, antioxidantes y cicatrizantes. Ayuda a calmar, reparar e hidratar la piel."
   },
   {
     "id": "SUB_14ec03a517a942f18d22ed59b46dfefb",
@@ -1368,7 +1368,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://bioaqua.com.co/wp-content/uploads/2024/05/Kit-rejuvenecimiento-arroz-blanco-Photoroom.webp",
-    "description": "Cuidado facial práctico para mantener tu piel limpia, hidratada y saludable con extracto de arroz para suavizar e iluminar el rostro."
+    "description": "Contiene vitaminas y minerales que ayudan a hidratar y retener la humedad en la piel. Antioxidante, ayuda a proteger la piel de los daños causados por los radicales libres."
   },
   {
     "id": "SUB_21e46aeb5fc6452fad25764af10afbfe",
@@ -1380,7 +1380,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": true,
     "imageUrl": "https://www.lolastore.co/wp-content/uploads/IMG_1114-1.jpg",
-    "description": "Cuidado facial práctico para mantener tu piel limpia, hidratada y saludable con retinol para renovar y suavizar la piel."
+    "description": "Estimula la producción de colágeno y ácido hialurónico, combate las arrugas, reduce el tamaño de los poros y aclara las manchas."
   },
   {
     "id": "SUB_b1ed07dd94fc4f4c8691d62e010389ed",
@@ -1392,7 +1392,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://www.lolastore.co/wp-content/uploads/IMG_1114-1.jpg",
-    "description": "Cuidado facial práctico para mantener tu piel limpia, hidratada y saludable con retinol para renovar y suavizar la piel."
+    "description": "Estimula la producción de colágeno y ácido hialurónico, combate las arrugas, reduce el tamaño de los poros y aclara las manchas."
   },
   {
     "id": "SUB_79223a48292a4ec6b247c80cf2ffa207",
@@ -1404,7 +1404,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://bioaqua.com.co/wp-content/uploads/2025/02/kit-hidratacion-intensa.png",
-    "description": "Cuidado facial práctico para mantener tu piel limpia, hidratada y saludable."
+    "description": "El ácido hialurónico tiene una capacidad única para retener grandes cantidades de agua, lo que ayuda a hidratar y rellenar la piel desde las capas más profundas, mejorando la elasticidad y reduce la apariencia de líneas finas y arrugas."
   },
   {
     "id": "SUB_6fda4fae19fb4906b7d0ec6399dfdfd2",
@@ -1416,7 +1416,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/COLECCION-AGOSTO-24-1.png?v=1788318173",
-    "description": "Cuidado facial práctico para mantener tu piel limpia, hidratada y saludable con ácido hialurónico para una hidratación profunda."
+    "description": "El ácido hialurónico tiene una capacidad única para retener grandes cantidades de agua, lo que ayuda a hidratar y rellenar la piel desde las capas más profundas, mejorando la elasticidad y reduce la apariencia de líneas finas y arrugas."
   },
   {
     "id": "SUB_4e0a724bc78540369ac38851ff3e464f",
@@ -1428,7 +1428,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": true,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqfD8S6R1EqWGRBpfrChTEqcOkB74oOf80EwtCdr5RBA&s",
-    "description": "Cuidado facial práctico para mantener tu piel limpia, hidratada y saludable con niacinamida para mejorar textura y luminosidad."
+    "description": "Kit niacinamida de BIOAQUA: cuidado facial práctico para mantener tu piel limpia, hidratada y saludable con niacinamida para mejorar textura y luminosidad. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_d28080ae0d1848aaa3f05dc61f63c76e",
@@ -1440,7 +1440,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/FOTOS-TRENDY-LOCURA-91-1.png?v=1788326072",
-    "description": "Cuidado facial práctico para mantener tu piel limpia, hidratada y saludable enriquecido con vitamina C para aportar luminosidad."
+    "description": "Es una rutina completa de 6 pasos formulada para iluminar, revitalizar y rejuvenecer el rostro ."
   },
   {
     "id": "SUB_d552e1defff74428aac66935e68a6723",
@@ -1452,7 +1452,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://www.lolastore.co/wp-content/uploads/IMG_3211.jpg",
-    "description": "Cuidado facial práctico para mantener tu piel limpia, hidratada y saludable ideal para piel con imperfecciones y control de grasa."
+    "description": "El ácido salicílico tópico se usa para eliminar y prevenir la aparición de espinillas y otras manchas de la piel en personas con acné."
   },
   {
     "id": "SUB_3b228458fa304cf39143df7faeb4322d",
@@ -1464,7 +1464,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/CATALOGOMAQUILLAJE_93.png?v=1789950960",
-    "description": "Cuidado facial práctico para mantener tu piel limpia, hidratada y saludable enriquecido con vitamina C para aportar luminosidad."
+    "description": "El Kit X6 Rutina de Vitamina C Bioaqua ayuda a neutralizar los radicales libres que causan estrés oxidativo en la piel y provocan su envejecimiento prematuro."
   },
   {
     "id": "SUB_8c10c2caf2d3431b98929c3a1ba965c7",
@@ -1476,7 +1476,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0786/5758/5265/files/KIT-VIAJERO-CENTELLA-ASIATICA-X-5-PRODUCTOS-EL-ORIGINAL-BY-BIOAQUA-REF.-BQY89984-1.webp?v=1791588986",
-    "description": "Cuidado facial práctico para mantener tu piel limpia, hidratada y saludable con centella asiática de acción calmante y reparadora."
+    "description": "Rutina facial en formato mini con Centella Asiática , ideal para llevar de viaje, en la cosmetiquera o para probar una rutina completa de cuidado facial."
   },
   {
     "id": "SUB_fbd777f5a6774ced9a0a1d002784a128",
@@ -1488,7 +1488,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/WhatsAppImage2026-07-03at2.27.38PM_1.jpg?v=1783107038",
-    "description": "Set de cuidado corporal pensado para limpiar, hidratar y perfumar suavemente la piel con extracto de rosas de efecto refrescante y tonificante."
+    "description": "Kit corporal rosas de BIOAQUA: set de cuidado corporal pensado para limpiar, hidratar y perfumar suavemente la piel con extracto de rosas de efecto refrescante y tonificante. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_660d366acded406bb0c70ecd99db783a",
@@ -1500,7 +1500,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBgfEyHjlPsV6EjdxmFgdZDRA-cjoydpOti-_mf690kg&s=10",
-    "description": "Cuidado facial práctico para mantener tu piel limpia, hidratada y saludable con extracto de caracol reparador e hidratante."
+    "description": "Kit mini extracto de caracol de BIOAQUA: cuidado facial práctico para mantener tu piel limpia, hidratada y saludable con extracto de caracol reparador e hidratante. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_91c3a07da7e54bbc93c2ba22ab9b6440",
@@ -1512,7 +1512,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzxOWGdZ3nDHMpGIpnmrPPK64u-pHcxXIKY_9ipS6ckw&s=10",
-    "description": "Cuidado facial práctico para mantener tu piel limpia, hidratada y saludable."
+    "description": "Kit x4 aqua smoot de OG: cuidado facial práctico para mantener tu piel limpia, hidratada y saludable. Fórmula de OG enfocada en texturas sedosas y acabado moderno pensado para adaptarse a pieles latinas."
   },
   {
     "id": "SUB_2832338cd4af4b43aa3ec3c53556002c",
@@ -1524,7 +1524,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/image-Photoroom_2.png?v=1785450247",
-    "description": "Cuidado facial práctico para mantener tu piel limpia, hidratada y saludable."
+    "description": "Hidratación, equilibrio y glow. Un trío esencial que hidrata, controla la grasa y mejora la textura de tu piel. Incluye contorno de ojos, sérum y crema facial con niacinamida para un rostro más uniforme y luminoso."
   },
   {
     "id": "SUB_a6d70fa106c24d07911dea8cab6ffe30",
@@ -1536,7 +1536,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/JUNIO-41.png?v=1788321709",
-    "description": "Cuidado facial práctico para mantener tu piel limpia, hidratada y saludable."
+    "description": "El Kit Bambu Bioaqua BQY50318 es un conjunto de productos diseñados para el cuidado de la piel, especialmente para tratar problemas como los puntos negros y los poros dilatados."
   },
   {
     "id": "SUB_bc75da082f2e4e618547080196c9b297",
@@ -1548,7 +1548,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0726/7729/4370/files/TonosSwashesSunSoon.jpg?v=1768567045",
-    "description": "Protege la piel frente a la radiación solar diaria con textura ligera de rápida absorción."
+    "description": "Protección solar + base de maquillaje en un paso. Presentamos Sunsoon BB & CC Cream SPF 50+ UVA+UVB con Pigmento Adaptativo Montoc , la innovación en cuidado solar que combina protección profesional con maquillaje multifuncional."
   },
   {
     "id": "SUB_e979dfdf11b0492e8d9fdcdb61e59291",
@@ -1560,7 +1560,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2L7vU3BfrpKGFUWKtjIJ0NzZ_MvvYfMwscPjdNju-6g&s=10",
-    "description": "Protege la piel frente a la radiación solar diaria con textura ligera de rápida absorción."
+    "description": "Bloqueador solar en sachet de LIGNE D’OR: protege la piel frente a la radiación solar diaria con textura ligera de rápida absorción. Creado por Ligne D’Or combinando cuidado de la piel y acabado refinado para un maquillaje duradero."
   },
   {
     "id": "SUB_23d985428a4e4fe699ef4ac74c809c4c",
@@ -1572,7 +1572,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuzHftppoLpZDsfp-IbIR3JdJc3KJhENoQCPJcH_QPrw&s=10",
-    "description": "Protege la piel de los rayos UV mientras unifica suavemente el tono del rostro."
+    "description": "Bloqueador con color de KISS BEAUTY: protege la piel de los rayos UV mientras unifica suavemente el tono del rostro."
   },
   {
     "id": "SUB_578069ab9e3c44d1abbcae397d741b4b",
@@ -1584,7 +1584,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/MAYO-18_a7d6dcac-3401-4a76-8a79-f5068037c06a.png?v=1788327996",
-    "description": "Protege la piel frente a la radiación solar diaria con textura ligera de rápida absorción con centella asiática de acción calmante y reparadora."
+    "description": "Ofrece protección solar de amplio espectro para proteger la piel de los rayos UV Su fórmula está enriquecida con extracto de Centella Asiática, conocida por sus propiedades calmantes e hidratantes."
   },
   {
     "id": "SUB_b67fe52f5bb04fa0afb0ce424a779fa5",
@@ -1596,7 +1596,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://m.media-amazon.com/images/I/51VSA6Kv7dL.jpg",
-    "description": "Protege la piel frente a la radiación solar diaria con textura ligera de rápida absorción."
+    "description": "Bloqueador solar de BIOAQUA: protege la piel frente a la radiación solar diaria con textura ligera de rápida absorción. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_a0ccd03e0d9c4c10bdc1c60146205c8c",
@@ -1608,7 +1608,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_618215-CBT109226903070_042026-P.webp",
-    "description": "Protege la piel frente a la radiación solar diaria con textura ligera de rápida absorción."
+    "description": "Bloqueador solar de SADOER: protege la piel frente a la radiación solar diaria con textura ligera de rápida absorción. Cuidado facial y corporal de Sadoer pensado para aportar hidratación ligera y frescura cotidiana."
   },
   {
     "id": "SUB_acfbafc79fb0475b9bd3cab7716dcc4f",
@@ -1620,7 +1620,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/MAYO-7_98fd4809-dac8-406e-8934-5264fa9c3d8f.png?v=1788327914",
-    "description": "Protege la piel frente a la radiación solar diaria con textura ligera de rápida absorción enriquecido con vitamina C para aportar luminosidad."
+    "description": "Combina una alta protección UV con los beneficios antioxidantes de la vitamina C, diseñado para ofrecer una defensa total contra los rayos solares mientras mejora visiblemente la apariencia de la piel."
   },
   {
     "id": "SUB_2adafa12822641acb6df2f067f2e5192",
@@ -1632,7 +1632,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/20251020163654_1012_39.png?v=1773884720",
-    "description": "Protege la piel frente a la radiación solar diaria con textura ligera de rápida absorción."
+    "description": "Protector solar de KEVIN & COCO: protege la piel frente a la radiación solar diaria con textura ligera de rápida absorción. Estilo creativo de Kevin & Coco que combina diseños llamativos con fórmulas prácticas para looks versátiles."
   },
   {
     "id": "SUB_8e3429457b8247f8a2cea7a275df33a1",
@@ -1644,7 +1644,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/2413-47.jpg?v=1792247702",
-    "description": "Sella y refresca el maquillaje para que se mantenga intacto por más horas."
+    "description": "Fijador de maquillaje de KARITE: sella y refresca el maquillaje para que se mantenga intacto por más horas. Opción práctica de Karité pensada para aportar buena cobertura y color duradero en tu maquillaje cotidiano."
   },
   {
     "id": "SUB_6c51e6e3c01947498fe597803ff68733",
@@ -1656,7 +1656,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/6930249987043_2.jpg?v=1792626932",
-    "description": "Sella y refresca el maquillaje para que se mantenga intacto por más horas."
+    "description": "Fijador de maquillaje de ENGOL: sella y refresca el maquillaje para que se mantenga intacto por más horas. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_15ef51d7bacf4d11944ccec69b623f60",
@@ -1668,7 +1668,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/156226/021960-1.jpg?v=639192266041430000",
-    "description": "Sella y refresca el maquillaje para que se mantenga intacto por más horas."
+    "description": "Funciona como una bruma ligera que ayuda a fijar y proteger el maquillaje para que dure más tiempo, dejando la piel con una sensación ligera y un acabado natural."
   },
   {
     "id": "SUB_710a49d3b4544d15939cc05b73a0ec5c",
@@ -1680,7 +1680,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://www.lolastore.co/wp-content/uploads/Captura-de-pantalla-2026-05-06-181306.png",
-    "description": "Sella y refresca el maquillaje para que se mantenga intacto por más horas."
+    "description": "Fijador de maquillaje de KOLOR FACTORY: sella y refresca el maquillaje para que se mantenga intacto por más horas."
   },
   {
     "id": "SUB_ed6bb0a4be324563945ddbbf5247859d",
@@ -1692,7 +1692,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://lignedor.com.co/wp-content/uploads/2021/02/Nuevo-Fijador-de-Maquillaje.jpg",
-    "description": "Sella y refresca el maquillaje para que se mantenga intacto por más horas."
+    "description": "Un Spray matificante que refresca y tonifica tu piel; con Agua de Rosas para ayudar a fijar el maquillaje."
   },
   {
     "id": "SUB_e901fff5a37a4d56a7c3a3a09496af06",
@@ -1704,7 +1704,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0707/7871/6474/files/FIJADORDEMAQUILLAJELULA.jpg?v=1789419411",
-    "description": "Sella y refresca el maquillaje para que se mantenga intacto por más horas."
+    "description": "Hidratación y Frescura para un Look de Larga Duración . Mantén tu maquillaje como recién aplicado con nuestro fijador de maquillaje, formulado para sellar, refrescar e hidratar la piel, logrando un acabado natural y duradero."
   },
   {
     "id": "SUB_cb49338bca7f461bb9fa5d1bd91678c0",
@@ -1716,7 +1716,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0976/2213/1060/files/Imagen_de_ChatGPT_30_sept_2026_05_06_01_p.m..png?v=1790806027",
-    "description": "Sella y refresca el maquillaje para que se mantenga intacto por más horas."
+    "description": "Mantén tu maquillaje impecable por más tiempo. El Fijador Serenity de Alma Beauty ayuda a prolongar la duración del maquillaje hasta por 12 horas, dejando la piel con una apariencia fresca, uniforme e hidratada."
   },
   {
     "id": "SUB_f040a1338c6541d3a76062249b63b883",
@@ -1728,7 +1728,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://www.pigmentta.com/wp-content/uploads/2026/07/Fijador-Hidratante-Bloom-Mist-Bloomshell-3.jpg",
-    "description": "Refresca e hidrata la piel al instante en cualquier momento del día."
+    "description": "Bruma facial y tónico de textura ligera, refresca, hidrata, equilibra y prepara la piel."
   },
   {
     "id": "SUB_dc15a52cebc445df9e97b548b31431bd",
@@ -1740,7 +1740,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0796/8699/2091/files/IMG-1803.jpg?v=1766166788",
-    "description": "Sella y refresca el maquillaje para que se mantenga intacto por más horas."
+    "description": "Piel perfecta y maquillaje que dura todo el día. Presentamos Grip Primer Niacinamida 5% Montoc, el primer gel diseñado para preparar el rostro antes del maquillaje con control de grasa y minimización de poros."
   },
   {
     "id": "SUB_83322d405851427cb91b88620b517517",
@@ -1752,7 +1752,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4yu6Ev6z9gan0sENzCnrze6mpuaxXGZ8RxE_ERgGLtA&s=10",
-    "description": "Prebase hidratante que prepara el rostro dejando un acabado luminoso antes de la base."
+    "description": "Prebase hidratante de ELAYA: prebase hidratante que prepara el rostro dejando un acabado luminoso antes de la base. Producto de Elaya diseñado con textura agradable y aplicación sencilla para complementar tu rutina diaria de belleza."
   },
   {
     "id": "SUB_48f85cfb06e34940bd855dc905c9e005",
@@ -1764,7 +1764,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": true,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqwCFuzR74QEfVpg5KxNEqrmqjuNj5GPP9GcemQ0D-rA&s=10",
-    "description": "Prepara y alisa la piel del rostro para lograr un maquillaje más uniforme y duradero."
+    "description": "Prepara tu piel como toda una experta con el Primer Matte But First Engol . Nuestro bestseller está diseñado para dejar tu rostro suave, uniforme y listo para un maquillaje impecable."
   },
   {
     "id": "SUB_db72d6c1082e4f3e953e6ef025934a3e",
@@ -1776,7 +1776,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://www.lolastore.co/wp-content/uploads/Captura-de-pantalla-2026-06-30-172221.png",
-    "description": "Prebase hidratante que prepara el rostro dejando un acabado luminoso antes de la base."
+    "description": "Consigue una piel suave, hidratada y lista para el maquillaje con el Primer Hidratante para Pieles Secas, su fórmula aporta hidratación y confort, ayudando a suavizar la textura de la piel para lograr un acabado uniforme y luminoso."
   },
   {
     "id": "SUB_443c3ef2efae4434904a874f24a8b715",
@@ -1788,7 +1788,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cocopinkstore.com/cdn/shop/files/Mini-primer-Matte-VIAJERO-Engol.jpg?v=1757117334",
-    "description": "Prepara y alisa la piel del rostro para lograr un maquillaje más uniforme y duradero."
+    "description": "Prepara tu piel como toda una experta con el Primer Matte But First Engol . Nuestro bestseller está diseñado para dejar tu rostro suave, uniforme y listo para un maquillaje impecable."
   },
   {
     "id": "SUB_7e51cddfc75248ae87808b5cba8771b9",
@@ -1800,7 +1800,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQIWiH0K5Rva1taB4a8kWYESEINxY1ZbnmvlTp0Jzhog&s=10",
-    "description": "Cuidado facial práctico para mantener tu piel limpia, hidratada y saludable."
+    "description": "Papeleta antigrasa de ENGOL: cuidado facial práctico para mantener tu piel limpia, hidratada y saludable. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_4ea7a0e67317476b9936bf9ff490df3e",
@@ -1812,7 +1812,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/1616-47B-01.jpg?v=1770690626",
-    "description": "Cuidado facial práctico para mantener tu piel limpia, hidratada y saludable."
+    "description": "Papeleta anti grasa de KARITE: cuidado facial práctico para mantener tu piel limpia, hidratada y saludable. Opción práctica de Karité pensada para aportar buena cobertura y color duradero en tu maquillaje cotidiano."
   },
   {
     "id": "SUB_b91ebc915a784a359cb32a22219d9df3",
@@ -1824,7 +1824,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0788/8289/8197/files/Papel-Antigrasa-Karite.jpg?v=1772834444",
-    "description": "Cuidado facial práctico para mantener tu piel limpia, hidratada y saludable."
+    "description": "Está diseñado para controlar el exceso de grasa en el rostro y mantener la piel fresca y matificada durante todo el día. Sus suaves hojitas eliminan el brillo facial al instante de forma práctica y delicada, sin alterar el maquillaje ni resecar el cutis."
   },
   {
     "id": "SUB_964003fbb28e40b3969d487f80bff46c",
@@ -1836,7 +1836,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgpUUkcyJdj4a6JjJnpJmg0ac9IDGWcCkXkBAusrEDDA&s=10",
-    "description": "Parches hidrocoloides discretos que protegen y ayudan a reducir granitos localizados."
+    "description": "Parches para acne de ENGOL: parches hidrocoloides discretos que protegen y ayudan a reducir granitos localizados. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_ca3e89bdaf56446db4b1125bffdb0e5f",
@@ -1848,7 +1848,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzelB6oSpEgg3ue2rB-4S63eivvwwFw-XEg-uNOMCaYw&s=10",
-    "description": "Parches hidrocoloides discretos que protegen y ayudan a reducir granitos localizados."
+    "description": "Parches granitos x72 de SADOER: parches hidrocoloides discretos que protegen y ayudan a reducir granitos localizados. Cuidado facial y corporal de Sadoer pensado para aportar hidratación ligera y frescura cotidiana."
   },
   {
     "id": "SUB_affc03c3a2bb44258a74f1c1ab2ecec8",
@@ -1860,7 +1860,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/1107-47.jpg?v=1782654529",
-    "description": "Parches hidrocoloides discretos que protegen y ayudan a reducir granitos localizados."
+    "description": "UND* DISPLAY：6 cajas . Cada caja te viene por 48 sobres ."
   },
   {
     "id": "SUB_70f7182155004c778bb2d8acd506a960",
@@ -1872,7 +1872,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/6930249918528_e257ec4d-2887-4776-a677-58e582145b8b.jpg?v=1795823184",
-    "description": "Tinta ligera de larga duración que tiñe los labios con un color natural y modulable."
+    "description": "Tinta palmera de ENGOL: tinta ligera de larga duración que tiñe los labios con un color natural y modulable. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_fa7c0053bbf84b83889507b9c500b79b",
@@ -1884,7 +1884,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnMwVWAFgLH4cF_BEcHsUqelyhnhh9TbxS-BuTV1hcBw&s=10",
-    "description": "Tinta ligera de larga duración que tiñe los labios con un color natural y modulable con toque frutal a fresa."
+    "description": "Tinta strawberry de ENGOL: tinta ligera de larga duración que tiñe los labios con un color natural y modulable con toque frutal a fresa. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_9a96334ba48a4b64b7bd7622e7f7b5b1",
@@ -1918,7 +1918,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/159597/Lip tint tapa de lado Cafe.jpg?v=639256895249100000"
       }
     ],
-    "description": "Tinta ligera de larga duración que tiñe los labios con un color natural y modulable."
+    "description": "Tinta para labios con textura tipo gel, ligera y no pegajosa, con un delicioso sabor a sandía. Su formula con ácido hialurónico liposomado y pantenol, ayuda a humectar y suavizar los labios."
   },
   {
     "id": "SUB_b3298440dc7940688d84ad6223be8a91",
@@ -1942,7 +1942,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/05/tinta2en1-secundaria-1.png"
       }
     ],
-    "description": "Tinta ligera de larga duración que tiñe los labios con un color natural y modulable."
+    "description": "Dale a tus labios y mejillas un toque de color natural, fresco y duradero con una fórmula ligera y fácil de difuminar."
   },
   {
     "id": "SUB_e8ea2426afe2411e8d3278a417eee1c1",
@@ -1996,7 +1996,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158350/TONO-9.jpg?v=639319115107870000"
       }
     ],
-    "description": "Tinta multiusos de larga duración para dar color natural a labios y mejillas."
+    "description": "Tinta en crema para labios y mejillas con una textura ligera y aterciopelada. Su fórmula hidratante se desliza con suavidad, se difumina de forma uniforme y no deja sensación grasosa ni pegajosa ."
   },
   {
     "id": "SUB_6c0d7f695e824e7184517d71f4778c86",
@@ -2008,7 +2008,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": true,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjq-SxeWDi3TfOE5tcXAOIKlhQXOkee4XItu0-NYxqeg&s=10",
-    "description": "Tinta ligera de larga duración que tiñe los labios con un color natural y modulable."
+    "description": "Tinta para labios de KOLOR FACTORY: tinta ligera de larga duración que tiñe los labios con un color natural y modulable."
   },
   {
     "id": "SUB_225bbf40de7c43d98f879a3757861897",
@@ -2020,7 +2020,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://www.tiendalafe.com/cdn/shop/files/76fd2617-cc97-46f8-a5cb-418756459d86.jpg?v=1758387794&width=1000",
-    "description": "Tinta ligera de larga duración que tiñe los labios con un color natural y modulable."
+    "description": "Tinta amore de ENGOL: tinta ligera de larga duración que tiñe los labios con un color natural y modulable. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_25d647f95263425ba740ac1f0e36fad9",
@@ -2032,7 +2032,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQrm1TmPOSFUCVewCvJPJHQd6HB8u_ngjrihtU_srLKzT8oa5a",
-    "description": "Tinta ligera de larga duración que tiñe los labios con un color natural y modulable."
+    "description": "Tinta mini de FIT COLORS: tinta ligera de larga duración que tiñe los labios con un color natural y modulable."
   },
   {
     "id": "SUB_3a5181dffc904edab99db0295f279638",
@@ -2044,7 +2044,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_944454-MCO73394056303_122023-O.webp",
-    "description": "Tinta ligera de larga duración que tiñe los labios con un color natural y modulable."
+    "description": "Tinta paleta de ENGOL: tinta ligera de larga duración que tiñe los labios con un color natural y modulable. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_a44aa6c08c324d58aa05130257d7df71",
@@ -2056,7 +2056,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://julietamakeup.com.co/cdn/shop/files/FOTOS-TRENDY-LOCURA-2025-12-24T083918.780.png?v=1788326111",
-    "description": "Hidrata, suaviza y protege los labios secos para mantenerlos cómodos todo el día."
+    "description": "Bálsamo para labios de TRENDY: hidrata, suaviza y protege los labios secos para mantenerlos cómodos todo el día. Diseño juvenil y versátil de Trendy pensado para lograr resultados rápidos, modernos y favorecedores en tu rutina."
   },
   {
     "id": "SUB_9ad9f266226749a0914f38d377c00d8d",
@@ -2068,7 +2068,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKw6j-PHldDCb1sUVpZXxfWsIdh8JAmPu8-hHPsOOAo1NIzkaB",
-    "description": "Hidrata, suaviza y protege los labios secos para mantenerlos cómodos todo el día."
+    "description": "Balsamo de labios y sabores de LIGNE D’OR: hidrata, suaviza y protege los labios secos para mantenerlos cómodos todo el día. Creado por Ligne D’Or combinando cuidado de la piel y acabado refinado para un maquillaje duradero."
   },
   {
     "id": "SUB_cfe237ba284c45ce8255aa4aa94c9059",
@@ -2080,7 +2080,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://cdn.quicksell.co/-NSzq1oofLN-v05Ll16q/products/-P0DIrCY4Owe8PiJNoDp.jpg",
-    "description": "Hidrata, suaviza y protege los labios secos para mantenerlos cómodos todo el día con extracto de miel nutritivo y suavizante."
+    "description": "Bálsamo de miel de BIOAQUA: hidrata, suaviza y protege los labios secos para mantenerlos cómodos todo el día con extracto de miel nutritivo y suavizante. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_d3e1f13231d1421994601c075a247b93",
@@ -2092,7 +2092,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://kromaspace.com/wp-content/uploads/2026/02/BD-Exfoliante-y-balsamo-de-labios-Elaya-.png",
-    "description": "Hidrata, suaviza y protege los labios secos para mantenerlos cómodos todo el día."
+    "description": "Repara e hidrata intensamente los labios resecos o agrietados, devolviéndoles suavidad y confort desde la primera aplicación. Ideal para uso diario, protege y nutre sin sensación pegajosa."
   },
   {
     "id": "SUB_ecf5e8159715469799e2a93f764b9db6",
@@ -2104,7 +2104,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_885813-MCO106759540064_022026-O.webp",
-    "description": "Hidrata y suaviza los labios aportando un toque sutil y saludable de color."
+    "description": "Balsamo labial con color y sin color de ANI-K: hidrata y suaviza los labios aportando un toque sutil y saludable de color. Creado por Ani-K con enfoque en texturas ligeras, uso práctico y un acabado natural que realza tu belleza diaria."
   },
   {
     "id": "SUB_9734bd10ce05474cb8bd70940b1ea320",
@@ -2116,7 +2116,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQw9HtNBWmXSD6rhdpYY4hT0wetuxq_TRlk16Yuvyj4kLU1anGZ",
-    "description": "Hidrata, suaviza y protege los labios secos para mantenerlos cómodos todo el día."
+    "description": "Bálsamo con brochita de HUXIABEAUTY: hidrata, suaviza y protege los labios secos para mantenerlos cómodos todo el día. Propuesta de Huxiabeauty diseñada para brindar color favorecedor, aplicación suave y comodidad en cada retoque."
   },
   {
     "id": "SUB_4e3d18352bd0425da1b1852959073d05",
@@ -2140,7 +2140,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/Lula_EC_Sesion_N4_3618.webp?v=1785450260"
       }
     ],
-    "description": "Hidrata, suaviza y protege los labios secos para mantenerlos cómodos todo el día."
+    "description": "Bálsamo para labios diseñado para hidratar, nutrir y suavizar los labios mientras aporta un brillo natural y cómodo. Su fórmula ayuda a proteger los labios de la resequedad, dejando una apariencia saludable y luminosa durante el día."
   },
   {
     "id": "SUB_d297f95e12194dcd85a9a0fd526040c0",
@@ -2152,7 +2152,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_801533-MLC49622756627_042022-O-balsamo-labial-de-palta-con-cacao.webp",
-    "description": "Hidrata, suaviza y protege los labios secos para mantenerlos cómodos todo el día."
+    "description": "Bálsamo de aguacate: hidrata, suaviza y protege los labios secos para mantenerlos cómodos todo el día."
   },
   {
     "id": "SUB_bde6e0c4516545fdb27dc777c296c45a",
@@ -2164,7 +2164,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_992557-MCO109983607789_042026-O.webp",
-    "description": "Hidrata, suaviza y protege los labios secos para mantenerlos cómodos todo el día con extracto de rosas de efecto refrescante y tonificante."
+    "description": "Bálsamo rose lips de TRENDY: hidrata, suaviza y protege los labios secos para mantenerlos cómodos todo el día con extracto de rosas de efecto refrescante y tonificante. Diseño juvenil y versátil de Trendy pensado para lograr resultados rápidos, modernos y favorecedores en tu rutina."
   },
   {
     "id": "SUB_84ab3ce7ea844ed4852fe3fb6324529e",
@@ -2176,7 +2176,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSIKAmehLE9bZe7BEQofcLn2otNtPf8EpA6ZTo7fOFk9XQtd0gq",
-    "description": "Realza y cuida tus labios con textura cómoda y acabado favorecedor."
+    "description": "Kit brillos escarchados x5 de KEVIN & COCO: realza y cuida tus labios con textura cómoda y acabado favorecedor. Estilo creativo de Kevin & Coco que combina diseños llamativos con fórmulas prácticas para looks versátiles."
   },
   {
     "id": "SUB_fcc4bd251b354ff7b21827200aa0be5f",
@@ -2200,7 +2200,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/brillo-labial-hi-zis-crystal.png?v=1795767694"
       }
     ],
-    "description": "Brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
+    "description": "Lip gloss con color de HI ZIS: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar. Línea moderna de Hi Zis que destaca por sus empaques funcionales y fórmulas ligeras fáciles de trabajar."
   },
   {
     "id": "SUB_2f336379af734b04a53cb51c559de473",
@@ -2212,7 +2212,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcS-YszJwgp2cSdEi383Zfzhpg46De62e1hErWcuvQ--DuZNA5",
-    "description": "Brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar enriquecido con vitamina C para aportar luminosidad."
+    "description": "Gloss vitamina c de HUXIABEAUTY: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar enriquecido con vitamina C para aportar luminosidad. Propuesta de Huxiabeauty diseñada para brindar color favorecedor, aplicación suave y comodidad en cada retoque."
   },
   {
     "id": "SUB_a183b04318da4c10a757d03a41448fe4",
@@ -2224,7 +2224,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://tienda.magnacosmetics.co/wp-content/uploads/2026/06/aceite-para-labios-lula-beauty-charm.jpg",
-    "description": "Aceite labial ligero que nutre profundamente y aporta brillo cristalino sin sensación pegajosa."
+    "description": "Aceite Para Labios 05. Su fórmula ligera combina hidratación, suavidad y un brillo espectacular en un solo paso. Aporta color y brillo a los labios. ¿Por qué tenerlo en tu punto de venta?"
   },
   {
     "id": "SUB_7ea05b6d84664fbdb1f1c48ebd0eaff1",
@@ -2236,7 +2236,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/WhatsAppImage2026-08-04at10.08.51AM_4.jpg?v=1785859444",
-    "description": "Aceite labial ligero que nutre profundamente y aporta brillo cristalino sin sensación pegajosa."
+    "description": "Lip oil pillow de ENGOL: aceite labial ligero que nutre profundamente y aporta brillo cristalino sin sensación pegajosa. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_ed453d03023f4878ab62e7ed9c99a263",
@@ -2270,7 +2270,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://www.lolastore.co/wp-content/uploads/IMG_3633.jpg"
       }
     ],
-    "description": "Brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar con notas cálidas y textura confortable."
+    "description": "Dale a tus labios un acabado brillante y un toque de color con el Lip Gloss Coffee Edition de Engol Collections . Su fórmula de textura suave y confortable proporciona un brillo luminoso mientras ayuda a mantener los labios con una apariencia hidratada y más."
   },
   {
     "id": "SUB_841fceb9a3dc4828a9dbb87535f8beab",
@@ -2314,7 +2314,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/gtt-84tns.jpg?v=1785865840"
       }
     ],
-    "description": "Aceite labial ligero que nutre profundamente y aporta brillo cristalino sin sensación pegajosa."
+    "description": "Un gloss que se derrite como mantequilla en tus labios. El brillo favorito que cuida tus labios y aporta un toque de color. Fórmula ultra-hidratante que calma labios secos o agrietados."
   },
   {
     "id": "SUB_0f6ef4a2857144c7a86ee4eb5382889e",
@@ -2343,7 +2343,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/BRILLO_TONO_3_1000X1000_6b4fc1fe-2fbc-40f6-ab98-cd91159bef45.jpg?v=1764462818"
       }
     ],
-    "description": "Brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
+    "description": "El Gloss indispensable de las Girls . Nuestros glosses son ideales para realzar tus labios y darle ese toque especial a tu maquillaje gracias a su textura lip oil."
   },
   {
     "id": "SUB_f2dd320a25794789b09858edb4456c17",
@@ -2397,7 +2397,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/BLUEBERRY.webp?v=1794585870"
       }
     ],
-    "description": "Aceite labial ligero que nutre profundamente y aporta brillo cristalino sin sensación pegajosa."
+    "description": "Es el producto perfecto para quienes aman unos labios hidratados, suaves y con brillo natural , sin sensación pegajosa. Aporta color y brillo a los labios."
   },
   {
     "id": "SUB_de9e8574a8154695b22700fc404677cb",
@@ -2471,7 +2471,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-83.jpg?v=1784142958"
       }
     ],
-    "description": "Brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
+    "description": "Consigue unos besos apetitosos con nuestra fórmula oil glazed que añade glitter, visos marmolados y efecto hidratado a tus labios."
   },
   {
     "id": "SUB_d4b427970d894bc3a847e03f83ff7bfc",
@@ -2483,7 +2483,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwh0hSEK9IeEt7OAcvCu2lZZVI6gDw445N6mda1AmkK_SpiGtq",
-    "description": "Brillo transparente de efecto espejo ideal para usar solo o sobre tu labial favorito con aroma a sandía y acabado fresco."
+    "description": "Gloss sin color sandia de KARITE: brillo transparente de efecto espejo ideal para usar solo o sobre tu labial favorito con aroma a sandía y acabado fresco. Opción práctica de Karité pensada para aportar buena cobertura y color duradero en tu maquillaje cotidiano."
   },
   {
     "id": "SUB_05a8423d8f81417b9b620a55ce37d9e1",
@@ -2495,7 +2495,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfPVhM5_sYIBZ_2y60Rb4gUXJqV3OvQJjurOuai2cN4h2qVR1v",
-    "description": "Brillo transparente de efecto espejo ideal para usar solo o sobre tu labial favorito con aloe vera refrescante y calmante."
+    "description": "Gloss sin color aloe vera de KARITE: brillo transparente de efecto espejo ideal para usar solo o sobre tu labial favorito con aloe vera refrescante y calmante. Opción práctica de Karité pensada para aportar buena cobertura y color duradero en tu maquillaje cotidiano."
   },
   {
     "id": "SUB_7814ae2544d540debd5d6b2e9c669d9c",
@@ -2507,7 +2507,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvSV_fcx1SL4OzIxC7lCCAYVzAZ0ovBOUNAkrrEdvqL-Kr_xis",
-    "description": "Brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
+    "description": "Gloss oil de AURORA KISS: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
   },
   {
     "id": "SUB_d39a781525fe468dbcbc22cec294a856",
@@ -2561,7 +2561,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/cadena-fe-1_77ae91dd-d40c-45ee-b983-8a9f8174822e.png?v=1788325196"
       }
     ],
-    "description": "Brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
+    "description": "Ilumina tus labios con un toque de color y brillo radiante. Suaves, aromáticos y con empaque adorable con llavero. Ideales para un look fresco, divertido y siempre brillante."
   },
   {
     "id": "SUB_6ad9117ff9f143d182ee17a977d8e17a",
@@ -2585,7 +2585,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/brillo-labial-hi-zis-crystal.png?v=1795767694"
       }
     ],
-    "description": "Brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
+    "description": "El Lip Gloss de Hi Zis da brillo y un toque de color a los labios, con un efecto jugoso. Viene en dos tonos: Cherry , con un toque rojizo, y Crystal , transparente para usar solo o encima de cualquier labial."
   },
   {
     "id": "SUB_ab74281668e240cc8d0028af0ec3e094",
@@ -2597,7 +2597,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_604633-MCO52123316384_102022-O.webp",
-    "description": "Brillo labial que reacciona al pH natural dejando un tono rosado único e hidratado."
+    "description": "Brillo magico de ENGOL: brillo labial que reacciona al pH natural dejando un tono rosado único e hidratado. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_a3c35b0aeca64b9e80a8dd4022d61663",
@@ -2609,7 +2609,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/6930249918320_ec274f7e-58ff-44f4-8730-c89fe798372c.jpg?v=1784312726",
-    "description": "Brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
+    "description": "Gloss oil glazed de ENGOL: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_b73f589a94554e85aeb2775a9ac74732",
@@ -2683,7 +2683,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-83.jpg?v=1784142958"
       }
     ],
-    "description": "Brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
+    "description": "Consigue unos besos apetitosos con nuestra fórmula oil glazed que añade glitter, visos marmolados y efecto hidratado a tus labios."
   },
   {
     "id": "SUB_dadc9aa4934147c2b261dd028c842063",
@@ -2695,7 +2695,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTrJHG8Vl88xaoybaVtSqEIjf0n7srTntcNQ3Vlm8Lh8NYCaweu",
-    "description": "Brillo labial que reacciona al pH natural dejando un tono rosado único e hidratado."
+    "description": "Lip gloss magico de HUXIABEAUTY: brillo labial que reacciona al pH natural dejando un tono rosado único e hidratado. Propuesta de Huxiabeauty diseñada para brindar color favorecedor, aplicación suave y comodidad en cada retoque."
   },
   {
     "id": "SUB_58c773b854f44236ae3198cb4b42ffb7",
@@ -2707,7 +2707,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHEYns9S0ouO2Bkcwqfyw7pwmj2Io_bRpCwGzU7qMqb2WiZUBq",
-    "description": "Brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
+    "description": "Brillo niñas 5060b de ENGOL: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_8279e4ac442b483fa718cafa6605a552",
@@ -2719,7 +2719,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNT9vFI8lMZ6ia6yq81I8bPdXE__3-0nfAAbJWYY2Svk2Ubuwj",
-    "description": "Brillo labial que reacciona al pH natural dejando un tono rosado único e hidratado."
+    "description": "Brillo magico de O LANNEY: brillo labial que reacciona al pH natural dejando un tono rosado único e hidratado."
   },
   {
     "id": "SUB_bda0bc363a9b4e48a2e2320d39ce4ac7",
@@ -2731,7 +2731,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTeWibYPd3YPGDa_bAv--06sm9hb9XdOWa3NFZpOVk6wpcbDDs7",
-    "description": "Brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
+    "description": "Brillo glaze de ELAYA: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar. Producto de Elaya diseñado con textura agradable y aplicación sencilla para complementar tu rutina diaria de belleza."
   },
   {
     "id": "SUB_f495085b1957456284cd0839ed7527f2",
@@ -2743,7 +2743,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTshsmC0BSbeMUtJu_G0dHCH8WA57rHZmbET7fJvoqMxKE8S2m-",
-    "description": "Brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
+    "description": "Gloss con color 25c de ENGOL: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_f6391ea846354cea883fc6d8e2f67eff",
@@ -2755,7 +2755,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/6924183308132_1.jpg?v=1790699479",
-    "description": "Brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
+    "description": "Gloss curomi de MOCMALLURE: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar. Diseño contemporáneo de Mocmallure pensado para ofrecer textura sedosa y buena fijación durante el día."
   },
   {
     "id": "SUB_65a42235bd4d48d096e570e5abe4056a",
@@ -2767,7 +2767,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": true,
     "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSP5uwm9toiOEbFErk0GVyCSIFkMeRvLc4vJGus_7KiotciFweF",
-    "description": "Aceite labial ligero que nutre profundamente y aporta brillo cristalino sin sensación pegajosa."
+    "description": "Lip oil sin color llavero de KEVIN & COCO: aceite labial ligero que nutre profundamente y aporta brillo cristalino sin sensación pegajosa. Estilo creativo de Kevin & Coco que combina diseños llamativos con fórmulas prácticas para looks versátiles."
   },
   {
     "id": "SUB_603c3d8b9abb4c90b894d1c3cea5c412",
@@ -2779,7 +2779,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/KC245802_1.jpg?v=1756826668&width=1000",
-    "description": "Brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
+    "description": "Gloss con color x3 de KEVIN & COCO: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar. Estilo creativo de Kevin & Coco que combina diseños llamativos con fórmulas prácticas para looks versátiles."
   },
   {
     "id": "SUB_80fe837e7f69474cac55b78a706c786c",
@@ -2823,7 +2823,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/Pagina_web_1020_x_1020_px_12.png?v=1776634519"
       }
     ],
-    "description": "Brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
+    "description": "El Gloss Pure Glow de OG está diseñado para aportar un acabado ultrabrillante mientras cuida tus labios. Su fórmula hidratante mantiene la suavidad hasta por 8 horas, proporcionando volumen natural y una sensación cómoda en cada aplicación."
   },
   {
     "id": "SUB_07883455eec24be08a721cfbe7e69247",
@@ -2867,7 +2867,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/FOTOS-Edith-82.png?v=1788325518"
       }
     ],
-    "description": "Brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
+    "description": "Brillo intenso, textura ligera y tonos rosados irresistibles para unos labios jugosos y luminosos ."
   },
   {
     "id": "SUB_9cdd6a321659466fb4682a3ed7da4448",
@@ -2879,7 +2879,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://pandoramaquillaje.com/wp-content/uploads/2025/04/Photoroom_20250405_144427.jpg",
-    "description": "Brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
+    "description": "Brillo rollon mini de ENGOL: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_123cd8b8ef874112b2652f06c6e689d1",
@@ -2891,7 +2891,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/6922946009388_8.jpg?v=1792706235",
-    "description": "Brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
+    "description": "Brillo rollon grande de ENGOL: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_8667970e896b4699aeda77ea1172e47e",
@@ -2903,7 +2903,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://kevincococolombia.com/wp-content/uploads/2025/09/Sin-titulo-3-55.jpg",
-    "description": "Brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
+    "description": "Gloss con color vaquita de KEVIN & COCO: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar. Estilo creativo de Kevin & Coco que combina diseños llamativos con fórmulas prácticas para looks versátiles."
   },
   {
     "id": "SUB_17659f363eba486292efa25102ffac8e",
@@ -2932,7 +2932,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/232-2.jpg?v=1784145703"
       }
     ],
-    "description": "Aceite labial ligero que nutre profundamente y aporta brillo cristalino sin sensación pegajosa con extracto de miel nutritivo y suavizante."
+    "description": "Nuestro nuevo lip oil honey con fragancia a miel y textura glossy. Fórmula suave que hidrata y da un acabado glossy. Llavero práctico que combina moda y funcionalidad."
   },
   {
     "id": "SUB_55d1c22b978d4fcd8f496f9ddd777b48",
@@ -2944,7 +2944,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/C6887C26-5A26-4668-8D4E-B4950F085A26.jpg?v=1711927359",
-    "description": "Brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
+    "description": "Brillo escarchado Shiny de IMAN OF NOBLE: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
   },
   {
     "id": "SUB_de4f0b8a50464bffbcd2bf31e170d956",
@@ -2956,7 +2956,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdvvFt_MkoDpgC4wM465ibHWIjlUHCgnBrbZrEza2QBFa10Mic",
-    "description": "Brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
+    "description": "Gloss con color de VICTORIA SPIRIT: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
   },
   {
     "id": "SUB_a3c789c83f074caf9b89c4c9c87bb5d9",
@@ -2968,7 +2968,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/image00003_0288f160-94ad-477c-8d84-100f704c7bcd.jpg?v=1772209012",
-    "description": "Labial líquido de color intenso y aplicación precisa con acabado uniforme."
+    "description": "Labial líquido de IMAN OF NOBLE: labial líquido de color intenso y aplicación precisa con acabado uniforme."
   },
   {
     "id": "SUB_e80f3cdd2a664a1a9e27e78fc3543062",
@@ -2980,7 +2980,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZhRAgJHDPWfc-AWGLWi6LzEstw55MoqvrOUkL2c7wiwgyLdfU",
-    "description": "Brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
+    "description": "Lip gloss your de HUXIABEAUTY: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar. Propuesta de Huxiabeauty diseñada para brindar color favorecedor, aplicación suave y comodidad en cada retoque."
   },
   {
     "id": "SUB_45d8bc28d9594ba7b7b63ef7e2bb60b3",
@@ -3009,7 +3009,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/02/158625-1200-auto-1.webp"
       }
     ],
-    "description": "Aceite labial ligero que nutre profundamente y aporta brillo cristalino sin sensación pegajosa."
+    "description": "Hidrata y nutre tus labios mientras les da un brillo tipo espejo con textura ligera y no pegajosa . Ideal para usar solo o sobre labial, deja los labios suaves, jugosos y con acabado glossy ."
   },
   {
     "id": "SUB_b737fde77ae6433997a9a1e45c88e48c",
@@ -3021,7 +3021,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8fsDsZNHQUqMgQcoI2U79eRuV4g3t9cPS3qgqnEJw_QtUFmtB",
-    "description": "Brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
+    "description": "Gloss con color mini jugo de KEVIN & COCO: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar. Estilo creativo de Kevin & Coco que combina diseños llamativos con fórmulas prácticas para looks versátiles."
   },
   {
     "id": "SUB_9019d984acea4e57bc06958f135d356f",
@@ -3033,7 +3033,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_628362-MCO112254526096_062026-O.webp",
-    "description": "Brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar con extracto de miel nutritivo y suavizante."
+    "description": "Consiente tus labios con el Dúo para Labios Miel , una rutina completa que hidrata durante el día y repara intensamente durante la noche."
   },
   {
     "id": "SUB_5ec2c84d60844663b8c151d761863906",
@@ -3045,7 +3045,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": true,
     "imageUrl": "https://b2ctrendy.vtexassets.com/arquivos/ids/163600/STN-DEB2487-1.jpg?v=639168876655930000",
-    "description": "Retira células muertas y suaviza la textura de la piel para un aspecto renovado."
+    "description": "Exfoliante y mascarilla 2en1 de TRENDY: retira células muertas y suaviza la textura de la piel para un aspecto renovado. Diseño juvenil y versátil de Trendy pensado para lograr resultados rápidos, modernos y favorecedores en tu rutina."
   },
   {
     "id": "SUB_18f47fa25f804852a3d8640e9783f36a",
@@ -3057,7 +3057,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://mentarosa.co/cdn/shop/files/BrilloFatOil1.jpg?v=1712072477",
-    "description": "Brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
+    "description": "Brillo con color escarchado de FATOIL: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
   },
   {
     "id": "SUB_872d32bd272e4baa8c676726ba97f354",
@@ -3101,7 +3101,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/VXFXVD.jpg?v=1781029946"
       }
     ],
-    "description": "Brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
+    "description": "Brillo, hidratación y efecto juicy en un solo producto. Aporta color y brillo a los labios. ¿Por qué tenerlo en tu punto de venta? Los productos para labios son de compra impulsiva y alta rotación."
   },
   {
     "id": "SUB_adee200812e540428a0f9cf80e9f8dec",
@@ -3140,7 +3140,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/Atenea_Ecommerce_Oct_236234.jpg?v=1764256264"
       }
     ],
-    "description": "Brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
+    "description": "El Lip Gloss es un brillo labial que contiene aloe, aceite de jojoba y rosa mosqueta. Brinda un acabado ultra brillante, realzando tus labios con un toque luminoso, perfecto para cualquier look."
   },
   {
     "id": "SUB_810ac9962b2c43838fc7b2553884c3e4",
@@ -3184,7 +3184,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/SWATCH-DRM66-GLOSS-TONO-06.png?v=1787008916"
       }
     ],
-    "description": "Brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
+    "description": "Dale a tus labios un brillo jugoso mientras los mantienes con una apariencia suave y cuidada."
   },
   {
     "id": "SUB_3474e923b5be498ba4f135fe57434f88",
@@ -3213,7 +3213,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/3_ae21c3a7-62e3-4a69-acb2-889cbbc96c4d_1.png?v=1785450105"
       }
     ],
-    "description": "Brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
+    "description": "Un gloss dorado con destellos brillantes que captura toda la esencia dosmilera. Su acabado luminoso aporta un efecto glow espectacular, dejando los labios con una apariencia más jugosa, radiante y llamativa."
   },
   {
     "id": "SUB_6839fcb6c13b455d81fa20c358caf723",
@@ -3225,7 +3225,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://ogmantra.co/cdn/shop/files/DSC_5817_b9b6bb90-6f85-4baa-8192-90a791544271.jpg?v=1765545408&width=1000",
-    "description": "Brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
+    "description": "Nuestro Kit x3 Pure Glow llega en edición limitada con un nuevo tono irresistible + dos best sellers que ya son obsesión total. Tres glosses, tres brillos diferentes, un solo resultado: labios jugosos con efecto 3D."
   },
   {
     "id": "SUB_5ea90a58adf2499a931135457efa258c",
@@ -3237,7 +3237,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/KC246489_7.jpg?v=1758043839",
-    "description": "Aceite labial ligero que nutre profundamente y aporta brillo cristalino sin sensación pegajosa."
+    "description": "Lip oil de KEVIN & COCO: aceite labial ligero que nutre profundamente y aporta brillo cristalino sin sensación pegajosa. Estilo creativo de Kevin & Coco que combina diseños llamativos con fórmulas prácticas para looks versátiles."
   },
   {
     "id": "SUB_74c8647cf52348ac81c71695d348b99f",
@@ -3291,7 +3291,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/cadena-fe-1_77ae91dd-d40c-45ee-b983-8a9f8174822e.png?v=1788325196"
       }
     ],
-    "description": "Brillo labial con efecto volumen que realza e hidrata los labios con acabado jugoso."
+    "description": "Ilumina tus labios con un toque de color y brillo radiante. Suaves, aromáticos y con empaque adorable con llavero. Ideales para un look fresco, divertido y siempre brillante."
   },
   {
     "id": "SUB_29f5704ebca24c27837b413f4ecd2c83",
@@ -3330,7 +3330,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://pintabonita.com/wp-content/uploads/2025/12/Ultraplump_purpure_tono_1_cb6bef.png"
       }
     ],
-    "description": "Brillo labial con efecto volumen que realza e hidrata los labios con acabado jugoso."
+    "description": "Hidrata y nutre tus labios mientras aumenta visiblemente su volumen . Su acabado glossy y jugoso deja los labios suaves, llenos y listos para un look fresco y seductor."
   },
   {
     "id": "SUB_7198112871fd45bda79242362cbbdce1",
@@ -3399,7 +3399,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/engol-ms-b220-11.jpg?v=1795768731"
       }
     ],
-    "description": "Labial de alta pigmentación y acabado mate suave con larga duración sin resecar."
+    "description": "Nuestro clásico labial engol con formula 100% matte y textura aterciopelada, es el labial en barra más perfecto que ha existido. Disponible en 12 tonos que combinan a la perfección con tus labios."
   },
   {
     "id": "SUB_cfe03aaefee84da09cf53e841dd9b7d4",
@@ -3411,7 +3411,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_894910-MLM96992256137_112025-O.webp",
-    "description": "Labial de alta pigmentación y acabado mate suave con larga duración sin resecar."
+    "description": "Ofrece un color intenso y elegante con un acabado mate moderno. Su fórmula de larga duración se adhiere perfectamente a los labios, proporcionando un tono vibrante que se mantiene por horas."
   },
   {
     "id": "SUB_c6672ff402c74ec4b595930b92fadceb",
@@ -3485,7 +3485,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/COLECCION-15-JULIO-2026-08-05T101950.402.png?v=1788330450"
       }
     ],
-    "description": "Labial de alta pigmentación y acabado mate suave con larga duración sin resecar."
+    "description": "Labios que hablan por ti . El Labial Mate Karité combina color intenso con una textura suave y aterciopelada . Su fórmula hidrata mientras aporta un acabado de larga duración ⏳, perfecto para cualquier ocasión."
   },
   {
     "id": "SUB_8bc0d5934cde49a5a99684a9929c5a22",
@@ -3497,7 +3497,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://kevincococolombia.com/wp-content/uploads/2025/07/KC247486_KC246922_4.webp",
-    "description": "Combo coordinado para perfilar, rellenar y dar acabado impecable a tus labios."
+    "description": "Kit de mini labiales de KEVIN & COCO: combo coordinado para perfilar, rellenar y dar acabado impecable a tus labios. Estilo creativo de Kevin & Coco que combina diseños llamativos con fórmulas prácticas para looks versátiles."
   },
   {
     "id": "SUB_3ece7955810d4121aabb75d764fd66d2",
@@ -3509,7 +3509,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/KC1476_0.jpg?v=1792633771",
-    "description": "Realza y cuida tus labios con textura cómoda y acabado favorecedor."
+    "description": "Labiales+llavero osito de KEVIN & COCO: realza y cuida tus labios con textura cómoda y acabado favorecedor. Estilo creativo de Kevin & Coco que combina diseños llamativos con fórmulas prácticas para looks versátiles."
   },
   {
     "id": "SUB_2dcceab9127841ef96a85370ce6a1a79",
@@ -3521,7 +3521,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSl3DaXg7t3LBmeUoXPQuYoKY_1pFgcg6_84vYnUV1JfMeipj3R",
-    "description": "Labial de alta pigmentación y acabado mate suave con larga duración sin resecar."
+    "description": "Labial liquido matte no transfiere de ENGOL: labial de alta pigmentación y acabado mate suave con larga duración sin resecar. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_fc018301694b492784a9415190a458f2",
@@ -3533,7 +3533,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://s.alicdn.com/@sc04/kf/Hb673653d4b944cefac125bd42be38002S/The-Latest-Nude-Matte-Lipstick-Makeup-Set-Is-a-Long-lasting-and-Durable-Lip-Gloss-Beauty-and-Cosmetic-Set-for-Lips.jpg_1024x1024.jpg",
-    "description": "Labial cremoso de color vibrante que mantiene los labios suaves e hidratados."
+    "description": "Labial en barra de MOCMALLURE: labial cremoso de color vibrante que mantiene los labios suaves e hidratados. Diseño contemporáneo de Mocmallure pensado para ofrecer textura sedosa y buena fijación durante el día."
   },
   {
     "id": "SUB_a7b94ec86a8e465fa9c5825f255799cf",
@@ -3612,7 +3612,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0707/7871/6474/files/240_LABIAL_HUMECTANTE_SAMY.webp?v=1782850016"
       }
     ],
-    "description": "Labial cremoso de color vibrante que mantiene los labios suaves e hidratados."
+    "description": "Labial suave y cremoso en colores intensos que deja una película de brillo y humectación en los labios."
   },
   {
     "id": "SUB_bd9f2025ef784377afb424ae3d13c672",
@@ -3624,7 +3624,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJC4LT_lECeozy527xlJyV1kDuc1UpT-wy5q9PH3gvMEz8mjlw",
-    "description": "Labial líquido de color intenso y aplicación precisa con acabado uniforme."
+    "description": "Labial líquido de SKY HIGH: labial líquido de color intenso y aplicación precisa con acabado uniforme."
   },
   {
     "id": "SUB_a278df6fadf44c9789e54747eae2b95d",
@@ -3658,7 +3658,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Labial-liquido-Hidratante.jpg?v=1778519175"
       }
     ],
-    "description": "Labial líquido de color intenso y aplicación precisa con acabado uniforme."
+    "description": "Hidratante labial con textura ligera tipo tinta que deja un color vibrante y de larga duración. Su fórmula sin transferencia aporta suavidad y comodidad mientras ayuda a mantener los labios hidratados y con un acabado natural."
   },
   {
     "id": "SUB_32f8da3045e24c1d9efd730122f58a31",
@@ -3692,7 +3692,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://www.lolastore.co/wp-content/uploads/Captura-de-pantalla-2026-04-22-230019.png"
       }
     ],
-    "description": "Perfilador cremoso que define el contorno de los labios y prolonga la duración del labial."
+    "description": "Lapiz de labios de ENGOL: perfilador cremoso que define el contorno de los labios y prolonga la duración del labial. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_37b7eb4e1c2e43c8b32d70dab2fbf968",
@@ -3826,7 +3826,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/no.2in1.jpg?v=1788534750"
       }
     ],
-    "description": "Lápiz versátil y cremoso ideal para delinear con precisión y excelente pigmentación."
+    "description": "Nuestro lápiz crayón cremoso 2 en 1 para ojos y labios, de textura suave y fácil aplicación. Disponible en 18 tonos versátiles que van desde neutros hasta intensos, permite delinear, sombrear o dar color con un solo producto."
   },
   {
     "id": "SUB_5e0ad41687b04e67b4b117837b0a000f",
@@ -3870,7 +3870,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Lapiz-de-labios-con-sacapuntas-Samy-Late.jpg?v=1770323780"
       }
     ],
-    "description": "Lápiz versátil y cremoso ideal para delinear con precisión y excelente pigmentación."
+    "description": "Lapiz de ojos y labios de SAMY: lápiz versátil y cremoso ideal para delinear con precisión y excelente pigmentación. Clásico colombiano de Samy Cosmetics elaborado para brindar buena duración, confort y tonos versátiles de uso diario."
   },
   {
     "id": "SUB_ede0e87ad0a04c05a658307203ce1439",
@@ -3882,7 +3882,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://anikmakeup.com/cdn/shop/files/21_d737f335-5b7e-4bc4-91b2-14bb7a729758.jpg?v=1770040407",
-    "description": "Perfilador cremoso que define el contorno de los labios y prolonga la duración del labial."
+    "description": "Lapiz de labios con saca puntas de ANI-K: perfilador cremoso que define el contorno de los labios y prolonga la duración del labial. Creado por Ani-K con enfoque en texturas ligeras, uso práctico y un acabado natural que realza tu belleza diaria."
   },
   {
     "id": "SUB_6ae183f5716348338ff680ecc9144e5a",
@@ -3894,7 +3894,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/WhatsApp_Image_2026-09-10_at_3.02.32_PM.jpg?v=1789070608",
-    "description": "Perfilador cremoso que define el contorno de los labios y prolonga la duración del labial."
+    "description": "El delineador de labios Hi Zis en tono Wine define el contorno con un color vino profundo , ideal para lip combos intensos. Úsalo para perfilar, rellenar o difuminar hacia adentro con un gloss encima."
   },
   {
     "id": "SUB_e737bbe2a0bf46e3998cd324c573ccdc",
@@ -3906,7 +3906,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://dreamoncosmetics.com/cdn/shop/files/Capturadepantalla2026-07-19124602.png?v=1784483216",
-    "description": "Delineador de trazo fluido y pigmentación intensa para definir la mirada con precisión."
+    "description": "Delineador liquido pincel -e030 de ELAYA: delineador de trazo fluido y pigmentación intensa para definir la mirada con precisión. Producto de Elaya diseñado con textura agradable y aplicación sencilla para complementar tu rutina diaria de belleza."
   },
   {
     "id": "SUB_2b3d0752c7a24ec8b513501473dc725c",
@@ -3918,7 +3918,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": true,
     "imageUrl": "https://bunk3r.co/cdn/shop/files/WhatsAppImage2023-10-20at9.37.43AM_1024x1024.jpg?v=1697814800",
-    "description": "Delineador tipo plumón de punta fina para lograr trazos limpios y delineados precisos."
+    "description": "Delineador plumon -e015 de ELAYA: delineador tipo plumón de punta fina para lograr trazos limpios y delineados precisos. Producto de Elaya diseñado con textura agradable y aplicación sencilla para complementar tu rutina diaria de belleza."
   },
   {
     "id": "SUB_d882bc215b91453e9cbca164d3b35e11",
@@ -3930,7 +3930,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_825935-MLA107418737323_022026-O.webp",
-    "description": "Delineador tipo plumón de punta fina para lograr trazos limpios y delineados precisos."
+    "description": "Delineador plumon art make -el-2 de ENGOL: delineador tipo plumón de punta fina para lograr trazos limpios y delineados precisos. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_1218f2615c98414bbfdd69a915b45b70",
@@ -3942,7 +3942,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://lignedor.com.co/wp-content/uploads/2021/02/Delineador-Plumon.jpg",
-    "description": "Delineador tipo plumón de punta fina para lograr trazos limpios y delineados precisos."
+    "description": "Con acabado Mate, negro Intenso, aprueba de Agua y punta Plumón."
   },
   {
     "id": "SUB_ea2e81a3e2254e6eb3bcce2e79038046",
@@ -3954,7 +3954,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_QbXq8gBhdqvjFXICe6inAf3cssnAGQUsYYWwcVn7zCgF_R5F",
-    "description": "Delineador de trazo fluido y pigmentación intensa para definir la mirada con precisión."
+    "description": "Delineador 2en1 del-2p de ENGOL: delineador de trazo fluido y pigmentación intensa para definir la mirada con precisión. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_997daebe2b68432d81ce773b5b5fb822",
@@ -3966,7 +3966,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": true,
     "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_681304-MCO93102864577_092025-P.webp",
-    "description": "Delineador de trazo fluido y pigmentación intensa para definir la mirada con precisión."
+    "description": "Delineador 36h -718 de HUXIABEAUTY: delineador de trazo fluido y pigmentación intensa para definir la mirada con precisión. Propuesta de Huxiabeauty diseñada para brindar color favorecedor, aplicación suave y comodidad en cada retoque."
   },
   {
     "id": "SUB_ee5c17ae78cd4e06afc7c0253fe77806",
@@ -3978,7 +3978,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_937977-CBT86374794411_062025-O.webp",
-    "description": "Delineador de color intenso o destellos para crear looks creativos y trazos definidos."
+    "description": "Delineador glitter -8509 de HUXIABEAUTY: delineador de color intenso o destellos para crear looks creativos y trazos definidos. Propuesta de Huxiabeauty diseñada para brindar color favorecedor, aplicación suave y comodidad en cada retoque."
   },
   {
     "id": "SUB_6ec605f5328842e9aa4a56442c6c3f74",
@@ -3990,7 +3990,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrxgesbJwy_4RJhJCcwxqO-HVhQVwZi8Xgng4Ir2uG1PX9nXoI",
-    "description": "Delineador tipo plumón de punta fina para lograr trazos limpios y delineados precisos."
+    "description": "Delineador en plumon -ca1844 de ANI-K: delineador tipo plumón de punta fina para lograr trazos limpios y delineados precisos. Creado por Ani-K con enfoque en texturas ligeras, uso práctico y un acabado natural que realza tu belleza diaria."
   },
   {
     "id": "SUB_f6aa83e21ace480abca39c08b0375034",
@@ -4014,7 +4014,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/Paginaaa_7_babe5e37-43a1-4ecc-8fdf-a5a1a89c42b3.png?v=1776799946"
       }
     ],
-    "description": "Delineador en gel de textura cremosa e intensa pigmentación para trazos precisos y duraderos."
+    "description": "El delineador en gel Keep Your Balance de OG es un delineador tipo plumón con fórmula en gel waterproof que da un trazo intenso, preciso y de larga duración."
   },
   {
     "id": "SUB_8d33e91c4d654e88ac559408adc454a7",
@@ -4026,7 +4026,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0550/3067/7670/files/IMG_1367.jpg?v=1795006421",
-    "description": "Delineador tipo plumón de punta fina para lograr trazos limpios y delineados precisos."
+    "description": "Delineador liquido en plumon de PROSA: delineador tipo plumón de punta fina para lograr trazos limpios y delineados precisos. Clásico de Prosa reconocido por sus fórmulas con ingredientes naturales enfocadas en realzar y cuidar pestañas y mirada."
   },
   {
     "id": "SUB_a5845f4dca0a40089958ae7a1c830e4b",
@@ -4038,7 +4038,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": true,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_615514-MCO115533529441_082026-O.webp",
-    "description": "Delineador de trazo fluido y pigmentación intensa para definir la mirada con precisión."
+    "description": "Delineador Pincel Café 4 en 1. Sus ingredientes naturales estimulan su absorción en la piel. Trazo preciso y definido. ¿Por qué tenerlo en tu punto de venta?"
   },
   {
     "id": "SUB_b6f8ab2106644cd8bca736fe4791f7ae",
@@ -4050,7 +4050,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://maquillajepormayorvalmar.com/wp-content/uploads/2023/10/IMG_4434.jpg",
-    "description": "Delineador de trazo fluido y pigmentación intensa para definir la mirada con precisión."
+    "description": "Delineador en pincel de ENGOL: delineador de trazo fluido y pigmentación intensa para definir la mirada con precisión. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_dd448ac7c8674acc93c9d1b9de4e4654",
@@ -4062,7 +4062,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://s.alicdn.com/@sc04/kf/Hbc394d860a8448efbf693f7d4d00290e9.jpg",
-    "description": "Delineador tipo plumón de punta fina para lograr trazos limpios y delineados precisos."
+    "description": "Delineador punto plumón de ABZ: delineador tipo plumón de punta fina para lograr trazos limpios y delineados precisos."
   },
   {
     "id": "SUB_e458b474957f491cae32dbccecfb65b2",
@@ -4086,7 +4086,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/156101/220004-1.png?v=639192265911170000"
       }
     ],
-    "description": "Delineador de trazo fluido y pigmentación intensa para definir la mirada con precisión."
+    "description": "Delineador líquido de secado rápido, perfecto para delinear y definir los ojos gracias a su aplicador en pincel con finas cerdas que permiten trazos finos y precisos."
   },
   {
     "id": "SUB_e5d848a4f5004e1982fe7eaa5e3b6a16",
@@ -4098,7 +4098,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_913411-MLA112161921875_052026-O.webp",
-    "description": "Delineador de trazo fluido y pigmentación intensa para definir la mirada con precisión con notas cálidas y textura confortable."
+    "description": "Delineador pincel cafe y negro -e3847 de OG: delineador de trazo fluido y pigmentación intensa para definir la mirada con precisión con notas cálidas y textura confortable. Fórmula de OG enfocada en texturas sedosas y acabado moderno pensado para adaptarse a pieles latinas."
   },
   {
     "id": "SUB_1c2c9912dc39437787185d426bc23062",
@@ -4110,7 +4110,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_781924-MLA88996092964_082025-O.webp",
-    "description": "Alarga, da volumen y define las pestañas realzando la mirada sin dejar grumos."
+    "description": "Pestañina negra de ANI-K: alarga, da volumen y define las pestañas realzando la mirada sin dejar grumos. Creado por Ani-K con enfoque en texturas ligeras, uso práctico y un acabado natural que realza tu belleza diaria."
   },
   {
     "id": "SUB_c89eaaf2829a4abc93441acc84c5aacc",
@@ -4122,7 +4122,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/CA2285_d.jpg?v=1791559647",
-    "description": "Alarga, da volumen y define las pestañas realzando la mirada sin dejar grumos."
+    "description": "Flash Lash está creada para ser resistente al agua con tecnología peel off, le dará a tu pestañas el largo perfecto."
   },
   {
     "id": "SUB_8aded3d3386a4e92b95092d03522a254",
@@ -4146,7 +4146,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://tucatalogodemaquillaje.com/wp-content/uploads/2025/07/Pestanina-Cafe-Ani-K2.jpg?v=1752446480"
       }
     ],
-    "description": "Pestañina de color vibrante que alarga y da un toque creativo a tu mirada."
+    "description": "Brown Paradise – Resistente al agua y con tecnología peel-off, pestañas con volumen y un acabado café natural. ¡Durabilidad y definición en cada aplicación!"
   },
   {
     "id": "SUB_8bcff2f09efd42c5af41e983c937fb87",
@@ -4158,7 +4158,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://cocopinkstore.com/cdn/shop/files/IMG_3051-2-compressed-scaled.jpg?v=1757110120",
-    "description": "Alarga, da volumen y define las pestañas realzando la mirada sin dejar grumos."
+    "description": "Pestañina tapa verde de ENGOL: alarga, da volumen y define las pestañas realzando la mirada sin dejar grumos. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_a29eb7ef290043a3982453e8c4b2ba20",
@@ -4170,7 +4170,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://cocopinkstore.com/cdn/shop/files/IMG_3034-2-compressed-scaled.jpg?v=1757110113&width=1000",
-    "description": "Alarga, da volumen y define las pestañas realzando la mirada sin dejar grumos."
+    "description": "Formula anti-lavable ideal para usarla en piscina o playa puesto que no mancha ni te deja como osito panda. 〰 ¿Por qué lo necesitas?"
   },
   {
     "id": "SUB_cf03d3594a4c4e93a8e9812b300fcdd4",
@@ -4182,7 +4182,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://lolybeautyshop.com/cdn/shop/files/6930249905368.jpg?v=1771257320",
-    "description": "Alarga, da volumen y define las pestañas realzando la mirada sin dejar grumos."
+    "description": "Pestañina cli max -mp-390 de ENGOL: alarga, da volumen y define las pestañas realzando la mirada sin dejar grumos. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_2cbfdf15bce54d73af79dc05e518b919",
@@ -4194,7 +4194,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSN2rVx59zdQBd4buQnNtv8JWOY0rB1PysK07KG4ZfzeNWg0iJj",
-    "description": "Alarga, da volumen y define las pestañas realzando la mirada sin dejar grumos."
+    "description": "Pestañina ultra -8528b de IMAN OF NOBLE: alarga, da volumen y define las pestañas realzando la mirada sin dejar grumos."
   },
   {
     "id": "SUB_8f42fb6ea4da4613bdb913a6c49e79f0",
@@ -4206,7 +4206,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7LOpxt5DfVkqeVFUxyDFL4N5beQ6a6T_cswxDuxEBny8c53Ru",
-    "description": "Alarga, da volumen y define las pestañas realzando la mirada sin dejar grumos."
+    "description": "Pestañina 2en1 volumen y alargamiento de HI ZIS: alarga, da volumen y define las pestañas realzando la mirada sin dejar grumos. Línea moderna de Hi Zis que destaca por sus empaques funcionales y fórmulas ligeras fáciles de trabajar."
   },
   {
     "id": "SUB_60c9c0b32e204dbb8d657957ab01ab7b",
@@ -4218,7 +4218,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://bioaqua.com.co/wp-content/uploads/2026/03/35.jpg",
-    "description": "Alarga, da volumen y define las pestañas realzando la mirada sin dejar grumos."
+    "description": "Ideal para definir y levantar cada pestaña con precisión, brindando una mirada intensa y natural. Rizado duradero y volumen. Fórmula a prueba de agua."
   },
   {
     "id": "SUB_b5fcced3a4a74afc9a45a315f207d508",
@@ -4230,7 +4230,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://maquillajepormayorvalmar.com/wp-content/uploads/2026/09/IMG_9904.jpg",
-    "description": "Alarga, da volumen y define las pestañas realzando la mirada sin dejar grumos."
+    "description": "Pestañina animal print de ENGOL: alarga, da volumen y define las pestañas realzando la mirada sin dejar grumos. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_57ddc978e04d47eebfdf864867c23be6",
@@ -4242,7 +4242,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_770012-MCO111234536703_052026-O.webp",
-    "description": "Alarga, da volumen y define las pestañas realzando la mirada sin dejar grumos."
+    "description": "Pestañina negra de SAMY: alarga, da volumen y define las pestañas realzando la mirada sin dejar grumos. Clásico colombiano de Samy Cosmetics elaborado para brindar buena duración, confort y tonos versátiles de uso diario."
   },
   {
     "id": "SUB_3f239b187c0b4e899d6c9cc489aeaf64",
@@ -4254,7 +4254,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": true,
     "imageUrl": "https://pandoramaquillaje.com/wp-content/uploads/2023/08/TRANSPARENTE-SAMY.jpg",
-    "description": "Producto diseñado para definir, realzar y destacar la belleza de tu mirada."
+    "description": "Pestaña la transparente 3d -108 de SAMY: producto diseñado para definir, realzar y destacar la belleza de tu mirada. Clásico colombiano de Samy Cosmetics elaborado para brindar buena duración, confort y tonos versátiles de uso diario."
   },
   {
     "id": "SUB_a6d80c8ebd9748a0965ac36606e8ce99",
@@ -4266,7 +4266,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_627506-MCO113351024818_072026-P.webp",
-    "description": "Pestañina de color vibrante que alarga y da un toque creativo a tu mirada."
+    "description": "Pestañina de colores y negra de KOLOR FACTORY: pestañina de color vibrante que alarga y da un toque creativo a tu mirada."
   },
   {
     "id": "SUB_ecc1c1dab55143af89b1c0c6caada7e7",
@@ -4278,7 +4278,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_859456-MCO88626641110_072025-O.webp",
-    "description": "Alarga, da volumen y define las pestañas realzando la mirada sin dejar grumos."
+    "description": "Pestañina maxivolumen de ELAYA: alarga, da volumen y define las pestañas realzando la mirada sin dejar grumos. Producto de Elaya diseñado con textura agradable y aplicación sencilla para complementar tu rutina diaria de belleza."
   },
   {
     "id": "SUB_6f84d34e59314a1689eee441e5ebb73a",
@@ -4290,7 +4290,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://cocopinkstore.com/cdn/shop/files/IMG_2470-2-compressed-scaled_d19dfd8f-014d-4916-b163-4ff13f1f17d7.jpg?v=1757111065&width=1000",
-    "description": "Alarga, da volumen y define las pestañas realzando la mirada sin dejar grumos."
+    "description": "Esta pestañina resistente al agua, aporta volumen definido, sin sensación de pesadez, su cepillo curvo maximiza la longitud del pelo, agregando un efecto levantado para pestañas más curvas."
   },
   {
     "id": "SUB_3f2701fc5b87456585ca943e0dec4b34",
@@ -4302,7 +4302,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQBGuOfmysE2TopvVkfHzDbcoOq8gVlr2V-vcQg4E0zUlfjsFLL",
-    "description": "Alarga, da volumen y define las pestañas realzando la mirada sin dejar grumos."
+    "description": "Pestañina+espejo de HUXIABEAUTY: alarga, da volumen y define las pestañas realzando la mirada sin dejar grumos. Propuesta de Huxiabeauty diseñada para brindar color favorecedor, aplicación suave y comodidad en cada retoque."
   },
   {
     "id": "SUB_f3d8ebabd29d4cd3ac44d12f25d91fca",
@@ -4314,7 +4314,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_606660-MLV105516029804_012026-O.webp",
-    "description": "Gel transparente que peina, separa y define pestañas o cejas con acabado limpio y natural."
+    "description": "Pestañina transparente sky de HUXIABEAUTY: gel transparente que peina, separa y define pestañas o cejas con acabado limpio y natural. Propuesta de Huxiabeauty diseñada para brindar color favorecedor, aplicación suave y comodidad en cada retoque."
   },
   {
     "id": "SUB_8653d8ef404d412fbb685963d5e7500f",
@@ -4326,7 +4326,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": true,
     "imageUrl": "https://luegopago.blob.core.windows.net/content-process/products-images/prod/2091/8cd03e37-34d7-463a-862e-8721d8cc4ec7.webp",
-    "description": "Alarga, da volumen y define las pestañas realzando la mirada sin dejar grumos."
+    "description": "Pestañina sky high negra de HUXIABEAUTY: alarga, da volumen y define las pestañas realzando la mirada sin dejar grumos. Propuesta de Huxiabeauty diseñada para brindar color favorecedor, aplicación suave y comodidad en cada retoque."
   },
   {
     "id": "SUB_b531c8ab7f504baf9a599c9ab2dc7153",
@@ -4375,7 +4375,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0872/0410/2422/files/FUCSIA.jpg?v=1789148225"
       }
     ],
-    "description": "Alarga, da volumen y define las pestañas realzando la mirada sin dejar grumos."
+    "description": "Tus pestañas lucirán espectáculares, con color intenso. Cepillo Profesional que eleva y define con precisión cada una de las pestañas, para una aplicación perfecta."
   },
   {
     "id": "SUB_a0d4e980552943dba8209e55f2f8b412",
@@ -4387,7 +4387,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/KC9019_9_8385a121-6676-4476-b77a-36c307819427.jpg?v=1757102477",
-    "description": "Pestañina de color vibrante que alarga y da un toque creativo a tu mirada."
+    "description": "Pestañina que aporta definición y volumen. Textura ligera que no apelmaza, Ayuda a realzar la mirada. Ideal para lograr pestañas definidas y con efecto natural."
   },
   {
     "id": "SUB_f317ad3f56934f759848bd0a6173e06e",
@@ -4399,7 +4399,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://www.lolastore.co/wp-content/uploads/Captura-de-pantalla-2026-06-30-172152.png",
-    "description": "Peina, fija y mantiene las cejas ordenadas con efecto laminado durante todo el día."
+    "description": "Consigue unas cejas perfectamente peinadas y un look impecable durante todo el día con el Gel de Cejas Brow & Lock Alma Beauty ."
   },
   {
     "id": "SUB_face28476fa44a04bff9009f784cf143",
@@ -4411,7 +4411,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/Gelgot2bconmodeloyfondoplateado.png?v=1795467609",
-    "description": "Peina, fija y mantiene las cejas ordenadas con efecto laminado durante todo el día."
+    "description": "Gel de cejas glued de GOT2B: peina, fija y mantiene las cejas ordenadas con efecto laminado durante todo el día."
   },
   {
     "id": "SUB_ebe0e4ebd6ee422d9386708cc6f5909f",
@@ -4423,7 +4423,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/AteneaECAbril_02365.jpg?v=1745347898",
-    "description": "Peina, fija y mantiene las cejas ordenadas con efecto laminado durante todo el día."
+    "description": "Logra unas cejas peinadas y definidas durante todo el día. Su fórmula avanzada y de larga duración ofrece una fijación de hasta 24 horas, ideal para conseguir un efecto de laminado al instante, sin dejar residuos ni sensación pegajosa."
   },
   {
     "id": "SUB_629dedaa1f8b4b079947dc7b4522633d",
@@ -4435,7 +4435,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158918/BROW-GLUE--con-tapa--1200-x-1200.jpg?v=639192266384830000",
-    "description": "Peina, fija y mantiene las cejas ordenadas con efecto laminado durante todo el día."
+    "description": "Gel fijador para cejas, extra fuerte, sin color y de larga duración , ideal para conseguir un efecto de laminado sin residuos ni sensación pegajosa. Con una menor dosificacion ayuda a peinar las cejas para que esos pelitos más rebeldes se queden justo donde."
   },
   {
     "id": "SUB_09a2066354514b58a8c2086e6a8f2a20",
@@ -4447,7 +4447,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0956/0083/6977/files/COSM02-UNIDAD.png?v=1762902840",
-    "description": "Peina, fija y mantiene las cejas ordenadas con efecto laminado durante todo el día."
+    "description": "Gel transparente de larga duración que permite moldear y fijar las cejas sin dejar residuos blancos. Su aplicador de silicona facilita la distribución uniforme del producto y el peinado de los vellos, logrando desde un acabado natural hasta un efecto laminado."
   },
   {
     "id": "SUB_a28fb16a888e488b84f7766fc5606294",
@@ -4459,7 +4459,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://santorinibisuteria.com/cdn/shop/files/lamination.png?v=1771857926",
-    "description": "Peina, fija y mantiene las cejas ordenadas con efecto laminado durante todo el día."
+    "description": "Dale forma y definición a tus cejas con el Gel de Cejas Bloomshell Lamination. Su fórmula ayuda a peinar, fijar y mantener los vellos en su lugar, logrando un efecto de cejas más ordenadas y definidas durante el día."
   },
   {
     "id": "SUB_946316c0973c4af895cefc17d1ac1037",
@@ -4471,7 +4471,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/CA2481_c.jpg?v=1780327517",
-    "description": "Peina, fija y mantiene las cejas ordenadas con efecto laminado durante todo el día."
+    "description": "El fijador de cejas perfecto para unas cejas congeladasCon aceite de ricino y ácido hialurónicoPeina, define y mantiene cada vello en su lugar ."
   },
   {
     "id": "SUB_5919584d19814905a03a509dbd5fc325",
@@ -4483,7 +4483,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_743809-MCO78764526508_092024-O.webp",
-    "description": "Peina, fija y mantiene las cejas ordenadas con efecto laminado durante todo el día."
+    "description": "DESCRIPCIÓN DEL PRODUCTO . Sérum acondicionador de cejas y pestañas de última generación, formulado para aportar una nutrición profunda, emoliencia y un aspecto con mayor volumen, longitud y fortalecimiento con su uso continuo."
   },
   {
     "id": "SUB_99fc86e5094e4a10b36ff2a9e84288ab",
@@ -4495,7 +4495,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://julietamakeup.com.co/cdn/shop/files/CATALOGOMAQUILLAJE_73.png?v=1789946853&width=1000",
-    "description": "Lápiz preciso para diseñar, rellenar y definir las cejas con trazo natural."
+    "description": "Lapiz de cejas retractil de EMMA DU: lápiz preciso para diseñar, rellenar y definir las cejas con trazo natural."
   },
   {
     "id": "SUB_0f1012422b5a4f09b8fce22681028ad2",
@@ -4507,7 +4507,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNZytemvekJeBwVfjJOqhJEE2CAcrrKohRPLVz3d35rgQWzLXR",
-    "description": "Rellena, define y da forma natural a las cejas con excelente fijación y pigmentación."
+    "description": "Betun de cejas sombra y pomada x3 de KARITE: rellena, define y da forma natural a las cejas con excelente fijación y pigmentación. Opción práctica de Karité pensada para aportar buena cobertura y color duradero en tu maquillaje cotidiano."
   },
   {
     "id": "SUB_0b63e4472892425c9725ae861321eaa5",
@@ -4519,7 +4519,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_753681-MCO112222008950_062026-P.webp",
-    "description": "Lápiz preciso para diseñar, rellenar y definir las cejas con trazo natural."
+    "description": "Lapiz de cejas mas brocha - 2754-47 de KARITE: lápiz preciso para diseñar, rellenar y definir las cejas con trazo natural. Opción práctica de Karité pensada para aportar buena cobertura y color duradero en tu maquillaje cotidiano."
   },
   {
     "id": "SUB_5940c02ef1aa443da13b687a4946d834",
@@ -4548,7 +4548,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://lignedor.com.co/wp-content/uploads/2026/03/Castano-Oscuro.jpg"
       }
     ],
-    "description": "Rellena, define y da forma natural a las cejas con excelente fijación y pigmentación."
+    "description": "Una pomada resistente al agua para rellenar y detallar las cejas. Su fórmula es de larga duración y se aplica suavemente en la piel y en las cejas. Tiene un terminado matte que no se corre y es altamente pigmentado."
   },
   {
     "id": "SUB_dbea165307f6435d8865708816db3255",
@@ -4560,7 +4560,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_814984-MCO113994864190_072026-O.webp",
-    "description": "Rellena, define y da forma natural a las cejas con excelente fijación y pigmentación."
+    "description": "Pomada de cejas de RAQUEL: rellena, define y da forma natural a las cejas con excelente fijación y pigmentación. Tradición colombiana de Cosméticos Raquel con fórmulas suaves y confiables pensadas para el cuidado diario."
   },
   {
     "id": "SUB_7c5d5658f6ee4d22b29866c358f6ca35",
@@ -4572,7 +4572,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://julietamakeup.com.co/cdn/shop/files/1-SEPTIEMBRE.png?v=1788323840",
-    "description": "Producto diseñado para definir, realzar y destacar la belleza de tu mirada."
+    "description": "3 pelos para cejas 3d de ENGOL: producto diseñado para definir, realzar y destacar la belleza de tu mirada. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_294220c4be194de78c36ff54924869d5",
@@ -4584,7 +4584,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTyPvdbpBT_LGoL2ku2WtIRr5aST6lkgr3VzGCHOT-wra0Kqio",
-    "description": "Delineador de trazo fluido y pigmentación intensa para definir la mirada con precisión."
+    "description": "Lapiz delineador de cejas retractil de FIT COLORS: delineador de trazo fluido y pigmentación intensa para definir la mirada con precisión."
   },
   {
     "id": "SUB_1aeef7a7bf9f4a5a95990f336b65a2ab",
@@ -4596,7 +4596,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYeTUPtW-eTabBIgA1rFIC7NqejMtktqrwednf1EtX-pECsd6U",
-    "description": "Delineador de trazo fluido y pigmentación intensa para definir la mirada con precisión."
+    "description": "Lapiz delineador de cejas retractil de HUXIABEAUTY: delineador de trazo fluido y pigmentación intensa para definir la mirada con precisión. Propuesta de Huxiabeauty diseñada para brindar color favorecedor, aplicación suave y comodidad en cada retoque."
   },
   {
     "id": "SUB_c5e67e23aab848c69294be867c426c95",
@@ -4608,7 +4608,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/59486-47-01.jpg?v=1792247708",
-    "description": "Lápiz preciso para diseñar, rellenar y definir las cejas con trazo natural."
+    "description": "Lapiz 2en1 cejas y ojos de KARITE: lápiz preciso para diseñar, rellenar y definir las cejas con trazo natural. Opción práctica de Karité pensada para aportar buena cobertura y color duradero en tu maquillaje cotidiano."
   },
   {
     "id": "SUB_41048631a80e4612a941b963c6060bd8",
@@ -4632,7 +4632,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0796/8699/2091/files/9C7F82A1-5608-4553-917E-D248F4FE348D.png?v=1788970803"
       }
     ],
-    "description": "Rellena, define y da forma natural a las cejas con excelente fijación y pigmentación."
+    "description": "Betún cejas de SAMY: rellena, define y da forma natural a las cejas con excelente fijación y pigmentación. Clásico colombiano de Samy Cosmetics elaborado para brindar buena duración, confort y tonos versátiles de uso diario."
   },
   {
     "id": "SUB_1a9f9b6b734d43ecbb515d9554e99dd0",
@@ -4644,7 +4644,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0726/7729/4370/files/Delineador_en_gel_miau.webp?v=1742312293",
-    "description": "Delineador en gel de textura cremosa e intensa pigmentación para trazos precisos y duraderos."
+    "description": "Gel Delineador Montoc: Precisión, Intensidad y Larga Duración . Define tu mirada con el Gel Delineador Montoc , un delineador en gel de alta pigmentación , fácil aplicación y mucha resistencia."
   },
   {
     "id": "SUB_f6d5bc2ad0e1490599834babf1cc9d67",
@@ -4656,7 +4656,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://tutiendaprama.com/wp-content/uploads/2024/04/165626-800-auto.jpeg",
-    "description": "Lápiz delineador cremoso de color intenso para resaltar la mirada con trazo suave."
+    "description": "El Black Eyeliner Pencil de Bloomshell es un lápiz delineador de negro intenso pensado para definir y resaltar la mirada de forma práctica y precisa."
   },
   {
     "id": "SUB_b1776b6038624cb49d9248d891b883ec",
@@ -4668,7 +4668,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-WoG2TE3r41ZA6Q0C-6yct467AeMPkrOgGylm1HI3G7J8H1UW",
-    "description": "Base de cobertura modulable con acabado mate natural que ayuda a controlar el brillo."
+    "description": "Base efecto mate de ELAYA: base de cobertura modulable con acabado mate natural que ayuda a controlar el brillo. Producto de Elaya diseñado con textura agradable y aplicación sencilla para complementar tu rutina diaria de belleza."
   },
   {
     "id": "SUB_a2e4363d8e244e83939e71eaeaf00a98",
@@ -4712,7 +4712,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-35-40.jpg?v=1784140925"
       }
     ],
-    "description": "Base de maquillaje que unifica el tono del rostro con cobertura modulable y cómoda."
+    "description": "La base ligera de baja cobertura que tod@s estábam@s esperando. Es ideal pues su presentación es perfecta para transportarla donde quieras que vayas. Disponible ahora en 6 tonos diferentes."
   },
   {
     "id": "SUB_a07abcd93c30441f8ccf4ff83b0d17dc",
@@ -4724,7 +4724,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://elayabelleza.com/wp-content/uploads/2023/07/base_fluida_ppal.png",
-    "description": "Base ligera de acabado natural y fresco que unifica el tono sin sensación pesada."
+    "description": "Base fluida de ELAYA: base ligera de acabado natural y fresco que unifica el tono sin sensación pesada. Producto de Elaya diseñado con textura agradable y aplicación sencilla para complementar tu rutina diaria de belleza."
   },
   {
     "id": "SUB_3754b25ad0054a9bbe9498df6065e46c",
@@ -4736,7 +4736,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://static.wixstatic.com/media/a6243c_ae2b57d886df4500bc1cc5539abe6d88~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
-    "description": "Base de maquillaje que unifica el tono del rostro con cobertura modulable y cómoda."
+    "description": "Su fórmula con extracto de arroz deja la piel con una apariencia suave, fresca y luminosa, ideal para el uso diario."
   },
   {
     "id": "SUB_6cf59d899f374290aaf91891f11a428b",
@@ -4790,7 +4790,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/mte-7.jpg?v=1785859011"
       }
     ],
-    "description": "Base de cobertura modulable con acabado mate natural que ayuda a controlar el brillo."
+    "description": "Cubrirá a la perfección todas las manchitas e imperfecciones que deseas atenuar. Solo aplica suave y uniformemente hasta lograr la intensidad deseada."
   },
   {
     "id": "SUB_c59c5c3ebf2b46eea0939445de032cba",
@@ -4814,7 +4814,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0796/8699/2091/files/IMG-7283.webp?v=1782927423"
       }
     ],
-    "description": "Base de maquillaje que unifica el tono del rostro con cobertura modulable y cómoda."
+    "description": "Deja un acabado natural y saludable. Solo aplica suave y uniformemente hasta lograr la intensidad deseada."
   },
   {
     "id": "SUB_e763615a145a4b32b2275842fcf4a405",
@@ -4873,7 +4873,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/TONO_09.jpg?v=1792101133"
       }
     ],
-    "description": "Base de maquillaje que unifica el tono del rostro con cobertura modulable y cómoda."
+    "description": "¡Descubre el secreto para una piel luminosa! La base de maquillaje líquida 1st Scene viene en 9 tonos, es de acabado luminoso y aspecto natural; su textura es fluida lo que permite construirla y tener un control de su cobertura."
   },
   {
     "id": "SUB_cb4e887eca964db582c98c63ae84242c",
@@ -4932,7 +4932,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/TONO_09.jpg?v=1792101133"
       }
     ],
-    "description": "Base de maquillaje que unifica el tono del rostro con cobertura modulable y cómoda."
+    "description": "¡Descubre el secreto para una piel luminosa! La base de maquillaje líquida 1st Scene viene en 9 tonos, es de acabado luminoso y aspecto natural; su textura es fluida lo que permite construirla y tener un control de su cobertura."
   },
   {
     "id": "SUB_3e4506fa037346f387395745be66f2bb",
@@ -4944,7 +4944,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://www.diosabq.com/cdn/shop/files/ChatGPTImage16jun2026_11_33_43.png?v=1781628663&width=1000",
-    "description": "Base de maquillaje que unifica el tono del rostro con cobertura modulable y cómoda."
+    "description": "Base liquida de HI ZIS: base de maquillaje que unifica el tono del rostro con cobertura modulable y cómoda. Línea moderna de Hi Zis que destaca por sus empaques funcionales y fórmulas ligeras fáciles de trabajar."
   },
   {
     "id": "SUB_34337f308ddd4ec290f5024f5a39bcba",
@@ -4956,7 +4956,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWrIiPar1AFK7vBNsFzOLv59vmiYIM1VduyDgFjtyN9HFk45aj",
-    "description": "Base de maquillaje que unifica el tono del rostro con cobertura modulable y cómoda enriquecido con vitamina C para aportar luminosidad."
+    "description": "Base vitamina C de UNA PIANTA: base de maquillaje que unifica el tono del rostro con cobertura modulable y cómoda enriquecido con vitamina C para aportar luminosidad."
   },
   {
     "id": "SUB_397e58de98c34f36948a5d4516a41441",
@@ -5035,7 +5035,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0726/7729/4370/files/850_jpg.jpg?v=1770232779"
       }
     ],
-    "description": "Producto facial pensado para perfeccionar, unificar y realzar tu maquillaje diario."
+    "description": "Acabado natural que dura todo el día. Presentamos Base Humide Healthy Foundation Montoc , la base de maquillaje diseñada para unificar el tono de tu piel con un acabado natural, cómodo y profesional."
   },
   {
     "id": "SUB_8bc44d060d5640a7a4b4378905d0c00f",
@@ -5047,7 +5047,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://resources.cdn-kaspi.kz/img/m/p/pb5/p66/68826595.jpeg?format=gallery-large",
-    "description": "Base de maquillaje que unifica el tono del rostro con cobertura modulable y cómoda."
+    "description": "Base coreana de MEIKE GLAMOUR: base de maquillaje que unifica el tono del rostro con cobertura modulable y cómoda."
   },
   {
     "id": "SUB_8d74b7e13b36443aa5752beed737041b",
@@ -5106,7 +5106,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/TONO_09.jpg?v=1792101133"
       }
     ],
-    "description": "Base ligera de acabado natural y fresco que unifica el tono sin sensación pesada."
+    "description": "¡Descubre el secreto para una piel luminosa! La base de maquillaje líquida 1ST. Scene viene en 9 tonos, es de acabado luminoso y aspecto natural; su textura es fluida lo que permite construirla y tener un control de su cobertura."
   },
   {
     "id": "SUB_50defaff5e5c433c9b912a45558564bf",
@@ -5155,7 +5155,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/base_anik_tonos_6.jpg?v=1761998982"
       }
     ],
-    "description": "Base y corrector 2 en 1 de alta cobertura que unifica el tono con acabado uniforme."
+    "description": "Base multiusos 2 en 1 Aplícala como base y/o como corrector, ahorrándote tiempo."
   },
   {
     "id": "SUB_066b765d231b47deae805f8d1013dc43",
@@ -5199,7 +5199,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/4_f67e96d2-b533-480d-8421-e3b763f7bc79.png?v=1785450111"
       }
     ],
-    "description": "Base ligera de acabado natural y fresco que unifica el tono sin sensación pesada."
+    "description": "Base Aqua Smooth – Piel de Filtro . Una base ligera que se funde con la piel para un acabado luminoso, fresco y natural , sin sensación pesada."
   },
   {
     "id": "SUB_cbc524c6258641649218916831b734e6",
@@ -5248,7 +5248,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/28.png?v=1760465103"
       }
     ],
-    "description": "Base de cobertura modulable con acabado mate natural que ayuda a controlar el brillo."
+    "description": "La base que domina el brillo en todo el país. La Base Stay Matte está diseñada especialmente para pieles grasas o mixtas , ofreciendo un acabado mate natural y aterciopelado que se mantiene intacto por horas."
   },
   {
     "id": "SUB_96c1d4c23ef3407fbed08a11e3897762",
@@ -5260,7 +5260,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://dcdn-us.mitiendanube.com/stores/005/872/606/products/870-0d47ff46e469d569ef17408609010364-480-0.webp",
-    "description": "Base de maquillaje que unifica el tono del rostro con cobertura modulable y cómoda."
+    "description": "Base líquida de LA CATELRRA: base de maquillaje que unifica el tono del rostro con cobertura modulable y cómoda. Referencia de La Catelrra elaborada para complementar tu rutina con aplicación práctica y acabado favorecedor."
   },
   {
     "id": "SUB_ddbececd5a0848d989e8ded2bab36a17",
@@ -5272,7 +5272,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrehud9shkUQj8WuERlQ4z7QfJZYp1Im_ALFqNY4Ixr1vVXnj4",
-    "description": "Base de maquillaje que unifica el tono del rostro con cobertura modulable y cómoda con aloe vera refrescante y calmante."
+    "description": "Base aloe vera de MISS BETTY: base de maquillaje que unifica el tono del rostro con cobertura modulable y cómoda con aloe vera refrescante y calmante."
   },
   {
     "id": "SUB_8db1fa6565ce41b69e15c869e6f05419",
@@ -5301,7 +5301,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/Enero-10-1.png?v=1788326411"
       }
     ],
-    "description": "Base de cobertura modulable con acabado mate natural que ayuda a controlar el brillo."
+    "description": "Base liquida fit skin matte 50ml de KARITE: base de cobertura modulable con acabado mate natural que ayuda a controlar el brillo. Opción práctica de Karité pensada para aportar buena cobertura y color duradero en tu maquillaje cotidiano."
   },
   {
     "id": "SUB_857d010da97e48d18bccc146f5cdcf82",
@@ -5335,7 +5335,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/28c4d00a-c761-49bc-8b27-fc9379e9dcd0.jpg?v=1707523435"
       }
     ],
-    "description": "Base y corrector 2 en 1 de alta cobertura que unifica el tono con acabado uniforme."
+    "description": "La Base Bloomshell 2 en 1 ofrece cobertura graduable y un favorecedor acabado semimate. Su fórmula libre de aceite con ácido hialurónico ayuda a mantener una apariencia uniforme, fresca y natural."
   },
   {
     "id": "SUB_d95de668cc114f13afc8b8d42eeb1629",
@@ -5394,7 +5394,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/Frame17_1080x1080_a020eecb-417c-4e9b-b912-adcb642d7243.webp?v=1785450219"
       }
     ],
-    "description": "Cubre ojeras, rojeces e imperfecciones con textura ligera que se difumina sin acartonar."
+    "description": "¡Disimula tus ojeras con el corrector 1ST mientras mantienes la zona hidratada!"
   },
   {
     "id": "SUB_e0880d6f5b2e42b6bff5581379c5fda9",
@@ -5406,7 +5406,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2_vYW2oD9M_BDqCdStPRcoHxcAbLF5ZjO4mVI-kZTtp3vokkO",
-    "description": "Cubre ojeras, rojeces e imperfecciones con textura ligera que se difumina sin acartonar."
+    "description": "Corrector maxima cobertura de ENGOL: cubre ojeras, rojeces e imperfecciones con textura ligera que se difumina sin acartonar. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_371af7c4b2ee413bb509b01f22f382a0",
@@ -5450,7 +5450,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0699/3520/2381/files/x16025-Corrector-Liquido-de-Ojeras-Ani-K---05-1_7fd45f54-46df-4a25-b317-aa0f15d68b4b.jpg?v=1774978358"
       }
     ],
-    "description": "Cubre ojeras, rojeces e imperfecciones con textura ligera que se difumina sin acartonar."
+    "description": "Corrige imperfecciones, ilumina zonas del rostro y contornea. Úsalo también como base ligera."
   },
   {
     "id": "SUB_d92dbcf31c514537bcafbc67c35ab336",
@@ -5484,7 +5484,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0788/8289/8197/files/Corrector-liquido-Lula-4.png?v=1779806120"
       }
     ],
-    "description": "Cubre ojeras, rojeces e imperfecciones con textura ligera que se difumina sin acartonar."
+    "description": "Alta cobertura para ojeras, granitos y manchas. Fórmula ligera y de larga duración. Se difumina fácilmente para un acabado natural."
   },
   {
     "id": "SUB_8bc5336e477b4896b08064b2996281d1",
@@ -5496,7 +5496,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/156369/004030-1.jpg?v=639192266092270000",
-    "description": "Paleta versátil de correctores para neutralizar ojeras, rojeces e iluminar el rostro."
+    "description": "Sirve para camuflar, corregir y neutralizar el color de manchas, ojeras e imperfecciones de la piel del rostro. También ayuda a corregir zonas oscuras que necesiten iluminación."
   },
   {
     "id": "SUB_c58d4a3a5327474bb3b6b6a4607a6b69",
@@ -5508,7 +5508,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://static.wixstatic.com/media/bce3be_ae940c716dc84ecb9070a3719b2d026c~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
-    "description": "Cubre ojeras, rojeces e imperfecciones con textura ligera que se difumina sin acartonar."
+    "description": "Corrector liquido de BIOAQUA: cubre ojeras, rojeces e imperfecciones con textura ligera que se difumina sin acartonar. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_0160bd8f8b994705a708a4f9b6f5b37b",
@@ -5602,7 +5602,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Muestras_de_pintura_estrelladas_en_brazo.png?v=1793808649"
       }
     ],
-    "description": "Cubre ojeras, rojeces e imperfecciones con textura ligera que se difumina sin acartonar."
+    "description": "My Concealer es un producto pensado en las necesidades que debe cumplir un corrector pero también con el extra de cuidar la piel, haciéndola lucir sana y sin imperfecciones a la vista."
   },
   {
     "id": "SUB_34cfbc6aa62748a58582ad0b3309d1a3",
@@ -5614,7 +5614,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_924998-MCO87447851173_072025-O.webp",
-    "description": "Cubre ojeras, rojeces e imperfecciones con textura ligera que se difumina sin acartonar."
+    "description": "Corrector líquido de alta cobertura, textura ligera y acabado natural que oculta las imperfecciones, disimula las ojeras y disminuye los signos de fatiga."
   },
   {
     "id": "SUB_47ef6ff7e37748c2bbfce00c9896bb96",
@@ -5626,7 +5626,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1DAfYaGI-oBRKEkdacurxjjB1xTkXic8KN54qpSBVdPG0ybAE",
-    "description": "Contorno cremoso de fácil difuminado para definir pómulos y perfilar el rostro."
+    "description": "Contorno en barra de ELAYA: contorno cremoso de fácil difuminado para definir pómulos y perfilar el rostro. Producto de Elaya diseñado con textura agradable y aplicación sencilla para complementar tu rutina diaria de belleza."
   },
   {
     "id": "SUB_25053a9c79e54965a71279dd8860bb62",
@@ -5638,7 +5638,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTx7ml5IfD_cnVHCDDDi6TSrMoMBB9SS1uiQVz7y61yhD8X_WbW",
-    "description": "Contorno cremoso de fácil difuminado para definir pómulos y perfilar el rostro."
+    "description": "Contorno en barra 3 tonos de HI ZIS: contorno cremoso de fácil difuminado para definir pómulos y perfilar el rostro. Línea moderna de Hi Zis que destaca por sus empaques funcionales y fórmulas ligeras fáciles de trabajar."
   },
   {
     "id": "SUB_e9ead8b1c4e548029d26ceb537ac8a16",
@@ -5650,7 +5650,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0699/3520/2381/files/3119946-paleta-de-correctores-y-contornos-samy-x6g-1.jpg?v=1774041829",
-    "description": "Paleta versátil de correctores para neutralizar ojeras, rojeces e iluminar el rostro."
+    "description": "Sirve para camuflar, corregir y neutralizar el color de manchas, ojeras e imperfecciones en pieles oscuras, así como para contornear y perfilar los rasgos del rostro con los tonos más oscuros."
   },
   {
     "id": "SUB_445bf345e638403999711baa9992d0ee",
@@ -5684,7 +5684,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/contorno_liquido_04_9e2cb80a-aa51-4b59-ab22-5d602ed8ff00.jpg?v=1761053667"
       }
     ],
-    "description": "Contorno cremoso de fácil difuminado para definir pómulos y perfilar el rostro."
+    "description": "El contorno líquido de Ani-k redefine tus facciones con precisión y sofisticación Su textura ligera permite un acabado natural que es fácil de graduar, resaltando tus ángulos con elegancia."
   },
   {
     "id": "SUB_4cd77be72eab40f9901bb0f3f0e9aa54",
@@ -5708,7 +5708,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/TONO_04_MANO.png?v=1776435162"
       }
     ],
-    "description": "Define las facciones y aporta calidez bronceada al rostro con acabado natural."
+    "description": "Esculpe, define y eleva tus facciones sin esfuerzo. Su fórmula cremosa se funde con la piel, permitiendo construir desde un contorno sutil hasta un efecto lifting más marcado, sin parches ni sensación pesada."
   },
   {
     "id": "SUB_56d4b281a9d94f5ea44d2c451c855481",
@@ -5720,7 +5720,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://samycosmetics.vtexassets.com/arquivos/ids/159036/PALETA-DE-CONTORNO-TAPA.jpg?v=639192266093070000",
-    "description": "Paleta de contornos para esculpir, definir facciones y dar calidez natural al rostro."
+    "description": "Paleta de contornos x6 de SAMY: paleta de contornos para esculpir, definir facciones y dar calidez natural al rostro. Clásico colombiano de Samy Cosmetics elaborado para brindar buena duración, confort y tonos versátiles de uso diario."
   },
   {
     "id": "SUB_cbe81d80e3a5488fb9bfc96e634eef70",
@@ -5749,7 +5749,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0976/2213/1060/files/Stick_de_Contorno_Rosa_Reflejado.png?v=1791560026"
       }
     ],
-    "description": "Contorno cremoso de fácil difuminado para definir pómulos y perfilar el rostro."
+    "description": "Contorno en Barra Shade Up, diseñado para lograr un efecto de profundidad y un acabado natural. Su fórmula de textura cremosa se desliza suavemente sobre la piel, facilitando el difuminado para un resultado uniforme y sin manchas."
   },
   {
     "id": "SUB_1a71d961e6c1468581e96283be04ad0b",
@@ -5761,7 +5761,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/PALETACONTOR.EILUMIN.X9ATENEA1.png?v=1785450327",
-    "description": "Paleta de contornos para esculpir, definir facciones y dar calidez natural al rostro."
+    "description": "La Paleta Corrector, Contorno e Iluminador Atenea X9 reúne tonos estratégicos para neutralizar ojeras, corregir imperfecciones, esculpir el rostro e iluminar puntos clave."
   },
   {
     "id": "SUB_6629b24b96d24c57927c5e047665c03b",
@@ -5773,7 +5773,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://dreamoncosmetics.com/cdn/shop/files/Captura_de_pantalla_2025-05-30_145351.png?v=1748634884",
-    "description": "Define las facciones y aporta calidez bronceada al rostro con acabado natural."
+    "description": "Contorno hydroboost de OG: define las facciones y aporta calidez bronceada al rostro con acabado natural. Fórmula de OG enfocada en texturas sedosas y acabado moderno pensado para adaptarse a pieles latinas."
   },
   {
     "id": "SUB_b5ac6c555b8c417bba2dd8a036f41782",
@@ -5827,7 +5827,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://lignedor.com.co/wp-content/uploads/2021/05/Tono-1-002.jpg"
       }
     ],
-    "description": "Polvo compacto de textura sedosa para sellar, matificar y retocar el maquillaje durante el día."
+    "description": "Con vitamina E, extracto de caléndula y filtro solar."
   },
   {
     "id": "SUB_8e24cae0674e4c2eacd19e82e3975890",
@@ -5891,7 +5891,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/156434/190010-1.jpg?v=639192266113270000"
       }
     ],
-    "description": "Producto facial pensado para perfeccionar, unificar y realzar tu maquillaje diario."
+    "description": "Maquillaje compacto micropulverizado que ayuda a cubrir imperfecciones y emparejar el tono de la piel del rostro, mientras absorbe la grasa para lograr un efecto natural."
   },
   {
     "id": "SUB_2182aa7d5c5248cc98ae63f996785e7b",
@@ -5955,7 +5955,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/pc908tn.jpg?v=1785853471"
       }
     ],
-    "description": "Polvo compacto de textura sedosa para sellar, matificar y retocar el maquillaje durante el día."
+    "description": "Nuestro polvo compacto Night sella a la perfección tu piel. Con formula ultrafina y liviana fija la base y el corrector dando un efecto MATTE. Da a tu rostro un efecto MATTE natural y hace que tu maquillaje dure más tiempo."
   },
   {
     "id": "SUB_8ca690e0ddef4a3d8c987e85e25f7f0d",
@@ -5994,7 +5994,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0699/3520/2381/files/2426760-Polvo-Compacto-Raquel-Minerals-Calendula-x20g--3-Piel--1_26b5d949-d71b-4d15-be3a-b2e01b58dc06.jpg?v=1774978703"
       }
     ],
-    "description": "Polvo compacto de textura sedosa para sellar, matificar y retocar el maquillaje durante el día."
+    "description": "Polvo Facial elaborado con Tecnología mineral a base de Trigo, Avena, Caléndula, Filtro solar y aceite de Jojoba, aporta nutrición, absorbe la oleosidad y controla el brillo."
   },
   {
     "id": "SUB_a5690f0f01de4a7e8992a6542f55c090",
@@ -6028,7 +6028,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/polvo_cafe_anik.jpg?v=1768309343"
       }
     ],
-    "description": "Polvo suelto ultraligero que sella la base, suaviza poros y controla el brillo facial."
+    "description": "Maquillaje sellado, piel efecto filtro y duración máxima ¡Son 4 tonos para elegir!"
   },
   {
     "id": "SUB_56523e78c13c4448b3ee18628ccc409b",
@@ -6057,7 +6057,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/Polvo-Suelto-Minerals.jpg?v=1735080546"
       }
     ],
-    "description": "Polvo suelto ultraligero que sella la base, suaviza poros y controla el brillo facial."
+    "description": "Polvo suelto de acabado mate natural que fija el maquillaje, controla el brillo y deja la piel. fresca, suave y uniforme. Su fórmula con avena, germen de trigo y vitamina E nutre y."
   },
   {
     "id": "SUB_ea1ecf162a5346738bd5ba7e7af69513",
@@ -6086,7 +6086,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://lignedor.com.co/wp-content/uploads/2021/02/Textura-Avellana-1.jpg"
       }
     ],
-    "description": "Polvo suelto ultraligero que sella la base, suaviza poros y controla el brillo facial."
+    "description": "Polvo Suelto con textura ultrafina y extracto de cavia r; reduce el brillo de tu piel obteniendo un de efecto porcelana y una piel visiblemente más lisa."
   },
   {
     "id": "SUB_3e77ddd45e6f46f2b08cb43fb2e091ac",
@@ -6120,7 +6120,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158196/ILUMINADOR-SUELTO--04-LOVE-POTION.jpg.jpg?v=639192266313000000"
       }
     ],
-    "description": "Polvo suelto ultraligero que sella la base, suaviza poros y controla el brillo facial."
+    "description": "Polvo suelto matificante translúcido, ideal para todos los tipos y tonos de piel, que ayuda a controlar el brillo y la oleosidad del rostro; minimizando además el aspecto de los poros abiertos y otorgando un acabado mate sin dejar rastro blanco."
   },
   {
     "id": "SUB_692bb08d599b40b69ead42fbe18db79d",
@@ -6154,7 +6154,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158196/ILUMINADOR-SUELTO--04-LOVE-POTION.jpg.jpg?v=639192266313000000"
       }
     ],
-    "description": "Polvo fino translúcido que sella el maquillaje y controla el brillo sin alterar el tono de tu base."
+    "description": "Polvo translúcido micropulverizado con filtro solar, ultra fino y sedoso, que ayuda a reducir el brillo excesivo de la piel del rostro absorbiendo la grasa y dejando una apariencia natural mate."
   },
   {
     "id": "SUB_5ec337c83c6a4b3499b604a518c3fbc6",
@@ -6166,7 +6166,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Polvo-suelto-BANANA-Engol1.jpg?v=1757117075",
-    "description": "Polvo suelto tono banana ideal para sellar el corrector, iluminar ojeras y matificar sin flash."
+    "description": "Polvo suelto banana y traslúcido de ENGOL: polvo suelto tono banana ideal para sellar el corrector, iluminar ojeras y matificar sin flash. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_994535edf1d14f22b3aaa29d88ab37a0",
@@ -6178,7 +6178,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cocopinkstore.com/cdn/shop/files/IMG_2464-compressed-scaled.jpg?v=1757111028&width=1000",
-    "description": "Polvo suelto tono banana ideal para sellar el corrector, iluminar ojeras y matificar sin flash."
+    "description": "Sella el maquillaje y controla el brillo con un acabado mate natural . Fórmula ligera y translúcida que se adapta a todos los tonos de piel sin alterar el color."
   },
   {
     "id": "SUB_ae45abd1054141cf920a1ec29fe8ccb6",
@@ -6190,7 +6190,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": true,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_647921-MCO116759252579_082026-O.webp",
-    "description": "Polvo suelto ultraligero que sella la base, suaviza poros y controla el brillo facial."
+    "description": "Polvo suelto neutralizador de ELAYA: polvo suelto ultraligero que sella la base, suaviza poros y controla el brillo facial. Producto de Elaya diseñado con textura agradable y aplicación sencilla para complementar tu rutina diaria de belleza."
   },
   {
     "id": "SUB_77f1d9361f7f43a7a72098c497b95113",
@@ -6244,7 +6244,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/PC045.webp?v=1789667750"
       }
     ],
-    "description": "Polvo fino translúcido que sella el maquillaje y controla el brillo sin alterar el tono de tu base."
+    "description": "POLVO TRANSLÚCIDO FEELS . Tiene un acabado mate, una textura ultrafina y ligera que disimula pequeñas imperfecciones, dejando la piel seca y libre de grasa."
   },
   {
     "id": "SUB_4bb89c1724dc4161acbd62aa999324b8",
@@ -6256,7 +6256,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": true,
     "imageUrl": "https://kromaspace.com/wp-content/uploads/2026/07/Polvos-sueltos-4-en-1-Lula-.png",
-    "description": "Polvo suelto ultraligero que sella la base, suaviza poros y controla el brillo facial."
+    "description": "Consigue un acabado impecable con el Polvo Suelto Corrector 4 en 1 , una innovadora combinación de cuatro tonos inspirados en la teoría del color que ayuda a neutralizar visualmente diferentes subtonos de la piel mientras sella el maquillaje y prolonga su duración."
   },
   {
     "id": "SUB_5145791758f84d23a7f8a18e845869cb",
@@ -6268,7 +6268,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/F42FA580-82CD-4066-966D-8C03EFF1504D.png?v=1785946434",
-    "description": "Producto facial pensado para perfeccionar, unificar y realzar tu maquillaje diario con extracto de arroz para suavizar e iluminar el rostro."
+    "description": "Sella, ilumina y perfecciona tu look. Eleva tu maquillaje con este polvo suelto de acabado mate y efecto iluminador sutil , ideal para sellar, perfeccionar e iluminar sin resecar."
   },
   {
     "id": "SUB_bc77aa7c17834276b9b9bca849203b7e",
@@ -6280,7 +6280,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": true,
     "imageUrl": "https://exitocol.vtexassets.com/arquivos/ids/33620478/Polvo-SAMY-Suelto-Durazno-8-gr-3714068_a.jpg?v=639160930316100000",
-    "description": "Polvo suelto ultraligero que sella la base, suaviza poros y controla el brillo facial con suave aroma a durazno."
+    "description": "Nuestro polvo suelto durazno peachy loose powder es el complemento ideal para tener un rostro libre de esa oleosidad indeseada y corregir y neutralizar, sutilmente, tonalidades azulosas en pieles medias a trigueñas."
   },
   {
     "id": "SUB_63c3caec86f84eaca350e935c2c4aa92",
@@ -6292,7 +6292,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_847640-MLA89056029727_072025-O.webp",
-    "description": "Producto facial pensado para perfeccionar, unificar y realzar tu maquillaje diario."
+    "description": "Pasta matificante libre de polvo, fórmula innovadora que controla el brillo, minimiza poros, y fija el maquillaje dejando un acabado suave y natural sin peso extra."
   },
   {
     "id": "SUB_29dd1a9769e04939bfd0f4d740beb97b",
@@ -6316,7 +6316,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/BLOOMSHELL-2026-06-05T080108.574.png?v=1788329210"
       }
     ],
-    "description": "Rubor de alta pigmentación y fácil difuminado que aporta frescura y color a tus mejillas."
+    "description": "Fórmula resistente a la humedad y al sudor, úsalo también como sombra de ojos o iluminador para looks monocromáticos cohesivos."
   },
   {
     "id": "SUB_816468bbde6f4379b2e57b53008cfcce",
@@ -6350,7 +6350,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/Rubormineralizado04Abierto1000x1000.jpg?v=1761057888"
       }
     ],
-    "description": "Rubor de pigmentación suave con ligero destello luminoso para unas mejillas radiantes."
+    "description": "2 Usos: Rubor e iluminador en un solo producto. Su textura micropulverizada te dará un efecto húmedo y luminoso que hará ver tu piel muy saludable."
   },
   {
     "id": "SUB_f48eeeddc268471f85e200b44956547f",
@@ -6362,7 +6362,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cdnx.jumpseller.com/storejenni/image/76985227/resize/480/433?1779736152",
-    "description": "Rubor de textura cremosa o líquida que se funde en la piel dejando un rubor natural y jugoso."
+    "description": "Rubor en barra de KEVIN & COCO: rubor de textura cremosa o líquida que se funde en la piel dejando un rubor natural y jugoso. Estilo creativo de Kevin & Coco que combina diseños llamativos con fórmulas prácticas para looks versátiles."
   },
   {
     "id": "SUB_827cd4167c78466fab7bcffeb3c55f45",
@@ -6396,7 +6396,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-243.jpg?v=1784146176"
       }
     ],
-    "description": "Rubor de textura cremosa o líquida que se funde en la piel dejando un rubor natural y jugoso."
+    "description": "Nuestro rubor tipo gelatina es la definición de mejillas sanas y jugosas . Su textura elástica, suave y rebote perfecta se funde en la piel dejando un tono natural, jugoso y fresco ."
   },
   {
     "id": "SUB_b1e8728493254d4f9fd6cb423ae87fde",
@@ -6408,7 +6408,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://ateneaprofesional.com/cdn/shop/files/PALETA_CREAMY_CHEEKS.jpg?v=1774027223&width=1000",
-    "description": "Paleta de rubores con tonos combinables para aportar color fresco y dimensión a las mejillas."
+    "description": "La Paleta Creamy Cheeks x9 de Atenea reúne 9 rubores en crema diseñados para realzar pieles blancas, trigueñas y morenas. Sus tonos van desde nude y rosa pastel, hasta ámbar, coral y berry, permitiendo crear looks monocromáticos, cálidos o intensos."
   },
   {
     "id": "SUB_d51d69c08bfd42f2ae4dbef5b847f92d",
@@ -6442,7 +6442,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/abril-43-1.png?v=1788321158"
       }
     ],
-    "description": "Rubor de alta pigmentación y fácil difuminado que aporta frescura y color a tus mejillas."
+    "description": "Hermoso rubor 2 en 1 perfecto para utilizar en los labios, actua segun el ph de piel y da un color rosa super lindo. Disponible en 4 presentaciones super lindas, te encatara!."
   },
   {
     "id": "SUB_490bd8d55db8490493c40988b62a5725",
@@ -6476,7 +6476,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://www.lolastore.co/wp-content/uploads/IMG_1872.jpg"
       }
     ],
-    "description": "Rubor de alta pigmentación y fácil difuminado que aporta frescura y color a tus mejillas."
+    "description": "Su forma angular permite un control exacto en los ángulos del rostro, adaptándose perfectamente a los pómulos y línea de mandíbula. Las cerdas sintéticas de alta calidad garantizan una distribución uniforme del producto sin irritar la piel."
   },
   {
     "id": "SUB_97d29fffe70144b4be375dd6d6fa9056",
@@ -6525,7 +6525,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/PEACHY_KEEN_f4bd56f5-4bdd-437e-8bc8-359e28c446de.webp?v=1763836580"
       }
     ],
-    "description": "Rubor de alta pigmentación y fácil difuminado que aporta frescura y color a tus mejillas."
+    "description": "Color fresco y acabado radiante para tus mejillas. El Rubor Blush Sublime aporta un toque de color natural que realza el rostro al instante, dejando una apariencia saludable, luminosa y llena de vida."
   },
   {
     "id": "SUB_23e586428b1d4e22bff7aeee16e6c8d5",
@@ -6537,7 +6537,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWWTIvCP46pnfl2PRW7SXQI_KJGTqXX8_3PHDVQ7wsvJxc5P31",
-    "description": "Rubor de pigmentación suave con ligero destello luminoso para unas mejillas radiantes."
+    "description": "Rubor perlado de MIIS COSMETICS: rubor de pigmentación suave con ligero destello luminoso para unas mejillas radiantes. Creación de Miis Cosmetics con estilo femenino, textura ligera y un acabado luminoso pensado para destacar tus rasgos."
   },
   {
     "id": "SUB_a2958bde349f41fbab020c687f852438",
@@ -6549,7 +6549,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": true,
     "imageUrl": "https://cocopinkstore.com/cdn/shop/files/paletaderuboresatemporal-1.jpg?v=1757107922",
-    "description": "Paleta de rubores con tonos combinables para aportar color fresco y dimensión a las mejillas."
+    "description": "Su fórmula de alta pigmentación se difumina fácilmente sobre la piel, permitiendo construir la intensidad deseada sin dejar parches. Gracias a su versatilidad, puedes usar cada tono por separado o mezclarlos para crear un acabado totalmente personalizado."
   },
   {
     "id": "SUB_c93015cce9f14137a3675410f33dadf4",
@@ -6561,7 +6561,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://www.diosabq.com/cdn/shop/files/ChatGPTImage24jun2026_12_13_53.png?v=1782337188",
-    "description": "Rubor de textura cremosa o líquida que se funde en la piel dejando un rubor natural y jugoso."
+    "description": "Rubor en crema de ALMA BEAUTY: rubor de textura cremosa o líquida que se funde en la piel dejando un rubor natural y jugoso. Propuesta de Alma Beauty con texturas cremosas y pigmentación modulable para un acabado natural."
   },
   {
     "id": "SUB_bd91b328094748ca97a4ed9ede3b89d5",
@@ -6595,7 +6595,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/3_49c218a1-d2a9-4f1e-89e5-06e0d98374ec.webp?v=1756999296"
       }
     ],
-    "description": "Sella el maquillaje y controla el brillo para un acabado suave y parejo."
+    "description": "Los nuevos Polvos Compactos 1st Scene unifican el tono, controlan el brillo y suavizan visualmente la textura del rostro para un acabado semimate, natural y efecto filtro."
   },
   {
     "id": "SUB_0c409bc41f3a472fbccc5fb6ae420a97",
@@ -6624,7 +6624,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/0.9-DAILYBLUSHMINERALIZADO-PRUNELLE-3.png?v=1792431315"
       }
     ],
-    "description": "Rubor de alta pigmentación y fácil difuminado que aporta frescura y color a tus mejillas."
+    "description": "Un rubor luminoso que aporta color y dimensión al instante. Su textura híbrida y sus destellos sutiles realzan la piel con un acabado radiante y natural."
   },
   {
     "id": "SUB_5fe31ad333ec4e60aadd68613f50e7ad",
@@ -6636,7 +6636,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://pandoramaquillaje.com/wp-content/uploads/2023/09/PhotoRoom_20230827_120909.jpg",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Sombras en libro summer de ENGOL: paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_039fce20659c46c086264efa60b413cd",
@@ -6690,7 +6690,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0699/3520/2381/files/3125658-rubor-individual-samy-mineral-blush-x4g-5-golden-rose-1_7f88b1b6-860d-4145-b878-626aedbbf6af.jpg?v=1774978689"
       }
     ],
-    "description": "Rubor de alta pigmentación y fácil difuminado que aporta frescura y color a tus mejillas."
+    "description": "Adquiere este fabuloso producto con tan solo un click no te arrepentirás."
   },
   {
     "id": "SUB_1d4e67efd48742ccb2df8f4e3e69f7c9",
@@ -6702,7 +6702,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://maquillajepormayorvalmar.com/wp-content/uploads/2023/08/IMG_0661.jpg",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Sombras en libro de ENGOL: paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_3839127b2dcb41d781efc8f4dc39b1db",
@@ -6714,7 +6714,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/p_9a939af3-4036-44bf-8e9f-1f53d7d1b5dd.jpg?v=1795707918",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "La paleta Honey de Hi Zis trae sombras en tonos cálidos tipo miel para crear desde looks naturales hasta ahumados. Sus tonos combinan entre sí, así que es una paleta fácil de usar todos los días."
   },
   {
     "id": "SUB_270a3b1b96b44e5092170ae2a1cd9807",
@@ -6748,7 +6748,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0707/7871/6474/files/05BERRYMEBLUSHANIK.webp?v=1793047079"
       }
     ],
-    "description": "Rubor en textura sérum ultraligera que se difumina con acabado fresco y natural."
+    "description": "El Serum Blush con Niacinamida de Ani- K hidrata la piel mientras aporta un color fresco y natural a tus mejillas. Su textura ligera se difumina fácilmente y deja un acabado hidratante de larga duración ."
   },
   {
     "id": "SUB_3a86d8aee2434a579ec566bca3ee9ffd",
@@ -6760,7 +6760,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/FB03116B-9A36-47FA-A902-8A4533EA9F4C.jpg?v=1707868173",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Descubre la combinación perfecta entre elegancia, versatilidad y tendencia con la Paleta de Sombras Classic Makeup Expert. Su selección de 35 tonos nude, rosados, cafés y shimmer fue diseñada para crear maquillajes sofisticados, románticos y glam para."
   },
   {
     "id": "SUB_8602b54a71dd431fbf5da6192567af7b",
@@ -6772,7 +6772,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/AteneaEcommerceV27208.jpg?v=1743916179",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Nuestra paleta Majestic by Atenea tiene 35 colores en tonalidades cálidas."
   },
   {
     "id": "SUB_183173bf4aea423085d4784a41f885a5",
@@ -6821,7 +6821,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/rubor-compacto-atenea-sublime-rosy-coral_d4a2f187-8175-4800-9ba8-4d71ae377c07.jpg?v=1795485598"
       }
     ],
-    "description": "Sella el maquillaje y controla el brillo para un acabado suave y parejo."
+    "description": "Rubor en polvo y crema de ATENEA: sella el maquillaje y controla el brillo para un acabado suave y parejo. Formulado con el estándar profesional de Atenea para ofrecer alto rendimiento, pigmentación controlada y acabado impecable."
   },
   {
     "id": "SUB_fc30433b580b45d68084afd96fa812ac",
@@ -6855,7 +6855,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-381.jpg?v=1784146746"
       }
     ],
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Nuestra paleta Profesiones Inspirada en ser lo que tu quieras ser: Influencer, veterinaria, ejecutiva o artista. Este kit es el aliado perfecto para crear looks versátiles, desde lo natural hasta lo más glam."
   },
   {
     "id": "SUB_864fc2779ac4455084bf035f6e543f91",
@@ -6884,7 +6884,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/FOTO-MODELO-02_2_1080x1080_ac018cdb-5f07-446a-b6ad-3efc6ecf9fbc.webp?v=1727721089"
       }
     ],
-    "description": "Rubor de alta pigmentación y fácil difuminado que aporta frescura y color a tus mejillas."
+    "description": "El Rubor Compacto Sublime aporta color, frescura y dimensión con una textura sedosa que se integra perfectamente a la piel. Su fórmula de alta calidad permite construir intensidad sin efecto parchoso, logrando desde un acabado natural hasta un look vibrante y."
   },
   {
     "id": "SUB_b5a590ddc9cb4cf29cafd01e19f24ee0",
@@ -6918,7 +6918,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-381.jpg?v=1784146746"
       }
     ],
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Nuestra paleta Profesiones Inspirada en ser lo que tu quieras ser: Influencer, veterinaria, ejecutiva o artista. Este kit es el aliado perfecto para crear looks versátiles, desde lo natural hasta lo más glam."
   },
   {
     "id": "SUB_78fc5407099340baae975959d0c78040",
@@ -6930,7 +6930,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://tucatalogodemaquillaje.com/wp-content/uploads/2025/03/atenea-blush-1.jpg",
-    "description": "Rubor de alta pigmentación y fácil difuminado que aporta frescura y color a tus mejillas."
+    "description": "Rubor redondo de ATENEA: rubor de alta pigmentación y fácil difuminado que aporta frescura y color a tus mejillas. Formulado con el estándar profesional de Atenea para ofrecer alto rendimiento, pigmentación controlada y acabado impecable."
   },
   {
     "id": "SUB_852c5927971646828249804fcc800311",
@@ -6969,7 +6969,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0726/7729/4370/products/MG_3217-matic-1.jpg?v=1705859820"
       }
     ],
-    "description": "Rubor de alta pigmentación y fácil difuminado que aporta frescura y color a tus mejillas."
+    "description": "Presentamos el Serum Blush , un producto revolucionario que transforma tu rutina de maquillaje, integrando hidratación y frescura en cada aplicación. El Serum Blush está formulado para cuidar tu piel, mientras te dan ese look sonrojado que todas buscamos."
   },
   {
     "id": "SUB_b7b617daeb39427b81b4a0cd17142034",
@@ -6993,7 +6993,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/BLOOMSHELL-2026-06-05T072446.428.png?v=1788318500"
       }
     ],
-    "description": "Sella el maquillaje y controla el brillo para un acabado suave y parejo."
+    "description": "Rubor en polvo de ANI-K: sella el maquillaje y controla el brillo para un acabado suave y parejo. Creado por Ani-K con enfoque en texturas ligeras, uso práctico y un acabado natural que realza tu belleza diaria."
   },
   {
     "id": "SUB_514c0c9b7c5f4781bef8869f202111e7",
@@ -7042,7 +7042,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/1_05b00889-8a57-4e97-95c6-0b59afc14822.jpg?v=1761054652"
       }
     ],
-    "description": "Rubor de textura cremosa o líquida que se funde en la piel dejando un rubor natural y jugoso."
+    "description": "El blush multiusos favorito de las girls.. Su textura es velvet, tiene alta pigmentación y un acabado semi-mate. Lo puedes difuminar con los dedos, brocha o esponja."
   },
   {
     "id": "SUB_0375957ab1334bf59543d5db76cb7e0b",
@@ -7054,7 +7054,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": true,
     "imageUrl": "https://vherona.com/cdn/shop/files/Diseno_sin_titulo_4_4e895032-3043-4da4-ab3e-da3a6648aca0.png?v=1743717505",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Nuestra paleta Atemporal tiene 35 colores en tonos tierras, entre los que podrás encontrar 21 mate y 14 satinados, de alta pigmentación y fácil difuminación."
   },
   {
     "id": "SUB_0a647547f8944a1f9674a2edb64a2d5c",
@@ -7066,7 +7066,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/F9B13253-A4A2-458B-9264-7C1807D7D0BA.png?v=1792702974",
-    "description": "Rubor de alta pigmentación y fácil difuminado que aporta frescura y color a tus mejillas."
+    "description": "Un fucsia atrevido que ilumina el rostro al instante. Su acabado mate mineralizado deja ese colorcito de niña linda, pero peligrosa, con una pigmentación increíble y un difuminado perfecto."
   },
   {
     "id": "SUB_dcbbc5577df14954b771e5b34b3db22a",
@@ -7100,7 +7100,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-381.jpg?v=1784146746"
       }
     ],
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Nuestra paleta Profesiones Inspirada en ser lo que tu quieras ser: Influencer, veterinaria, ejecutiva o artista. Este kit es el aliado perfecto para crear looks versátiles, desde lo natural hasta lo más glam."
   },
   {
     "id": "SUB_606737df35094296bd53a234545a9a70",
@@ -7112,7 +7112,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/851e3b3a-ff4d-4b47-af29-c49941b03e94.jpg?v=1713568407",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "By Makeup Expert: Nueva paleta de polvos Natural Touch. Creada para maquilladores expertos y personas apasionadas por el maquillaje."
   },
   {
     "id": "SUB_2a256e77d12b471db3f6abb0072bf6a7",
@@ -7124,7 +7124,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/AteneaEcommerceV27215.jpg?v=1743916183",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Nuestra paleta Hawaii tiene 35 colores en tonos fríos y cálidos."
   },
   {
     "id": "SUB_c7c35fc76859470abdfe706b10b84c71",
@@ -7136,7 +7136,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/01/223-1-scaled-600x600-1.webp",
-    "description": "Sombra de textura fluida o brillante de secado rápido que ilumina el párpado al instante."
+    "description": "Paleta con sombras glitter de alto brillo , ideales para crear looks llamativos y glam . Su textura suave ofrece pigmentación intensa , fácil aplicación y larga duración , perfecta para maquillaje de noche o eventos especiales."
   },
   {
     "id": "SUB_aebf6e954b344287a7273f886945df5d",
@@ -7160,7 +7160,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cosmeticosraquel.co/wp-content/uploads/2020/08/soft-cream-plata-labios.jpg"
       }
     ],
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Maquillaje artístico con efecto neón ideal para rostro, cuerpo y cabello, que permite al artista o maquillador lograr un excelente cubrimiento y desarrollo de color, obteniendo grandes efectos e impresionantes resultados."
   },
   {
     "id": "SUB_f9e246c6ce084b4697871dfec799c6ce",
@@ -7172,7 +7172,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/712f46f2-2ce3-45ff-9c2e-7dd38c121232.webp?v=1706344650&width=1000",
-    "description": "Iluminador de partículas finas para resaltar pómulos, arco de la ceja y nariz con luz sutil."
+    "description": "Iluminador luna de KARITE: iluminador de partículas finas para resaltar pómulos, arco de la ceja y nariz con luz sutil. Opción práctica de Karité pensada para aportar buena cobertura y color duradero en tu maquillaje cotidiano."
   },
   {
     "id": "SUB_8a109bef4ff44a3d998975c0aae5060f",
@@ -7196,7 +7196,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cosmeticosraquel.co/wp-content/uploads/2020/08/soft-cream-plata-labios.jpg"
       }
     ],
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Maquillaje artístico con efecto neón ideal para rostro, cuerpo y cabello, que permite al artista o maquillador lograr un excelente cubrimiento y desarrollo de color, obteniendo grandes efectos e impresionantes resultados."
   },
   {
     "id": "SUB_a1371517bb424c4aa35b23c8d3efdce5",
@@ -7208,7 +7208,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://maquillajepormayorvalmar.com/wp-content/uploads/2023/02/IMG_8043.jpg",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Pigmentos neos x12 de IMAN OF NOBLE: paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
   },
   {
     "id": "SUB_9cf4637c6ea448ce9937576fb73e2a53",
@@ -7220,7 +7220,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://ateneaprofesional.com/cdn/shop/files/AteneaEcommerceV27236.jpg?v=1743916170&width=1000",
-    "description": "Rellena, define y da forma natural a las cejas con excelente fijación y pigmentación."
+    "description": "La paleta de cejas más completa para lograr acabados profesionales, cuenta con 8 tonos versátiles diseñados para adaptarse a todo tipo de cejas y tonos de piel."
   },
   {
     "id": "SUB_63160c84b36b4f05a1c458ac7505ccec",
@@ -7232,7 +7232,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://ateneaprofesional.com/cdn/shop/files/Atenea-Ecommerce-Feb10224-1080_f0cf03fe-b5af-4921-ac79-56e7f7fe5bb9.jpg?v=1743916182&width=1000",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Nuestra paleta Birds es la más completa del mercado con 35 colores, entre los que podrás encontrar tonos tierra y también neones."
   },
   {
     "id": "SUB_e7a819c0128b4fd191828184bd39620c",
@@ -7244,7 +7244,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/4X8A1015.jpg?v=1729190825&width=1000",
-    "description": "Sella el maquillaje y controla el brillo para un acabado suave y parejo."
+    "description": "Iluminador en polvo de LA CATELRRA: sella el maquillaje y controla el brillo para un acabado suave y parejo. Referencia de La Catelrra elaborada para complementar tu rutina con aplicación práctica y acabado favorecedor."
   },
   {
     "id": "SUB_118d6e9131cc441ba811505d683f937e",
@@ -7256,7 +7256,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://elayabelleza.com/wp-content/uploads/2024/08/inflores-verano01.png",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Sombras verano de ELAYA: paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche. Producto de Elaya diseñado con textura agradable y aplicación sencilla para complementar tu rutina diaria de belleza."
   },
   {
     "id": "SUB_b0d87b0a3140414a8a388887f9585f75",
@@ -7268,7 +7268,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://elayabelleza.com/wp-content/uploads/2024/08/inflores-invierno01-250x330.png",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Sombras invierno de ELAYA: paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche. Producto de Elaya diseñado con textura agradable y aplicación sencilla para complementar tu rutina diaria de belleza."
   },
   {
     "id": "SUB_c8c1eb65f24f4497be2bbd7a92de7d4a",
@@ -7280,7 +7280,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/10.png?v=1780869489",
-    "description": "Iluminador cremoso que aporta un brillo jugoso y natural en pómulos y puntos altos del rostro."
+    "description": "Los Iluminadores Mocallure llenan tu piel de magia con tonos únicos y destellos encantadores . Suave, radiante y con el brillo perfecto , son el secreto para resaltar tus facciones y robar todas las miradas ."
   },
   {
     "id": "SUB_ba5518269a534a90bb9e2b15be1fb962",
@@ -7292,7 +7292,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRw830jHKdWWcsqkgSHWXD0xAsNeT5pr2mI5rp1Gr7yCr7H1Bna",
-    "description": "Iluminador de partículas finas para resaltar pómulos, arco de la ceja y nariz con luz sutil."
+    "description": "Iluminador corazon de HI ZIS: iluminador de partículas finas para resaltar pómulos, arco de la ceja y nariz con luz sutil. Línea moderna de Hi Zis que destaca por sus empaques funcionales y fórmulas ligeras fáciles de trabajar."
   },
   {
     "id": "SUB_74cb243dedd34bc4b1636e3e9f950f2b",
@@ -7316,7 +7316,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0976/2213/1060/files/Paletadesombrasrosavibrante.png?v=1791052507"
       }
     ],
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Lleva tu creatividad al siguiente nivel con nuestra Paleta de 15 sombras, perfecta para experimentar, combinar y crear desde maquillajes suaves y elegantes, hasta looks intensos y llenos de glamur."
   },
   {
     "id": "SUB_2e79c9154f174b65ae7b19266b6074c0",
@@ -7328,7 +7328,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhiLylQV0ZZSw1rKix_THnEJj0Yexl3wjYL8gcPsPPQBYvdSvq",
-    "description": "Iluminador cremoso que aporta un brillo jugoso y natural en pómulos y puntos altos del rostro."
+    "description": "Iluminador líquido de MISS BETTY: iluminador cremoso que aporta un brillo jugoso y natural en pómulos y puntos altos del rostro."
   },
   {
     "id": "SUB_a1e01d3f7a1f436cb16999aae54929ef",
@@ -7340,7 +7340,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://lignedor.com.co/wp-content/uploads/2023/01/Glamour-Paleta.jpg",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Ofrece desde mates vibrantes hasta increíbles tonos satinados, su fórmula brinda un color intenso y duradero, es perfecta para llevar la creatividad del maquillaje al siguiente nivel."
   },
   {
     "id": "SUB_69e3a9a9b8d941ffa4d72eb521384771",
@@ -7352,7 +7352,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbj-moHGxrp7crt9TttuNicNEcSYrArqkFUSX1-fbpaw&s",
-    "description": "Sombra de textura fluida o brillante de secado rápido que ilumina el párpado al instante."
+    "description": "Sombras cremosas de MIIS COSMETICS: sombra de textura fluida o brillante de secado rápido que ilumina el párpado al instante. Creación de Miis Cosmetics con estilo femenino, textura ligera y un acabado luminoso pensado para destacar tus rasgos."
   },
   {
     "id": "SUB_e6c8db49087f4346aa3b4a6d66150913",
@@ -7364,7 +7364,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://kromaspace.com/wp-content/uploads/2024/05/0-2024-05-29T131801.645.png",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Nuestra paleta Art Decó tiene 18 colores en tonos tierra."
   },
   {
     "id": "SUB_2f0bc21f3423434394756c5be21fcbf7",
@@ -7376,7 +7376,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/AteneaECSesionNov_8775.jpg?v=1743915839",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Estás lista para escribir un nuevo capítulo con la paleta de maquillaje Storytime, perfecta para crear looks completos con facilidad."
   },
   {
     "id": "SUB_9f6c5a71add14cdbbd03e800fa29508a",
@@ -7388,7 +7388,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/162861/STN-SPG1766-1.jpg?v=639104959174430000",
-    "description": "Sombra de textura fluida o brillante de secado rápido que ilumina el párpado al instante."
+    "description": "Brillar ya no es un problema! Los Party Glitter son el alido más conveniente si te vas de fiesta. Glitter de excelente pigmentación y calidad. Contiene 6 tonos diferentes."
   },
   {
     "id": "SUB_c443ad7469c04467b41ddfccd588cb24",
@@ -7400,7 +7400,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/6530-2.jpg?v=1743915988",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Nuestra paleta Marvelous tiene 35 colores en tonos fríos, tanto para diario como para la noche. esta paleta será ideal para un look versátil, sencillo y natural que ilumine la mirada, sobre todo a diario."
   },
   {
     "id": "SUB_11cbda4693e7468889528a85840f73b5",
@@ -7424,7 +7424,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/0.2-DAILYGLOW-GOLDEN-HOUR-2.png?v=1792431524"
       }
     ],
-    "description": "Iluminador de partículas finas para resaltar pómulos, arco de la ceja y nariz con luz sutil."
+    "description": "Iluminador Daily con textura híbrida que se funde perfectamente con la piel. Sin tono de fondo que realza las facciones sin alterar el maquillaje. Aporta un destello luminoso que se puede aplicar en rostro y cuerpo."
   },
   {
     "id": "SUB_18747e01c8ce4567a52d73c16ef46ddf",
@@ -7468,7 +7468,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/Frame17_92d59099-099c-4d82-8696-491279b6228e.png?v=1755035671"
       }
     ],
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Sombras individuales de textura cremosa, alta pigmentación y con acabado satinado."
   },
   {
     "id": "SUB_dea5bd20fb5a480da43d9ec6a4c4bc4a",
@@ -7480,7 +7480,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/20251013182407_834_12.png?v=1781529855&width=1000",
-    "description": "Iluminador de partículas finas para resaltar pómulos, arco de la ceja y nariz con luz sutil."
+    "description": "Puppy angel iluminador de KEVIN & COCO: iluminador de partículas finas para resaltar pómulos, arco de la ceja y nariz con luz sutil. Estilo creativo de Kevin & Coco que combina diseños llamativos con fórmulas prácticas para looks versátiles."
   },
   {
     "id": "SUB_c787eda696554ed59f9e050d446dadf6",
@@ -7492,7 +7492,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://www.diosabq.com/cdn/shop/files/WhatsAppImage2026-08-14at9.17.50AM.jpg?v=1786717175&width=1000",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Sombras bakery rainbow: paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
   },
   {
     "id": "SUB_e0bd4c2893ec46f0a91600b80d6c6a89",
@@ -7504,7 +7504,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://bonitaexpress.co/wp-content/uploads/2025/01/Iluminador-Montoc-Light-Set-Individual-tonos-Swatches.jpg",
-    "description": "Sella el maquillaje y controla el brillo para un acabado suave y parejo."
+    "description": "Iluminador en polvo de MONTOC: sella el maquillaje y controla el brillo para un acabado suave y parejo. Desarrollado por Montoc pensando en resultados de nivel profesional, alta suavidad y comodidad durante toda la jornada."
   },
   {
     "id": "SUB_ac1d9bb0afd7493dbc678afadd4ebd4d",
@@ -7516,7 +7516,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://tutiendaprama.com/wp-content/uploads/2026/03/ChatGPT-Image-21-mar-2026-16_54_31.png",
-    "description": "Iluminador cremoso que aporta un brillo jugoso y natural en pómulos y puntos altos del rostro."
+    "description": "Iluminador en barra de CELESTIAL: iluminador cremoso que aporta un brillo jugoso y natural en pómulos y puntos altos del rostro."
   },
   {
     "id": "SUB_d22edd1463464ff7b5587b11cb01b32d",
@@ -7528,7 +7528,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtWq4jVBA_AFWvjJBQPd1FQ7A55J5CW5q5XShaRvkjRJsYVdwy",
-    "description": "Iluminador de partículas finas para resaltar pómulos, arco de la ceja y nariz con luz sutil."
+    "description": "Iluminador powder de LA CATELRRA: iluminador de partículas finas para resaltar pómulos, arco de la ceja y nariz con luz sutil. Referencia de La Catelrra elaborada para complementar tu rutina con aplicación práctica y acabado favorecedor."
   },
   {
     "id": "SUB_0f487bfe977944a787d1ffc5c617ae79",
@@ -7562,7 +7562,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/01/01_CRYSTAL-1.png"
       }
     ],
-    "description": "Iluminador cremoso que aporta un brillo jugoso y natural en pómulos y puntos altos del rostro."
+    "description": "Logra un brillo natural y jugoso al instante con su innovadora textura jelly que se funde con la piel, aportando un efecto glow fresco y luminoso sin sensación pesada."
   },
   {
     "id": "SUB_ffe1fe5376d64bc092144ad77f94ae9f",
@@ -7574,7 +7574,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://maute.cl/wp-content/uploads/2026/05/1BB6D393-7A58-4E4D-A389-34C56437E397-300x300.png",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Sombras: paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
   },
   {
     "id": "SUB_a7d41d23e8924ec4adb428a7baf56db5",
@@ -7586,7 +7586,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://glamify.com.pk/cdn/shop/files/5d285171-808c-4953-9d5c-b2fe1fba0d6d-500x500-7JOjR4fFLyV0ODwEUSWWUlM1KDCDTunadakeZz7b_jpg.jpg?v=1782051760",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Kit de maquillaje: paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
   },
   {
     "id": "SUB_4bb8662091bd4620b849112f419508b3",
@@ -7598,7 +7598,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/161964/STN-PHM2166-1.jpg?v=639172430306130000",
-    "description": "Iluminador suelto con destellos finos para dar brillo mágico a rostro, escote y cuerpo."
+    "description": "Polvo De Hadas Golden Ref PHM2166 . ¡Tu polvo de hadas favorito ahora en versión dorada y mini! Su tono dorado aporta un efecto luminoso y cálido, perfecto para resaltar la piel, el cabello o incluso darle un toque especial a tu ropa."
   },
   {
     "id": "SUB_f5991b0391eb40888b9527b3cd02a4d5",
@@ -7610,7 +7610,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgH680Nm6Vw7UCC5acYo9qWBbVr6f_IjRQwPCEW1AbNZvLTbp-",
-    "description": "Iluminador de partículas finas para resaltar pómulos, arco de la ceja y nariz con luz sutil."
+    "description": "Iluminador multicolor de KEVIN & COCO: iluminador de partículas finas para resaltar pómulos, arco de la ceja y nariz con luz sutil. Estilo creativo de Kevin & Coco que combina diseños llamativos con fórmulas prácticas para looks versátiles."
   },
   {
     "id": "SUB_6ab62d7c7ebe4ad5aff4c461e0a11983",
@@ -7622,7 +7622,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://img.kwcdn.com/product/fancy/ce395322-0186-4ebb-bf0b-d45b04602789.jpg?imageMogr2/auto-orient|imageView2/2/w/800/q/70/format/webp",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Sombra en libro: paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
   },
   {
     "id": "SUB_e89aed3f356c499fa48384142b2c44ee",
@@ -7634,7 +7634,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://img.kwcdn.com/product/fancy/4af70bcb-39cc-48f5-9017-218a4d866779.jpg?imageMogr2/auto-orient|imageView2/2/w/800/q/70/format/webp",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Sombras ultimates: paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
   },
   {
     "id": "SUB_bcbc599f26184b3d956419de796a2a14",
@@ -7646,7 +7646,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://images.rappi.com/products/1780087868097_1780087866261_1780087867632.jpeg?e=webp&q=80&d=130x130",
-    "description": "Esponja suave de maquillaje para difuminar base, corrector o rubor con acabado parejo y natural."
+    "description": "Mini pomitos x5 de SWEET BEAUTY: esponja suave de maquillaje para difuminar base, corrector o rubor con acabado parejo y natural."
   },
   {
     "id": "SUB_3a721a0e25b94433941ce1092c6de76f",
@@ -7658,7 +7658,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_644751-MCO74938475785_032024-P.webp",
-    "description": "Esponja suave de maquillaje para difuminar base, corrector o rubor con acabado parejo y natural."
+    "description": "Pomo individual de LA CATELRRA: esponja suave de maquillaje para difuminar base, corrector o rubor con acabado parejo y natural. Referencia de La Catelrra elaborada para complementar tu rutina con aplicación práctica y acabado favorecedor."
   },
   {
     "id": "SUB_225fcebd013c4839bb64caf4c99be235",
@@ -7670,7 +7670,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_912069-MLA91699181900_092025-O.webp",
-    "description": "Esponja suave de maquillaje para difuminar base, corrector o rubor con acabado parejo y natural."
+    "description": "Logra un maquillaje uniforme y natural en segundos ."
   },
   {
     "id": "SUB_c67db44d332f4aa89656985feb82ee59",
@@ -7682,7 +7682,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://engolcollections.com/cdn/shop/files/glow-553-scaled.jpg?v=1784147567&width=1000",
-    "description": "Esponja suave de maquillaje para difuminar base, corrector o rubor con acabado parejo y natural."
+    "description": "Pomo individual de ENGOL: esponja suave de maquillaje para difuminar base, corrector o rubor con acabado parejo y natural. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_1cc0a5f81b7c4468b08ee8c69449907e",
@@ -7694,7 +7694,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/image00090_f78a0726-b35a-444b-ae19-6b13ed1b2890.jpg?v=1774579621&width=1000",
-    "description": "Esponja suave de maquillaje para difuminar base, corrector o rubor con acabado parejo y natural."
+    "description": "Mini pomos x6 de SWEET BEAUTY: esponja suave de maquillaje para difuminar base, corrector o rubor con acabado parejo y natural."
   },
   {
     "id": "SUB_8c229e2f35804e5d84b7e1d76f8ac596",
@@ -7706,7 +7706,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/FP-2299.png?v=1780351147",
-    "description": "Esponja suave de maquillaje para difuminar base, corrector o rubor con acabado parejo y natural."
+    "description": "Pomito de SWEET BEAUTY: esponja suave de maquillaje para difuminar base, corrector o rubor con acabado parejo y natural."
   },
   {
     "id": "SUB_d9b15267448d4460aab02b2eaa5a38fd",
@@ -7718,7 +7718,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_897954-MLU73327610016_122023-O.webp",
-    "description": "Esponja suave de maquillaje para difuminar base, corrector o rubor con acabado parejo y natural."
+    "description": "Pomos quesitos de ENGOL: esponja suave de maquillaje para difuminar base, corrector o rubor con acabado parejo y natural. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_6c38059e0fab4ac0a8f2bae326d00dab",
@@ -7730,7 +7730,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/BrochatriangulardobleparaBaseyCorrectorElaya_1.jpg?v=1782489664",
-    "description": "Brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje."
+    "description": "Consigue un maquillaje impecable con esta brocha de doble función , diseñada para adaptarse a cada ángulo del rostro y facilitar la aplicación de tus productos favoritos."
   },
   {
     "id": "SUB_322870997f32458a816fe387309c14e9",
@@ -7742,7 +7742,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQt0Zl9iNAe2nJtWUUG5ArG4H8VjkkGmopvOor3fzrdoQgXoQmy",
-    "description": "Brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje."
+    "description": "Mini brochas viajeras: brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje."
   },
   {
     "id": "SUB_e97e2482e22d4a6da12f378e8fd4e1ca",
@@ -7754,7 +7754,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://maquillajepormayorvalmar.com/wp-content/uploads/2025/01/DSC_0033-2-scaled.jpg",
-    "description": "Brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje."
+    "description": "Kit brochas desechables para labios: brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje."
   },
   {
     "id": "SUB_a07d5eea535a4aa4be1065246791d10a",
@@ -7766,7 +7766,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_770592-MLA113527395309_062026-P.webp",
-    "description": "Brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje."
+    "description": "El Kit Mini X 6 Brochas Rugrats TRENDY incluye 6 brochas esenciales en tamaño mini y una práctica cosmetiquera temática, perfectas para llevar a cualquier lugar."
   },
   {
     "id": "SUB_eab0f5abee0a4eda8de41165bae5f4ad",
@@ -7778,7 +7778,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://5.imimg.com/data5/CR/WE/MY-32017628/3rb-professional-makeup-brush-set-500x500.jpg",
-    "description": "Brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje."
+    "description": "Kit profesional x 8 brochas con pelo doble fibra extra suavecitas. Brocha grande para polvos. Brocha grande biselada para contorno. Brocha mediana lengua de gato para corrector."
   },
   {
     "id": "SUB_be8ff13cc118407f930c79cd8f4c8b81",
@@ -7790,7 +7790,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_663940-CBT88653150173_072025-O.webp",
-    "description": "Brocha de cerdas suaves diseñada para aplicar y difuminar productos de rostro de forma uniforme."
+    "description": "Brocha planchita base: brocha de cerdas suaves diseñada para aplicar y difuminar productos de rostro de forma uniforme."
   },
   {
     "id": "SUB_ef724f7749d24fd9ad8c02c7e740949b",
@@ -7802,7 +7802,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_667612-CBT93559141153_092025-O.webp",
-    "description": "Brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje."
+    "description": "Brocha individual de KABUKI: brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje."
   },
   {
     "id": "SUB_55c3bd8c22ac4a97a6bfbdc832eb7dea",
@@ -7814,7 +7814,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/MINI_IKONIK_BROCHA_1000x1000_6586c13c-3c2c-4fb1-91b1-d617d58c007f.jpg?v=1776265175",
-    "description": "Brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje."
+    "description": "1 brocha, 1000 usos La brocha perfecta sí existe.."
   },
   {
     "id": "SUB_bae64820834642c6bfed01104ecb5be3",
@@ -7826,7 +7826,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRK3WvHAtMT2BXei6qzK38YkQ2jsnV2tqRXIfKw9TiHSXnXlcUg",
-    "description": "Set de cuidado corporal pensado para limpiar, hidratar y perfumar suavemente la piel."
+    "description": "Kit de cuidado corporal de SCENABELLA: set de cuidado corporal pensado para limpiar, hidratar y perfumar suavemente la piel."
   },
   {
     "id": "SUB_4680dc49b04548e4a413892d465b7927",
@@ -7838,7 +7838,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://kromaspace.com/wp-content/uploads/2022/07/despigmentante-zonas-intimas.webp",
-    "description": "Ayuda a unificar el tono de la piel y suavizar zonas oscurecidas con uso constante."
+    "description": "Aclarante zonas oscuras - de BIOAQUA: ayuda a unificar el tono de la piel y suavizar zonas oscurecidas con uso constante. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_858889b013bf44418f1a02c2eabe2e4c",
@@ -7850,7 +7850,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://cdn.awsli.com.br/600x1000/1641/1641981/produto/371819153/445_27909_kit_com_12_pinceis_duplo_glitter_virtual_make_1080-o0cnr4e7sp.jpg",
-    "description": "Brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje."
+    "description": "Paquete de brochas x12: brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje."
   },
   {
     "id": "SUB_ba44769a911d4ec3af1e37ff48c83b24",
@@ -7862,7 +7862,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://pandoramaquillaje.com/wp-content/uploads/2025/12/Photoroom_20251217_185746.jpg",
-    "description": "Brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje."
+    "description": "Brochas desechables para labios de ENGOL: brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_4cad82a88ad34c9bb1dfababbdc6cad1",
@@ -7874,7 +7874,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://gosimakeup.com/wp-content/uploads/2026/09/brocha-profesional-pro-715-247x296.webp",
-    "description": "Brocha precisa de cerdas suaves ideal para difuminar sombras y definir detalles."
+    "description": "Brocha para cejas de ENGOL: brocha precisa de cerdas suaves ideal para difuminar sombras y definir detalles. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_6b401119cdbb44e29d1e21454fe94ad8",
@@ -7886,7 +7886,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmrihMP_zFJNhykA8PFWMLxDJCZB6DeQ_Q1xTBv8dWhMgQWSp4",
-    "description": "Brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje."
+    "description": "Kit de brochas x5: brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje."
   },
   {
     "id": "SUB_5e3f3fcde99b4b5aa8d341e2140cb558",
@@ -7898,7 +7898,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTYC4xOHlkUFziMluKMvoIytIfKiY4JpxgF3qBs_EePJZ_oOqf",
-    "description": "Brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje."
+    "description": "Mini brochas viajeras: brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje."
   },
   {
     "id": "SUB_bed38bf60dd04f9da49e1308e9f16b5c",
@@ -7910,7 +7910,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://engolcollections.com/cdn/shop/files/glow-440-scaled.jpg?v=1784145079",
-    "description": "Rubor de alta pigmentación y fácil difuminado que aporta frescura y color a tus mejillas."
+    "description": "Brocha rubor de ENGOL: rubor de alta pigmentación y fácil difuminado que aporta frescura y color a tus mejillas. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_b42862e7102c4541b74f620410f07ac8",
@@ -7922,7 +7922,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://miiscosmetics.com/cdn/shop/files/SHS08_-_UNIDAD_CAJA_DE_LADO.png?v=1770232857&width=1000",
-    "description": "Brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje."
+    "description": "Brocha para aplicar el iluminador corporal de MIIS COSMETICS: brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje. Creación de Miis Cosmetics con estilo femenino, textura ligera y un acabado luminoso pensado para destacar tus rasgos."
   },
   {
     "id": "SUB_e6df6af471c54be596301b162189625b",
@@ -7934,7 +7934,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-449-scaled.jpg?v=1784142599",
-    "description": "Brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje."
+    "description": "Brocha grande en forma de cúpula diseñada para la aplicación de productos en polvo como rubor y polvo compacto. ¿Por qué lo necesitas?"
   },
   {
     "id": "SUB_ead0f1166e774f2c8966ef0394bcdf7f",
@@ -7946,7 +7946,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://ateneaprofesional.com/cdn/shop/files/Atenea_Ecommerce_Julio_247059.jpg?v=1743915953&width=1000",
-    "description": "Brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje."
+    "description": "Kit brochas profesionales x28 de ATENEA: brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje. Formulado con el estándar profesional de Atenea para ofrecer alto rendimiento, pigmentación controlada y acabado impecable."
   },
   {
     "id": "SUB_ee1b61f2e1364a049cf501e565fee899",
@@ -7958,7 +7958,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/products/flawless.jpg?v=1674067817",
-    "description": "Brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje."
+    "description": "Kit brochas profesionales x36 de ATENEA: brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje. Formulado con el estándar profesional de Atenea para ofrecer alto rendimiento, pigmentación controlada y acabado impecable."
   },
   {
     "id": "SUB_8219e8d10b58457c9a573df5a36ed7a7",
@@ -7970,7 +7970,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://ateneaprofesional.com/cdn/shop/files/Atenea-Ecommerce-Feb10250-1080.jpg?v=1743916189&width=1000",
-    "description": "Brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje."
+    "description": "Este kit de brochas incluye una selección de herramientas para lograr un maquillaje impecable y profesional. Cada brocha está diseñada para proporcionar un acabado perfecto y facilitar el proceso de maquillaje."
   },
   {
     "id": "SUB_8b41bcfb3a3b4e409615118639d40dd6",
@@ -7982,7 +7982,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://www.engolcollectionsusa.com/cdn/shop/files/Capturadepantalla2025-11-24ala_s_3.14.57p.m..png?v=1764015310",
-    "description": "Rubor de alta pigmentación y fácil difuminado que aporta frescura y color a tus mejillas."
+    "description": "Brocha rubor de ENGOL: rubor de alta pigmentación y fácil difuminado que aporta frescura y color a tus mejillas. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_f60e950405c94264888d459d590d90b0",
@@ -7994,7 +7994,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/KitdebrochasprofesionalNegrox50RefLP672Montoc_2.png?v=1790362387",
-    "description": "Brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje."
+    "description": "Kit profesional compuesto por 50 brochas de maquillaje , diseñado para ofrecer una gran variedad de herramientas para trabajar rostro, ojos, cejas y pequeños detalles."
   },
   {
     "id": "SUB_682320dc613345c08b226b6643bd0e6e",
@@ -8006,7 +8006,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_ZVxMwv-vVEiNlTR-0ZWXbQZBuXT0_SWe8Ewc5ykj2g&s",
-    "description": "Brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje."
+    "description": "Portabrochas 3d: brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje."
   },
   {
     "id": "SUB_db0478562dc1418b95a05fe8f841e815",
@@ -8018,7 +8018,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://img-new.cgtrader.com/items/6702618/ca6798c64a/large/ribbon-makeup-organizer-elegant-bow-storage-holder-3d-model-ca6798c64a.webp",
-    "description": "Brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje."
+    "description": "Brochas en 3d: brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje."
   },
   {
     "id": "SUB_7ca44b7f650b469cac65a4f0e6f3694b",
@@ -8030,7 +8030,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glo-440.jpg?v=1796160917",
-    "description": "Esponja suave de maquillaje para difuminar base, corrector o rubor con acabado parejo y natural."
+    "description": "Consigue unos labios brillantes con nuestra fórmula oil glazed que sin color. ¿Por qué lo necesitas? Perfecto para llevarlo contigo donde sea y cuando sea, con aplicador jumbo para un relleno jugoso."
   },
   {
     "id": "SUB_bd3b9ae72f604b63ba69c1b91ae818b4",
@@ -8042,7 +8042,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://holycosmetics.com.co/cdn/shop/files/pinza-oro-rosa-para-pestanas-postizas-Holy-cosmetics.jpg?v=1758340358&width=1000",
-    "description": "Pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada."
+    "description": "Pinzas para pestañas: pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada."
   },
   {
     "id": "SUB_d6f05f638fb04f0d9433f644dfa42207",
@@ -8054,7 +8054,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://img77.uenicdn.com/image/upload/v1595402861/business/3d838050-194a-4f9f-aa1d-d5864b52db5e.jpg",
-    "description": "Accesorio de precisión para dar forma y limpiar el diseño de las cejas con facilidad."
+    "description": "Depiladores sencillo x12: accesorio de precisión para dar forma y limpiar el diseño de las cejas con facilidad."
   },
   {
     "id": "SUB_9448acdc1a034d369a7317e7bd3cf0f1",
@@ -8066,7 +8066,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwV_tOwgDI-VOSE7TRnerfqS8WDkQCDXCWuvZORbSd0G7L0p3XEejHqY0&s=10",
-    "description": "Aporta hidratación y cuidado intensivo para dejar la piel fresca y luminosa."
+    "description": "Brocha para mascarilla: aporta hidratación y cuidado intensivo para dejar la piel fresca y luminosa."
   },
   {
     "id": "SUB_4fda3ca902bf486e9063cbdf52f4bdd5",
@@ -8078,7 +8078,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBpWAAo2UYA_Ia1AgGsA5iDUMeh2KQvRJnOZKPlEPRKoBL0vra",
-    "description": "Brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje."
+    "description": "Brocha de YESSS QUEEN: brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje."
   },
   {
     "id": "SUB_4f9594ed920c40da8dbd92bfbc4af7d1",
@@ -8090,7 +8090,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://www.gaman1.com/web/image/product.image/3894/image_1024/imgi_3_9B2867B2-416E-4C24-B94B-85D446477FDB.jpg?unique=133fab5",
-    "description": "Accesorio práctico diseñado para facilitar tu rutina diaria de belleza y maquillaje."
+    "description": "Kit de acne: accesorio práctico diseñado para facilitar tu rutina diaria de belleza y maquillaje."
   },
   {
     "id": "SUB_00c3f0fe910140408e98df9cd64ce4db",
@@ -8102,7 +8102,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_858207-MLM84100323768_052025-O.webp",
-    "description": "Accesorio cómodo para sujetar el cabello durante tu rutina de skincare y maquillaje."
+    "description": "Balaca+muñequeras de ENGOL: accesorio cómodo para sujetar el cabello durante tu rutina de skincare y maquillaje. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_bbfcdb2e1e9e429abb8f476cc2c9bcfb",
@@ -8114,7 +8114,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShLrzF3CnhmN0pVnf_0n_ncpWg2bC3BHmMdCjo60sv-fWgJV-5",
-    "description": "Accesorio práctico diseñado para facilitar tu rutina diaria de belleza y maquillaje."
+    "description": "Perfiladores x3 de TINKLE: accesorio práctico diseñado para facilitar tu rutina diaria de belleza y maquillaje."
   },
   {
     "id": "SUB_2611175ccc7c42548c9462a9988cd573",
@@ -8126,7 +8126,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/hz70.jpg?v=1787937940",
-    "description": "Accesorio práctico diseñado para facilitar tu rutina diaria de belleza y maquillaje."
+    "description": "Herramientas de depilación diseñadas para rasurar el vello superficial de la piel . Funcionan cortando el pelo al ras (sin arrancarlo de raíz). Perfectas para dar forma a tus cejas y eliminar el bozo (bigote) o la pelusilla del rostro sin causar dolor ."
   },
   {
     "id": "SUB_d1498e33224d4a76ac83de200d9f5f89",
@@ -8138,7 +8138,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_730871-CBT54591309189_032023-O.webp",
-    "description": "Herramienta práctica para el cuidado, limado y arreglo de las uñas en casa."
+    "description": "Lima de uñas sencilla de ENGOL: herramienta práctica para el cuidado, limado y arreglo de las uñas en casa. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_7c1fabbaafc8448880459bb1f851004a",
@@ -8150,7 +8150,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://m.media-amazon.com/images/I/61oy3Le-ezL._AC_UF350,350_QL80_.jpg",
-    "description": "Accesorio práctico diseñado para facilitar tu rutina diaria de belleza y maquillaje."
+    "description": "Extractor de espinillas: accesorio práctico diseñado para facilitar tu rutina diaria de belleza y maquillaje."
   },
   {
     "id": "SUB_0674148627484229be0e6e5e83b7891a",
@@ -8162,7 +8162,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/gst210.jpg?v=1786570489",
-    "description": "Accesorio práctico diseñado para facilitar tu rutina diaria de belleza y maquillaje."
+    "description": "Gorro de Satín Antifrizz que p rotege tu cabello mientras duermes. Despierta con una melena más suave, ordenada y libre de frizz. Su tejido de satín ayuda a reducir la fricción, los nudos y el quiebre, mientras contribuye a conservar la hidratación y los."
   },
   {
     "id": "SUB_1483222485414f03857cdfd80529c1d3",
@@ -8174,7 +8174,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/E5ED6C40-42DB-459C-A8D5-48E58C24E05C.png?v=1796143920",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Nuestra paleta mezcladora es ideal para mezclar productos en crema o en polvo sin contaminar directamente el envase original."
   },
   {
     "id": "SUB_ddcb266e2dc448cbbd2f41e05ff47d33",
@@ -8186,7 +8186,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://engolcollections.com/cdn/shop/files/182-2.jpg?v=1784140938&width=1000",
-    "description": "Herramienta ergonómica que curva las pestañas suavemente para abrir y realzar la mirada."
+    "description": "Encrespador sencillo sandia de ENGOL: herramienta ergonómica que curva las pestañas suavemente para abrir y realzar la mirada. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_140143fc4b9c44faa280d86cd1e356d3",
@@ -8198,7 +8198,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLNblXzl9voj1_YBC9fH0wo-Vj35o4pGwqg7IWZesEr9E-CqMx",
-    "description": "Herramienta ergonómica que curva las pestañas suavemente para abrir y realzar la mirada."
+    "description": "Encrespador - enclu01 de LULA: herramienta ergonómica que curva las pestañas suavemente para abrir y realzar la mirada. Fórmula práctica de Lula ideal para llevar en el bolso y lograr retoques rápidos con acabado fresco."
   },
   {
     "id": "SUB_6e254a1856924e90a04dc89c4fce1df5",
@@ -8210,7 +8210,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/p_c10b5a5b-1493-420c-be24-81b7d90001e0.jpg?v=1795626128",
-    "description": "Herramienta ergonómica que curva las pestañas suavemente para abrir y realzar la mirada."
+    "description": "Encrespador sencillo de ATENEA: herramienta ergonómica que curva las pestañas suavemente para abrir y realzar la mirada. Formulado con el estándar profesional de Atenea para ofrecer alto rendimiento, pigmentación controlada y acabado impecable."
   },
   {
     "id": "SUB_e2c46b71a3eb49febb7410307fbcb530",
@@ -8222,7 +8222,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://luegopagocdn.azureedge.net/content-process/products-images/prod/3205/122bb75e-fb8b-4f5c-ae24-b2a36f3641c8.webp",
-    "description": "Herramienta ergonómica que curva las pestañas suavemente para abrir y realzar la mirada."
+    "description": "Encrespador electrico: herramienta ergonómica que curva las pestañas suavemente para abrir y realzar la mirada."
   },
   {
     "id": "SUB_08b1ca330c034426a9450519e1545f88",
@@ -8234,7 +8234,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://elayabelleza.com/wp-content/uploads/2023/03/encrespador-ppal.jpg",
-    "description": "Pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada."
+    "description": "Encrespador con separador de pestañas de ELAYA: pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada. Producto de Elaya diseñado con textura agradable y aplicación sencilla para complementar tu rutina diaria de belleza."
   },
   {
     "id": "SUB_c4f42e780d85463cb2d2f2588f507b7c",
@@ -8246,7 +8246,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_641300-MCO111345932861_052026-O.webp",
-    "description": "Herramienta ergonómica que curva las pestañas suavemente para abrir y realzar la mirada."
+    "description": "Encrespador sencillo de LULA: herramienta ergonómica que curva las pestañas suavemente para abrir y realzar la mirada. Fórmula práctica de Lula ideal para llevar en el bolso y lograr retoques rápidos con acabado fresco."
   },
   {
     "id": "SUB_465af35e91b34047a92bea522b6e13cd",
@@ -8258,7 +8258,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/FF206-shopify-main-single-v14.jpg?v=1792247610",
-    "description": "Herramienta ergonómica que curva las pestañas suavemente para abrir y realzar la mirada."
+    "description": "Encrespador sencillo de MOCMALLURE: herramienta ergonómica que curva las pestañas suavemente para abrir y realzar la mirada. Diseño contemporáneo de Mocmallure pensado para ofrecer textura sedosa y buena fijación durante el día."
   },
   {
     "id": "SUB_c7c19c3bcc5f4933b9d1ea2c8a7eb818",
@@ -8270,7 +8270,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://paraisodistribuciones.com/wp-content/uploads/2023/03/encrespador-caja-verde-1.png",
-    "description": "Herramienta ergonómica que curva las pestañas suavemente para abrir y realzar la mirada."
+    "description": "Encrespador sencillo: herramienta ergonómica que curva las pestañas suavemente para abrir y realzar la mirada."
   },
   {
     "id": "SUB_38ca10c0749d4f708cb117432741fa44",
@@ -8282,7 +8282,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBqxo3lXHKbD-osBGrgmh4O17mF56xIAFQb9671W3RrTtbZoRV",
-    "description": "Pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada."
+    "description": "Tablon de pestañas en tira x5: pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada."
   },
   {
     "id": "SUB_045e51c0ab5a422d833e99e48b936d4d",
@@ -8294,7 +8294,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_809981-CBT108681153168_032026-O.webp",
-    "description": "Pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada."
+    "description": "Tablon de pestañas x10 -fx2404: pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada."
   },
   {
     "id": "SUB_bdae0c2d7e9440d9bf26cd066e37c30d",
@@ -8306,7 +8306,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbFTxt4YpUD0FavpkgBlc79vo5Hz_toydVzl50zvyni9BKSRLd",
-    "description": "Pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada."
+    "description": "Pestañas en tira de ENGOL: pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_59a6dc859f1143c8b33ea87b49e68c00",
@@ -8318,7 +8318,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLAmFsoona1rdEglbW9ErTqpcmzdrw-c1oHNwkRA7J-ru1wet0",
-    "description": "Pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada."
+    "description": "Pestañas punto a punto de LA CATELRRA: pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada. Referencia de La Catelrra elaborada para complementar tu rutina con aplicación práctica y acabado favorecedor."
   },
   {
     "id": "SUB_ddf0081981754ccbad4b4fc347cb0598",
@@ -8330,7 +8330,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://dreamoncosmetics.com/cdn/shop/files/WhatsAppImage2026-09-01at14.00.53.jpg?v=1788289394",
-    "description": "Pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada."
+    "description": "Pestañas punto a punto de FENGXIN: pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada."
   },
   {
     "id": "SUB_32b4a603d1034e5b9676c3fd6bd64c52",
@@ -8342,7 +8342,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://backend.expocosmeticos.com.co/uploads/products/b1e17c4b-75b7-4029-aa8d-1c03442b268d.webp",
-    "description": "Pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada."
+    "description": "Pestañas en tira 6d de SWEET BEAUTY: pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada."
   },
   {
     "id": "SUB_16efd4f627a6456eab73580dc8196bad",
@@ -8354,7 +8354,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/BX-3660.jpg?v=1747930288",
-    "description": "Accesorio práctico diseñado para facilitar tu rutina diaria de belleza y maquillaje."
+    "description": "Piedra guacha sweet: accesorio práctico diseñado para facilitar tu rutina diaria de belleza y maquillaje."
   },
   {
     "id": "SUB_c18ac25ec98240278fa38468d4ad53b3",
@@ -8366,7 +8366,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://cosmeticosraquel.co/wp-content/uploads/2020/08/dilusor-de-pigmentos-1.png",
-    "description": "Accesorio práctico diseñado para facilitar tu rutina diaria de belleza y maquillaje."
+    "description": "Dilusor líquido que convierte pigmentos secos en textura líquida, facilitando su aplicación y. potenciando la intensidad del color. Al secar, crea un acabado de larga duración, resistente."
   },
   {
     "id": "SUB_21361459f96e4a31a416f6f3161dfea4",
@@ -8378,7 +8378,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZvZtSXIQHrvfxoZ_wGhtswAab6sPWFFlKFU1VMsNM6H-3GVFL",
-    "description": "Pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada."
+    "description": "Separador de pestañas my beauty: pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada."
   },
   {
     "id": "SUB_04b07cf82eef433faa11b0ae4551e44d",
@@ -8390,7 +8390,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_601829-MCO82172269276_022025-O.webp",
-    "description": "Accesorio práctico diseñado para facilitar tu rutina diaria de belleza y maquillaje."
+    "description": "Salon Pro 30 Sec – Ultra Grip Eyelash Glue (1 oz) . ¡Tu aliada para una fijación impecable de pestañas! Esta fórmula de secado rápido y larga duración está diseñada para ofrecer un agarre firme, cómodo y duradero."
   },
   {
     "id": "SUB_9b93b62c6b034301bc279d7de10c5513",
@@ -8402,7 +8402,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://ogmantra.co/cdn/shop/files/DSC08118edit.png?v=1765550743",
-    "description": "Pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada."
+    "description": "Separador de pestañas de OG: pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada. Fórmula de OG enfocada en texturas sedosas y acabado moderno pensado para adaptarse a pieles latinas."
   },
   {
     "id": "SUB_d2b448a68b3749b3b6dc3dce2fc30fa7",
@@ -8414,7 +8414,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRIF7uRRaMtA0VNWxDCvo-6UDtuGSWYKaBmhqClCSV63ihsGlqk",
-    "description": "Herramienta práctica para el cuidado, limado y arreglo de las uñas en casa."
+    "description": "Uñas postizas de LAVISH GEL: herramienta práctica para el cuidado, limado y arreglo de las uñas en casa."
   },
   {
     "id": "SUB_0ad749e7bdad4e8498450535ab8d0a06",
@@ -8426,7 +8426,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTCYkaEalAE0fhor8X7V24fLsqtJQrzFWPoEdEoLs4-RZcO1PBK",
-    "description": "Accesorio práctico diseñado para facilitar tu rutina diaria de belleza y maquillaje."
+    "description": "Kit pies de SWEET BEAUTY: accesorio práctico diseñado para facilitar tu rutina diaria de belleza y maquillaje."
   },
   {
     "id": "SUB_3d18a675195b4c819902dcc5ece4fade",
@@ -8438,7 +8438,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://m.media-amazon.com/images/I/717n-Pjf5TL.jpg",
-    "description": "Cepillo diseñado para desenredar suavemente el cabello reduciendo el quiebre y el frizz."
+    "description": "Cepillo para cabello en bambu: cepillo diseñado para desenredar suavemente el cabello reduciendo el quiebre y el frizz."
   },
   {
     "id": "SUB_596321e27e464880a5ae254e0c969f3d",
@@ -8450,7 +8450,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/FullSizeRender136_a7b32b71-3d3b-491c-b405-649bd832ef9c.heic?v=1759840186&width=1000",
-    "description": "Accesorio práctico diseñado para facilitar tu rutina diaria de belleza y maquillaje."
+    "description": "Perlas corazón: accesorio práctico diseñado para facilitar tu rutina diaria de belleza y maquillaje."
   },
   {
     "id": "SUB_7b9f2231660a4d9b948f5770fb6ec305",
@@ -8462,7 +8462,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/FullSizeRender96.heic?v=1759840593&width=1000",
-    "description": "Accesorio práctico diseñado para facilitar tu rutina diaria de belleza y maquillaje."
+    "description": "Gemas para la cara: accesorio práctico diseñado para facilitar tu rutina diaria de belleza y maquillaje."
   },
   {
     "id": "SUB_88cfdd99f24b438e9dc7fc55a63fa924",
@@ -8474,7 +8474,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/wy-944.jpg?v=1796418802",
-    "description": "Cepillo diseñado para desenredar suavemente el cabello reduciendo el quiebre y el frizz."
+    "description": "Cepillo sencillo de ENGOL: cepillo diseñado para desenredar suavemente el cabello reduciendo el quiebre y el frizz. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_685fd8039b3c47ca8b6ed2938c14d7c6",
@@ -8486,7 +8486,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_Q_NP_976119-CBT89717574129_082025-O.webp",
-    "description": "Herramienta de calor diseñada para moldear, alisar u ondular el cabello con acabado de salón."
+    "description": "Plancha waflera de ondas: herramienta de calor diseñada para moldear, alisar u ondular el cabello con acabado de salón."
   },
   {
     "id": "SUB_e5f1e905bbb64ea9962e91953a2305e3",
@@ -8498,7 +8498,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_687243-MCO92770720354_092025-O.webp",
-    "description": "Accesorio de precisión para dar forma y limpiar el diseño de las cejas con facilidad."
+    "description": "Pinza rizadora: accesorio de precisión para dar forma y limpiar el diseño de las cejas con facilidad."
   },
   {
     "id": "SUB_27af9dcaf84c445b9fb43e40008ad3d9",
@@ -8510,7 +8510,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_691227-CBT108714975486_032026-O.webp",
-    "description": "Herramienta de calor diseñada para moldear, alisar u ondular el cabello con acabado de salón."
+    "description": "Consigue un peinado espectacular en minutos Su diseño 2 en 1 ayuda a alisar, dar volumen, moldear puntas y crear ondas suaves mientras peinas tu cabello de forma práctica y rápida."
   },
   {
     "id": "SUB_071664155fff4aa598bd3124822d2227",
@@ -8522,7 +8522,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": true,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2--VEIUrdw5_GxELMKQGtl5h84rEgqbJAjBhduURrBn3E5Be0",
-    "description": "Tajalápiz cosmético que mantiene tus lápices de ojos y labios siempre con punta precisa."
+    "description": "Tajalapiz de OG: tajalápiz cosmético que mantiene tus lápices de ojos y labios siempre con punta precisa. Fórmula de OG enfocada en texturas sedosas y acabado moderno pensado para adaptarse a pieles latinas."
   },
   {
     "id": "SUB_60ac40b0fab4464c8ce52cb8650fb71d",
@@ -8534,7 +8534,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://cibermake.com/wp-content/uploads/2023/05/Maletas_organizadoras_de_maquillaje_mediana_animalprint.jpg",
-    "description": "Práctico accesorio para guardar, proteger y organizar tus productos de maquillaje."
+    "description": "Neceser leopardo de OG: práctico accesorio para guardar, proteger y organizar tus productos de maquillaje. Fórmula de OG enfocada en texturas sedosas y acabado moderno pensado para adaptarse a pieles latinas."
   },
   {
     "id": "SUB_7be4165ed7f342619ba3c2c5a5d52b65",
@@ -8546,7 +8546,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJN5WqPQWq4EbvvUnZUs7DHlbUCoYtLaJhrE0s-xoDyJ8J9gI0",
-    "description": "Accesorio práctico diseñado para facilitar tu rutina diaria de belleza y maquillaje."
+    "description": "Gel tapa ojos: accesorio práctico diseñado para facilitar tu rutina diaria de belleza y maquillaje."
   },
   {
     "id": "SUB_385483d321074c12ba493f3eb36ec71b",
@@ -8558,7 +8558,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_756864-MLU78846336835_082024-O.webp",
-    "description": "Herramienta de calor diseñada para moldear, alisar u ondular el cabello con acabado de salón."
+    "description": "Plancha viajera mare timen: herramienta de calor diseñada para moldear, alisar u ondular el cabello con acabado de salón."
   },
   {
     "id": "SUB_716acc61563240c296daf81b0535f765",
@@ -8570,7 +8570,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://bonniemakeup.tecsilogia.com/assets/uploads/9f9e00faaa990698bf7fbef9d265490f.png",
-    "description": "Accesorio de precisión para dar forma y limpiar el diseño de las cejas con facilidad."
+    "description": "Pinzas para el cabello de JBL: accesorio de precisión para dar forma y limpiar el diseño de las cejas con facilidad."
   },
   {
     "id": "SUB_2b1ad503191f47abb20f74c23134fc32",
@@ -8582,7 +8582,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSr-vZ_95HsrV_WRl7i3jVZ1crfpKo1hWFyEua6mVEgAKd_KL2D",
-    "description": "Accesorio práctico diseñado para facilitar tu rutina diaria de belleza y maquillaje."
+    "description": "Moñas en satin: accesorio práctico diseñado para facilitar tu rutina diaria de belleza y maquillaje."
   },
   {
     "id": "SUB_521c858aa2e4412eac7d0e68c6ed87cc",
@@ -8594,7 +8594,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://images.rappi.com/products/1784922441686_1784922423219_1784922419928.jpg",
-    "description": "Accesorio cómodo para sujetar el cabello durante tu rutina de skincare y maquillaje."
+    "description": "Paquete de cauchos de ENGOL: accesorio cómodo para sujetar el cabello durante tu rutina de skincare y maquillaje. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_d7d904003e054a2da1708e7479788d5f",
@@ -8606,7 +8606,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/162372/STN-KMA2156-1.jpg?v=639156653816230000",
-    "description": "Accesorio práctico diseñado para facilitar tu rutina diaria de belleza y maquillaje."
+    "description": "Kit Niñas Magia Ref KMA2156 . Tu mini Trendy lover hará magia con este kit creado especialmente para el uso diario."
   },
   {
     "id": "SUB_43e118b4b5aa4c4e9befa36569fca526",
@@ -8618,7 +8618,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/162220/DY2289-ARIEL-DY2289-1.jpg?v=638987338386000000",
-    "description": "Accesorio práctico diseñado para facilitar tu rutina diaria de belleza y maquillaje."
+    "description": "Collar Dorado Princesas Ref DY2289 . El accesorio chic infaltable para elevar tus looks. Este collar cuenta con una cadena delgada pero altamente resistente en tono dorado y un dije redondo de material firme con una impresión de alta resolución de tu princesa."
   },
   {
     "id": "SUB_45e172299f814514961c9d89de3ab49d",
@@ -8630,7 +8630,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://tucatalogodemaquillaje.com/wp-content/uploads/2026/09/Mantequilla-corporal-Purpure.jpg?v=1790190128",
-    "description": "Hidrata y nutre la piel del cuerpo dejándola suave, luminosa y suavemente perfumada."
+    "description": "STRAWBERRY IMPORTADA – MANTEQUILLA CORPORAL . Hidratación intensiva para tu piel. Mantequilla Strawberry Importada es una crema nutritiva que aporta a tu piel frescura natural y un brillo delicado, con un irresistible aroma a fresa."
   },
   {
     "id": "SUB_f5612bc53c634a5eb88b4cc529366019",
@@ -8642,7 +8642,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://tucatalogodemaquillaje.com/wp-content/uploads/2026/09/Mantequilla-corporal-Purpure.jpg?v=1790190128",
-    "description": "Hidrata y nutre la piel del cuerpo dejándola suave, luminosa y suavemente perfumada."
+    "description": "STRAWBERRY IMPORTADA – MANTEQUILLA CORPORAL . Hidratación intensiva para tu piel. Mantequilla Strawberry Importada es una crema nutritiva que aporta a tu piel frescura natural y un brillo delicado, con un irresistible aroma a fresa."
   },
   {
     "id": "SUB_2809b2902ad3476f932df79235aadb33",
@@ -8654,7 +8654,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Exfoliante-corporal-Coco-Dream-On-Cosmetics.jpg?v=1757117246",
-    "description": "Retira células muertas y suaviza la textura de la piel para un aspecto renovado."
+    "description": "El Exfoliante Corporal y Facial de Coco Dream On Cosmetics es perfecto para eliminar impurezas y células muertas mientras humecta la piel. Enriquecido con aceite de coco , este exfoliante deja la piel suave y radiante."
   },
   {
     "id": "SUB_52a527ddb556468e88cc1529c6f924fb",
@@ -8666,7 +8666,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://prettymakeupcol.com/wp-content/uploads/2026/02/4762_1.webp",
-    "description": "Hidrata y nutre la piel del cuerpo dejándola suave, luminosa y suavemente perfumada."
+    "description": "Mantequilla corporal de TRENDY: hidrata y nutre la piel del cuerpo dejándola suave, luminosa y suavemente perfumada. Diseño juvenil y versátil de Trendy pensado para lograr resultados rápidos, modernos y favorecedores en tu rutina."
   },
   {
     "id": "SUB_faf987777cbc48e7aeb6da6be165dd48",
@@ -8678,7 +8678,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://www.sevencosmeticosve.com/wp-content/uploads/2026/06/c18892c2_shampo-ritual-botanico-ca00279.webp",
-    "description": "Limpia suavemente el cuero cabelludo dejando el cabello fresco, suelto y brillante."
+    "description": "Shampoo de Jalea Real que limpia el cabello sin resecar mientras ayuda a nutrirlo, fortalecerlo y devolverle el brillo y la suavidad. Ideal para cabellos secos, maltratados, opacos o con frizz, ya que ayuda a que se vean más suaves, manejables y con vida."
   },
   {
     "id": "SUB_fabb1299bddf44a685d773855c9a2f88",
@@ -8690,7 +8690,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_934623-CBT88156216468_072025-O.webp",
-    "description": "Aporta hidratación y cuidado intensivo para dejar la piel fresca y luminosa."
+    "description": "Repara profundamente, disminuye la caída y acelera el crecimiento. Lote y fecha de fabricación en la base del envase. Fecha de vencimiento 3 años. En Tiendas Martina cuidamos tu bienestar, revisa términos y condiciones aquí."
   },
   {
     "id": "SUB_077b64c81b734398bdb2e3cc455906dd",
@@ -8702,7 +8702,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_978740-MCO90071438094_082025-O.webp",
-    "description": "Fragancia refrescante de uso diario que deja un aroma delicioso y ligero en la piel."
+    "description": "Perfuma y protege tu cabello con el Perfume Termoprotector Ritual Botánico . Una nueva fragancia con notas a jazmín, lichi y vainilla , que despierta los sentidos y deja una estela de frescura y dulzura sutil, haciendo que cada momento sea inolvidable."
   },
   {
     "id": "SUB_670b8909823c4b9c8bb2690da06f20f0",
@@ -8714,7 +8714,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_984519-MLA112654360235_062026-O.webp",
-    "description": "Nutre, suaviza y facilita el desenredado del cabello reduciendo el frizz para nutrir, fortalecer y dar brillo al cabello."
+    "description": "Keratina pequeña de RITUAL BOTÁNICO: nutre, suaviza y facilita el desenredado del cabello reduciendo el frizz para nutrir, fortalecer y dar brillo al cabello. Elaborado por Ritual Botánico con extractos de origen botánico enfocados en el cuidado y vitalidad capilar."
   },
   {
     "id": "SUB_56f8f438f4d14b029e4cd392495eedfc",
@@ -8726,7 +8726,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_817741-MLA99439752636_112025-O.webp",
-    "description": "Nutre, suaviza y facilita el desenredado del cabello reduciendo el frizz para nutrir, fortalecer y dar brillo al cabello."
+    "description": "La Keratina Orgánica Ritual Botánico 1L es un tratamiento capilar diseñado para alisar y fortalecer el cabello de manera natural."
   },
   {
     "id": "SUB_7ee3858e808b4bcb80daa918ae7819f9",
@@ -8738,7 +8738,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/NUEVA-COLECCION-30.png?v=1788319280",
-    "description": "Nutre, suaviza y facilita el desenredado del cabello reduciendo el frizz para nutrir, fortalecer y dar brillo al cabello."
+    "description": "Keratina 1 litro de RITUAL BOTÁNICO: nutre, suaviza y facilita el desenredado del cabello reduciendo el frizz para nutrir, fortalecer y dar brillo al cabello. Elaborado por Ritual Botánico con extractos de origen botánico enfocados en el cuidado y vitalidad capilar."
   },
   {
     "id": "SUB_4c2ee2a76082497b86743c8405331a2e",
@@ -8750,7 +8750,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_842880-MCO76716253108_062024-O.webp",
-    "description": "Hidrata y nutre la piel del cuerpo dejándola suave, luminosa y suavemente perfumada."
+    "description": "Mantequilla corporal de RITUAL BOTÁNICO: hidrata y nutre la piel del cuerpo dejándola suave, luminosa y suavemente perfumada. Elaborado por Ritual Botánico con extractos de origen botánico enfocados en el cuidado y vitalidad capilar."
   },
   {
     "id": "SUB_6374e2725142489eb1059648f87ece1e",
@@ -8762,7 +8762,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/Bronceador.png?v=1788326252",
-    "description": "Define las facciones y aporta calidez bronceada al rostro con acabado natural."
+    "description": "Combina el poder de los aceites naturales con vitaminas E y C para brindarte un bronceado luminoso, uniforme y saludable. nutre intensamente y protege la piel gracias a su acción antioxidante y humectante."
   },
   {
     "id": "SUB_cb38051da6294a54b8a8b310d72e78e3",
@@ -8774,7 +8774,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": true,
     "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZO1u0Ca_iI9IrwCW9hIxmwYrgKKVX6QU0F3uaAGVo6XN7AdnJ",
-    "description": "Cuidado personal formulado para nutrir, suavizar y consentir tu piel o cabello."
+    "description": "Iluminaodr corporal de ENGOL: cuidado personal formulado para nutrir, suavizar y consentir tu piel o cabello. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_dbce7175529c4aaeb7fa2fc6ba168234",
@@ -8786,7 +8786,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_CY3M-CtLEiLGFfHFp_w2j-RLvNaJN2RbGYlCitJgOeACEWT1",
-    "description": "Cuidado personal formulado para nutrir, suavizar y consentir tu piel o cabello."
+    "description": "Iluminador corporal de ELAYA: cuidado personal formulado para nutrir, suavizar y consentir tu piel o cabello. Producto de Elaya diseñado con textura agradable y aplicación sencilla para complementar tu rutina diaria de belleza."
   },
   {
     "id": "SUB_6872d043805143b3b8facd1646cbcc3c",
@@ -8798,7 +8798,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0956/0083/6977/files/SHS09_-_UNIDAD.png?v=1770232857",
-    "description": "Cuidado personal formulado para nutrir, suavizar y consentir tu piel o cabello."
+    "description": "Textura ligera de fácil absorción, enriquecida con ácido hialurónico, manteca de karité y vitamina E. Contiene partículas reflectivas que realzan la piel con destellos dorados y un efecto bronceado luminoso."
   },
   {
     "id": "SUB_ecab2f201e254ca2b050365e25b4e033",
@@ -8810,7 +8810,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUlOtyWjL7JpOYM9w7BeVxsCexkfrfmQSRyKd2acj8XVFdSYdX",
-    "description": "Cuidado personal formulado para nutrir, suavizar y consentir tu piel o cabello."
+    "description": "Iluminador shimmer spray de LA CATELRRA: cuidado personal formulado para nutrir, suavizar y consentir tu piel o cabello. Referencia de La Catelrra elaborada para complementar tu rutina con aplicación práctica y acabado favorecedor."
   },
   {
     "id": "SUB_4857b10ff0db432e80ec2fd84683f620",
@@ -8822,7 +8822,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/WEB-TERMOPROTECTOR-DESENREDANTE-NIGHT-95ML.png?v=1781470998",
-    "description": "Cuidado personal formulado para nutrir, suavizar y consentir tu piel o cabello."
+    "description": "Termo protector desenredante 95ml de DREAM ON: cuidado personal formulado para nutrir, suavizar y consentir tu piel o cabello. Edición de Dream On pensada para ofrecer textura confortable, buena pigmentación y una experiencia práctica de uso."
   },
   {
     "id": "SUB_416d322ee8514f6086a64a492e4ee43b",
@@ -8834,7 +8834,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhmtIQy8QlsFhq1Bm-zcG4aAAGcEHJzgbt8UZ_RtkmKdzyg8y9",
-    "description": "Cuidado personal formulado para nutrir, suavizar y consentir tu piel o cabello."
+    "description": "Termo protector desenredante de DREAM ON: cuidado personal formulado para nutrir, suavizar y consentir tu piel o cabello. Edición de Dream On pensada para ofrecer textura confortable, buena pigmentación y una experiencia práctica de uso."
   },
   {
     "id": "SUB_9cbf4ceb0ed446af84e1cc609631a2e7",
@@ -8846,7 +8846,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/FOTOS-Edith-73.png?v=1788325447",
-    "description": "Nutre, suaviza y facilita el desenredado del cabello reduciendo el frizz con extracto de arroz para suavizar e iluminar el rostro."
+    "description": "Completa tu rutina capilar con este acondicionador de arroz. Hidrata, repara y controla el frizz, dejando tu melena suave y con un brillo natural."
   },
   {
     "id": "SUB_5a1a4603757547b7962ddcda41b50b99",
@@ -8858,7 +8858,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_915731-CBT108081002635_032026-O.webp",
-    "description": "Nutre, suaviza y facilita el desenredado del cabello reduciendo el frizz con extracto de arroz para suavizar e iluminar el rostro."
+    "description": "Tratamiento de arroz de BIOAQUA: nutre, suaviza y facilita el desenredado del cabello reduciendo el frizz con extracto de arroz para suavizar e iluminar el rostro. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_32b0c52d6023423bb568fae1e37a083b",
@@ -8870,7 +8870,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/FOTOS-Edith-72.png?v=1788325440",
-    "description": "Limpia suavemente el cuero cabelludo dejando el cabello fresco, suelto y brillante con extracto de arroz para suavizar e iluminar el rostro."
+    "description": "Limpia profundamente y repara el cabello dañado con este shampoo con extracto de arroz. Controla el exceso de grasa y deja tu cabello sedoso y manejable."
   },
   {
     "id": "SUB_0161947155034e63a9c13d1aa44a4920",
@@ -8882,7 +8882,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://cocopinkstore.com/cdn/shop/files/splashpurpure-1.jpg?v=1757108225",
-    "description": "Fragancia refrescante de uso diario que deja un aroma delicioso y ligero en la piel."
+    "description": "Lleva tu fragancia favorita contigo y disfruta de un toque de frescura en cualquier momento del día con este body splash de Purpure."
   },
   {
     "id": "SUB_7c5368477b74460e898e9b91491f6402",
@@ -8894,7 +8894,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTc0s9rZ9MiIM7hV-X65jGytburr605u-aXJKYLyXEKTEX1ZQEV",
-    "description": "Cuidado personal formulado para nutrir, suavizar y consentir tu piel o cabello."
+    "description": "Jabón detox carbón activado de PURPURE: cuidado personal formulado para nutrir, suavizar y consentir tu piel o cabello. Fórmula de Purpure Makeup orientada a entregar color uniforme, suavidad y un toque sofisticado en cada aplicación."
   },
   {
     "id": "SUB_52f4be4ab36640899e53404e6134322a",
@@ -8906,7 +8906,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://exitocol.vtexassets.com/arquivos/ids/33205690/jabon-facial-purpure-azufre.jpg?v=639126406914130000",
-    "description": "Cuidado personal formulado para nutrir, suavizar y consentir tu piel o cabello."
+    "description": "Limpia y purifica tu piel con el Jabón Facial de Azufre Purpure. Ideal para pieles con tendencia acneica, combate imperfecciones y controla el exceso de sebo, dejando tu rostro limpio y fresco."
   },
   {
     "id": "SUB_9a6e8a3b10e3419381a45a4d4071309e",
@@ -8918,7 +8918,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0630/7833/4537/files/MINI_GRUPAL_FONDO_BLANCO.webp?v=1781889150",
-    "description": "Cuidado personal formulado para nutrir, suavizar y consentir tu piel o cabello."
+    "description": "Déjate envolver por una fragancia irresistible, dulce y acogedora, inspirada en un delicioso pastelito recién hecho. Sus hermosos destellos plateados iluminan tu piel con un brillo sutil y elegante, ideal para lucir radiante en cualquier ocasión."
   },
   {
     "id": "SUB_5eabeb00441a43bd86e17a180aa79aa5",
@@ -8930,7 +8930,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_996726-MCO111169803089_052026-O.webp",
-    "description": "Fragancia refrescante de uso diario que deja un aroma delicioso y ligero en la piel."
+    "description": "PIÑA COLADA SPLASH CORPORAL . Déjate envolver por el lado más tropical y refrescante del verano con Piña Colada Splash Corporal ."
   },
   {
     "id": "SUB_64918e599b9b47d8a24ffdce01357687",
@@ -8942,7 +8942,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMu5FAGt9vxQtFJSzsfMzqzULHBLwANd7O3L3kbON3MRkGhwH4",
-    "description": "Cuidado personal formulado para nutrir, suavizar y consentir tu piel o cabello."
+    "description": "Jabon corporal de PURPURE: cuidado personal formulado para nutrir, suavizar y consentir tu piel o cabello. Fórmula de Purpure Makeup orientada a entregar color uniforme, suavidad y un toque sofisticado en cada aplicación."
   },
   {
     "id": "SUB_c9620373016b46e5af81ceb618ee744d",
@@ -8954,7 +8954,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/WEB-SPLASH-100ML-COCO-1.png?v=1765589894",
-    "description": "Fragancia refrescante de uso diario que deja un aroma delicioso y ligero en la piel."
+    "description": "Tu olor a coco favorito, ahora en versión para llevar. Mantiene ese aroma tropical suave con fondo de vainilla y almendra, que se siente limpio, relajado y muy tú."
   },
   {
     "id": "SUB_5984a56f927147339e9bdb16b5804a57",
@@ -8966,7 +8966,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/163473/DSC00688.jpg?v=639137588783970000",
-    "description": "Cuidado personal formulado para nutrir, suavizar y consentir tu piel o cabello."
+    "description": "Luxe Clean Trendy Ref Lct2387 . Sabemos que un look impecable lo es todo, y Trendy LuxeClean está aquí para asegurarlo. Este spray es tu mejor aliado para eliminar esas manchas inesperadas especialmente de maquillaje sin arruinar tu prenda favorita."
   },
   {
     "id": "SUB_b575fe789b404d4d8a9b49a3044b9f95",
@@ -8978,7 +8978,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": true,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_644603-MCO116319146202_092026-O.webp",
-    "description": "Fragancia refrescante de uso diario que deja un aroma delicioso y ligero en la piel."
+    "description": "Acompaña tu día con una fragancia agradable y una sensación de frescura en cada aplicación. Este splash corporal de Purpure es ideal para perfumar delicadamente la piel y complementar tu rutina de cuidado personal."
   },
   {
     "id": "SUB_53cd5731a4ef4deda64d80ffa7705f6c",
@@ -8990,7 +8990,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": true,
     "imageUrl": "https://cdn.quicksell.co/-MfPr_Uz0H4kQvQEjEL_/products/-Om_UQOAcVXtAjLelZEw.jpg",
-    "description": "Cuidado personal formulado para nutrir, suavizar y consentir tu piel o cabello."
+    "description": "¡UNA EXPERIENCIA TAN DULCE Y FRUTAL QUE TE VA A ENAMORAR! Consiente tu piel con nuestro Kit Corporal Berry Crush con delicioso aroma a frutos rojos , perfecto para disfrutar una rutina de cuidado llena de suavidad, frescura y una fragancia irresistible."
   },
   {
     "id": "SUB_bee5238600e74b18966d8beb4c5478b5",
@@ -9002,7 +9002,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/WEB-MANTEQUILLA-CHERRY-1.webp?v=1764428204",
-    "description": "Hidrata y nutre la piel del cuerpo dejándola suave, luminosa y suavemente perfumada."
+    "description": "Disfruta de una piel suave, hidratada y deliciosamente perfumada con la Mantequilla Corporal Líquida Night Dream de Dream On Cosmetics . Su textura fluida tipo “butter líquida” se absorbe fácilmente, nutriendo la piel en profundidad sin dejar sensación grasosa."
   },
   {
     "id": "SUB_250e570abd41414d88970822b0b146fb",
@@ -9014,7 +9014,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0672/4222/9973/files/click-hair-shampoo-aji-1.png?v=1782154009",
-    "description": "Limpia suavemente el cuero cabelludo dejando el cabello fresco, suelto y brillante."
+    "description": "Shampoo de Ají · Anticaída y control de grasa. El Shampoo de Ají de Click Hair es una fórmula diseñada para fortalecer el cabello desde la raíz, estimular su crecimiento y controlar el exceso de grasa."
   },
   {
     "id": "SUB_ba25dfeae53d4d4fb8fea3bb6f2deb3c",
@@ -9026,7 +9026,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0672/4222/9973/files/Diseno_sin_titulo_40.png?v=1741028397",
-    "description": "Limpia suavemente el cuero cabelludo dejando el cabello fresco, suelto y brillante con extracto de miel nutritivo y suavizante."
+    "description": "Shampoo de Miel Brillo Intenso · Limpieza suave. El Shampoo de Miel Brillo Intenso de Click Hair ofrece limpieza suave y brillo intenso ."
   },
   {
     "id": "SUB_1cf8361f5cad4d2fbd73da10ed2569a6",
@@ -9038,7 +9038,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://cocopinkstore.com/cdn/shop/files/AcondicionadorDEAJI4en1ClickHair_1.png?v=1783349640&width=1000",
-    "description": "Nutre, suaviza y facilita el desenredado del cabello reduciendo el frizz."
+    "description": "Acondicionador de Ají 4 en 1 · Suavidad extrema. El Acondicionador de Ají 4 en 1 de Click Hair sella la fibra y controla el frizz, mientras mantiene la humedad para conservar el cabello hidratado."
   },
   {
     "id": "SUB_fc229515563047c2b8264d29608de02f",
@@ -9050,7 +9050,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0672/4222/9973/files/energizante-capilar-cuidado-capilar__0_0_1.jpg?v=1715563547",
-    "description": "Cuidado personal formulado para nutrir, suavizar y consentir tu piel o cabello."
+    "description": "Energizante Capilar · Restauración extrema de la fibra. El Energizante Capilar de Click Hair es una mascarilla capilar estimulante con proteínas y aminoácidos que potencia la regeneración celular y la reconstrucción profunda de la hebra."
   },
   {
     "id": "SUB_1371abc3bfc04328926f62f46f63684b",
@@ -9062,7 +9062,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://cocopinkstore.com/cdn/shop/files/Exfoliante-corporal-Click-Hair1.jpg?v=1757115910&width=1000",
-    "description": "Retira células muertas y suaviza la textura de la piel para un aspecto renovado."
+    "description": "Exfoliante volcanica de CLICK HAIR: retira células muertas y suaviza la textura de la piel para un aspecto renovado. Tratamiento capilar de Click Hair formulado para nutrir, proteger y mejorar la manejabilidad del cabello."
   },
   {
     "id": "SUB_41b9e77d655346d1a5629f9f90bd3f6f",
@@ -9074,7 +9074,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0274/7619/7428/files/CLICK-HAIR-TERMOPROTECTOR-DE-LECHE-Y-MIEL-Click-hair.png?v=1793431043",
-    "description": "Protege el cabello del calor de planchas y secadores manteniéndolo suave y brillante con extracto de miel nutritivo y suavizante."
+    "description": "El envase cilíndrico translúcido del Termoprotector Bifásico Leche y Miel de Click Hair permite visualizar sus dos fases, facilitando la mezcla adecuada antes de su uso."
   },
   {
     "id": "SUB_28f2e6e7a52f4bfa887869cb6e54ea4e",
@@ -9086,7 +9086,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://tiendasmartina.com/cdn/shop/files/TonicocapilaranticaidaPelinexPEQUENO60MLClick_3.png?v=1786745950&width=1000",
-    "description": "Refresca, equilibra el pH y prepara la piel antes de la hidratación o el maquillaje."
+    "description": "Fortalece tu cabello desde la raíz con el Tónico Capilar de Ají Click Hair , una fórmula diseñada para ayudar a estimular el cuero cabelludo y fortalecer los folículos capilares."
   },
   {
     "id": "SUB_5852b356c9b24942b9542279ad91715e",
@@ -9098,7 +9098,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0672/4222/9973/files/Fotos_web-06_1.jpg?v=1772555374",
-    "description": "Fragancia refrescante de uso diario que deja un aroma delicioso y ligero en la piel."
+    "description": "Perfume Capilar y Corporal de Lujo X Dani Duke · Extracto de lujo."
   },
   {
     "id": "SUB_5bb933b668924ac7b1eec9b3e9b04137",
@@ -9110,7 +9110,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/COLECCION-1-AGOSTO-20_c75439af-cea5-4a5d-81a9-c413e74f7ddd.png?v=1788329982",
-    "description": "Cuidado personal formulado para nutrir, suavizar y consentir tu piel o cabello con extracto de miel nutritivo y suavizante."
+    "description": "Tratamiento capilar nutritivo formulado con miel de abejas, aceite de macadamia y aceite de argán, ingredientes que ayudan a hidratar, nutrir y suavizar el cabello, aportando brillo y una apariencia más saludable ."
   },
   {
     "id": "SUB_7ff59c5de3a343f69d5bc41cdaf2e10a",
@@ -9122,7 +9122,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/PerfumeparaelcabelloClickHair_4.png?v=1788363779",
-    "description": "Fragancia refrescante de uso diario que deja un aroma delicioso y ligero en la piel."
+    "description": "Perfume para el cabello de alta duración, aroma a postre irresistible. Contiene glitter que deja un acabado luminoso en el cabello y la piel, por lo que también puedes usarlo como body mist para completar tu rutina con un aroma delicioso hasta por 48 h."
   },
   {
     "id": "SUB_b6b85c1ec1854fd6b40000ff5f4db59e",
@@ -9134,7 +9134,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0803/1351/6262/files/jabon-cremoso-click-hair_2048.jpg?v=1794263746",
-    "description": "Limpia profundamente los poros retirando exceso de grasa e impurezas diarias."
+    "description": "El Jabón Cremoso de Rosa y Lichis de Click Hair limpia suavemente sin resecar la piel."
   },
   {
     "id": "SUB_924118ea19de4e039dd2935c1808ce00",
@@ -9146,7 +9146,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://surticosmeticos.com/cdn/shop/files/057630.jpg?v=1778011156&width=1000",
-    "description": "Fragancia refrescante de uso diario que deja un aroma delicioso y ligero en la piel con extracto de miel nutritivo y suavizante."
+    "description": "El perfume capilar de miel Click Hair, con alta concentración, ofrece un aroma irresistible de miel complementado con sutiles notas de caramelo, ámbar y vainilla, garantizando una fijación excepcional."
   },
   {
     "id": "SUB_ef7300462c024b40b64a42c727d4835a",
@@ -9158,7 +9158,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/PerfumeparaelcabelloClickHair_4.png?v=1788363779",
-    "description": "Fragancia refrescante de uso diario que deja un aroma delicioso y ligero en la piel."
+    "description": "Perfume para el cabello de alta duración, aroma a postre irresistible. Contiene glitter que deja un acabado luminoso en el cabello y la piel, por lo que también puedes usarlo como body mist para completar tu rutina con un aroma delicioso hasta por 48 h."
   },
   {
     "id": "SUB_94eb79c1fb9947669844d05c863daec4",
@@ -9170,7 +9170,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://clickhair.com.co/cdn/shop/files/Sin_titulo-1_Mesa_de_trabajo_1_1.jpg?v=1766158042&width=1000",
-    "description": "Fragancia refrescante de uso diario que deja un aroma delicioso y ligero en la piel con extracto de miel nutritivo y suavizante."
+    "description": "Shampoo de Miel Brillo Intenso · Limpieza suave. El Shampoo de Miel Brillo Intenso de Click Hair ofrece limpieza suave y brillo intenso ."
   },
   {
     "id": "SUB_36bd2830c666403a93a05f13d48675dc",
@@ -9182,7 +9182,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": true,
     "imageUrl": "https://cavallodimare.com/cdn/shop/files/17_106e628c-4b9d-4c06-a7fb-1701bd8d2452.jpg?v=1774735841&width=1000",
-    "description": "Fragancia refrescante de uso diario que deja un aroma delicioso y ligero en la piel."
+    "description": "Perfume x3 citricos de CLICK HAIR: fragancia refrescante de uso diario que deja un aroma delicioso y ligero en la piel. Tratamiento capilar de Click Hair formulado para nutrir, proteger y mejorar la manejabilidad del cabello."
   },
   {
     "id": "SUB_cc6c41d2bcfb47e7a549ccc556c8bf4f",
@@ -9194,7 +9194,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://clickhair.com.co/cdn/shop/files/WhatsApp_Image_2025-02-11_at_08.22.58_2.jpg?v=1754151062&width=1000",
-    "description": "Aporta hidratación y cuidado intensivo para dejar la piel fresca y luminosa con extracto de miel nutritivo y suavizante."
+    "description": "Mascarilla de Miel Brillo Intenso · Reparación capilar profunda. La Mascarilla de Miel Brillo Intenso de Click Hair es un tratamiento intensivo para devolver el brillo, la suavidad y la hidratación al cabello seco, opaco o tratado químicamente."
   },
   {
     "id": "SUB_f2dabdfed002485f827b68604b82bbe3",
@@ -9206,7 +9206,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTthIdctbj8F7yeGnZ8D3khLAVXDUYMz_rjdau6rrq1cDUb7pdB",
-    "description": "Cuidado personal formulado para nutrir, suavizar y consentir tu piel o cabello."
+    "description": "Mantequilla de VICTORIA SECRET: cuidado personal formulado para nutrir, suavizar y consentir tu piel o cabello."
   },
   {
     "id": "SUB_bca67a7b77a444e78d7e470fcef37cec",
@@ -9218,7 +9218,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://cuidadocapilar.co/wp-content/uploads/2025/03/AC-Aguacate-Ritual-100.jpg",
-    "description": "Nutre, suaviza y facilita el desenredado del cabello reduciendo el frizz."
+    "description": "Tratamiento Intensivo Plex De Aguacate. Tratamiento de aguacate, banano y argán 3 en 1, se puede usar como pre-shampoo, tratamiento y acondicionador. Cuida y mejora la apariencia del cabello."
   },
   {
     "id": "SUB_814d8f44397e4bb08a1ea4d997150329",
@@ -9230,7 +9230,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_726075-MLA110945643768_052026-O.webp",
-    "description": "Limpia suavemente el cuero cabelludo dejando el cabello fresco, suelto y brillante."
+    "description": "Shampoo de Jalea Real que limpia el cabello sin resecar mientras ayuda a nutrirlo, fortalecerlo y devolverle el brillo y la suavidad. Ideal para cabellos secos, maltratados, opacos o con frizz, ya que ayuda a que se vean más suaves, manejables y con vida."
   },
   {
     "id": "SUB_ca329ba727ec46dbb74db8d71a96e5c3",
@@ -9242,7 +9242,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/IMG_4047_JPG.jpg?v=1778605846",
-    "description": "Nutre, suaviza y facilita el desenredado del cabello reduciendo el frizz."
+    "description": "Tratamiento capilar con Jalea Real y Miel que ayuda a nutrir profundamente el cabello mientras aporta brillo, suavidad e hidratación."
   },
   {
     "id": "SUB_62b0377a9db74a158a0485b2b2ef75a7",
@@ -9254,7 +9254,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_978740-MCO90071438094_082025-O.webp",
-    "description": "Fragancia refrescante de uso diario que deja un aroma delicioso y ligero en la piel."
+    "description": "Perfume capilar de RITUAL BOTÁNICO: fragancia refrescante de uso diario que deja un aroma delicioso y ligero en la piel. Elaborado por Ritual Botánico con extractos de origen botánico enfocados en el cuidado y vitalidad capilar."
   },
   {
     "id": "SUB_170c2fd4c7c94211ab79d220064dbffb",
@@ -9266,7 +9266,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Duo-mini-perfumes-Ritual-Botanico.jpg?v=1761826969",
-    "description": "Fragancia refrescante de uso diario que deja un aroma delicioso y ligero en la piel."
+    "description": "Es un ritual capilar 3 en 1 que combina perfume, protección térmica y desenredo en un práctico formato mini ."
   },
   {
     "id": "SUB_693b129ed1d84598a011e3722d915522",
@@ -9278,7 +9278,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://glowhousebeauty.com/cdn/shop/files/Mantequilla_Perfumada_Corporal.jpg?v=1743998172",
-    "description": "Accesorio práctico diseñado para facilitar tu rutina diaria de belleza y maquillaje."
+    "description": "Mantequilla de RITUAL BOTÁNICO: accesorio práctico diseñado para facilitar tu rutina diaria de belleza y maquillaje. Elaborado por Ritual Botánico con extractos de origen botánico enfocados en el cuidado y vitalidad capilar."
   },
   {
     "id": "SUB_a4ecf5de0c0b4571a2168e665079a9ab",
@@ -9290,7 +9290,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://resources.cdn-kaspi.kz/img/m/p/p2b/pbc/87015791.jpeg?format=gallery-medium",
-    "description": "Pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada."
+    "description": "Pestañas punto de DIY EYELASH: pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada."
   },
   {
     "id": "SUB_d459798bcbc7425f8b6a3e52428c5e51",
@@ -9302,7 +9302,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://exitocol.vtexassets.com/arquivos/ids/29568564/serum-acido-hialuronico-bioaqua-yellow-gold-100ml.jpg?v=638900255828270000",
-    "description": "Sérum facial concentrado de rápida absorción para hidratar y revitalizar la piel con partículas iluminadoras de efecto radiante."
+    "description": "Serum 24k de BIOAQUA: sérum facial concentrado de rápida absorción para hidratar y revitalizar la piel con partículas iluminadoras de efecto radiante. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_7bd35851a21740f7b00f570a278dffa6",
@@ -9314,7 +9314,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIow33vXCYeVBsHGB8x4t5MehIDKALuJ_wI0CjIz5PAjT0bttO",
-    "description": "Protege la piel frente a la radiación solar diaria con textura ligera de rápida absorción."
+    "description": "Protector solar para hombre de SADOER: protege la piel frente a la radiación solar diaria con textura ligera de rápida absorción. Cuidado facial y corporal de Sadoer pensado para aportar hidratación ligera y frescura cotidiana."
   },
   {
     "id": "SUB_4d1143e48ac6450aad4a5616808f4168",
@@ -9326,7 +9326,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/MOC2413.jpg?v=1786171186&width=1000",
-    "description": "Labial cremoso de color vibrante que mantiene los labios suaves e hidratados."
+    "description": "Labial en barra de MOCMALLURE: labial cremoso de color vibrante que mantiene los labios suaves e hidratados. Diseño contemporáneo de Mocmallure pensado para ofrecer textura sedosa y buena fijación durante el día."
   },
   {
     "id": "SUB_d77c0754c06e4edf80cdebc128bd9203",
@@ -9338,7 +9338,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/20260323181926_5041_12.jpg?v=1789303367",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Paletas de sombras de ojos en forma de corazón de KEVIN & COCO: paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche. Estilo creativo de Kevin & Coco que combina diseños llamativos con fórmulas prácticas para looks versátiles."
   },
   {
     "id": "SUB_9dc2ba6a50c34f259fd26bc9165010a0",
@@ -9350,7 +9350,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYInNFOEcuvLtK3NIWbihIXb6cRD-ZlbEpcthHcxqufOwq2b2_",
-    "description": "Sella el maquillaje y controla el brillo para un acabado suave y parejo."
+    "description": "Polvo facial loose powder de MOCMALLURE: sella el maquillaje y controla el brillo para un acabado suave y parejo. Diseño contemporáneo de Mocmallure pensado para ofrecer textura sedosa y buena fijación durante el día."
   },
   {
     "id": "SUB_488055c11ca749e3bd0767b30e658e9a",
@@ -9362,7 +9362,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQhcvuvLQt_ruXqRVAsLogO1lotmYf_cwuUDbsvdklBr8dLZZS",
-    "description": "Brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
+    "description": "Lip gloss de POLA AYLIN: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
   },
   {
     "id": "SUB_bff9a6ea9dd84f9ca33b0619f3b301c0",
@@ -9374,7 +9374,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/40.jpg?v=1784732808&width=1000",
-    "description": "Realza y cuida tus labios con textura cómoda y acabado favorecedor."
+    "description": "Brillos labiales hidratantes con llavero de LUCKY MODEL: realza y cuida tus labios con textura cómoda y acabado favorecedor."
   },
   {
     "id": "SUB_ec01d1c06cc942e398750932cbe754fc",
@@ -9386,7 +9386,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXoDK-3Mg1W3BbGdibpA8pKu8s-lS1WvimIubiW1UZSJTeksYD",
-    "description": "Retira eficazmente el maquillaje e impurezas respetando la suavidad de la piel con toque frutal a cereza."
+    "description": "Desmaquillante de cereza de KARITE: retira eficazmente el maquillaje e impurezas respetando la suavidad de la piel con toque frutal a cereza. Opción práctica de Karité pensada para aportar buena cobertura y color duradero en tu maquillaje cotidiano."
   },
   {
     "id": "SUB_6a91b551f1034ff89d6b04dd2cc43c26",
@@ -9398,7 +9398,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbIBZEfBHUNhS3y1dJNuIlHJc-B6F9R9fAHHFu-Vs2ARFhQa6Y",
-    "description": "Cuidado facial práctico para mantener tu piel limpia, hidratada y saludable."
+    "description": "Caja de mascarillas puntos negros x10 de BIOAQUA: cuidado facial práctico para mantener tu piel limpia, hidratada y saludable. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_a8687aab67104170ac579ebf9ac4ea5e",
@@ -9410,7 +9410,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/image07018.jpg?v=1776470846&width=1000",
-    "description": "Pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada."
+    "description": "Este paquete de cinco pares de pestañas postizas de SWEET BEAUTY: pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada."
   },
   {
     "id": "SUB_793c1247bcae42ff976c1dc0c309a0c1",
@@ -9422,7 +9422,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPIyHYw7wVBF8L8sazMawO4wFRx4Cw50pxMqcgSd0YaKif5m7Q",
-    "description": "Alarga, da volumen y define las pestañas realzando la mirada sin dejar grumos."
+    "description": "Set de rímel y delineador de ojos de KEVIN & COCO: alarga, da volumen y define las pestañas realzando la mirada sin dejar grumos. Estilo creativo de Kevin & Coco que combina diseños llamativos con fórmulas prácticas para looks versátiles."
   },
   {
     "id": "SUB_d8cd149e6c084a689f22e0acfde4db1a",
@@ -9434,7 +9434,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/Expositorlavandadeiluminadores.png?v=1796657505",
-    "description": "Iluminador cremoso que aporta un brillo jugoso y natural en pómulos y puntos altos del rostro."
+    "description": "Iluminador líquido de BILLION BEAUTY: iluminador cremoso que aporta un brillo jugoso y natural en pómulos y puntos altos del rostro."
   },
   {
     "id": "SUB_07c4f88a8e2e4f3fb9ce695c21eae823",
@@ -9446,7 +9446,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_848380-MCO93984585789_102025-O.webp",
-    "description": "Delineador de color intenso o destellos para crear looks creativos y trazos definidos."
+    "description": "Delineadores de colores; neón, pastel y escarchados de JBL: delineador de color intenso o destellos para crear looks creativos y trazos definidos."
   },
   {
     "id": "SUB_cfc62652f3bb4025b7057ffbb678ddea",
@@ -9458,7 +9458,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://acdn-us.mitiendanube.com/stores/002/194/374/products/img_6966-b2c003571c31efabab17890630945543-640-0.webp",
-    "description": "Accesorio cómodo para sujetar el cabello durante tu rutina de skincare y maquillaje."
+    "description": "Cauchos para el cabello: accesorio cómodo para sujetar el cabello durante tu rutina de skincare y maquillaje."
   },
   {
     "id": "SUB_b3f7689eaa884bceb646e6e221915009",
@@ -9470,7 +9470,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": true,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRizvO137lN9Wgecn_t51Gvg4BIGvrKiHz8Inm51GKr6RYG5RQ47MT1rmU&s=10",
-    "description": "Pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada."
+    "description": "Pinza de pestañas de JBL: pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada."
   },
   {
     "id": "SUB_d4ad10e0fe95461cb5ca43c8270412f9",
@@ -9482,7 +9482,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_764053-CBT107829252050_032026-O.webp",
-    "description": "Accesorio práctico diseñado para facilitar tu rutina diaria de belleza y maquillaje."
+    "description": "Mini brochita doble para cejas xunidad: accesorio práctico diseñado para facilitar tu rutina diaria de belleza y maquillaje."
   },
   {
     "id": "SUB_7888296a9dab4c6eaf1c532cddee516a",
@@ -9494,7 +9494,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTb71IrOPiE7PoOo3yoFfFZ7f1dsBUu00pfpyPyq2LFRm1GidfU",
-    "description": "Brocha precisa de cerdas suaves ideal para difuminar sombras y definir detalles."
+    "description": "Brocha xunidad de cejas: brocha precisa de cerdas suaves ideal para difuminar sombras y definir detalles."
   },
   {
     "id": "SUB_94a8c73aa4664caba8ecf1ce6ded3ba4",
@@ -9506,7 +9506,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://avatars.mds.yandex.net/get-mpic/14658982/2a0000019bda8fd08dc057036964f2d9f073/orig",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Mini brochas para sombras: paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
   },
   {
     "id": "SUB_78f07b3675b34b278c264bad54802963",
@@ -9518,7 +9518,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://domun.co/default/image-tool-lambda?new-width=500&new-height=500&new-quality=50&url-image=https%3A%2F%2Fassets.domun.co%2Fprod%2Fcatalogue%2Fb22442511705ae14af8503460f5855a5a8c0647e%2F080c1e7f-f1d6-48b3-9e5b-833560ba4791.jpg",
-    "description": "Pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada."
+    "description": "Tablón de pestañas de JBL: pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada."
   },
   {
     "id": "SUB_a07a69f2fc77430baf90242845b6af47",
@@ -9530,7 +9530,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRv3gWM90K0e1dDsStgAWMk0mNx5G6pQc6E-DrPQSvLuNjuX17M",
-    "description": "Accesorio de precisión para dar forma y limpiar el diseño de las cejas con facilidad."
+    "description": "Pinza para cabello de JBL: accesorio de precisión para dar forma y limpiar el diseño de las cejas con facilidad."
   },
   {
     "id": "SUB_2e400b003ac5499b9b9289e03dc32e4b",
@@ -9542,7 +9542,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRx02-ZuQNRq1og-9hbnHkUBzcmLiNmS6NjgRvgoGjWzS1Kwy_F",
-    "description": "Lápiz delineador cremoso de color intenso para resaltar la mirada con trazo suave."
+    "description": "Lápiz de ojos de JBL: lápiz delineador cremoso de color intenso para resaltar la mirada con trazo suave."
   },
   {
     "id": "SUB_2c9fe676bdba49c7aa59fcba99dd5b43",
@@ -9554,7 +9554,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_846573-MCO77199324324_072024-O.webp",
-    "description": "Herramienta ergonómica que curva las pestañas suavemente para abrir y realzar la mirada."
+    "description": "Repuesto de encrespador de JBL: herramienta ergonómica que curva las pestañas suavemente para abrir y realzar la mirada."
   },
   {
     "id": "SUB_ac23d73d76da4258a7c403756b64549d",
@@ -9566,7 +9566,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGiEP6seKwSqiiqfoylS2XTBkyo3fy3xXnqHiMz8tNk2x7fpqh",
-    "description": "Producto diseñado para definir, realzar y destacar la belleza de tu mirada."
+    "description": "Torre de pigmentos x6 de JBL: producto diseñado para definir, realzar y destacar la belleza de tu mirada."
   },
   {
     "id": "SUB_39ef00b0b142491996a94ca27cc99cce",
@@ -9578,7 +9578,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://static.wixstatic.com/media/27b655_5ec5ac60ea0c4296a0f65e05eacfeb3a~mv2.jpg/v1/fill/w_980,h_980,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/27b655_5ec5ac60ea0c4296a0f65e05eacfeb3a~mv2.jpg",
-    "description": "Pestañina de color vibrante que alarga y da un toque creativo a tu mirada."
+    "description": "Pestañinas de colores de JBL: pestañina de color vibrante que alarga y da un toque creativo a tu mirada."
   },
   {
     "id": "SUB_e98a1146f32c4bbea0cc3583ad561782",
@@ -9590,7 +9590,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_741503-MCO78874309068_092024-P.webp",
-    "description": "Producto facial pensado para perfeccionar, unificar y realzar tu maquillaje diario."
+    "description": "Latex de JBL: producto facial pensado para perfeccionar, unificar y realzar tu maquillaje diario."
   },
   {
     "id": "SUB_347c71ff76da42e68f31524cb1cffadf",
@@ -9602,7 +9602,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://static.wixstatic.com/media/27b655_9e7baa1e6b7444ada4f4e801278e7f40~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
-    "description": "Pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada."
+    "description": "Pestañas pelo a pelo efecto ruso de JBL: pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada."
   },
   {
     "id": "SUB_fe2ba1fcbb384260969a39343a48a2d0",
@@ -9614,7 +9614,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7YX4JLcAOVKvk7zN32mzeOv0rKw5aA8aHaHCn3XontlX8Ybet",
-    "description": "Práctico accesorio para guardar, proteger y organizar tus productos de maquillaje."
+    "description": "Maleta con luz de COSMETIC CLUB: práctico accesorio para guardar, proteger y organizar tus productos de maquillaje."
   },
   {
     "id": "SUB_bb41a077e727422e871376aeb5c15ad2",
@@ -9626,7 +9626,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://bioaqua.com.co/wp-content/uploads/2024/05/Kit-rejuvenecimiento-arroz-blanco-Photoroom.webp",
-    "description": "Cuidado facial práctico para mantener tu piel limpia, hidratada y saludable con extracto de arroz para suavizar e iluminar el rostro."
+    "description": "Contiene vitaminas y minerales que ayudan a hidratar y retener la humedad en la piel. Antioxidante, ayuda a proteger la piel de los daños causados por los radicales libres."
   },
   {
     "id": "SUB_d6008310534046a892cf231c927599b1",
@@ -9638,7 +9638,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://bioaqua.com.co/wp-content/uploads/2024/07/Kit-centella-asiatica-2.webp",
-    "description": "Cuidado facial práctico para mantener tu piel limpia, hidratada y saludable con centella asiática de acción calmante y reparadora."
+    "description": "Con extracto de centella asiática, que tiene propiedades antiinflamatorias, antioxidantes y cicatrizantes. Ayuda a calmar, reparar e hidratar la piel."
   },
   {
     "id": "SUB_ca661592cdf0464d9e1eb73adb8d7700",
@@ -9677,7 +9677,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/1C46E8D5-DDC0-4B79-ACDC-20EC36F3958D.heic?v=1702840200"
       }
     ],
-    "description": "Brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
+    "description": "Brillo labial con efecto frío que proporciona una sensación de frescura inmediata al aplicarlo. Su fórmula hidratante y nutritiva ayuda a mantener los labios suaves y cómodos, mientras aporta brillo extremo sin sensación pegajosa."
   },
   {
     "id": "SUB_0ca66177f19f433fbe38bd9dc5d38976",
@@ -9689,7 +9689,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/1_424dcf64-8a5a-4bba-9f95-0d93a4167c0c.jpg?v=1781823356",
-    "description": "Prepara y alisa la piel del rostro para lograr un maquillaje más uniforme y duradero."
+    "description": "Por qué te encantará . Refresca e hidrata la piel. Fija el maquillaje para una mayor duración. Funciona bien con todo tipo de pieles. Contiene infusiones botánicas que cuidan tu piel ."
   },
   {
     "id": "SUB_2b52281af32440f1b3ad0d12dc5e5c90",
@@ -9701,7 +9701,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://maquillajeimportadocolombia.com/wp-content/uploads/2023/02/L.A.COLORS_CAD469_GELLIPANDEYELINERDISPLAY180UNITS.9_1024x1024.webp",
-    "description": "Lápiz delineador cremoso de color intenso para resaltar la mirada con trazo suave."
+    "description": "Lápiz enchanted de LA.COLORS: lápiz delineador cremoso de color intenso para resaltar la mirada con trazo suave. Fórmula de L.A. Colors reconocida por su intensidad de color, buena duración y acabado uniforme."
   },
   {
     "id": "SUB_e087ff4e671a4edebfa6803837862274",
@@ -9713,7 +9713,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/pngnuevoslanzamientos2000x2000-29.png?v=1782256624",
-    "description": "Bálsamo que derrite el maquillaje y protector solar dejando la piel suave."
+    "description": "Por qué te encantará: . Hidratante y nutritivo. Derrite tu maquillaje . Suavizante e hidratante . Extracto de manteca de karité. Aceite de semilla de jojoba."
   },
   {
     "id": "SUB_82ef5d34d71e4979b415d5771603852b",
@@ -9725,7 +9725,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_748249-CBT110660222088_052026-O.webp",
-    "description": "Labial de color favorecedor y textura confortable para el uso diario."
+    "description": "Labial bonbon de LA.COLORS: labial de color favorecedor y textura confortable para el uso diario. Fórmula de L.A. Colors reconocida por su intensidad de color, buena duración y acabado uniforme."
   },
   {
     "id": "SUB_6487e55002234ec893b3a8a0896762d4",
@@ -9737,7 +9737,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/CBEL940_2.jpg?v=1773336443",
-    "description": "Adhesivo de fijación segura y secado rápido para aplicar pestañas postizas cómodamente."
+    "description": "Pega para pestañas postizas disponible en secado negro y secado transparente, diseñado para una fijación segura y de secado rápido."
   },
   {
     "id": "SUB_88fadc9405a2458f97b7c66593569baa",
@@ -9749,7 +9749,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/CSS339.jpg?v=1773160767",
-    "description": "Sella y refresca el maquillaje para que se mantenga intacto por más horas."
+    "description": "Fijador hidratante diseñado para sellar tu look y prolongar la duración del maquillaje, mientras aporta hidratación y frescura a la piel. Su fórmula ayuda a retener la humedad, dejando un brillo natural saludable sin sensación pegajosa."
   },
   {
     "id": "SUB_6a49168f7dee45cfa5d26356ae6660ed",
@@ -9833,7 +9833,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/CLM364.jpg?v=1773158578"
       }
     ],
-    "description": "Base de cobertura modulable con acabado mate natural que ayuda a controlar el brillo."
+    "description": "Base de maquillaje que ofrece alta cobertura para unificar el tono de la piel y cubrir imperfecciones. Su acabado mate ayuda a controlar el brillo, proporcionando un aspecto suave y natural durante todo el día."
   },
   {
     "id": "SUB_e8cdfb3753094e3f95d6ca0e5f9112e5",
@@ -9845,7 +9845,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://pandoramaquillaje.com/wp-content/uploads/2026/06/LAPIZ-CEJAS-LA-COLOR.jpg",
-    "description": "Lápiz delineador cremoso de color intenso para resaltar la mirada con trazo suave."
+    "description": "Lápiz dark brown de LA.COLORS: lápiz delineador cremoso de color intenso para resaltar la mirada con trazo suave. Fórmula de L.A. Colors reconocida por su intensidad de color, buena duración y acabado uniforme."
   },
   {
     "id": "SUB_88a77dd1027741569696d37d2ad6bbd5",
@@ -9857,7 +9857,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/PaletaDiosaBQ_fondogrisclasico-11.png?v=1796406796",
-    "description": "Delineador de trazo fluido y pigmentación intensa para definir la mirada con precisión."
+    "description": "Delineador blanco de LA.COLORS: delineador de trazo fluido y pigmentación intensa para definir la mirada con precisión. Fórmula de L.A. Colors reconocida por su intensidad de color, buena duración y acabado uniforme."
   },
   {
     "id": "SUB_edc1e4b3058c42ada01bcdc33ccf5501",
@@ -9881,7 +9881,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/CBBP782_2.jpg?v=1773261686"
       }
     ],
-    "description": "Rellena, define y da forma natural a las cejas con excelente fijación y pigmentación."
+    "description": "Pomada de alta pigmentación con textura cremosa que ofrece un acabado mate impecable. Su fórmula resistente al agua asegura que no se transfiera y proporciona larga duración durante todo el día."
   },
   {
     "id": "SUB_9b7b74294abc459f957de88a557a16f1",
@@ -9910,7 +9910,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/CBLP470N_pkg_front.png?v=1782339690"
       }
     ],
-    "description": "Producto facial pensado para perfeccionar, unificar y realzar tu maquillaje diario."
+    "description": "Por qué te encantará: . Fija y prolonga la duración del maquillaje . Controla el brillo y aporta un acabado mate natural . Difumina visualmente poros y líneas de expresión ."
   },
   {
     "id": "SUB_1c37888b8e0f4f7b9e6b561e548b56dc",
@@ -9922,7 +9922,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_741134-CBT114915356683_072026-O.webp",
-    "description": "Mini refrigerador cosmético ideal para conservar frescos tus sérums, mascarillas y cremas faciales."
+    "description": "Nevera para skincare de VETEX: mini refrigerador cosmético ideal para conservar frescos tus sérums, mascarillas y cremas faciales."
   },
   {
     "id": "SUB_52c36336a3b746c39c3bff2b5f0ff2ba",
@@ -9934,7 +9934,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://maquillajepormayorvalmar.com/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-08-at-5.53.59-PM-1.jpeg",
-    "description": "Hidrata profundamente la piel del cuerpo dejándola suave y perfumada."
+    "description": "Luce una piel radiante e irresistiblemente suave con nuestro Aceite Corporal Candy Bum . Su fórmula nutre tu piel mientras deja un hermoso brillo luminoso gracias a sus delicados destellos, realzando tu belleza natural."
   },
   {
     "id": "SUB_a9f10fe5eb1140df902840d62baef1d7",
@@ -9946,7 +9946,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0630/7833/4537/files/PRETTY_BLUSH.png?v=1791924962",
-    "description": "Rubor de alta pigmentación y fácil difuminado que aporta frescura y color a tus mejillas."
+    "description": "Descubre la combinación perfecta para un look súper completo y lindo con el Rubor X3 Pretty Blush de Purpure , una paleta con tres texturas de rubor diseñada para darle vida, color y dimensión a tu rostro en un solo producto."
   },
   {
     "id": "SUB_5e8376262d7e44f7a707bbbf7fe326bd",
@@ -9958,7 +9958,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://purpuremakeup.com/cdn/shop/files/CRUSHKIT_2.webp?v=1791645049&width=1000",
-    "description": "Brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
+    "description": "Kit x3 lip gloss, lápiz de labios e iluminador de CRUSH KIT: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
   },
   {
     "id": "SUB_7b369aba3cd148108fb3ca14b5da880d",
@@ -9970,7 +9970,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/NUEVA-COLECCION-2026-06-15T160832.359.png?v=1788329264",
-    "description": "Hidrata y cuida la zona delicada del contorno de ojos ayudando a lucir una mirada descansada."
+    "description": "Devuélvele la frescura y luminosidad a tu mirada con el Serum Contorno de Ojos Ácido Hialurónico Bioaqua , formulado especialmente para hidratar, reafirmar y reducir los signos de fatiga en la delicada zona del contorno de ojos."
   },
   {
     "id": "SUB_eb8276b807894964a5877b547c94967e",
@@ -9982,7 +9982,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://bioaqua.com.co/wp-content/uploads/2025/03/Contorno-ojos-hidratacion-intensiva-ha-bioaqua-1.png",
-    "description": "Hidrata y cuida la zona delicada del contorno de ojos ayudando a lucir una mirada descansada con ácido hialurónico para una hidratación profunda."
+    "description": "Devuelve el volumen perdido en la zona, eliminando los surcos de las ojeras. Por esta razón el ácido hialurónico también ayuda a corregir otras líneas de expresión en el rostro."
   },
   {
     "id": "SUB_4ef2fe59bc5a4a5685351be20dffc71a",
@@ -9994,7 +9994,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_730193-CBT83569336886_042025-O.webp",
-    "description": "Hidrata y protege la piel del rostro con textura ligera de uso diario."
+    "description": "Crema de perilla de BIOAQUA: hidrata y protege la piel del rostro con textura ligera de uso diario. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_572de9a52fc046e0a6f7acd8c65b0598",
@@ -10006,7 +10006,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_610805-MCO89067660609_072025-O.webp",
-    "description": "Limpia suavemente el rostro eliminando suciedad y exceso de sebo con niacinamida para mejorar textura y luminosidad."
+    "description": "Limpiador niacinamida de BIOAQUA: limpia suavemente el rostro eliminando suciedad y exceso de sebo con niacinamida para mejorar textura y luminosidad. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_9de41921f03b42dfbb65e5c73ade16fe",
@@ -10018,7 +10018,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_888176-MLA108262480747_032026-O.webp",
-    "description": "Limpia suavemente el rostro eliminando suciedad y exceso de sebo con aloe vera refrescante y calmante."
+    "description": "Limpiador de aloe vera de BIOAQUA: limpia suavemente el rostro eliminando suciedad y exceso de sebo con aloe vera refrescante y calmante. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_7ba130fa8db245efa6dfd4515684942e",
@@ -10030,7 +10030,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/IMG_5609_JPG_c4f70023-5239-4928-9eeb-ea3541b6541f.webp?v=1787592800",
-    "description": "Limpia suavemente el rostro eliminando suciedad y exceso de sebo."
+    "description": "Nueva presentación y formula renovada. Descripción del producto . Masterly Brush Disinfectant es un limpiador líquido formulado para higienizar brochas de maquillaje en un solo paso."
   },
   {
     "id": "SUB_92b5b999a34c4e8494394aa21161643e",
@@ -10042,7 +10042,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://cosmeticosraquel.co/wp-content/uploads/2020/08/Aceite-Botanico-4-Oleos.jpg",
-    "description": "Accesorio práctico diseñado para facilitar tu rutina diaria de belleza y maquillaje."
+    "description": "Aceite corporal de origen natural que combina jojoba, uva, almendra y aceite esencial de. limonaria, aportando vitaminas, antioxidantes y nutrientes esenciales para el cuidado de la."
   },
   {
     "id": "SUB_7576aff0ed954099a7640a8e885e8b39",
@@ -10054,7 +10054,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://m.media-amazon.com/images/I/51VSA6Kv7dL.jpg",
-    "description": "Protege la piel frente a la radiación solar diaria con textura ligera de rápida absorción con aloe vera refrescante y calmante."
+    "description": "Bloqueador solar de aloe vera de BIOAQUA: protege la piel frente a la radiación solar diaria con textura ligera de rápida absorción con aloe vera refrescante y calmante. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_5bba9c8f3b864f4da346850976c05acd",
@@ -10066,7 +10066,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://keepbeautymakeup.com/wp-content/uploads/2026/10/GEL-ALOE-VERA-BIOAQUA.png",
-    "description": "Protege la piel frente a la radiación solar diaria con textura ligera de rápida absorción con aloe vera refrescante y calmante."
+    "description": "Bloqueador aloe vera de BIOAQUA: protege la piel frente a la radiación solar diaria con textura ligera de rápida absorción con aloe vera refrescante y calmante. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_69206b12cf934300aa0de108d95b9ada",
@@ -10078,7 +10078,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_886325-CBT110853266128_052026-O.webp",
-    "description": "Protege la piel frente a la radiación solar diaria con textura ligera de rápida absorción."
+    "description": "Bloqueador de SADOER: protege la piel frente a la radiación solar diaria con textura ligera de rápida absorción. Cuidado facial y corporal de Sadoer pensado para aportar hidratación ligera y frescura cotidiana."
   },
   {
     "id": "SUB_e547d30ce5b74aa2b8f652619560fc97",
@@ -10090,7 +10090,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": true,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSkRQePx4DW-4x9MgNeSIstO8V7BjeH4UY9Cm5gnqbhw5bfIPsv",
-    "description": "Protege la piel frente a la radiación solar diaria con textura ligera de rápida absorción con extracto de arroz para suavizar e iluminar el rostro."
+    "description": "Bloqueador de arroz de BIOAQUA: protege la piel frente a la radiación solar diaria con textura ligera de rápida absorción con extracto de arroz para suavizar e iluminar el rostro. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_b9244faaf6aa4f0fa031d4edc2c36817",
@@ -10102,7 +10102,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/ProtectorSolarDreamOnCosmetics_3.png?v=1788799169",
-    "description": "Protege la piel frente a la radiación solar diaria con textura ligera de rápida absorción."
+    "description": "El Protector Solar Dream On Cosmetics es ideal para complementar la protección diaria de la piel frente a la exposición solar. Cuenta con SPF 50+ y PA+++++ , además de una textura fluida y toque seco que facilita su aplicación y deja una sensación cómoda."
   },
   {
     "id": "SUB_88420f138447432b8e691ba4dd85d4a9",
@@ -10114,7 +10114,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://mayorista.dumashe.com/wp-content/uploads/2026/02/PROTECTOR-SOLAR-DE-VITAMINA-C-SPF-50-50GR-BY-BIOAQUA-REF.-BQY81681-2-Copiar.jpg",
-    "description": "Protege la piel frente a la radiación solar diaria con textura ligera de rápida absorción enriquecido con vitamina C para aportar luminosidad."
+    "description": "Bloqueador vitamina c de BIOAQUA: protege la piel frente a la radiación solar diaria con textura ligera de rápida absorción enriquecido con vitamina C para aportar luminosidad. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_04261fb0b8914c029e658f1a4fbe4f79",
@@ -10126,7 +10126,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://exitocol.vtexassets.com/arquivos/ids/33479114/protector-solar-centella-asiatica-piel-grasa.jpg?v=639149743045170000",
-    "description": "Protege la piel frente a la radiación solar diaria con textura ligera de rápida absorción con centella asiática de acción calmante y reparadora."
+    "description": "Ofrece protección solar de amplio espectro para proteger la piel de los rayos UV Su fórmula está enriquecida con extracto de Centella Asiática, conocida por sus propiedades calmantes e hidratantes."
   },
   {
     "id": "SUB_54dd3cde9eb24907a4ff4afd60014b7d",
@@ -10138,7 +10138,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0872/0410/2422/files/EDITADA1.webp?v=1787591854",
-    "description": "Sella y refresca el maquillaje para que se mantenga intacto por más horas."
+    "description": "Piel perfecta y maquillaje que dura todo el día. Presentamos Grip Primer Niacinamida 5% Montoc, el primer gel diseñado para preparar el rostro antes del maquillaje con control de grasa y minimización de poros."
   },
   {
     "id": "SUB_defd42ff3c43437b87c00a519852caa6",
@@ -10150,7 +10150,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0726/7729/4370/files/DixiMinimini_jpg.jpg?v=1772551316",
-    "description": "Sella y refresca el maquillaje para que se mantenga intacto por más horas."
+    "description": "Fijador de maquillaje Dixy Fix mini: duración y frescura. Mantén tu maquillaje impecable donde sea que vayas con el Fijador de Maquillaje Dixy Fix Mini 10ml."
   },
   {
     "id": "SUB_c3080fef84bc491daf84b26c5be823b9",
@@ -10162,7 +10162,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://kromaspace.com/wp-content/uploads/2022/08/solo-K-NO-USAR-2025-07-05T120458.618.png",
-    "description": "Sella y refresca el maquillaje para que se mantenga intacto por más horas."
+    "description": "Fijador de maquillaje de ELAYA: sella y refresca el maquillaje para que se mantenga intacto por más horas. Producto de Elaya diseñado con textura agradable y aplicación sencilla para complementar tu rutina diaria de belleza."
   },
   {
     "id": "SUB_eb4b03248c454b45ae4eebd00b449364",
@@ -10174,7 +10174,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPZZYOZMZXMn6aHzDiNq75Xpx7qY9tiUsRU7Iis_xX3SZJgMZ3",
-    "description": "Sella y refresca el maquillaje para que se mantenga intacto por más horas."
+    "description": "Fijador de maquillaje de TRENDY: sella y refresca el maquillaje para que se mantenga intacto por más horas. Diseño juvenil y versátil de Trendy pensado para lograr resultados rápidos, modernos y favorecedores en tu rutina."
   },
   {
     "id": "SUB_cf5ea2214c2240bd941a344a29f255e9",
@@ -10186,7 +10186,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkP7ufoJVZ-oq7VQ4U7RwPfkR03PjHeFsEfF1qeOYtuCIH718Y",
-    "description": "Sella y refresca el maquillaje para que se mantenga intacto por más horas."
+    "description": "Fijador de maquillaje de LA.COLORS: sella y refresca el maquillaje para que se mantenga intacto por más horas. Fórmula de L.A. Colors reconocida por su intensidad de color, buena duración y acabado uniforme."
   },
   {
     "id": "SUB_845b1e912d9845ba80cccd7e487bdb11",
@@ -10198,7 +10198,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGmZYEKORDQwCXwCRR3pfKJl_CgRsb3yHNaDpVRYcfsXjCZKao",
-    "description": "Sella y refresca el maquillaje para que se mantenga intacto por más horas."
+    "description": "Fijador de maquillaje de MISS VANESSA: sella y refresca el maquillaje para que se mantenga intacto por más horas."
   },
   {
     "id": "SUB_524bfaa49af94f00afc2c1a796dee96b",
@@ -10210,7 +10210,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/AA92028D-FED8-4ADB-8B89-6D15473CCA54.jpg?v=1707866601",
-    "description": "Sella y refresca el maquillaje para que se mantenga intacto por más horas."
+    "description": "Los Travel Size de Atenea no están pensados solo para viajar. Están hechos para acompañarte todos los días. Son formatos pequeños con resultados reales, diseñados para retoques rápidos."
   },
   {
     "id": "SUB_a30661f946624bd5bee60d37a9469312",
@@ -10222,7 +10222,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/7703378341371_1_FIJADOR-DE-MAQUILLAJE-SAMY-X-80ML-1.webp?v=1741473425",
-    "description": "Sella y refresca el maquillaje para que se mantenga intacto por más horas."
+    "description": "El Fijador de Maquillaje Samy de 80 ml es una bruma ligera diseñada para sellar y prolongar la duración del maquillaje, ayudando a mantener un acabado uniforme, natural y fresco durante más tiempo."
   },
   {
     "id": "SUB_5fcfdf640d6e42c18f06a90177e45b17",
@@ -10234,7 +10234,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_766595-CBT96813836630_112025-O.webp",
-    "description": "Refresca, equilibra el pH y prepara la piel antes de la hidratación o el maquillaje."
+    "description": "Tónico de perrilla de BIOAQUA: refresca, equilibra el pH y prepara la piel antes de la hidratación o el maquillaje. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_ac250327517446f79956033907f48dac",
@@ -10246,7 +10246,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/O1CN01o5dixf1F8TyQfq3CG__974410442-0-cib.jpg?v=1772420437",
-    "description": "Refresca, equilibra el pH y prepara la piel antes de la hidratación o el maquillaje con ácido hialurónico para una hidratación profunda."
+    "description": "Tónico de ácido hialurónico de BIOAQUA: refresca, equilibra el pH y prepara la piel antes de la hidratación o el maquillaje con ácido hialurónico para una hidratación profunda. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_f0f5534016724807850910f966574184",
@@ -10258,7 +10258,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://exitocol.vtexassets.com/arquivos/ids/24871638/lavadora-automatica-de-brochas-de-maquillaje.jpg?v=638629820539300000",
-    "description": "Limpia suavemente el rostro eliminando suciedad y exceso de sebo."
+    "description": "Limpiador de brochas automático: limpia suavemente el rostro eliminando suciedad y exceso de sebo."
   },
   {
     "id": "SUB_f6a07d08dab349b08e54dfe4c9ae1b36",
@@ -10270,7 +10270,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/156108/063000-1.jpg?v=639192265914770000",
-    "description": "Retira eficazmente el maquillaje e impurezas respetando la suavidad de la piel."
+    "description": "Desmaquilladora dual con extracto de aloe que remueve suave y efectivamente el maquillaje de rostro y labios dejando la piel limpia y fresca. Retira fácilmente el maquillaje a prueba de agua."
   },
   {
     "id": "SUB_70eb310642604aa688d05938b4e62458",
@@ -10282,7 +10282,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cocopinkstore.com/cdn/shop/files/aguamicelarsamy-2-compressed.jpg?v=1757107039&width=1000",
-    "description": "Limpia impurezas y retira el maquillaje suavemente sin necesidad de enjuague."
+    "description": "Ayuda a limpiar y remover el maquillaje del rostro, ojos y labios, además de la impurezas que se acumulan en la piel durante el día. Fórmula con extracto de Aloe, caléndula y pepino."
   },
   {
     "id": "SUB_ca674f75e0084def890083be5ef9677b",
@@ -10294,7 +10294,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSSj4R1P-pufWLEI6EOXYHQ6XASysVnWJ-uwIRGFCJTBdVJ0hSl",
-    "description": "Alarga, da volumen y define las pestañas realzando la mirada sin dejar grumos."
+    "description": "Protector de pestañina: alarga, da volumen y define las pestañas realzando la mirada sin dejar grumos."
   },
   {
     "id": "SUB_d7235f2c06d346d38bdb714d5217e905",
@@ -10306,7 +10306,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0707/7871/6474/files/ENCRESPADORANIK.webp?v=1793047872",
-    "description": "Herramienta ergonómica que curva las pestañas suavemente para abrir y realzar la mirada."
+    "description": "Nuestro encrespador se convierte en tu aliado para lograr una curva perfecta y duradera en tus pestañas dándole expresividad a tu mirada. Incluye 1 goma en silicona de repuesto."
   },
   {
     "id": "SUB_facec963ff98403b8128802c45a07ede",
@@ -10318,7 +10318,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_768367-MCO111085751385_042026-O.webp",
-    "description": "Herramienta ergonómica que curva las pestañas suavemente para abrir y realzar la mirada."
+    "description": "Encrespador mini luxe de TRENDY: herramienta ergonómica que curva las pestañas suavemente para abrir y realzar la mirada. Diseño juvenil y versátil de Trendy pensado para lograr resultados rápidos, modernos y favorecedores en tu rutina."
   },
   {
     "id": "SUB_7179dedaede1408589ae73251fcf7c22",
@@ -10330,7 +10330,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/FF206-shopify-main-single-v14.jpg?v=1792247610",
-    "description": "Herramienta ergonómica que curva las pestañas suavemente para abrir y realzar la mirada."
+    "description": "Encrespador de MOCMALLURE: herramienta ergonómica que curva las pestañas suavemente para abrir y realzar la mirada. Diseño contemporáneo de Mocmallure pensado para ofrecer textura sedosa y buena fijación durante el día."
   },
   {
     "id": "SUB_8d168a21a6bd408b90fcdfcd8fc85487",
@@ -10342,7 +10342,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://engolcollections.com/cdn/shop/files/121-scaled.jpg?v=1784147467",
-    "description": "Cepillo diseñado para desenredar suavemente el cabello reduciendo el quiebre y el frizz."
+    "description": "Cepillo guitarra de ENGOL: cepillo diseñado para desenredar suavemente el cabello reduciendo el quiebre y el frizz. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_2dad480ce2274bc0a943b3b6325c20af",
@@ -10354,7 +10354,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmo7wBH0LAhsNVNWQp8jqfTCAFpOX2c6Ww83J4DxjUdNPCjWrJ",
-    "description": "Cepillo diseñado para desenredar suavemente el cabello reduciendo el quiebre y el frizz."
+    "description": "Cepillo cabello de ENGOL: cepillo diseñado para desenredar suavemente el cabello reduciendo el quiebre y el frizz. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_cf18cf0d24cd4cd7b55deb10b68ff8ef",
@@ -10366,7 +10366,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://i.makeupstore.co.il/r/ra/raybgswwclgv.jpg",
-    "description": "Cepillo diseñado para desenredar suavemente el cabello reduciendo el quiebre y el frizz."
+    "description": "Cepillo flor: cepillo diseñado para desenredar suavemente el cabello reduciendo el quiebre y el frizz."
   },
   {
     "id": "SUB_02430e05156148a7ae92933e6af3b44a",
@@ -10378,7 +10378,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_834176-MCO75075123136_032024-O.webp",
-    "description": "Pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada."
+    "description": "Pestañas en tira x3 de LA CATELRRA: pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada. Referencia de La Catelrra elaborada para complementar tu rutina con aplicación práctica y acabado favorecedor."
   },
   {
     "id": "SUB_41db63d7109144b4812f3e88ee0486ae",
@@ -10390,7 +10390,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-512-scaled.jpg?v=1784141195",
-    "description": "Pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada."
+    "description": "Pestaña punto a punto tamaño SHORT 10mm , MEDIUM 12mm o LONG 14mm."
   },
   {
     "id": "SUB_6df4cfdf0a3748ee89d2fb5f0b148d93",
@@ -10402,7 +10402,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRU02_y4HamMHhItKAK8Nu1bVR1kptihEddTPR5FTUH1B6ZWyFq",
-    "description": "Pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada."
+    "description": "Pestañas pelo a pelo de LA CATELRRA: pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada. Referencia de La Catelrra elaborada para complementar tu rutina con aplicación práctica y acabado favorecedor."
   },
   {
     "id": "SUB_b14996d5ec7c4eb8872ac6ffa0e89eb6",
@@ -10414,7 +10414,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://acdn-us.mitiendanube.com/stores/006/269/201/products/1000764155-ddb07e684170febfa417779244368979-480-0.webp",
-    "description": "Pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada."
+    "description": "Pestañas x3 en tira de NOOR ALAZAWI: pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada."
   },
   {
     "id": "SUB_d18e7ebb9e6d42a692de2d31a51b9067",
@@ -10426,7 +10426,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://www.drogueriasur.com.ar/ds/img/productos/7790783000375.jpg",
-    "description": "Cepillo diseñado para desenredar suavemente el cabello reduciendo el quiebre y el frizz."
+    "description": "Cepillo mini de ENGOL: cepillo diseñado para desenredar suavemente el cabello reduciendo el quiebre y el frizz. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_f7c549ae6745499ba44c3623f2102b61",
@@ -10438,7 +10438,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-528-scaled.jpg?v=1784147355",
-    "description": "Espejo práctico de diseño delicado ideal para tu rutina diaria de maquillaje y retoques."
+    "description": "Espejo de mano grande con mango."
   },
   {
     "id": "SUB_696897d7bfa44f7192e6c3a7c4c322a7",
@@ -10450,7 +10450,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://tubeautystore.co/cdn/shop/products/CORTA-CUTICULA-AMOE-EX-TU-beauty-store_1024x1024.webp?v=1738050777",
-    "description": "Herramienta práctica para el cuidado, limado y arreglo de las uñas en casa."
+    "description": "Corta cutícula de JBL: herramienta práctica para el cuidado, limado y arreglo de las uñas en casa."
   },
   {
     "id": "SUB_7c69324134c54d908a442e545a1753c5",
@@ -10462,7 +10462,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/161422/ESTANDAR-ET01-1.jpg?v=639223149689030000",
-    "description": "Herramienta ergonómica que curva las pestañas suavemente para abrir y realzar la mirada."
+    "description": "Encrespador Profesional Oro Rosa Ref ET01 . ¡Las pestañas rizadas son un paso fundamental en cualquier rutina de maquillaje!"
   },
   {
     "id": "SUB_53a9f460b3b844e5bf79f0240baf4ad0",
@@ -10474,7 +10474,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-584-scaled.jpg?v=1784147760",
-    "description": "Herramienta práctica para el cuidado, limado y arreglo de las uñas en casa."
+    "description": "Nuestro set de uñas ALMOND press on x 240 und en tono transparente. Las uñas ALMOND son adecuadas para todo tipo de ocasiones y gustos. En tono transparente para una decoración personalizada adaptada a cualquier gusto."
   },
   {
     "id": "SUB_3ac1a89cf96640d197c40e75df68415f",
@@ -10486,7 +10486,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_782421-MCO74676516292_022024-O.webp",
-    "description": "Accesorio facial para masajear, desinflamar y estimular la circulación durante tu rutina de skincare."
+    "description": "Rodillo hade de KISS LOVELY: accesorio facial para masajear, desinflamar y estimular la circulación durante tu rutina de skincare."
   },
   {
     "id": "SUB_89c1ce0ab6594d0d87735c52f5a40cb6",
@@ -10498,7 +10498,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKjo-VDR1AZOChgwlmk1YrncXaj7mSaj4olpozrls5eodv2WcO",
-    "description": "Herramienta práctica para el cuidado, limado y arreglo de las uñas en casa."
+    "description": "Limas x2 de KISS LOVELY: herramienta práctica para el cuidado, limado y arreglo de las uñas en casa."
   },
   {
     "id": "SUB_f055521519c2499cb6bca3cc57623a6b",
@@ -10510,7 +10510,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8emLkrexp-diMS4rz75JV0tWZDttJdJdvFVcrYHs4MU8E5NntNPXY47s&s=10",
-    "description": "Accesorio práctico diseñado para facilitar tu rutina diaria de belleza y maquillaje."
+    "description": "Peinilla con palito: accesorio práctico diseñado para facilitar tu rutina diaria de belleza y maquillaje."
   },
   {
     "id": "SUB_b8c36ac3928546a2b59c4f0080c391d5",
@@ -10522,7 +10522,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/b72370b7-2a32-44f3-bf83-1d932922a966.webp?v=1706559323",
-    "description": "Producto facial pensado para perfeccionar, unificar y realzar tu maquillaje diario."
+    "description": "Perfiladores x3 de MERRYCOLOR: producto facial pensado para perfeccionar, unificar y realzar tu maquillaje diario."
   },
   {
     "id": "SUB_519a2c9a2c2b4652812391b270e4a0a3",
@@ -10534,7 +10534,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnLPvia_RJFXVPzoXEbBNJA0Yr68kQLqGjSSqc_Jvdl6RwigXj",
-    "description": "Cuidado personal formulado para nutrir, suavizar y consentir tu piel o cabello."
+    "description": "Gorro satin sencillo: cuidado personal formulado para nutrir, suavizar y consentir tu piel o cabello."
   },
   {
     "id": "SUB_350c154c5c554ca887efe701742065d6",
@@ -10546,7 +10546,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIzHJjz2gMHXUR0-KHGsVMmxCz7qfa4IQO8QbbQ9jrInar4h20",
-    "description": "Producto facial pensado para perfeccionar, unificar y realzar tu maquillaje diario."
+    "description": "Pintucaritas en crema de FACE PAINTS: producto facial pensado para perfeccionar, unificar y realzar tu maquillaje diario."
   },
   {
     "id": "SUB_254218b017cd44ffb629c22b964f3ec4",
@@ -10558,7 +10558,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://cocopinkstore.com/cdn/shop/files/SplashimportadoPEQUENO100mlPurpure_2.png?v=1782412233&width=1000",
-    "description": "Fragancia refrescante de uso diario que deja un aroma delicioso y ligero en la piel."
+    "description": "Déjate envolver por el encanto del chocolate Dubái, una fragancia gourmand oriental que combina la dulzura del chocolate con la intensidad y sofisticación de los acordes especiados y amaderados."
   },
   {
     "id": "SUB_d1324226b22841a7b1864c51e647bc8a",
@@ -10570,7 +10570,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://purpuremakeup.com/cdn/shop/files/SUBLIME.webp?v=1791899514&width=1000",
-    "description": "Hidrata y nutre la piel del cuerpo dejándola suave, luminosa y suavemente perfumada."
+    "description": "Loción corporal 100ml de PURPURE: hidrata y nutre la piel del cuerpo dejándola suave, luminosa y suavemente perfumada. Fórmula de Purpure Makeup orientada a entregar color uniforme, suavidad y un toque sofisticado en cada aplicación."
   },
   {
     "id": "SUB_6a4c257f66204bb0b90f1de77ed97054",
@@ -10582,7 +10582,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://purpuremakeup.com/cdn/shop/files/SUBLIME.webp?v=1791899514&width=1000",
-    "description": "Hidrata y nutre la piel del cuerpo dejándola suave, luminosa y suavemente perfumada."
+    "description": "Loción corporal 250ml de PURPURE: hidrata y nutre la piel del cuerpo dejándola suave, luminosa y suavemente perfumada. Fórmula de Purpure Makeup orientada a entregar color uniforme, suavidad y un toque sofisticado en cada aplicación."
   },
   {
     "id": "SUB_c12dc88d91b744c3a9fbe87f7d474e3a",
@@ -10641,7 +10641,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/16_f292ce89-afb2-4f9d-8f3f-5387af0165c5.png?v=1760465503"
       }
     ],
-    "description": "Cubre ojeras, rojeces e imperfecciones con textura ligera que se difumina sin acartonar."
+    "description": "Cobertura total, acabado natural. El Corrector Get Picture ofrece máximo cubrimiento y larga duración , ideal para disimular ojeras intensas, manchas, cicatrices, melasma, vitíligo, quemaduras e incluso tatuajes , sin perder la naturalidad."
   },
   {
     "id": "SUB_5d818bb69426485d96ce9a0adc20dfb6",
@@ -10653,7 +10653,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRz70zKYtK8q9PnwKtvqlqgehUlBareL7rX98DefReCKk_zJkBb",
-    "description": "Polvo fino translúcido que sella el maquillaje y controla el brillo sin alterar el tono de tu base."
+    "description": "Polvo traslúcido de OG: polvo fino translúcido que sella el maquillaje y controla el brillo sin alterar el tono de tu base. Fórmula de OG enfocada en texturas sedosas y acabado moderno pensado para adaptarse a pieles latinas."
   },
   {
     "id": "SUB_51cf12208a8246909a99e87b22448155",
@@ -10665,7 +10665,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://dreamoncosmetics.com/cdn/shop/files/2b8722gs.png?v=1751746728",
-    "description": "Combo coordinado para perfilar, rellenar y dar acabado impecable a tus labios."
+    "description": "Lip combo gloss y lápiz de labios de OG: combo coordinado para perfilar, rellenar y dar acabado impecable a tus labios. Fórmula de OG enfocada en texturas sedosas y acabado moderno pensado para adaptarse a pieles latinas."
   },
   {
     "id": "SUB_23da841118b640a685b359f7a020d46d",
@@ -10677,7 +10677,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://purpuremakeup.com/cdn/shop/files/BEARMIST.webp?v=1791899821&width=1000",
-    "description": "Fragancia refrescante de uso diario que deja un aroma delicioso y ligero en la piel."
+    "description": "Perfume Capilar Llavero Blueberry Mist Purpure 23 ml. Dale a tu cabello un toque fresco y frutal con el Perfume Capilar Llavero Blueberry Mist de Purpure."
   },
   {
     "id": "SUB_1a8221fc8821426f936376aaaaf3bdb0",
@@ -10689,7 +10689,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/1Kit-VIAJERO-de-arroz-Bioaqua.jpg?v=1757117499",
-    "description": "Cuidado facial práctico para mantener tu piel limpia, hidratada y saludable con extracto de arroz para suavizar e iluminar el rostro."
+    "description": "Hidratación profunda: El extracto de arroz y el ácido hialurónico proporcionan humedad intensa, manteniendo la piel suave y elástica. Efecto whitening: Rico en antioxidantes y vitamina E, aclara el tono de la piel y reduce la apariencia de manchas oscuras."
   },
   {
     "id": "SUB_482871b0042145658b2275cd53553ad9",
@@ -10701,7 +10701,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://dreamoncosmetics.com/cdn/shop/files/These_are_the_products_the_combo_must_be_standing_f7498e256e.jpg?v=1772771930",
-    "description": "Cuidado personal formulado para nutrir, suavizar y consentir tu piel o cabello."
+    "description": "Kits de DREAM ON: cuidado personal formulado para nutrir, suavizar y consentir tu piel o cabello. Edición de Dream On pensada para ofrecer textura confortable, buena pigmentación y una experiencia práctica de uso."
   },
   {
     "id": "SUB_f0d05caa407149899c55b4b3f6624790",
@@ -10713,7 +10713,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_808863-MLU72402782818_102023-O.webp",
-    "description": "Brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje."
+    "description": "Kit de brochas x7: brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje."
   },
   {
     "id": "SUB_726338d610d2407c8de40df2c0f31d93",
@@ -10725,7 +10725,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/SZ-273.png?v=1780351298",
-    "description": "Brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje."
+    "description": "Kit brochas de colores: brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje."
   },
   {
     "id": "SUB_1a5ccf670261451ba5c51ffc925c539c",
@@ -10737,7 +10737,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTN3Rke3oM6DwfaOHaLBYrR0KCZbZp8Jpr-uy3sHEeMUb1ZFeKE",
-    "description": "Alarga, da volumen y define las pestañas realzando la mirada sin dejar grumos."
+    "description": "Aplicador de pestañina de OG: alarga, da volumen y define las pestañas realzando la mirada sin dejar grumos. Fórmula de OG enfocada en texturas sedosas y acabado moderno pensado para adaptarse a pieles latinas."
   },
   {
     "id": "SUB_c8fa54e03d54485b971b0a8484d159bb",
@@ -10749,7 +10749,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/E5ED6C40-42DB-459C-A8D5-48E58C24E05C.png?v=1796143920",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Nuestra paleta mezcladora es ideal para mezclar productos en crema o en polvo sin contaminar directamente el envase original."
   },
   {
     "id": "SUB_1bac034c301544ce9c7adea2c60aa085",
@@ -10761,7 +10761,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/E5ED6C40-42DB-459C-A8D5-48E58C24E05C.png?v=1796143920",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Nuestra paleta mezcladora es ideal para mezclar productos en crema o en polvo sin contaminar directamente el envase original."
   },
   {
     "id": "SUB_7dac92b9815e4c33b67b5b9e93c8d1f2",
@@ -10773,7 +10773,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0803/1351/6262/files/Rubor-Hello-Kitty-MIIS-COSMETICS.jpg?v=1793829937",
-    "description": "Rubor de alta pigmentación y fácil difuminado que aporta frescura y color a tus mejillas."
+    "description": "Rubor con fórmula cream to powder. Aporta color y frescura al rostro. ¿Por qué tenerlo en tu punto de venta? Los productos con licencia y de línea infantil son de compra impulsiva y muy buscados para regalo."
   },
   {
     "id": "SUB_0d4539f6b6404426841e42cb746f1834",
@@ -10785,7 +10785,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://kromaspace.com/wp-content/uploads/2026/08/Mascara-de-pestanas-hello-kitty-miis-1-600x600.png",
-    "description": "Alarga, da volumen y define las pestañas realzando la mirada sin dejar grumos."
+    "description": "Alarga, eleva y define las pestañas para lograr una mirada más abierta y expresiva. Su cepillo de silicona con micropeines permite separar cada pestaña desde la raíz hasta la punta, distribuyendo uniformemente su fórmula resistente al agua sin formar grumos."
   },
   {
     "id": "SUB_4e36377bdf5c4c16830f96ad2b470aaa",
@@ -10797,7 +10797,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://miiscosmetics.com/cdn/shop/files/HKC01-3_-_UNIDADES_DESTAPADA_2.jpg?v=1781795795&width=1000",
-    "description": "Peina, fija y mantiene las cejas ordenadas con efecto laminado durante todo el día."
+    "description": "Peina, moldea y fija las cejas con una fórmula ligera y transparente de larga duración, sin generar rigidez ni dejar residuos."
   },
   {
     "id": "SUB_b5800b2879964f69ab998cac752a7f54",
@@ -10809,7 +10809,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0803/1351/6262/files/Sombra-Hello-Kitty-MIIS-COSMETICS.jpg?v=1793829933",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Nueve sombras que combinan tonos nude, rosados y rojizos con acabados mate y satinados. Su textura suave, de alta pigmentación y fácil difuminado, permite construir la intensidad del color y crear desde looks naturales hasta maquillajes más vibrantes y elaborados."
   },
   {
     "id": "SUB_a954f307bb0240c58eb9a517dd02d47b",
@@ -10848,7 +10848,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0956/0083/6977/files/SLMC01-ANDROMEDA-UNIDADABIERTA_dbd48e0e-6527-4333-abda-8dfb65e606a2.png?v=1763052122"
       }
     ],
-    "description": "Sombra de textura fluida o brillante de secado rápido que ilumina el párpado al instante."
+    "description": "Textura líquida de alta pigmentación con reflejos holográficos e iridiscentes que aportan luminosidad y dimensión a la mirada, creando diferentes efectos de color según la incidencia de la luz."
   },
   {
     "id": "SUB_a46746cd97a0490d9481d7e19d002e1e",
@@ -10860,7 +10860,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://sc04.alicdn.com/kf/H8625d0facffb4df0a9e6bbddc2e9fa2e8/SADOER-Private-Label-OEM-Moisturizing-30g-Peaches-Blueberries-Strawberries-Hand-Cream-Set-Fruit-Mini-Hand-Cream-for-Hand-Care.jpg",
-    "description": "Cuidado personal formulado para nutrir, suavizar y consentir tu piel o cabello."
+    "description": "Crema de manos que ayuda a hidratar, suavizar y proteger la piel, dejando las manos con una sensación suave y delicadamente perfumada. Su textura ligera se absorbe rápidamente sin dejar sensación grasosa."
   },
   {
     "id": "SUB_8928124022524384b45187940743f2c9",
@@ -10884,7 +10884,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/3_5b039d2f-3d4b-4b30-9c23-2da96879e3a0.webp?v=1776884161"
       }
     ],
-    "description": "Sella el maquillaje y controla el brillo para un acabado suave y parejo."
+    "description": "Iluminador compacto de alto impacto enriquecido con vitamina E, diseñado para aportar un brillo radiante y realzar las facciones con un glow natural y sofisticado."
   },
   {
     "id": "SUB_51ee0e14a556415fa0f01388400581b8",
@@ -10896,7 +10896,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://www.lolastore.co/wp-content/uploads/Captura-de-pantalla-2026-08-19-174409.png",
-    "description": "Borla aterciopelada ideal para sellar el rostro con polvos sueltos o compactos sin marcas."
+    "description": "Borla grande y pequeña de ENGOL: borla aterciopelada ideal para sellar el rostro con polvos sueltos o compactos sin marcas. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_36dc4bbe62944319bfa8640d7ba0c62d",
@@ -10908,7 +10908,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnPBJJFAQNsCEcqQDhis9CyLUWxFyjbLo9tiJzxA5Lq-tolNWb",
-    "description": "Cuidado facial práctico para mantener tu piel limpia, hidratada y saludable."
+    "description": "Set de cuidado facial para hombres de VEZE: cuidado facial práctico para mantener tu piel limpia, hidratada y saludable."
   },
   {
     "id": "SUB_730e5abf9ec64e47ac765a4a353dbba5",
@@ -10920,7 +10920,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0788/8289/8197/files/fijador.png?v=1771623921",
-    "description": "Sella y refresca el maquillaje para que se mantenga intacto por más horas."
+    "description": "Fijador y sellador de maquillaje en aerosol 120ml de BLOOMSHELL: sella y refresca el maquillaje para que se mantenga intacto por más horas. Parte de la colección Bloomshell, reconocida por fórmulas suaves de fácil difuminado y excelente fijación."
   },
   {
     "id": "SUB_7df5a81a055f47f29d296bea0562b369",
@@ -10932,7 +10932,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0788/8289/8197/files/fijador.png?v=1771623921",
-    "description": "Sella y refresca el maquillaje para que se mantenga intacto por más horas."
+    "description": "Fijador y sellador de maquillaje aerosol 46ml de BLOOMSHELL: sella y refresca el maquillaje para que se mantenga intacto por más horas. Parte de la colección Bloomshell, reconocida por fórmulas suaves de fácil difuminado y excelente fijación."
   },
   {
     "id": "SUB_c055d4d024384a73819f01e27f19faee",
@@ -10944,7 +10944,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0979/0685/2024/files/WhatsApp-Image-2025-11-24-at-2.22.12-PM-3.jpg?v=1788358186",
-    "description": "Pestañina de gran definición que no se corre y se retira fácilmente con agua tibia."
+    "description": "Cofee lash exclusive (pestaÑina)."
   },
   {
     "id": "SUB_3dbde4c2bc23470ba8ea05e1852b096d",
@@ -10973,7 +10973,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://keepbeautymakeup.com/wp-content/uploads/2026/10/03-BRONZY-BLOOM.png"
       }
     ],
-    "description": "Iluminador cremoso que aporta un brillo jugoso y natural en pómulos y puntos altos del rostro."
+    "description": "¡Dale a tu maquillaje ese toque de luz que roba miradas! El Iluminador Líquido Dewy Bloom de Bloomshell es ideal para resaltar los puntos altos del rostro y conseguir un acabado luminoso, fresco y radiante."
   },
   {
     "id": "SUB_ef0741c474764f33a728b75845e6d38a",
@@ -10997,7 +10997,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://pintabonita.com/wp-content/uploads/2025/12/glow-32-1.webp"
       }
     ],
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "La paleta Leyenda Colombia de Engol Collections reúne 30 tonos variados inspirados en Colombia para crear desde looks naturales hasta looks de fiesta."
   },
   {
     "id": "SUB_02ad01a4ae724eec986600f65a5ac080",
@@ -11009,7 +11009,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://kiakabeauty.com/cdn/shop/files/Microlinerkiaka1.jpg?v=1783531428",
-    "description": "Delineador tipo plumón de punta fina para lograr trazos limpios y delineados precisos."
+    "description": "Delineador de ojos microliner de precisión de KIAKA BEAUTY: delineador tipo plumón de punta fina para lograr trazos limpios y delineados precisos. Desarrollado por Kiaka Beauty con enfoque minimalista, aplicación precisa y acabado pulido de larga duración."
   },
   {
     "id": "SUB_77bdf88db3484c7e8ba05197d25b6d1a",
@@ -11053,7 +11053,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0749/8963/3719/files/Lip_glaze_Jupiter_6acf5d60-6036-455f-917d-3e6f7a4d8b24.jpg?v=1783189404"
       }
     ],
-    "description": "Realza y cuida tus labios con textura cómoda y acabado favorecedor."
+    "description": "Más que un gloss, es el toque final que tus labios estaban esperando. Lip Glaze Kiaka envuelve tus labios con un brillo espectacular mientras los mantiene hidratados y cómodos durante todo el día."
   },
   {
     "id": "SUB_089a9a89028748219f17ce89673517be",
@@ -11065,7 +11065,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0749/8963/3719/files/Liprepairkiaka2.jpg?v=1783530635",
-    "description": "Realza y cuida tus labios con textura cómoda y acabado favorecedor."
+    "description": "Lip Repair Kiaka hidrata intensamente, nutre y ayuda a restaurar los labios secos o agrietados, dejándolos visiblemente más suaves, flexibles y con un brillo saludable desde la primera aplicación."
   },
   {
     "id": "SUB_db1c49927b424fc6866e9704dc9a3e20",
@@ -11104,7 +11104,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0749/8963/3719/files/Lapiz_labios_sakura.jpg?v=1783195779"
       }
     ],
-    "description": "Delineador de trazo fluido y pigmentación intensa para definir la mirada con precisión."
+    "description": "Lip Liner Kiaka está diseñado para definir, perfilar y realzar tus labios con un acabado impecable. Su fórmula ultra cremosa se desliza suavemente, permitiendo una aplicación cómoda, uniforme y de alta precisión sin maltratar los labios."
   },
   {
     "id": "SUB_2d9bf7402a5543eca409e57f2e2df1e6",
@@ -11138,7 +11138,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0749/8963/3719/files/Blush_Bellini_2.jpg?v=1783192137"
       }
     ],
-    "description": "Rubor de textura cremosa o líquida que se funde en la piel dejando un rubor natural y jugoso."
+    "description": "Color intenso, acabado luminoso y una fórmula que se adapta a ti. Nuestro rubor en barra ofrece alta pigmentación desde la primera aplicación, pero también es construible para que puedas lograr desde un look natural hasta uno más impactante."
   },
   {
     "id": "SUB_4b54e4f61f1745e392ddb6d923c9d8eb",
@@ -11150,7 +11150,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://tucatalogodemaquillaje.com/wp-content/uploads/2026/10/Bloom-OMG-Charm-Box-Bloomshell.jpg?v=1793122109",
-    "description": "Realza y cuida tus labios con textura cómoda y acabado favorecedor."
+    "description": "¡Una sorpresa llena de brillo y encanto para llevar a todas partes! Esta cajita sorpresa de Bloomshell combina un gloss hidratante de 4 ml con un adorable charm decorativo coleccionable."
   },
   {
     "id": "SUB_17e645d32eff4fd398e7c039756739bf",
@@ -11162,7 +11162,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHTxeu2Pd_07gM3TgvnXCnNg4mEnqJlGg6c8_C1WpfjDTIOx5oOA-VlFw&s=10",
-    "description": "Cuidado facial práctico para mantener tu piel limpia, hidratada y saludable."
+    "description": "Collagen recombinant type de BIOAQUA: cuidado facial práctico para mantener tu piel limpia, hidratada y saludable. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_2382267c5823419cb5ce07b7d3f089de",
@@ -11174,7 +11174,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Cajanegrademaquillajesobremarmolrosa.png?v=1793133431",
-    "description": "Producto facial pensado para perfeccionar, unificar y realzar tu maquillaje diario."
+    "description": "Escudo de maquillaje de ELAYA: producto facial pensado para perfeccionar, unificar y realzar tu maquillaje diario. Producto de Elaya diseñado con textura agradable y aplicación sencilla para complementar tu rutina diaria de belleza."
   },
   {
     "id": "SUB_590d0c5d57b7470280ca3ef2bcaabe8f",
@@ -11186,7 +11186,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cocopinkstore.com/cdn/shop/files/21-compressed-3-scaled.jpg?v=1757113102",
-    "description": "Bálsamo que derrite el maquillaje y protector solar dejando la piel suave."
+    "description": "Bálsamo desmaquillante de ELAYA: bálsamo que derrite el maquillaje y protector solar dejando la piel suave. Producto de Elaya diseñado con textura agradable y aplicación sencilla para complementar tu rutina diaria de belleza."
   },
   {
     "id": "SUB_fe0f23b0cd5443b88ced47043a921841",
@@ -11198,7 +11198,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://domun.co/default/image-tool-lambda?new-width=500&new-height=500&new-quality=50&url-image=https%3A%2F%2Fassets.domun.co%2Fprod%2Fcatalogue%2Fb22442511705ae14af8503460f5855a5a8c0647e%2F080c1e7f-f1d6-48b3-9e5b-833560ba4791.jpg",
-    "description": "Pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada."
+    "description": "Tablón de pestañas de JBL: pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada."
   },
   {
     "id": "SUB_e9d435de7eed4c018203fd80c66398dd",
@@ -11210,7 +11210,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRoQYD_AosJ4aI8BefP1_j-p4zzVtOZP69DanucgJ8ZbUkzvgYn",
-    "description": "Pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada."
+    "description": "Tablón de pestañas de JBL: pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada."
   },
   {
     "id": "SUB_d4fe01eca593411d88319b6cf7dded95",
@@ -11222,7 +11222,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRX8wCBNE7EE8bdJif8f9_TFT4CoMCyU2bJR1Ql4fMa7ehzFOYD",
-    "description": "Pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada."
+    "description": "Libro de pestañas de JBL: pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada."
   },
   {
     "id": "SUB_6dd8ab902aaa470b8f47d10d9b65aff2",
@@ -11234,7 +11234,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_ImAVtauhOCWP7FYb4y2fHv7kz5DFrMvUymWz9GAttBOP9XZa",
-    "description": "Pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada."
+    "description": "Pestañas en libro de JBL: pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada."
   },
   {
     "id": "SUB_20fbefaed700441c9740586acc1a5b01",
@@ -11246,7 +11246,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQsIbOPJe7VLK6FUqmM3r8y-DbhhAuRU5YUZvwQjmCFzzztLQ-6",
-    "description": "Limpia impurezas y retira el maquillaje suavemente sin necesidad de enjuague."
+    "description": "Agua micelar de KARITE: limpia impurezas y retira el maquillaje suavemente sin necesidad de enjuague. Opción práctica de Karité pensada para aportar buena cobertura y color duradero en tu maquillaje cotidiano."
   },
   {
     "id": "SUB_d7f3535aea554f218605f04560d5fa3d",
@@ -11258,7 +11258,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKXfN2_OT07Aw_6LdG41JrmLjdKJcZQ5RlpWsY-4neva8TZpW3",
-    "description": "Disuelve maquillaje de larga duración y a prueba de agua cuidando ojos y labios."
+    "description": "Desmaquillante bifásico de ELAYA: disuelve maquillaje de larga duración y a prueba de agua cuidando ojos y labios. Producto de Elaya diseñado con textura agradable y aplicación sencilla para complementar tu rutina diaria de belleza."
   },
   {
     "id": "SUB_98e987d0826d44fe89af3d0a70f225b0",
@@ -11270,7 +11270,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmEkO59IQs8bBMwoF7vlAZKazJKZpf7H1TV62JhSagVmDw2nzH",
-    "description": "Hidratan y refrescan el contorno de ojos ayudando a atenuar signos de cansancio."
+    "description": "Parches spots on de ALMA BEAUTY: hidratan y refrescan el contorno de ojos ayudando a atenuar signos de cansancio. Propuesta de Alma Beauty con texturas cremosas y pigmentación modulable para un acabado natural."
   },
   {
     "id": "SUB_3809ac7866874181bf64200f1d4188a0",
@@ -11282,7 +11282,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/IMG_3889_JPG.jpg?v=1778521000",
-    "description": "Limpia impurezas y retira el maquillaje suavemente sin necesidad de enjuague."
+    "description": "Agua micelar que ayuda a desmaquillar y eliminar impurezas mientras limpia suavemente la piel. Su fórmula con micelas captura residuos, grasa y suciedad, ayudando a dejar el rostro fresco, limpio y en equilibrio natural."
   },
   {
     "id": "SUB_a18f6ab8aace4e7792a655c069a1627d",
@@ -11294,7 +11294,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://samycosmetics.vtexassets.com/arquivos/ids/157425-800-auto?v=639192266116300000&width=1000&height=auto&aspect=true",
-    "description": "Prepara y alisa la piel del rostro para lograr un maquillaje más uniforme y duradero."
+    "description": "Primer matte de SAMY: prepara y alisa la piel del rostro para lograr un maquillaje más uniforme y duradero. Clásico colombiano de Samy Cosmetics elaborado para brindar buena duración, confort y tonos versátiles de uso diario."
   },
   {
     "id": "SUB_a4e1bba254bd45de92f9bc1f35b9d3ab",
@@ -11306,7 +11306,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://b2ctrendy.vtexassets.com/arquivos/ids/163720/STN-DYT2546-1.jpg?v=639207591816230000",
-    "description": "Prepara y alisa la piel del rostro para lograr un maquillaje más uniforme y duradero."
+    "description": "Cartuchera Metálica Toy Story Dyt2517 . Lo necesitas para un peinado muy tierno. Transforma cada peinado en una aventura con el Kit de Cabello Toy Story."
   },
   {
     "id": "SUB_4c0fb04d05dd493eaa4fe736f3b5e189",
@@ -11318,7 +11318,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0707/7871/6474/files/PARCHESPUNTOSNEGROSLULA.webp?v=1789421173",
-    "description": "Hidratan y refrescan el contorno de ojos ayudando a atenuar signos de cansancio."
+    "description": "Los parches para puntos negros, diseñado para remover de forma eficaz los puntos negros visibles, especialmente en la zona de la nariz."
   },
   {
     "id": "SUB_cfd67c00c7c74a39ac1760d6b6cb5b7f",
@@ -11330,7 +11330,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0803/1351/6262/files/prebase-mate-elaya_2048.jpg?v=1794263227",
-    "description": "Prepara la piel suavizando poros, controlando brillo y prolongando la duración del maquillaje."
+    "description": "Prebase para todo tipo de piel de cobertura transparente, minimiza los poros y disimula imperfecciones. Unifica el tono de la piel. ¿Por qué tenerlo en tu punto de venta?"
   },
   {
     "id": "SUB_8f08f85f9069441b98ccbcea1f13b009",
@@ -11342,7 +11342,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREeW2gUqa_Mq-dtw6mLywc1qb4WXOLsaGybYvyFk8z24wA5LsZ",
-    "description": "Producto facial pensado para perfeccionar, unificar y realzar tu maquillaje diario."
+    "description": "Toallas húmedas: producto facial pensado para perfeccionar, unificar y realzar tu maquillaje diario."
   },
   {
     "id": "SUB_54256821954b4af1b4f38103dda3122b",
@@ -11354,7 +11354,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAwwvnCg95pNFSnadpGXrgsZNcwEEhu1Ha1nRMSX7Q2Q&s",
-    "description": "Producto facial pensado para perfeccionar, unificar y realzar tu maquillaje diario."
+    "description": "Toallas húmedas grandes: producto facial pensado para perfeccionar, unificar y realzar tu maquillaje diario."
   },
   {
     "id": "SUB_bd1fdb6eeea848e9874a84ac7982bc4e",
@@ -11366,7 +11366,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_2Bka9P4J4JhacOVdc_9kjXdmCK-PNQQjpBTC8TYs3wSrGSYF",
-    "description": "Prepara y alisa la piel del rostro para lograr un maquillaje más uniforme y duradero."
+    "description": "Prebase en barra de ELAYA: prepara y alisa la piel del rostro para lograr un maquillaje más uniforme y duradero. Producto de Elaya diseñado con textura agradable y aplicación sencilla para complementar tu rutina diaria de belleza."
   },
   {
     "id": "SUB_729a6c121e2a497e91afe37b9e2e1797",
@@ -11378,7 +11378,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcThtf6PSYK1WlgproSi_sEZQ1QiMiDOGU-9WsfgGNRIQ_tiFJoq",
-    "description": "Prepara y alisa la piel del rostro para lograr un maquillaje más uniforme y duradero."
+    "description": "Primer de HUXIABEAUTY: prepara y alisa la piel del rostro para lograr un maquillaje más uniforme y duradero. Propuesta de Huxiabeauty diseñada para brindar color favorecedor, aplicación suave y comodidad en cada retoque."
   },
   {
     "id": "SUB_ca051313401d4dd38da6a8f8b3b355d4",
@@ -11390,7 +11390,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDKOdm5S1WB_jsXHn-RDOw7W8rZtq6Ulcleuja85g7gf6KRZzH",
-    "description": "Rubor de alta pigmentación y fácil difuminado que aporta frescura y color a tus mejillas."
+    "description": "Rubor mini de ENGOL: rubor de alta pigmentación y fácil difuminado que aporta frescura y color a tus mejillas. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_9d2004fbe1254bdb9282ec8b0f1bd4d3",
@@ -11402,7 +11402,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSs-0hnrnnwSSPCuUnDdnet3k8eYyHcdgcfr_36Qw3IVckdo3PE",
-    "description": "Paleta de rubores con tonos combinables para aportar color fresco y dimensión a las mejillas."
+    "description": "Rubor 4 tonos de MOCMALLURE: paleta de rubores con tonos combinables para aportar color fresco y dimensión a las mejillas. Diseño contemporáneo de Mocmallure pensado para ofrecer textura sedosa y buena fijación durante el día."
   },
   {
     "id": "SUB_0b17b96dcbb644c2ab1d7d66bc95d4ee",
@@ -11436,7 +11436,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/05/rubor-mousse-2026-1.png"
       }
     ],
-    "description": "Rubor de textura cremosa o líquida que se funde en la piel dejando un rubor natural y jugoso."
+    "description": "El Rubor Mousse ELAYA aporta un toque de color natural, fresco y luminoso a tus mejillas. Su textura suave tipo mousse se difumina fácilmente, dejando un acabado delicado y ligero, ideal para el maquillaje diario."
   },
   {
     "id": "SUB_1f72e4bbcae94c6591b153441b5b076a",
@@ -11448,7 +11448,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://engolcollections.com/cdn/shop/files/glow-227.jpg?v=1784141052",
-    "description": "Rubor de alta pigmentación y fácil difuminado que aporta frescura y color a tus mejillas."
+    "description": "Rubor espejo de ENGOL: rubor de alta pigmentación y fácil difuminado que aporta frescura y color a tus mejillas. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_b33847a242db473d9ce3ed24cd7d3a7c",
@@ -11482,7 +11482,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/RuborllaveroperritoEngol_1_261ae91e-790a-4be5-aabf-37aaed264f9e.jpg?v=1789560607"
       }
     ],
-    "description": "Rubor de alta pigmentación y fácil difuminado que aporta frescura y color a tus mejillas."
+    "description": "Un rubor tan lindo como práctico para llevar a todas partes. Su diseño en forma de corazón incluye un divertido llavero de perrito tipo globo , ideal para colgar en la cosmetiquera, bolso o llaves y tener tu rubor siempre a la mano."
   },
   {
     "id": "SUB_f58bd8b2e22e4421a5c47228a1ed88e5",
@@ -11494,7 +11494,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRjbmPl-hA_qMULCzJ6OgT6_r2gMM8OKSNrbZFkHVfsFNVg0TgP",
-    "description": "Rubor de alta pigmentación y fácil difuminado que aporta frescura y color a tus mejillas con extracto de frutos rojos de acción antioxidante."
+    "description": "Rubor berrys glam de ENGOL: rubor de alta pigmentación y fácil difuminado que aporta frescura y color a tus mejillas con extracto de frutos rojos de acción antioxidante. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_ae2f3c10143e4696b3fbbac93a87caff",
@@ -11528,7 +11528,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/abril-43-1.png?v=1788321158"
       }
     ],
-    "description": "Rubor de alta pigmentación y fácil difuminado que aporta frescura y color a tus mejillas."
+    "description": "Hermoso rubor 2 en 1 perfecto para utilizar en los labios, actua segun el ph de piel y da un color rosa super lindo. Disponible en 4 presentaciones super lindas, te encatara!."
   },
   {
     "id": "SUB_c6608b7c57d54fce8c6e82fc6f71536d",
@@ -11562,7 +11562,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/1Rubor-en-barra-Kiaka.jpg?v=1757115416"
       }
     ],
-    "description": "Rubor de textura cremosa o líquida que se funde en la piel dejando un rubor natural y jugoso."
+    "description": "Color intenso, acabado luminoso y una fórmula que se adapta a ti. Nuestro rubor en barra ofrece alta pigmentación desde la primera aplicación, pero también es construible para que puedas lograr desde un look natural hasta uno más impactante."
   },
   {
     "id": "SUB_fed0fbcd8ac14952841c926ad47fb611",
@@ -11591,7 +11591,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/p_566e7f1d-68a5-4f15-af99-52a8bcd4b4c6.jpg?v=1795721708"
       }
     ],
-    "description": "Rubor de textura cremosa o líquida que se funde en la piel dejando un rubor natural y jugoso."
+    "description": "El rubor en crema de Hi Zis se funde con la piel para un color natural y fresco , como un sonrojo propio. Es construible: aplícalo ligero o suma capas para más intensidad."
   },
   {
     "id": "SUB_7981622ed320491d98b49709fcaf7448",
@@ -11615,7 +11615,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/164438/MRM2730-2_1.jpg?v=639265488708570000"
       }
     ],
-    "description": "Rubor de alta pigmentación y fácil difuminado que aporta frescura y color a tus mejillas."
+    "description": "Mini Rubor Mia Blush Mrm2730 . ¿Buscas retocar tu maquillaje fuera de casa sin ocupar espacio en tu cosmetiquera?"
   },
   {
     "id": "SUB_4a6f948624254effad9f922906231c63",
@@ -11627,7 +11627,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdP49Cl0Wuxhc2yXseuwGeHR6sbg932GYxnrwO3UDe9ciQ-Msu",
-    "description": "Paleta de rubores con tonos combinables para aportar color fresco y dimensión a las mejillas."
+    "description": "Rubor trío de PURPURE: paleta de rubores con tonos combinables para aportar color fresco y dimensión a las mejillas. Fórmula de Purpure Makeup orientada a entregar color uniforme, suavidad y un toque sofisticado en cada aplicación."
   },
   {
     "id": "SUB_b16b8ebe9205478d8303079bab1c0e5b",
@@ -11671,7 +11671,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-91.jpg?v=1784143587"
       }
     ],
-    "description": "Rubor de textura cremosa o líquida que se funde en la piel dejando un rubor natural y jugoso."
+    "description": "El clásico rubor de Engol que todas aman, ahora en versión petit , ideal para llevar en cualquier bolso o cosmetiquera. Un rubor en polvo matte, súper pigmentado y de textura aterciopelada, perfecto para dar color y frescura al rostro en segundos."
   },
   {
     "id": "SUB_83ff92288f504db6a1fb92e6c50425d3",
@@ -11683,7 +11683,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTpjhuXF0xT7OBX2dgCInk-sU0BJ-U8M9AYD4iJR5s4rAVyczg-",
-    "description": "Iluminador cremoso que aporta un brillo jugoso y natural en pómulos y puntos altos del rostro."
+    "description": "Iluminador líquido de BBROSE: iluminador cremoso que aporta un brillo jugoso y natural en pómulos y puntos altos del rostro."
   },
   {
     "id": "SUB_53cf3f13abb0418baaed4c0e7ca89ba2",
@@ -11707,7 +11707,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/05/iluminador-duo-nuevo-03-1.png"
       }
     ],
-    "description": "Iluminador de partículas finas para resaltar pómulos, arco de la ceja y nariz con luz sutil."
+    "description": "Ilumina tu rostro con un acabado radiante, fresco y natural . Su fórmula cremosa y ligera se difumina fácilmente para lograr un efecto glow perfecto."
   },
   {
     "id": "SUB_97ff215f933645908b41aee50d1b2f84",
@@ -11719,7 +11719,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8-qedW6EcyuVOwoyVobkn_M7BJDOlZAlOKBSEijk8WNBGW039",
-    "description": "Producto facial pensado para perfeccionar, unificar y realzar tu maquillaje diario."
+    "description": "Tinta gelatina de MAGIC YOUR LIFE: producto facial pensado para perfeccionar, unificar y realzar tu maquillaje diario."
   },
   {
     "id": "SUB_ebb5d1dcbf9647d6be7b7a912889fda7",
@@ -11748,7 +11748,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://tucatalogodemaquillaje.com/wp-content/uploads/2026/11/Bloom-Dewy-Iluminador-Liquido-Bloomshell-2.jpg?v=1793832280"
       }
     ],
-    "description": "Iluminador cremoso que aporta un brillo jugoso y natural en pómulos y puntos altos del rostro."
+    "description": "Iluminador líquido de textura ultraligera y suave que realza tu piel con un luminoso efecto espejo. Su tono perlado aporta un brillo radiante y sofisticado para un acabado lleno de luz."
   },
   {
     "id": "SUB_fb38f2bef6794ae8b0ac4309225de005",
@@ -11760,7 +11760,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfUBqIu1r-xHORyl8JakLLrLaK-YNRlHrkiSrQGYtFQJaHEjyR",
-    "description": "Rubor de alta pigmentación y fácil difuminado que aporta frescura y color a tus mejillas."
+    "description": "Rubor black pink de KARITE: rubor de alta pigmentación y fácil difuminado que aporta frescura y color a tus mejillas. Opción práctica de Karité pensada para aportar buena cobertura y color duradero en tu maquillaje cotidiano."
   },
   {
     "id": "SUB_753209033184467dbaa31917d65c4bf8",
@@ -11772,7 +11772,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQUeRkyCrjHKaHLOb4ZJ3fxCT3WwfnP6NzkqRnl4FCcitPI3W-",
-    "description": "Iluminador cremoso que aporta un brillo jugoso y natural en pómulos y puntos altos del rostro."
+    "description": "Iluminador líquido de HUDA BEAUTY: iluminador cremoso que aporta un brillo jugoso y natural en pómulos y puntos altos del rostro."
   },
   {
     "id": "SUB_13a6ed1539814853868e15b8437aa3a6",
@@ -11796,7 +11796,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/POLVOSOFTPOWDER30GR_3.webp?v=1763829409"
       }
     ],
-    "description": "Polvo suelto ultraligero que sella la base, suaviza poros y controla el brillo facial."
+    "description": "Polvo Suelto Rosado: Tu Compañero Ideal para un Acabado Impecable . Logra una piel radiante y natural con nuestro Polvo Suelto Rosado:. Protección de larga duración: Mantén tu maquillaje fresco durante todo el día."
   },
   {
     "id": "SUB_45250f25efb34c6092ea171695270729",
@@ -11865,7 +11865,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/161798/C05-TONO-10-C05-1.jpg?v=638941718059400000"
       }
     ],
-    "description": "Cubre ojeras, rojeces e imperfecciones con textura ligera que se difumina sin acartonar."
+    "description": "Corrector de alta cobertura y larga duración. Unifica el tono de tu piel y corrige pequeñas manchas con este corrector de textura equilibrada, apto para todo tipo de piel."
   },
   {
     "id": "SUB_57020d7724454562a05f70deec4ee436",
@@ -11877,7 +11877,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/image-Photoroom-2026-08-07T233217.603.png?v=1786163560",
-    "description": "Alarga, da volumen y define las pestañas realzando la mirada sin dejar grumos."
+    "description": "La Pestañina Dramatic Volume OG 12 ml está diseñada para conseguir unas pestañas con mayor volumen, definición e intensidad , resaltando la mirada desde las primeras capas."
   },
   {
     "id": "SUB_3a22866b98c54136a2e8ebebe04d2403",
@@ -11889,7 +11889,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4t9hrgqbB704OeAMUDgqpUjKK0EFChy026Ja8iHSs48W_rNZM",
-    "description": "Pestañina de color vibrante que alarga y da un toque creativo a tu mirada."
+    "description": "Pestañina morada de SKY HIGH: pestañina de color vibrante que alarga y da un toque creativo a tu mirada."
   },
   {
     "id": "SUB_fdfea7e1d967445ebaf34352d367b37d",
@@ -11901,7 +11901,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cocopinkstore.com/cdn/shop/files/Polvo-doble-Jack-Ref-banana-Trendy2.jpg?v=1757114554&width=1000",
-    "description": "Polvo fino translúcido que sella el maquillaje y controla el brillo sin alterar el tono de tu base."
+    "description": "Polvo translúcido de TRENDY: polvo fino translúcido que sella el maquillaje y controla el brillo sin alterar el tono de tu base. Diseño juvenil y versátil de Trendy pensado para lograr resultados rápidos, modernos y favorecedores en tu rutina."
   },
   {
     "id": "SUB_25de580802924900a6d54b5248f5a0ee",
@@ -11913,7 +11913,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/1B64A870-8F8D-4C9B-AEB6-E5B19B9E07F4.png?v=1785940070",
-    "description": "Alarga, da volumen y define las pestañas realzando la mirada sin dejar grumos."
+    "description": "¿Cansada de pestañinas que se corren o no duran? Esta fórmula a prueba de agua da volumen intenso y se mantiene intacta todo el día ."
   },
   {
     "id": "SUB_769aa2361c214159bec3e5cf02531c55",
@@ -11925,7 +11925,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/ES5057-shopify-main-display-v1.png?v=1796288400",
-    "description": "Polvo suelto ultraligero que sella la base, suaviza poros y controla el brillo facial."
+    "description": "Polvo suelto de MOCMALLURE: polvo suelto ultraligero que sella la base, suaviza poros y controla el brillo facial. Diseño contemporáneo de Mocmallure pensado para ofrecer textura sedosa y buena fijación durante el día."
   },
   {
     "id": "SUB_458d86b660054daba431bbc3887c79cf",
@@ -11949,7 +11949,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/POLVOSOFTPOWDER30GR_3.webp?v=1763829409"
       }
     ],
-    "description": "Polvo suelto ultraligero que sella la base, suaviza poros y controla el brillo facial."
+    "description": "Polvo Suelto Rosado: Tu Compañero Ideal para un Acabado Impecable . Logra una piel radiante y natural con nuestro Polvo Suelto Rosado:. Protección de larga duración: Mantén tu maquillaje fresco durante todo el día."
   },
   {
     "id": "SUB_8dea1eedaffa473594e2182e6cc2aa79",
@@ -11961,7 +11961,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://multilidervenezuela.com/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-28-at-3.40.48-PM.jpeg",
-    "description": "Alarga, da volumen y define las pestañas realzando la mirada sin dejar grumos."
+    "description": "Pestañina pumped de UP NOLM: alarga, da volumen y define las pestañas realzando la mirada sin dejar grumos."
   },
   {
     "id": "SUB_517a7675e1cf4176ad130319638e213d",
@@ -11973,7 +11973,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://lolybeautyshop.com/cdn/shop/files/9728578101219_849a383e-5ef1-4d5a-8324-99f1c9afdc95.jpg?v=1776189503&width=1000",
-    "description": "Polvo suelto ultraligero que sella la base, suaviza poros y controla el brillo facial."
+    "description": "Polvo suelto de FIX Y GO: polvo suelto ultraligero que sella la base, suaviza poros y controla el brillo facial."
   },
   {
     "id": "SUB_6c557a7c3945403eaf3f5a75a7becea8",
@@ -11985,7 +11985,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://kevincococolombia.com/wp-content/uploads/2026/02/5-20-324x324.jpg",
-    "description": "Iluminador cremoso que aporta un brillo jugoso y natural en pómulos y puntos altos del rostro."
+    "description": "Kevin & coco iluminador compacto, perfecto para usar en cara o cuerpo, fácil de aplicar, te encantará sus hermosos colores! El iluminador en polvo Pet Planet es un adorable producto de maquillaje inspirado en animales, diseñado para brindar un brillo sutil y."
   },
   {
     "id": "SUB_ed9d09eaf6b74817ae5fed95d535df6f",
@@ -12014,7 +12014,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/s2114064-av-41-zoom.webp?v=1764023197"
       }
     ],
-    "description": "Polvo suelto ultraligero que sella la base, suaviza poros y controla el brillo facial."
+    "description": "Polvo suelto de HUDA BEAUTY: polvo suelto ultraligero que sella la base, suaviza poros y controla el brillo facial."
   },
   {
     "id": "SUB_65e95364d1694be49e588d8c9bafc256",
@@ -12026,7 +12026,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuMf67xyKQfChWKmNmZuySewIhGQdZGP9zgoW-xCbhlGeHmdGj",
-    "description": "Alarga, da volumen y define las pestañas realzando la mirada sin dejar grumos con aloe vera refrescante y calmante."
+    "description": "Pestañina aloe vera de HUXIABEAUTY: alarga, da volumen y define las pestañas realzando la mirada sin dejar grumos con aloe vera refrescante y calmante. Propuesta de Huxiabeauty diseñada para brindar color favorecedor, aplicación suave y comodidad en cada retoque."
   },
   {
     "id": "SUB_e2cfbbf0050c4756b3217a72a95d99dc",
@@ -12038,7 +12038,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://maquillajepormayorvalmar.com/wp-content/uploads/2026/05/IMG_3748-scaled.jpg",
-    "description": "Cubre ojeras, rojeces e imperfecciones con textura ligera que se difumina sin acartonar."
+    "description": "Corrector pomo de KEVIN & COCO: cubre ojeras, rojeces e imperfecciones con textura ligera que se difumina sin acartonar. Estilo creativo de Kevin & Coco que combina diseños llamativos con fórmulas prácticas para looks versátiles."
   },
   {
     "id": "SUB_529b273a9a324a7b853d418bbf6f6ccb",
@@ -12050,7 +12050,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0550/3067/7670/files/Capturadepantalla2026-02-23ala_s_2.00.32p.m..png?v=1771873268",
-    "description": "Polvo fino translúcido que sella el maquillaje y controla el brillo sin alterar el tono de tu base."
+    "description": "Polvo translúcido de RUBY ROSE: polvo fino translúcido que sella el maquillaje y controla el brillo sin alterar el tono de tu base. Propuesta de Ruby Rose famosa por su gran pigmentación, buena adherencia y acabado duradero en climas exigentes."
   },
   {
     "id": "SUB_b0180d89b9734564a91025f528c335fe",
@@ -12074,7 +12074,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0726/7729/4370/files/O1A0352ig.jpg?v=1790112418"
       }
     ],
-    "description": "Alarga, da volumen y define las pestañas realzando la mirada sin dejar grumos."
+    "description": "RULASH MASCARA es una máscara de pestañas enriquecida con aceite de mamey. Su fórmula aporta acondicionamiento, suavidad y flexibilidad."
   },
   {
     "id": "SUB_49061ab9d63142f098107ba56b1aed27",
@@ -12086,7 +12086,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/white-Photoroom_59.jpg?v=1758751349",
-    "description": "Sella y refresca el maquillaje para que se mantenga intacto por más horas."
+    "description": "Polvo fijador de ELAYA: sella y refresca el maquillaje para que se mantenga intacto por más horas. Producto de Elaya diseñado con textura agradable y aplicación sencilla para complementar tu rutina diaria de belleza."
   },
   {
     "id": "SUB_fc02f005535b459db556b23081d92b8d",
@@ -12175,7 +12175,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/CC903.jpg?v=1773158828"
       }
     ],
-    "description": "Cubre ojeras, rojeces e imperfecciones con textura ligera que se difumina sin acartonar."
+    "description": "Corrector de alta cobertura que ayuda a cubrir ojeras e imperfecciones, dejando un acabado mate y de larga duración."
   },
   {
     "id": "SUB_73a8ac4aecce49f491af4b74a806681b",
@@ -12187,7 +12187,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-190.jpg?v=1784143951",
-    "description": "Polvo suelto ultraligero que sella la base, suaviza poros y controla el brillo facial."
+    "description": "Polvo suelto ultrafino con subtono rosado , diseñado para revivir la piel y aportar luminosidad natural . El toque rosé ayuda a neutralizar el tono apagado o amarillento , dejando la piel con un aspecto más fresco, saludable y radiante sin añadir color visible."
   },
   {
     "id": "SUB_45bd858bf3404544ba11f13898319edf",
@@ -12199,7 +12199,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://img.joomcdn.net/d22bbc24c7cf069abc6c182b4a69d3dd88c2539b_original.jpeg",
-    "description": "Rubor de textura cremosa o líquida que se funde en la piel dejando un rubor natural y jugoso."
+    "description": "Rubor líquido de DUNUF: rubor de textura cremosa o líquida que se funde en la piel dejando un rubor natural y jugoso."
   },
   {
     "id": "SUB_41c6050a6af54206ba42648de8dfac96",
@@ -12258,7 +12258,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/16_f292ce89-afb2-4f9d-8f3f-5387af0165c5.png?v=1760465503"
       }
     ],
-    "description": "Cubre ojeras, rojeces e imperfecciones con textura ligera que se difumina sin acartonar."
+    "description": "Cobertura total, acabado natural. El Corrector Get Picture ofrece máximo cubrimiento y larga duración , ideal para disimular ojeras intensas, manchas, cicatrices, melasma, vitíligo, quemaduras e incluso tatuajes , sin perder la naturalidad."
   },
   {
     "id": "SUB_afb12d2e0509427d8c2ba75338b9da40",
@@ -12287,7 +12287,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/159698/PMT1741-TONO-03-PMT1741-1.jpg.jpg?v=639172432115800000"
       }
     ],
-    "description": "Polvo suelto ultraligero que sella la base, suaviza poros y controla el brillo facial."
+    "description": "Polvos Sueltos Master Touch Ref PMT1741. ¡Sella y matifica, todo lo que buscamos en un producto! Los Master touch están disponibles en 3 tonos: 1 traslúcido y 2 más cálidos."
   },
   {
     "id": "SUB_ac0b246f84704ab5b2a4eecd5cdef100",
@@ -12316,7 +12316,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/Polvo-Suelto-Minerals.jpg?v=1735080546"
       }
     ],
-    "description": "Polvo suelto ultraligero que sella la base, suaviza poros y controla el brillo facial."
+    "description": "Polvo suelto de acabado mate natural que fija el maquillaje, controla el brillo y deja la piel. fresca, suave y uniforme. Su fórmula con avena, germen de trigo y vitamina E nutre y."
   },
   {
     "id": "SUB_4f52f067109e415baffae23094710a00",
@@ -12355,7 +12355,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/CORRECTOR_Tono_100.webp?v=1785449877"
       }
     ],
-    "description": "Cubre ojeras, rojeces e imperfecciones con textura ligera que se difumina sin acartonar."
+    "description": "Corrector en gel diseñado para ayudar a unificar el tono de la piel y cubrir ojeras, manchas e imperfecciones con un acabado fresco, luminoso y natural."
   },
   {
     "id": "SUB_af156596a7134ec98fa635bc44bfe68d",
@@ -12409,7 +12409,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/Green-Beige-Pink-Illustrated-Mystery-Box-Instagram-Post-2025-05-09T003320.429.jpg?v=1784140898"
       }
     ],
-    "description": "Cubre ojeras, rojeces e imperfecciones con textura ligera que se difumina sin acartonar."
+    "description": "Los correctores líquidos #1, amad@s por tod@s. Con 8 tonos diferentes para usos específicos:. Tono 01 Yellow: corrige las ojeras moradas o muy oscuras."
   },
   {
     "id": "SUB_3c87156bbbb34e48b79fdf0a49b0f1fa",
@@ -12421,7 +12421,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMjVQmmKDRI-Y4w_ljmhjtutKJw7A-y-KTU7OvJfFEMXDdaxJq",
-    "description": "Iluminador de partículas finas para resaltar pómulos, arco de la ceja y nariz con luz sutil."
+    "description": "Iluminador e=mc de ENGOL: iluminador de partículas finas para resaltar pómulos, arco de la ceja y nariz con luz sutil. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_b04ae92950cb4e4e80c27a015ed79fc0",
@@ -12445,7 +12445,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/163922/DYT2675-.DYT2675--3-1.jpg?v=639181658140130000"
       }
     ],
-    "description": "Producto facial pensado para perfeccionar, unificar y realzar tu maquillaje diario."
+    "description": "Malteada Bronceadora Body Shine Toy Story DYT2675 . Un sueño tener el bronceado perfecto y que va a ser realidad. Luce una piel con apariencia naturalmente bronceada y radiante durante todo el año con el Bronceador Líquido Toy Story."
   },
   {
     "id": "SUB_823e138a531841d28a10ea6ab8498af9",
@@ -12457,7 +12457,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGq14h8mB7YGNn0xsy7Md80_1atqkRjfoA9tYR6CBiq8soJ7X_",
-    "description": "Cubre ojeras, rojeces e imperfecciones con textura ligera que se difumina sin acartonar."
+    "description": "Corrector pro colores de ENGOL: cubre ojeras, rojeces e imperfecciones con textura ligera que se difumina sin acartonar. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_4296e8f3cbae4ac982a1301dc524409d",
@@ -12469,7 +12469,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://prettymakeupcol.com/wp-content/uploads/2023/03/NQfzDTwOnuAeuSjDQZ.jpg",
-    "description": "Iluminador suelto con destellos finos para dar brillo mágico a rostro, escote y cuerpo."
+    "description": "Polvo de hadas de KARITE: iluminador suelto con destellos finos para dar brillo mágico a rostro, escote y cuerpo. Opción práctica de Karité pensada para aportar buena cobertura y color duradero en tu maquillaje cotidiano."
   },
   {
     "id": "SUB_c731a370fb6c447d8b895b67e336167d",
@@ -12481,7 +12481,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/158375/SERUMDEPESTAÑAS-1.jpg?v=638641952482170000",
-    "description": "Tratamiento nutritivo que fortalece y cuida el crecimiento natural de pestañas y cejas."
+    "description": "¡Logra las pestañas de tus sueños con nuestro Serum Para Pestañas Trendy! Refuerza la estructura capilar y previene la caída de tus pestañas. Estimula la síntesis de queratina, aportando elasticidad, resistencia y brillo."
   },
   {
     "id": "SUB_4cac243b10944a2d9e01bd592d9be382",
@@ -12493,7 +12493,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRVf5GGzNZc6lxZicq7tQ6kHnCyZnBYZm2rUd-BskXCvdPo5zLh",
-    "description": "Práctico accesorio para guardar, proteger y organizar tus productos de maquillaje."
+    "description": "Maleta stitch de TRENDY: práctico accesorio para guardar, proteger y organizar tus productos de maquillaje. Diseño juvenil y versátil de Trendy pensado para lograr resultados rápidos, modernos y favorecedores en tu rutina."
   },
   {
     "id": "SUB_95be903b65ad46ad912b166dd527e84b",
@@ -12505,7 +12505,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/F42FA580-82CD-4066-966D-8C03EFF1504D.png?v=1785946434",
-    "description": "Polvo suelto ultraligero que sella la base, suaviza poros y controla el brillo facial."
+    "description": "Sella, ilumina y perfecciona tu look. Eleva tu maquillaje con este polvo suelto de acabado mate y efecto iluminador sutil , ideal para sellar, perfeccionar e iluminar sin resecar."
   },
   {
     "id": "SUB_8c733f49a7e0479f92e06130d5a442b5",
@@ -12517,7 +12517,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/Lac50214-1.jpg?v=1796121677",
-    "description": "Base de maquillaje que unifica el tono del rostro con cobertura modulable y cómoda."
+    "description": "Base de LA CATELRRA: base de maquillaje que unifica el tono del rostro con cobertura modulable y cómoda. Referencia de La Catelrra elaborada para complementar tu rutina con aplicación práctica y acabado favorecedor."
   },
   {
     "id": "SUB_dd5397579e8240bd80262413a6377117",
@@ -12576,7 +12576,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/TONO_9.jpg?v=1792505135"
       }
     ],
-    "description": "Producto facial pensado para perfeccionar, unificar y realzar tu maquillaje diario."
+    "description": "¡El secreto de una piel glowy! El nuevo Serum es una tinta con color de cobertura ligera y acabado luminoso. Con 1% de ácido hialurónico que hidrata y nutre la piel unificando el tono, disimulando imperfecciones y brindando un aspecto sano y natural."
   },
   {
     "id": "SUB_b1bdb6cd63ac40fc822da77bea07385e",
@@ -12588,7 +12588,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0803/1351/6262/files/CorrectorJumboTono2.5Elaya.jpg?v=1793288962",
-    "description": "Cubre ojeras, rojeces e imperfecciones con textura ligera que se difumina sin acartonar."
+    "description": "Corrector jumbo de ELAYA: cubre ojeras, rojeces e imperfecciones con textura ligera que se difumina sin acartonar. Producto de Elaya diseñado con textura agradable y aplicación sencilla para complementar tu rutina diaria de belleza."
   },
   {
     "id": "SUB_0ccc6527961949a7b096f5918fe8c949",
@@ -12667,7 +12667,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0726/7729/4370/files/850_jpg.jpg?v=1770232779"
       }
     ],
-    "description": "Producto facial pensado para perfeccionar, unificar y realzar tu maquillaje diario."
+    "description": "Acabado natural que dura todo el día. Presentamos Base Humide Healthy Foundation Montoc , la base de maquillaje diseñada para unificar el tono de tu piel con un acabado natural, cómodo y profesional."
   },
   {
     "id": "SUB_530c11a9f85c484a8c90b91e4924d469",
@@ -12726,7 +12726,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/164385/Bat2272--BAT2272--7-1.jpg?v=639247441921730000"
       }
     ],
-    "description": "Base de maquillaje que unifica el tono del rostro con cobertura modulable y cómoda."
+    "description": "Base Aura Trendy Ref Bat2272 . Consigue una piel de apariencia uniforme con la Base Aura Trendy, una base de maquillaje de cobertura media y construible que se adapta a diferentes estilos."
   },
   {
     "id": "SUB_f2ce71636356441197f51b20195bb671",
@@ -12738,7 +12738,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdTL5pBHdzK77nmS54L3NToRtxgFtH_8Aq2MFU4q_G8NfVB2Qz",
-    "description": "Rubor de textura cremosa o líquida que se funde en la piel dejando un rubor natural y jugoso."
+    "description": "Rubor en barra de HUDAVIOJI: rubor de textura cremosa o líquida que se funde en la piel dejando un rubor natural y jugoso."
   },
   {
     "id": "SUB_d385c3879fa74a88a70484c7abc8448c",
@@ -12762,7 +12762,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/162797/AC30-Tono-01-Negro-1.jpg?v=639136109192130000"
       }
     ],
-    "description": "Delineador de trazo fluido y pigmentación intensa para definir la mirada con precisión."
+    "description": "¡Pigmento y duración que impacta! Delineador individual con fórmula premium, tan bueno como los de alta gama. Pigmentos súper intenso en color negro. Secado rápido con acabado matte total."
   },
   {
     "id": "SUB_9ddbe4ac995e4af1a5053c3417224d65",
@@ -12786,7 +12786,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/162585/KDL1765-KDL1765-TONO-4-1.jpg?v=639172425937430000"
       }
     ],
-    "description": "Delineador de trazo fluido y pigmentación intensa para definir la mirada con precisión."
+    "description": "¡Logra delineados de profesional con las herramientas correctas y el diseño más tierno del universo! Salir de casa feliz con tu delineado y notar a mitad del día que el calor, el sudor o una lagrimita convirtieron tu mirada en un manchón es una verdadera pesadilla."
   },
   {
     "id": "SUB_dcb62e1d490d47aabca939a104047bba",
@@ -12798,7 +12798,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWvIhlmIt-e0bqzlVYuoR7MHZop5JA-GVch2kQwEcKYWGHLyzL",
-    "description": "Delineador de color intenso o destellos para crear looks creativos y trazos definidos."
+    "description": "Delineador neón x4 de MIIS COSMETICS: delineador de color intenso o destellos para crear looks creativos y trazos definidos. Creación de Miis Cosmetics con estilo femenino, textura ligera y un acabado luminoso pensado para destacar tus rasgos."
   },
   {
     "id": "SUB_73e0064bf6da4d8c9134f98d5ef4268c",
@@ -12837,7 +12837,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0749/8963/3719/files/Lapiz_labios_sakura.jpg?v=1783195779"
       }
     ],
-    "description": "Delineador de trazo fluido y pigmentación intensa para definir la mirada con precisión."
+    "description": "MicroLiner Kiaka está diseñado para crear delineados impecables con el máximo control. Su punta extra fina permite realizar desde líneas ultradelgadas hasta trazos más intensos, adaptándose fácilmente a la presión que ejerzas para lograr el acabado que desees."
   },
   {
     "id": "SUB_8a56f37c8329421db2786b5de49d1727",
@@ -12849,7 +12849,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDOliFk8FBYDMQZHFXCXP4olV0FZQPShp7_J9Fd7n-VRaM_pF5",
-    "description": "Delineador de trazo fluido y pigmentación intensa para definir la mirada con precisión."
+    "description": "Delineadores Urban de TRENDY: delineador de trazo fluido y pigmentación intensa para definir la mirada con precisión. Diseño juvenil y versátil de Trendy pensado para lograr resultados rápidos, modernos y favorecedores en tu rutina."
   },
   {
     "id": "SUB_cbf378cdd35d49498bc0f2f23a594ade",
@@ -12861,7 +12861,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9URzhL6y7MavOzAN_7mz2NeTdQ_gXX6BsmWuRH1kIhPHFIjEw",
-    "description": "Delineador de trazo fluido y pigmentación intensa para definir la mirada con precisión."
+    "description": "Delineador sky high de HUXIABEAUTY: delineador de trazo fluido y pigmentación intensa para definir la mirada con precisión. Propuesta de Huxiabeauty diseñada para brindar color favorecedor, aplicación suave y comodidad en cada retoque."
   },
   {
     "id": "SUB_ecbf31dbde70404cb42cabd7215cd742",
@@ -12873,7 +12873,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_727075-MLM45641500092_042021-O.webp",
-    "description": "Delineador de trazo fluido y pigmentación intensa para definir la mirada con precisión."
+    "description": "Delineador eccsece: delineador de trazo fluido y pigmentación intensa para definir la mirada con precisión."
   },
   {
     "id": "SUB_49d3bfb16e734c908de6b0d6bf019a96",
@@ -12885,7 +12885,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRsPgQWkmDV4NoC3WHtEisEwv57C6uakvXsrhpBZajfzPLLZru",
-    "description": "Delineador de trazo fluido y pigmentación intensa para definir la mirada con precisión."
+    "description": "Delineador de QUEEN BEAUTY: delineador de trazo fluido y pigmentación intensa para definir la mirada con precisión."
   },
   {
     "id": "SUB_44a9e26162464c6dbdcc180f9d7e9490",
@@ -12897,7 +12897,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://m.media-amazon.com/images/I/514KvdHURGL._AC_UF1000,1000_QL80_.jpg",
-    "description": "Delineador de trazo fluido y pigmentación intensa para definir la mirada con precisión."
+    "description": "Delineador líquido: delineador de trazo fluido y pigmentación intensa para definir la mirada con precisión."
   },
   {
     "id": "SUB_5d5f8279cfa8480180e2795ace06603f",
@@ -12909,7 +12909,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ2EFgnyxLvoFfP10UGP9dRCC-rGTuXa5U0YdNNg4-loP2BUbxk",
-    "description": "Delineador de color intenso o destellos para crear looks creativos y trazos definidos."
+    "description": "Delineador glitter rock de TRENDY: delineador de color intenso o destellos para crear looks creativos y trazos definidos. Diseño juvenil y versátil de Trendy pensado para lograr resultados rápidos, modernos y favorecedores en tu rutina."
   },
   {
     "id": "SUB_6b2c3e28e37d4d64aaa932ee2eafadbd",
@@ -12921,7 +12921,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/39a4aa7991fb84672b6a975c80120bad.jpg?v=1728248224",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "UND* DISPLAY: NO VIENE POR DISPLAY."
   },
   {
     "id": "SUB_c007bfcb20ef48c6bfa87090e5fb0970",
@@ -12933,7 +12933,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTig52-_fFDswjH-9xkW67y_kUW2Kuj5eQ60HISqXx4nOAtVkd6",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Sombras x9 rosa print de KEVIN & COCO: paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche. Estilo creativo de Kevin & Coco que combina diseños llamativos con fórmulas prácticas para looks versátiles."
   },
   {
     "id": "SUB_894d10f1d72f4f82b7356bd334c617df",
@@ -12945,7 +12945,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNbwnFNzs7sZnDNp5L17s_fKYg6MDD_cKTHBzk32Gh0rP1fO8u",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Sombras naranjas de KEVIN & COCO: paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche. Estilo creativo de Kevin & Coco que combina diseños llamativos con fórmulas prácticas para looks versátiles."
   },
   {
     "id": "SUB_c40582f18d81463e9976544810f95efa",
@@ -12957,7 +12957,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbTUZWn5AtDHNcyhVmw11xLZ_Ctx6HFmE9eCrP2IY_XfqiTG7z",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Sombras besties forever de ENGOL: paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_e173c9a9f86946fab0d70c3e8a474364",
@@ -12969,7 +12969,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/6930249957626_1.jpg?v=1792626932",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Sombras espresso de ENGOL: paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_f35e2ac7204149d2ab82d6a4dc98a96c",
@@ -12981,7 +12981,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTBrk-qMgmQOMLRXE8vCYWLMzyRnc0b_txFwXGaIo8Tdu3S-LlA",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Sombras merry de COLOR MAGIC: paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
   },
   {
     "id": "SUB_4349df79565c4ea28d23d11766c9954e",
@@ -12993,7 +12993,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTCveufwn9bjLo8ztDUIX06Zyb_sFbqJzOFuCrMwAU20VeLMRVS",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Sombras lovely cookies de COCO URBAN: paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
   },
   {
     "id": "SUB_16944384f07f408abf017b5373416d0c",
@@ -13005,7 +13005,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkkPugP52LaK5ljG_9-d4NXmBVtWN-84d3Ly2djxDiwcQKrbgZ",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Sombras esencial de ELAYA: paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche. Producto de Elaya diseñado con textura agradable y aplicación sencilla para complementar tu rutina diaria de belleza."
   },
   {
     "id": "SUB_2fe8c03340a546bc8adbbf743837b9c4",
@@ -13017,7 +13017,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYDo9KrJUr9hIxbiVh-6DOdK0PHXbXmzD9hEI-US_H06tYXJto",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Paleta todo en uno de ELAYA: paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche. Producto de Elaya diseñado con textura agradable y aplicación sencilla para complementar tu rutina diaria de belleza."
   },
   {
     "id": "SUB_e43dd96765f745fd82e42bbc55465bd1",
@@ -13051,7 +13051,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-381.jpg?v=1784146746"
       }
     ],
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Nuestra paleta Profesiones Inspirada en ser lo que tu quieras ser: Influencer, veterinaria, ejecutiva o artista. Este kit es el aliado perfecto para crear looks versátiles, desde lo natural hasta lo más glam."
   },
   {
     "id": "SUB_85ee4a370fd54cb4b2b2029dd6640220",
@@ -13063,7 +13063,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ72mLNRhYZF6cPxaS5EaJ8pFQ8FB6eYyNeLHLkara22_W7THRK",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Sombras color ful de COCO URBAN: paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
   },
   {
     "id": "SUB_046dae15466c462c86459084392eae55",
@@ -13075,7 +13075,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0979/0685/2024/files/Pagina-web-2-7_71da1808-2cae-4643-8635-ee0aea3fb5a5.png?v=1788327400",
-    "description": "Brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
+    "description": "Bloom me espejo (brillo hidratante)."
   },
   {
     "id": "SUB_eeed8e1b2765463abdab10b362f17d20",
@@ -13087,7 +13087,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCan9zO1Sk51wN_PnkirhUNzBfVwuSaAiJZ-_I28rh4bo2ta_K",
-    "description": "Rubor de alta pigmentación y fácil difuminado que aporta frescura y color a tus mejillas."
+    "description": "Rubores think de KEVIN & COCO: rubor de alta pigmentación y fácil difuminado que aporta frescura y color a tus mejillas. Estilo creativo de Kevin & Coco que combina diseños llamativos con fórmulas prácticas para looks versátiles."
   },
   {
     "id": "SUB_3134f55d1a7742c6b84f107736a847f1",
@@ -13099,7 +13099,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_eqj8H4bjOHmtIV82CK3DIcvFPIkeH9cZZEVEv4kwRFpcc47X",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Sombras en libro de CHAPTER: paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
   },
   {
     "id": "SUB_6e5ec4eea2b34ae8bd185db7a3b86ba1",
@@ -13111,7 +13111,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQHnchZAGCe3FrW7ffNdH2hAFQ86uMIVtgakm0p3N_e4IRmJoOJ",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Brand a new corluf sys: paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
   },
   {
     "id": "SUB_ad81aaaace6d407d9aac5d7dd7d32c3e",
@@ -13123,7 +13123,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/D1CC071F-25C1-4F20-839A-19DCD637A492.png?v=1787604431",
-    "description": "Limpia suavemente el rostro eliminando suciedad y exceso de sebo."
+    "description": "Limpieza rápida, cuidado total. El Limpiador y Desinfectante Instantáneo de Brochas elimina residuos, grasa y bacterias al instante , prolongando la vida útil de tus brochas y productos."
   },
   {
     "id": "SUB_e7fae524ff3c4d24a1defa2d30bbf48f",
@@ -13167,7 +13167,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0749/8963/3719/files/Lip_glaze_Jupiter_6acf5d60-6036-455f-917d-3e6f7a4d8b24.jpg?v=1783189404"
       }
     ],
-    "description": "Realza y cuida tus labios con textura cómoda y acabado favorecedor."
+    "description": "Más que un gloss, es el toque final que tus labios estaban esperando. Lip Glaze Kiaka envuelve tus labios con un brillo espectacular mientras los mantiene hidratados y cómodos durante todo el día."
   },
   {
     "id": "SUB_c646459f56334f7f9b42de3cd2588bbc",
@@ -13206,7 +13206,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/1C46E8D5-DDC0-4B79-ACDC-20EC36F3958D.heic?v=1702840200"
       }
     ],
-    "description": "Brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
+    "description": "Brillo labial con efecto frío que proporciona una sensación de frescura inmediata al aplicarlo. Su fórmula hidratante y nutritiva ayuda a mantener los labios suaves y cómodos, mientras aporta brillo extremo sin sensación pegajosa."
   },
   {
     "id": "SUB_1ddc62456cca4cb29f18a51bf6cb3f04",
@@ -13218,7 +13218,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/1Lip-repair-Kiaka.jpg?v=1757115447",
-    "description": "Realza y cuida tus labios con textura cómoda y acabado favorecedor."
+    "description": "Lip Repair Kiaka hidrata intensamente, nutre y ayuda a restaurar los labios secos o agrietados, dejándolos visiblemente más suaves, flexibles y con un brillo saludable desde la primera aplicación."
   },
   {
     "id": "SUB_872afe2cbeee468db801a1c2cb59617f",
@@ -13230,7 +13230,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlQglZuKcmTNlomNMSwmdzbGo4Yu60w-tXqHKv6-s-Ju7suifz",
-    "description": "Hidrata, suaviza y protege los labios secos para mantenerlos cómodos todo el día."
+    "description": "Lip balm de MISS VANESSA: hidrata, suaviza y protege los labios secos para mantenerlos cómodos todo el día."
   },
   {
     "id": "SUB_2092ce5c927145bdb9797bee0953f23b",
@@ -13242,7 +13242,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2ucOcATFy88YDbOCvArdGIJVLXVOXqiU1htEEBSbbN3sJ1TA2",
-    "description": "Realza y cuida tus labios con textura cómoda y acabado favorecedor."
+    "description": "Kit de labios x3 Frutal Lips de ALMA BEAUTY: realza y cuida tus labios con textura cómoda y acabado favorecedor. Propuesta de Alma Beauty con texturas cremosas y pigmentación modulable para un acabado natural."
   },
   {
     "id": "SUB_5b217b5b98d040709f8bab457ef1f029",
@@ -13254,7 +13254,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://almacensandra.com.co/_next/image?url=https%3A%2F%2Fd2k4simfy5dbs2.cloudfront.net%2FeyJidWNrZXQiOiJjYXNhbmRyYS1zdGF0aWMiLCJrZXkiOiJwcm9kdWN0cy8xMzU3LzE3MTMxLmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTYwMCwiaGVpZ2h0IjoxNjAwfSwidG9Gb3JtYXQiOiJ3ZWJwIn19&w=3840&q=75",
-    "description": "Pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada."
+    "description": "Removedor de pestañas de SALON PRO: pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada."
   },
   {
     "id": "SUB_bf1fb3168d5c4566a29348546f072cc2",
@@ -13323,7 +13323,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://www.lolastore.co/wp-content/uploads/Captura-de-pantalla-2026-04-22-230450.png"
       }
     ],
-    "description": "Labial cremoso de color vibrante que mantiene los labios suaves e hidratados."
+    "description": "Labial barra de ENGOL: labial cremoso de color vibrante que mantiene los labios suaves e hidratados. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_9fda70e99d5f433ebc9f443c92944d66",
@@ -13357,7 +13357,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/NUEVA-COLECCION-2026-06-16T080940.834.png?v=1788329355"
       }
     ],
-    "description": "Tinta ligera de larga duración que tiñe los labios con un color natural y modulable."
+    "description": "Ofrece una textura ligera de acabado brillante/luminoso que se fija cómodamente, siendo resistente al agua."
   },
   {
     "id": "SUB_6bcca28b61da4097b167b85d2adbf951",
@@ -13456,7 +13456,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158207/LAPIZ-CON-SACAPUNTA-LATE.jpg.jpg?v=639221590141470000"
       }
     ],
-    "description": "Lápiz delineador cremoso de color intenso para resaltar la mirada con trazo suave."
+    "description": "Lápiz delineador cremoso multifuncional en colores intensos, perfectos para difuminar y delinear contornos con líneas finas. Fácil de aplicar y cómodo de utilizar gracias a su tapa con sacapuntas."
   },
   {
     "id": "SUB_dd1edb585d3d4b5bbc7b3b6abb474967",
@@ -13468,7 +13468,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIEAy_Q3GvU0EIn-tF5yOVvqAl4Ej9t1Fj9MAACmEN4RDLHmYf",
-    "description": "Perfilador cremoso que define el contorno de los labios y prolonga la duración del labial."
+    "description": "Lápiz de labios cake de TRENDY: perfilador cremoso que define el contorno de los labios y prolonga la duración del labial. Diseño juvenil y versátil de Trendy pensado para lograr resultados rápidos, modernos y favorecedores en tu rutina."
   },
   {
     "id": "SUB_e1205a08d7b94d9babac1c3ddaf7f643",
@@ -13502,7 +13502,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/FOTOS-TRENDY-LOCURA-55-1.png?v=1788326002"
       }
     ],
-    "description": "Brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
+    "description": "¡Labios con sabor a verano! El Sweet Lipgloss de Karité te trae 4 tonos corales y rosados que son la definición de cute. Su fórmula hidratante y de alto brillo deja tus labios con un efecto jugoso y voluminoso que amarás."
   },
   {
     "id": "SUB_21c01b0303b341408dbc41151b52cb71",
@@ -13526,7 +13526,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/png_nuevos_lanzamientos_2000_x_2000-13.png?v=1782169777"
       }
     ],
-    "description": "Lápiz delineador cremoso de color intenso para resaltar la mirada con trazo suave."
+    "description": "Lápiz práctico con punta biselada que permite rellenar y definir las cejas con precisión, logrando un acabado mate y efecto natural."
   },
   {
     "id": "SUB_2499334411664402bb80b0ec65dc2146",
@@ -13538,7 +13538,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0630/7833/4537/files/CANDYTINT.webp?v=1763598176",
-    "description": "Sérum facial concentrado de rápida absorción para hidratar y revitalizar la piel."
+    "description": "CANDY – TINTA SÉRUM PARA LABIOS . Transforma tus labios con la Tinta Sérum Candy Purpure , una tinta tipo sérum que aporta un hermoso tono rojo mientras ayuda a mantener tus labios hidratados."
   },
   {
     "id": "SUB_b7931d6a5c424d5992aff469dfd6a563",
@@ -13550,7 +13550,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSaMCDgL_orkdMPeKvlOyRTqoG2StuyMFsWA6AxT_fUsj7lZvBg",
-    "description": "Realza y cuida tus labios con textura cómoda y acabado favorecedor."
+    "description": "Lip stick de IMAN OF NOBLE: realza y cuida tus labios con textura cómoda y acabado favorecedor."
   },
   {
     "id": "SUB_003cc6853d2248b9b623ac856bd37d41",
@@ -13624,7 +13624,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-325.jpg?v=1784146614"
       }
     ],
-    "description": "Labial de alta pigmentación y acabado mate suave con larga duración sin resecar."
+    "description": "Nuestro clásico labial engol con formula 100% matte y textura aterciopelada, es el labial en barra más perfecto que ha existido. Disponible en 12 tonos que combinan a la perfección con tus labios."
   },
   {
     "id": "SUB_979a2cbc4f394172a3cb09307d050003",
@@ -13648,7 +13648,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/07/Lip-Balm.webp"
       }
     ],
-    "description": "Hidrata, suaviza y protege los labios secos para mantenerlos cómodos todo el día."
+    "description": "Descubre nuestro lip balm, diseñado para cuidar tus labios con una textura suave y un aroma irresistible que te dejará impactado; Enriquecido con cacao y ácido y hialurónico, esto proporciona hidratación profunda y suavidad duradera."
   },
   {
     "id": "SUB_76dd30a14e7148879f098924d627a2e3",
@@ -13660,7 +13660,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0672/4222/9973/files/energizante-capilar-cuidado-capilar__0_0_1.jpg?v=1715563547",
-    "description": "Cuidado facial práctico para mantener tu piel limpia, hidratada y saludable."
+    "description": "Energizante Capilar · Restauración extrema de la fibra. El Energizante Capilar de Click Hair es una mascarilla capilar estimulante con proteínas y aminoácidos que potencia la regeneración celular y la reconstrucción profunda de la hebra."
   },
   {
     "id": "SUB_bd5e72406a024990a9e9edab0fd1a6c6",
@@ -13672,7 +13672,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0672/4222/9973/files/suero-reconstructor-capilar-cuidado-capilar__0_1.jpg?v=1715562342",
-    "description": "Sérum facial concentrado de rápida absorción para hidratar y revitalizar la piel."
+    "description": "Suero Reconstructor · Protección frente a factores externos. El Suero Reconstructor de Click Hair protege el cabello frente a factores externos como los rayos UV, la sal de mar, los químicos de piscina, el sudor y las herramientas de calor ."
   },
   {
     "id": "SUB_153981534f134c08a4b89cf8460b3305",
@@ -13684,7 +13684,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0550/3067/7670/files/producto-para-hidratar-la-piel.jpg?v=1755802470",
-    "description": "Cuidado personal formulado para nutrir, suavizar y consentir tu piel o cabello."
+    "description": "Mantequilla de CLICK BODY: cuidado personal formulado para nutrir, suavizar y consentir tu piel o cabello."
   },
   {
     "id": "SUB_ae7a26adec744c5eb970c65b626bd0f2",
@@ -13696,7 +13696,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ1tSAAiB1PI5xuS00x0R-cqfiRiwkKS63vuEK-CSB9Qlz3yzhs",
-    "description": "Brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje."
+    "description": "Brocha viajera de ENGOL: brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_aee92f46c2f24e6b881f154db5255d57",
@@ -13708,7 +13708,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0956/0083/6977/files/SHS08_-_UNIDAD.png?v=1770232856",
-    "description": "Brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje."
+    "description": "Fibras sintéticas suaves de corte amplio que facilitan la aplicación y el difuminado de productos líquidos, cremosos o en polvo sobre el cuerpo, permitiendo cubrir grandes zonas de manera rápida y uniforme."
   },
   {
     "id": "SUB_e8a0e486b5b142559887c133d0d90842",
@@ -13720,7 +13720,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqj1b7mII3aXIyv9JlgcnCKG0IWJZ7qj3An8r_L5SxjTvXyv4d",
-    "description": "Brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje."
+    "description": "Brocha brush de ENGOL: brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_8cef52522bfc40c1a18e35c9cd9c0ab3",
@@ -13732,7 +13732,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/WhatsAppImage2025-04-12at8.59.59AM.jpg?v=1744466825",
-    "description": "Brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje."
+    "description": "Kit brochas x10 de ELAYA: brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje. Producto de Elaya diseñado con textura agradable y aplicación sencilla para complementar tu rutina diaria de belleza."
   },
   {
     "id": "SUB_f896d1d17a244449bd8649047ce3bf60",
@@ -13744,7 +13744,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/161288/STN-KBL2274-1.jpg?v=638902200701570000",
-    "description": "Brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje."
+    "description": "¡El trío de herramientas más tierno, compacto y poderoso que llegó para salvar tu maquillaje en cualquier lugar!"
   },
   {
     "id": "SUB_c0c94d1aed754a27923caeb5894e909b",
@@ -13756,7 +13756,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2Z6DdKVZ7zr2ocdTDvV31s-RaxpPg_8xoK0UkzbXEoSm6OnQD",
-    "description": "Brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje."
+    "description": "Brochas x7: brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje."
   },
   {
     "id": "SUB_d45de6d755c54653ae5fbbe0af4cba69",
@@ -13768,7 +13768,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQ437fwtwPLXjUhYYNdYn2EUGhDg-qtfl30t5zVAYXkJRm1bVN",
-    "description": "Brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje."
+    "description": "Brochas desechables labios: brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje."
   },
   {
     "id": "SUB_6c74f1e7128d450fb8c31267f3e4ef9a",
@@ -13780,7 +13780,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTthz0tv11xt5ve5y2jj8GBxsaGQHed_n-Hh8EMJ9qlAwMo-aA2",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Sombras splashy de POLA AYLIN: paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
   },
   {
     "id": "SUB_7b2bbfe490d0431f804ca78840dc2df8",
@@ -13792,7 +13792,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSXYgsz4evHl5WCzsGg_MqP-MYlg2bbrFpsoJLoXDFTeRrWLRX",
-    "description": "Tinta ligera de larga duración que tiñe los labios con un color natural y modulable con extracto de frutos rojos de acción antioxidante."
+    "description": "Tinta berry de RUBY ROSE: tinta ligera de larga duración que tiñe los labios con un color natural y modulable con extracto de frutos rojos de acción antioxidante. Propuesta de Ruby Rose famosa por su gran pigmentación, buena adherencia y acabado duradero en climas exigentes."
   },
   {
     "id": "SUB_81de7d04309f4907bbb242e319d63e91",
@@ -13804,7 +13804,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/MascarillaJaleaRealRitualBotanico_1.png?v=1795091761",
-    "description": "Aporta hidratación y cuidado intensivo para dejar la piel fresca y luminosa."
+    "description": "La Mascarilla Jalea Real Ritual Botánico es un tratamiento capilar intensivo formulado con un 87,3 % de ingredientes de origen natural , diseñado para nutrir e hidratar profundamente, fortalecer la fibra capilar y mejorar la apariencia del cabello."
   },
   {
     "id": "SUB_d16be1c504ea48af926267e96302f97a",
@@ -13828,7 +13828,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0699/3520/2381/files/X14856-Rubor-Compacto-Ani-K-x8g--6--1_0a5ef388-6ff9-4bf8-8a04-8c7e74609da7.jpg?v=1774978753"
       }
     ],
-    "description": "Rubor de alta pigmentación y fácil difuminado que aporta frescura y color a tus mejillas."
+    "description": "Rubor Compacto Ani-K x8g unifica y realza el rostro con un acabado natural y de larga duración. Cobertura y acabado uniforme. Look natural y luminoso."
   },
   {
     "id": "SUB_2025ebba351d4485bb96fb964158ef97",
@@ -13857,7 +13857,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/kIT_de_cejas_03_1000_x_1000.jpg?v=1761058973"
       }
     ],
-    "description": "Rellena, define y da forma natural a las cejas con excelente fijación y pigmentación."
+    "description": "El kit perfecto que dejará tus cejas perfectas . Nuestro kit de cejas super completo tiene todo lo que necesitas para darle la horma perfecta a tus cejas de forma fácil."
   },
   {
     "id": "SUB_e14b6b67f8c649798754f4bce350e3fb",
@@ -13886,7 +13886,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/CA1481_03_a.jpg?v=1791301891"
       }
     ],
-    "description": "Lápiz preciso para diseñar, rellenar y definir las cejas con trazo natural."
+    "description": "Nuestro lápiz resalta tus cejas, es perfecto para definirlas y rellenar espacios pelo a pelo de manera natural."
   },
   {
     "id": "SUB_30e0fcf3aa1043f4b3c4a60ccf9b4ccc",
@@ -13898,7 +13898,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/162858/STN-PD08-1.jpg?v=639153427915800000",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Sombra Dreams Pro Trendy Ref PD08 . ¡La paleta de tus sueños si existe!. Paleta Dreams Pro de calidad profesional. Tiene 30 sombras en tonos mates y satinados."
   },
   {
     "id": "SUB_696c8e94f4984dc5a00ecf69124d006f",
@@ -13910,7 +13910,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/162740/STN-OT10-1.jpg?v=639032407193830000",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Sombra Cartera Teddy Ref OT10 . ¡La paleta de rostro más tierna y práctica de Trendy!. Descubre la Paleta Cartera Teddy, un producto todo en uno diseñado para acompañarte a donde vayas."
   },
   {
     "id": "SUB_12d7e88fe29e406d8a09e9713f8ccbb4",
@@ -13922,7 +13922,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQO0Z0PPhdXUePXSR26T3odDKUSsOJRxKz4nlN-bcPBn6It3Hrt",
-    "description": "Herramienta práctica para el cuidado, limado y arreglo de las uñas en casa."
+    "description": "Kit uñas: herramienta práctica para el cuidado, limado y arreglo de las uñas en casa."
   },
   {
     "id": "SUB_4eed43e23dda42a8b6da02210db1ebda",
@@ -13934,7 +13934,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/157816/STN-KPB1850-1.jpg?v=639223152154070000",
-    "description": "Accesorio práctico diseñado para facilitar tu rutina diaria de belleza y maquillaje."
+    "description": "Kit De Maquillaje Para Niñas Party Balloons Ref KPB1850 . Tu mini trendylover será la más feliz con este kit de maquillaje súper completo."
   },
   {
     "id": "SUB_01ad2fe698fe4786a152bf05e47b2c80",
@@ -13958,7 +13958,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/162589/KSB2285-UVA-KSB2285-1.jpg?v=639012383766500000"
       }
     ],
-    "description": "Realza y cuida tus labios con textura cómoda y acabado favorecedor."
+    "description": "Kit Suero Y Brillo Petite Fruticas Ref Ksb2285 . Descubre la frescura de estos kits brillo + Suero de Sandía y Uva que su fórmula ligera y delicada te enamorará ya que está creada para brindar una sensación de hidratación esencial desde el primer uso."
   },
   {
     "id": "SUB_6c2c8782e2214c539c2e64cf27870659",
@@ -13970,7 +13970,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBJr6zIQL18kosFulvnc0t5ywgXnPMenjd6AjCPRLK1Eky-fmu",
-    "description": "Herramienta práctica para el cuidado, limado y arreglo de las uñas en casa."
+    "description": "Kit uñas de TRENDY: herramienta práctica para el cuidado, limado y arreglo de las uñas en casa. Diseño juvenil y versátil de Trendy pensado para lograr resultados rápidos, modernos y favorecedores en tu rutina."
   },
   {
     "id": "SUB_04c4afed3b554b5bab99ba1d71bbb865",
@@ -13982,7 +13982,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbPp3mmrdCGOn3e6HqbTbpR_HnrhYJXvRFT5mgyQNrON4vM3WV",
-    "description": "Iluminador de partículas finas para resaltar pómulos, arco de la ceja y nariz con luz sutil."
+    "description": "Iluminadores x4 de DREAMS: iluminador de partículas finas para resaltar pómulos, arco de la ceja y nariz con luz sutil."
   },
   {
     "id": "SUB_2a9ad89f5dfa49c898eda8a2715b6064",
@@ -13994,7 +13994,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/164484/STN-PAP2484-1.jpg?v=639295869466000000",
-    "description": "Parches hidrocoloides discretos que protegen y ayudan a reducir granitos localizados."
+    "description": "Parches acné de TRENDY: parches hidrocoloides discretos que protegen y ayudan a reducir granitos localizados. Diseño juvenil y versátil de Trendy pensado para lograr resultados rápidos, modernos y favorecedores en tu rutina."
   },
   {
     "id": "SUB_55be083d02ff4b0b8c415714790584b1",
@@ -14006,7 +14006,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://b2ctrendy.vtexassets.com/arquivos/ids/162752/ESTANDAR-C06-09FRESA-1.jpg?v=639153428358700000",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Sombras fresa de TRENDY: paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche. Diseño juvenil y versátil de Trendy pensado para lograr resultados rápidos, modernos y favorecedores en tu rutina."
   },
   {
     "id": "SUB_b510ccbd28f8454aa549037ca0fd1c35",
@@ -14018,7 +14018,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/162724/STN-ICT1971-1.jpg?v=639032305446670000",
-    "description": "Iluminador de partículas finas para resaltar pómulos, arco de la ceja y nariz con luz sutil."
+    "description": "Sombra Iluminador Cosmos Ref ICT1971 . El glow que tanto estaban esperando. ¡El Iluminador Cosmos de Trendy está de regreso! Un favorito que se hizo extrañar y vuelve para darle un toque de luz y color a tus looks de maquillaje."
   },
   {
     "id": "SUB_ad55e006153f47678a48e2465d232d4f",
@@ -14030,7 +14030,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/162322/ESTANDAR-CN09-1.jpg?v=639172434789230000",
-    "description": "Sella y refresca el maquillaje para que se mantenga intacto por más horas."
+    "description": "Fijador Cosmic Night Ref CN09 . ¡Que tu maquillaje dure tanto como tus planes! El fijador Cosmic ayuda a mantener tu maquillaje intacto por más tiempo, protegiéndolo del calor, la humedad y el desgaste natural del día."
   },
   {
     "id": "SUB_1d0eba86172e46d68efb2b55ef1ba50f",
@@ -14042,7 +14042,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/164319/STN-PSA2483-1.jpg?v=639246730426670000",
-    "description": "Polvo suelto ultraligero que sella la base, suaviza poros y controla el brillo facial."
+    "description": "Polvo Suelto Arenita Bob Esponja Psa2483 . Sella tus productos cremosos y evita que la base o el corrector se muevan con el paso del tiempo."
   },
   {
     "id": "SUB_04d59d35ede44f048f2b4aad2dc62394",
@@ -14054,7 +14054,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/162295/STN-CBG2167-1.jpg?v=639172427760370000",
-    "description": "Peina, fija y mantiene las cejas ordenadas con efecto laminado durante todo el día."
+    "description": "Gel Fijador De Cejas Glow Ref CBG2167 . Logra que tus cejas estén peinaditas y en su lugar con el fijador de cejas Brow glow."
   },
   {
     "id": "SUB_7b62ce27131a4c6da226900ec6b38e15",
@@ -14066,7 +14066,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQp1EsW8twzP1YZw72XB-qV1apJCGkAwr-s1ZpaCaw1slFzLL7z",
-    "description": "Prepara y alisa la piel del rostro para lograr un maquillaje más uniforme y duradero con efecto refrescante de menta."
+    "description": "Primer menta de TRENDY: prepara y alisa la piel del rostro para lograr un maquillaje más uniforme y duradero con efecto refrescante de menta. Diseño juvenil y versátil de Trendy pensado para lograr resultados rápidos, modernos y favorecedores en tu rutina."
   },
   {
     "id": "SUB_d78444fce32c4d319c69c7e1d71f4333",
@@ -14078,7 +14078,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5j0jjKlsUPTihPXvhWTc6Whyy9XrcsxKwQQ&s",
-    "description": "Brillo labial con efecto volumen que realza e hidrata los labios con acabado jugoso."
+    "description": "Voluminizador bumper de TRENDY: brillo labial con efecto volumen que realza e hidrata los labios con acabado jugoso. Diseño juvenil y versátil de Trendy pensado para lograr resultados rápidos, modernos y favorecedores en tu rutina."
   },
   {
     "id": "SUB_312e647ea9b5488b85aa0b4e3b2e70fb",
@@ -14090,7 +14090,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/161955/STN-SFC1760-1.jpg?v=639014121574830000",
-    "description": "Sella y refresca el maquillaje para que se mantenga intacto por más horas."
+    "description": "Doypack Fijador Trendy Cosmic Ref Sfc1760 . Una presentación práctica del Fijador Cosmic Night en sachet. Por su tamaño, permite llenar dos tarros de Cosmic Night."
   },
   {
     "id": "SUB_8b8ae669784e473d89671adc4bbf3b3e",
@@ -14102,7 +14102,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/162744/ESTANDAR-C06-09COCO-1.jpg?v=639153428593230000",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Sombra Frutas Ref C06-09 Ref Coco . Paleta monocromática en tonos tierra. Descubre esta paleta de 9 tonos neutros con la combinación ideal para crear maquillajes suaves o intensos en tonos cálidos y cafés."
   },
   {
     "id": "SUB_41df90901c9e4a97a843d252c7d73fe2",
@@ -14114,7 +14114,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/COLECCION-15-AGOSTO-21.png?v=1788330842",
-    "description": "Delineador de trazo fluido y pigmentación intensa para definir la mirada con precisión."
+    "description": "Su punta fina permite crear desde líneas delicadas hasta un delineado más intenso, ideal para darle protagonismo a tus ojos ."
   },
   {
     "id": "SUB_0c5120445f77470787ae635ee8ef5665",
@@ -14126,7 +14126,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/160816/DSC03966.jpg.jpg?v=638786800852530000",
-    "description": "Polvo suelto tono banana ideal para sellar el corrector, iluminar ojeras y matificar sin flash."
+    "description": "Tus polvos banana favoritos ahora los encuentras sueltos. Matifica y sella tu maquillaje con los polvos sueltos Banana Boom. Es una textura suave de excelente acabado sobre la piel."
   },
   {
     "id": "SUB_4f2d24d9538e4c488c248469907f27b3",
@@ -14138,7 +14138,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR34ImrGs-lAvByTY1D05YgO2ywM1dbYK3BjMxP4P3gwWImavPy",
-    "description": "Brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
+    "description": "Gloss forever de TRENDY: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar. Diseño juvenil y versátil de Trendy pensado para lograr resultados rápidos, modernos y favorecedores en tu rutina."
   },
   {
     "id": "SUB_bc5d46bf7ad44a71bd3343d81de970e7",
@@ -14150,7 +14150,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0872/0410/2422/files/TONICOAGUADEROSASTRENDY114MLMUBESCOSMETICSPALMIRA_1.webp?v=1771345817",
-    "description": "Refresca, equilibra el pH y prepara la piel antes de la hidratación o el maquillaje con extracto de rosas de efecto refrescante y tonificante."
+    "description": "Agua de rosas de TRENDY: refresca, equilibra el pH y prepara la piel antes de la hidratación o el maquillaje con extracto de rosas de efecto refrescante y tonificante. Diseño juvenil y versátil de Trendy pensado para lograr resultados rápidos, modernos y favorecedores en tu rutina."
   },
   {
     "id": "SUB_5706095e42d1430194bf698f6174e560",
@@ -14184,7 +14184,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://www.lolastore.co/wp-content/uploads/IMG_3633.jpg"
       }
     ],
-    "description": "Brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar con notas cálidas y textura confortable."
+    "description": "Dale a tus labios un acabado brillante y un toque de color con el Lip Gloss Coffee Edition de Engol Collections . Su fórmula de textura suave y confortable proporciona un brillo luminoso mientras ayuda a mantener los labios con una apariencia hidratada y más."
   },
   {
     "id": "SUB_ea0a8ef2207d48a3b59037ac14b7fca4",
@@ -14208,7 +14208,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/5-2-scaled.jpg?v=1784144253"
       }
     ],
-    "description": "Delineador de trazo fluido y pigmentación intensa para definir la mirada con precisión."
+    "description": "Delineador en plumón con punta fina extra flexible. Delineador punta fina negro : Punta plumón flexible para delineados agatados y precisos. Pigmentación extrema a prueba de agua."
   },
   {
     "id": "SUB_6118f89e335044aa8f3d22a0907fd554",
@@ -14242,7 +14242,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-381.jpg?v=1784146746"
       }
     ],
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Nuestra paleta Profesiones Inspirada en ser lo que tu quieras ser: Influencer, veterinaria, ejecutiva o artista. Este kit es el aliado perfecto para crear looks versátiles, desde lo natural hasta lo más glam."
   },
   {
     "id": "SUB_6f25a01675dc4e1ba679b3169c5c3b7a",
@@ -14254,7 +14254,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcShxkuZmv3g9Ih3AU2uFt4AZB1ucUxlXc-8_wW-wD7G_NHI7qFb",
-    "description": "Iluminador de partículas finas para resaltar pómulos, arco de la ceja y nariz con luz sutil."
+    "description": "Iluminador e=mc2 de ENGOL: iluminador de partículas finas para resaltar pómulos, arco de la ceja y nariz con luz sutil. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_ab099baadef948b4b8c054c164b64b4f",
@@ -14266,7 +14266,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://www.lolastore.co/wp-content/uploads/IMG_3555.jpg",
-    "description": "Pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada."
+    "description": "Pestañas russian de ENGOL: pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_a49081f25afc46b4acbb533b7832d411",
@@ -14278,7 +14278,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIlivdv3x3H1r7iJjSW4ZPH__zyQGXW3PcJw&s",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Sombras libro de ENGOL: paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_d7df70763cba4f6b80c7b3aba1890868",
@@ -14290,7 +14290,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTONs2c5IChDPaDciEyzNPhVp8QaaHIxr8Au2m1w4h6Uc-0ThJx",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Sombra libro de ENGOL: paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_a0e517d932844e359463f6cf6418b250",
@@ -14302,7 +14302,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRc_jDiMcaV88PBShkEYyhIhiwSAb3eZ7Ez3yuqDTbC7V5WYwS7",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Sombras libro de ENGOL: paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_76dc24b4a2534230b8757c5dc6a47d52",
@@ -14314,7 +14314,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTgl24mJTqYUPtXLW8GLXtVkzafBBUs6OoAlINP6lQRm406vMC5",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Sobras libro de ENGOL: paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_6a9a6edf237946758d70c277a5c21968",
@@ -14326,7 +14326,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRnuGWAj1sAI0YdTcQIp7shmZYoEDjk0DRYrCQK2kxLXHny8bY0",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Sobras libro de ENGOL: paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_d9b8798cedb749a0934002083833fd51",
@@ -14338,7 +14338,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2LSNp3B1oTy_UdoYLUHdJu_fnE1HcWxtLJvVoe987cmaDx-Bl",
-    "description": "Brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje."
+    "description": "Brochas viajeras de ENGOL: brocha de cerdas suaves que facilita una aplicación uniforme y profesional del maquillaje. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_b0e27cbaa4e54cb081749d3054311cd7",
@@ -14350,7 +14350,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ93xUUrYH8YDb6IWTUI5vRWaLNKwJroEtS5Q&s",
-    "description": "Accesorio cómodo para sujetar el cabello durante tu rutina de skincare y maquillaje."
+    "description": "Balaca + manillas de ENGOL: accesorio cómodo para sujetar el cabello durante tu rutina de skincare y maquillaje. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_daef5679682d4cb3bc35fc305e111d1a",
@@ -14362,7 +14362,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://pandoramaquillaje.com/wp-content/uploads/2024/04/IMG_2334-copia.png",
-    "description": "Limpiador en espuma suave que elimina grasa e impurezas sin resecar el rostro."
+    "description": "Espuma limpiadora de ENGOL: limpiador en espuma suave que elimina grasa e impurezas sin resecar el rostro. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_75894610a2e94cde80fb87bd48c738f8",
@@ -14374,7 +14374,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjepxnSv0sq5bzKw56pALTBFpJHiqnv5TjCBkCVyopzUg9ZRHY",
-    "description": "Producto facial pensado para perfeccionar, unificar y realzar tu maquillaje diario."
+    "description": "Pañitos x10 de ENGOL: producto facial pensado para perfeccionar, unificar y realzar tu maquillaje diario. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_38ab7d3155ab447c89aba14b7be951f7",
@@ -14386,7 +14386,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://regalate.com.co/public/uploads/all/qGYiAt126fiUxvHbg2mv4TVsdpBmRwCXnuHgDP77.jpg",
-    "description": "Producto facial pensado para perfeccionar, unificar y realzar tu maquillaje diario."
+    "description": "Pañitos x30 de ENGOL: producto facial pensado para perfeccionar, unificar y realzar tu maquillaje diario. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_ad2a1b6641c447cebe8c1f37119335cb",
@@ -14398,7 +14398,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwERUzs6CIQHp_sgWRvdBGzvK-aQ0UjP3BwcD4CzfQ3iccu0Ny",
-    "description": "Parches hidrocoloides discretos que protegen y ayudan a reducir granitos localizados."
+    "description": "Parches de granitos de ENGOL: parches hidrocoloides discretos que protegen y ayudan a reducir granitos localizados. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_175e5df38dc14577b12e0cc55bc0abef",
@@ -14422,7 +14422,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0796/8699/2091/files/IMG-7283.webp?v=1782927423"
       }
     ],
-    "description": "Base de maquillaje que unifica el tono del rostro con cobertura modulable y cómoda."
+    "description": "Deja un acabado natural y saludable. Solo aplica suave y uniformemente hasta lograr la intensidad deseada."
   },
   {
     "id": "SUB_732f09fa1ca5485d97f0cade9119884a",
@@ -14434,7 +14434,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0707/7871/6474/files/ejecafeteropaletadesombras2.webp?v=1776610881",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Una paleta en homenaje a nuestro hermoso Eje Cafetero. Declarado Patrimonio de la Humanidad por la UNESCO. Nuestra sombra se inspira en el Paisaje Cultural Cafetero con tonos 100% cafés y terracotas para exaltar la magia de nuestras raíces."
   },
   {
     "id": "SUB_69c28a6bc5c84a9c9723bc863e0bf100",
@@ -14446,7 +14446,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://www.lolastore.co/wp-content/uploads/Captura-de-pantalla-2026-08-19-174834.png",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Una paleta en homenaje a nuestra hermosa Barichara. Para muchos el pueblo más lindo de Colombia y para Engol el pueblo magico de nuestras raices. Con paisajes, atardeceres, colores, música e historia plasmamos en esta sombra ."
   },
   {
     "id": "SUB_2ad76be2465a4e77b3a52c8852b5fe50",
@@ -14520,7 +14520,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-460-scaled.jpg?v=1784143205"
       }
     ],
-    "description": "Brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
+    "description": "La dosis de formula Matte perfecta para tus labios. ¿Por qué lo necesitas? Estabas en busca de un labial que no se corre. este labial liquido fue diseñado especialmente para ti."
   },
   {
     "id": "SUB_d5279082d4c84c64bfaaa20b91646f1f",
@@ -14532,7 +14532,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8KMbIkbLMZQaVeAHcoGkafeWb3Z7eqqJ5pQ&s",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "Sombras libro de ENGOL: paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_c6e7988d55f641b4b284bc516a064996",
@@ -14601,7 +14601,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/engol-ms-b220-11.jpg?v=1795768731"
       }
     ],
-    "description": "Labial de alta pigmentación y acabado mate suave con larga duración sin resecar."
+    "description": "Nuestro clásico labial engol con formula 100% matte y textura aterciopelada, es el labial en barra más perfecto que ha existido. Disponible en 12 tonos que combinan a la perfección con tus labios."
   },
   {
     "id": "SUB_57d8f4da5631473985d8d29fd0c91d4d",
@@ -14613,7 +14613,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSomZEglb4k7sTaoSWwqnBHMrHATVx8-IrAoBlTXJkYDLXjdxFk",
-    "description": "Cuidado personal formulado para nutrir, suavizar y consentir tu piel o cabello."
+    "description": "Hair stick de ENGOL: cuidado personal formulado para nutrir, suavizar y consentir tu piel o cabello. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_f766a17b732b421b9b1fa952ccd9b3ed",
@@ -14625,7 +14625,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://engolcollections.com/cdn/shop/files/calendarioad.jpg?v=1793794649",
-    "description": "Accesorio práctico diseñado para facilitar tu rutina diaria de belleza y maquillaje."
+    "description": "Calendario de adviento 2026 de ENGOL: accesorio práctico diseñado para facilitar tu rutina diaria de belleza y maquillaje. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
     "id": "SUB_189b01d3bb5f4e9e9621fbe7584642da",
@@ -14674,7 +14674,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/1_05b00889-8a57-4e97-95c6-0b59afc14822.jpg?v=1761054652"
       }
     ],
-    "description": "Rubor de textura cremosa o líquida que se funde en la piel dejando un rubor natural y jugoso."
+    "description": "El blush multiusos favorito de las girls.. Su textura es velvet, tiene alta pigmentación y un acabado semi-mate. Lo puedes difuminar con los dedos, brocha o esponja."
   },
   {
     "id": "SUB_70bbdcfd64c240bba9c387d2ae8b09d5",
@@ -14686,7 +14686,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/WhatsAppImage2026-07-03at4.09.25PM.jpg?v=1783113010",
-    "description": "Sérum facial concentrado de rápida absorción para hidratar y revitalizar la piel con extracto de arroz para suavizar e iluminar el rostro."
+    "description": "Este suero combina el poder del Extracto de Arroz para iluminar y suavizar, con el Ácido Hialurónico para una hidratación intensiva y profunda. Su presentación innovadora en jeringa y sobre de 10g lo hace ideal para un uso fresco y fácil."
   },
   {
     "id": "SUB_b0985f70f0d64b94aa4431b501248591",
@@ -14698,7 +14698,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/O1CN01S1gTCe29ziVbCcrRu__3023378139-0-cib.jpg?v=1741048107",
-    "description": "Sérum facial concentrado de rápida absorción para hidratar y revitalizar la piel enriquecido con vitamina C para aportar luminosidad."
+    "description": "Serum de vitamina c de BIOAQUA: sérum facial concentrado de rápida absorción para hidratar y revitalizar la piel enriquecido con vitamina C para aportar luminosidad. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
     "id": "SUB_cceb4a910ca14142a3a6ec19563c1119",
@@ -14762,7 +14762,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/156434/190010-1.jpg?v=639192266113270000"
       }
     ],
-    "description": "Polvo compacto de textura sedosa para sellar, matificar y retocar el maquillaje durante el día."
+    "description": "Maquillaje compacto micropulverizado que ayuda a cubrir imperfecciones y emparejar el tono de la piel del rostro, mientras absorbe la grasa para lograr un efecto natural."
   },
   {
     "id": "SUB_57b86e646eb6461e932f912741b07dbe",
@@ -14806,7 +14806,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Lapiz-de-labios-con-sacapuntas-Samy-Late.jpg?v=1770323780"
       }
     ],
-    "description": "Perfilador cremoso que define el contorno de los labios y prolonga la duración del labial."
+    "description": "Lápiz de labios y ojos de SAMY: perfilador cremoso que define el contorno de los labios y prolonga la duración del labial. Clásico colombiano de Samy Cosmetics elaborado para brindar buena duración, confort y tonos versátiles de uso diario."
   },
   {
     "id": "SUB_b770d5dc786646d2b7bf2903111550d8",
@@ -14818,7 +14818,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://samycosmetics.vtexassets.com/arquivos/ids/156369-300-300?v=639192266092270000&width=1000&height=300&aspect=true",
-    "description": "Paleta versátil de correctores para neutralizar ojeras, rojeces e iluminar el rostro."
+    "description": "Corrige ojeras, manchas y rojeces con alta cobertura y acabado natural. Textura cremosa, fácil de difuminar y tonos para corrección profesional."
   },
   {
     "id": "SUB_ca31fb77e164409682260f77f5974cb7",
@@ -14830,7 +14830,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/159036/PALETA-DE-CONTORNO-TAPA.jpg?v=639192266093070000",
-    "description": "Paleta de contornos para esculpir, definir facciones y dar calidez natural al rostro."
+    "description": "Paleta de contornos en polvo compacto que sirve para contornear, perfilar y darle luz al rosto. 1 tono perlado beige para iluminar, 2 tonos mates para iluminar y 3 para contornear y perfilar."
   },
   {
     "id": "SUB_372bce2a23a94cb8b49a02d9742ab6e6",
@@ -14864,7 +14864,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/159597/Lip tint tapa de lado Cafe.jpg?v=639256895249100000"
       }
     ],
-    "description": "Tinta ligera de larga duración que tiñe los labios con un color natural y modulable."
+    "description": "Tinta para labios con textura tipo gel, ligera y no pegajosa, con un delicioso sabor a sandía. Su formula con ácido hialurónico liposomado y pantenol, ayuda a humectar y suavizar los labios."
   },
   {
     "id": "SUB_a4dfb07c93504a1eaac3de57d412c2a3",
@@ -14876,7 +14876,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVcoBEqdOo4eP9IDWlxiZPU1v61GW7D0UuEQ&s",
-    "description": "Disuelve maquillaje de larga duración y a prueba de agua cuidando ojos y labios."
+    "description": "Desmaquillante bifásico de SAMY: disuelve maquillaje de larga duración y a prueba de agua cuidando ojos y labios. Clásico colombiano de Samy Cosmetics elaborado para brindar buena duración, confort y tonos versátiles de uso diario."
   },
   {
     "id": "SUB_57309fc9fec9436b8757ec1c479e54eb",
@@ -14900,7 +14900,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158756/Contorno-en-barra--2.jpg?v=639192266366730000"
       }
     ],
-    "description": "Contorno cremoso de fácil difuminado para definir pómulos y perfilar el rostro."
+    "description": "Contorno en barra de textura cremosa , no oleosa y de tacto seco , que se difumina fácilmente dejando un acabado uniforme y construible ."
   },
   {
     "id": "SUB_29626d6be86043ccab7ef87e2a29c0c7",
@@ -14934,7 +14934,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/157769/PESTAÑINA-3D_Mesa-de-trabajo-1-copia.jpg?v=639222379462700000"
       }
     ],
-    "description": "Alarga, da volumen y define las pestañas realzando la mirada sin dejar grumos."
+    "description": "Separa y define las pestañas dándoles un efecto de más volumen y una apariencia más definida sin grumos."
   },
   {
     "id": "SUB_e071c159a2bf46818de8f1801dc8fb88",
@@ -14968,7 +14968,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158196/ILUMINADOR-SUELTO--04-LOVE-POTION.jpg.jpg?v=639192266313000000"
       }
     ],
-    "description": "Polvo suelto ultraligero que sella la base, suaviza poros y controla el brillo facial."
+    "description": "Polvo satinado micro pulverizado y ultra fino , que ayuda a reducir el brillo excesivo de la piel del rostro sin matificarla, absorbiendo la grasa y dejando una apariencia satinada tipo filtro ."
   },
   {
     "id": "SUB_917783d79aef46ee980ebc9ade882e41",
@@ -14980,7 +14980,7 @@ export const INITIAL_PRODUCTS = [
     "category": "body",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQmf8TFYb_qIRjIsopjI1AQ6h5sAVBabqc0P990LIm2IKqjSRP",
-    "description": "Sella y refresca el maquillaje para que se mantenga intacto por más horas."
+    "description": "Gel fijador de GOT2B: sella y refresca el maquillaje para que se mantenga intacto por más horas."
   },
   {
     "id": "SUB_2c04ad5b977045c3aca03a726b748296",
@@ -14992,7 +14992,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXTm0uIW6s3kuqKcOeLnuHuRYD8fV4EXVVLA&s",
-    "description": "Prepara y alisa la piel del rostro para lograr un maquillaje más uniforme y duradero."
+    "description": "Primer alice de MELU: prepara y alisa la piel del rostro para lograr un maquillaje más uniforme y duradero."
   },
   {
     "id": "SUB_f3ec628f569241469e673fd138a7c7c7",
@@ -15004,7 +15004,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/ABIERTO_3_5b2cc18b-1f0c-4340-b200-f7e774a47556.webp?v=1794591024",
-    "description": "Polvo suelto tono banana ideal para sellar el corrector, iluminar ojeras y matificar sin flash."
+    "description": "Este polvo suelto de textura ultrafina y color amarillento se adapta a todos los tonos de piel. Sella el maquillaje y controla el brillo. ¿Por qué tenerlo en tu punto de venta?"
   },
   {
     "id": "SUB_d730b9d407234239842ee2cb6403db13",
@@ -15033,7 +15033,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/gelti3-1.png?v=1785450313"
       }
     ],
-    "description": "Producto diseñado para definir, realzar y destacar la belleza de tu mirada."
+    "description": "Extracto de Almendra de Avena y Pentanol, ayudando a mejorar la hidratación. Mayor definición y fijación del pelo de las cejas y pestañas. Multifuncional, puede usarse en las cejas y pestañas."
   },
   {
     "id": "SUB_c13ff3d27f9e4f709f58714420d78ebf",
@@ -15045,7 +15045,7 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqqqExZeipiAuo1JbbwCQ864bpbaE_jD7EWZ--C2sP2U6izr6NtVztcNsZLPM",
-    "description": "Brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
+    "description": "Gloss labial: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
   },
   {
     "id": "SUB_c7500f8a521a4a51b1bde2254987a602",
@@ -15057,7 +15057,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPv34wQi1oJDOppmtZZfZ8kbw6HXe7sqK5di4U8UdewPKxkTBC",
-    "description": "Pestañina de color vibrante que alarga y da un toque creativo a tu mirada."
+    "description": "Pestañina, roja, violeta, azul de RUBY ROSE: pestañina de color vibrante que alarga y da un toque creativo a tu mirada. Propuesta de Ruby Rose famosa por su gran pigmentación, buena adherencia y acabado duradero en climas exigentes."
   },
   {
     "id": "SUB_dbfe59339a8d400ca42fe69149f5c831",
@@ -15069,7 +15069,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdF3GP-LrfcPEl9a0KwcxYbz6KC5lTMMgfNWxEWprDCjokugbf",
-    "description": "Pestañina de color vibrante que alarga y da un toque creativo a tu mirada."
+    "description": "Pestañina magenta de RUBY ROSE: pestañina de color vibrante que alarga y da un toque creativo a tu mirada. Propuesta de Ruby Rose famosa por su gran pigmentación, buena adherencia y acabado duradero en climas exigentes."
   },
   {
     "id": "SUB_3a400ebf21894cd7b8d8e9438abcdddd",
@@ -15103,7 +15103,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/COLD.webp?v=1785951165"
       }
     ],
-    "description": "Tinta ligera de larga duración que tiñe los labios con un color natural y modulable."
+    "description": "Gel Tint es perfecto para realzar el color natural de tus labios con una excelente pigmentación . Es de larga duración que deja los labios enrojecidos durante todo el día."
   },
   {
     "id": "SUB_891c843484554bc88f7b6538d11aee68",
@@ -15132,7 +15132,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/Polvo-Suelto-Minerals.jpg?v=1735080546"
       }
     ],
-    "description": "Polvo fino translúcido que sella el maquillaje y controla el brillo sin alterar el tono de tu base."
+    "description": "Polvo suelto de acabado mate natural que fija el maquillaje, controla el brillo y deja la piel. fresca, suave y uniforme. Su fórmula con avena, germen de trigo y vitamina E nutre y."
   },
   {
     "id": "SUB_d008e21109184d47bba123f25dc72356",
@@ -15144,7 +15144,7 @@ export const INITIAL_PRODUCTS = [
     "category": "palettes",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/p_9a939af3-4036-44bf-8e9f-1f53d7d1b5dd.jpg?v=1795707918",
-    "description": "Paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche."
+    "description": "La paleta Honey de Hi Zis trae sombras en tonos cálidos tipo miel para crear desde looks naturales hasta ahumados. Sus tonos combinan entre sí, así que es una paleta fácil de usar todos los días."
   },
   {
     "id": "SUB_29b06bfc00b346c296de9493c832cd3e",
@@ -15156,7 +15156,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/CorrectorHZExtraCuteenfondoluminoso.png?v=1796053276",
-    "description": "Cubre ojeras, rojeces e imperfecciones con textura ligera que se difumina sin acartonar."
+    "description": "Corrector de HI ZIS: cubre ojeras, rojeces e imperfecciones con textura ligera que se difumina sin acartonar. Línea moderna de Hi Zis que destaca por sus empaques funcionales y fórmulas ligeras fáciles de trabajar."
   },
   {
     "id": "SUB_9013bf7279024aa396c6e46d7c9155a4",
@@ -15168,7 +15168,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/CatalogodeiluminadoresHIZIS.png?v=1792615342",
-    "description": "Iluminador de partículas finas para resaltar pómulos, arco de la ceja y nariz con luz sutil."
+    "description": "El iluminador Babe de Hi Zis en tono Soft Pink es un iluminador compacto de alta pigmentación que aporta un brillo rosado suave a los puntos altos del rostro."
   },
   {
     "id": "SUB_353465f195344c7bab2f02e69fd2b388",
@@ -15192,7 +15192,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/brillo-labial-hi-zis-crystal.png?v=1795767694"
       }
     ],
-    "description": "Brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
+    "description": "El Lip Gloss de Hi Zis da brillo y un toque de color a los labios, con un efecto jugoso. Viene en dos tonos: Cherry , con un toque rojizo, y Crystal , transparente para usar solo o encima de cualquier labial."
   },
   {
     "id": "SUB_992770e23cdd47bba6aa3e39f7beac90",
@@ -15204,7 +15204,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/Productosalineadosenestudioblanco-4.png?v=1796663646",
-    "description": "Sella el maquillaje y controla el brillo para un acabado suave y parejo."
+    "description": "Rubor en polvo de HI ZIS: sella el maquillaje y controla el brillo para un acabado suave y parejo. Línea moderna de Hi Zis que destaca por sus empaques funcionales y fórmulas ligeras fáciles de trabajar."
   },
   {
     "id": "SUB_6d65bc9c56f74fadad493402f52feebc",
@@ -15216,7 +15216,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://pintabonita.com/wp-content/uploads/2025/09/5ed42354-b120-489d-a290-5b38301d-768x768.png",
-    "description": "Delineador tipo plumón de punta fina para lograr trazos limpios y delineados precisos."
+    "description": "Delineador plumón de HI ZIS: delineador tipo plumón de punta fina para lograr trazos limpios y delineados precisos. Línea moderna de Hi Zis que destaca por sus empaques funcionales y fórmulas ligeras fáciles de trabajar."
   },
   {
     "id": "SUB_a33bd4958e5841618cde9d1a30641bc0",
@@ -15228,7 +15228,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/05/136eb168-25f3-4d10-868b-1f4d9d68.png",
-    "description": "Refresca, equilibra el pH y prepara la piel antes de la hidratación o el maquillaje."
+    "description": "Refresca, hidrata y tonifica tu piel con la suavidad de las rosas , dejando el rostro más fresco, luminoso y revitalizado ."
   },
   {
     "id": "SUB_09da0e08d62f4114919459a2c355a123",
@@ -15240,7 +15240,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/05/92f29bc9-5ba3-4bbb-816e-2cb32ee4.png",
-    "description": "Retira eficazmente el maquillaje e impurezas respetando la suavidad de la piel."
+    "description": "Retira el maquillaje fácilmente mientras cuidas tu piel . Su fórmula bifásica elimina incluso maquillaje waterproof dejando el rostro limpio, fresco y suave ."
   },
   {
     "id": "SUB_008ab38810a24bdcafc63215282b49ed",
@@ -15252,7 +15252,7 @@ export const INITIAL_PRODUCTS = [
     "category": "skincare",
     "outOfStock": false,
     "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/05/2cfea553-11d4-44ee-a9b6-306cfc7e-768x768.png",
-    "description": "Limpiador en espuma suave que elimina grasa e impurezas sin resecar el rostro."
+    "description": "Limpia y refresca tu piel con una suave espuma que elimina impurezas y exceso de grasa , dejando el rostro más limpio, suave y revitalizado ."
   },
   {
     "id": "SUB_485ca00be578496ea4546761aa0ab7a0",
@@ -15286,7 +15286,7 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/01/9b654203-0de2-4e13-9075-974b638f.png"
       }
     ],
-    "description": "Producto facial pensado para perfeccionar, unificar y realzar tu maquillaje diario."
+    "description": "Polvos ultrafinos que sellan el maquillaje dejando un acabado mate y aterciopelado . Ayudan a controlar el brillo , prolongar la duración del maquillaje y mantener una piel suave y fresca durante todo el día."
   },
   {
     "id": "SUB_69a67243b5d04579bca3b48377beb667",
@@ -15298,7 +15298,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZ06bHEHFzgKY7_bLALvxP3RyUzNHCjEC46g&s",
-    "description": "Peina, fija y mantiene las cejas ordenadas con efecto laminado durante todo el día."
+    "description": "Fijador de cejas de HI ZIS: peina, fija y mantiene las cejas ordenadas con efecto laminado durante todo el día. Línea moderna de Hi Zis que destaca por sus empaques funcionales y fórmulas ligeras fáciles de trabajar."
   },
   {
     "id": "SUB_16fd7f75aaab438bb91ad2ce5e506a89",
@@ -15310,7 +15310,7 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/p_e6459391-7ace-4d68-8ff5-7656dac55290.jpg?v=1795625814",
-    "description": "Prepara y alisa la piel del rostro para lograr un maquillaje más uniforme y duradero."
+    "description": "El Primer con vitamina E de Hi Zis prepara la piel antes del maquillaje para que la base se aplique de forma más pareja y se vea más uniforme. Suaviza la textura de la piel y crea un lienzo liso para tus productos de rostro."
   },
   {
     "id": "SUB_768191c63d5d40c7b8f011074e131db9",
@@ -15322,7 +15322,7 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://pintabonita.com/wp-content/uploads/2025/09/9eb9e4ef-2870-4d96-8021-718c8c1f.png",
-    "description": "Alarga, da volumen y define las pestañas realzando la mirada sin dejar grumos."
+    "description": "La Pestañina Café HIZIS es ideal para lograr una mirada natural, definida y elegante . Su tono café aporta un acabado más suave que el negro tradicional, perfecto para el maquillaje diario y looks delicados."
   },
   {
     "id": "SUB_7f8750d80c664adfb2adfe2da2d77086",
@@ -15334,7 +15334,7 @@ export const INITIAL_PRODUCTS = [
     "category": "accessories",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8oc3U5dtAQmuoXKtIPD8LPxdu-dtvbSGBSL_5GPzs6vE_Tdez",
-    "description": "Práctico accesorio para guardar, proteger y organizar tus productos de maquillaje."
+    "description": "Cosmetiquera de HI ZIS: práctico accesorio para guardar, proteger y organizar tus productos de maquillaje. Línea moderna de Hi Zis que destaca por sus empaques funcionales y fórmulas ligeras fáciles de trabajar."
   },
   {
     "id": "SUB_88ac061ae5a540c0a18e804d05d69e76",
@@ -15433,6 +15433,6 @@ export const INITIAL_PRODUCTS = [
         "imageUrl": "https://samycosmetics.vteximg.com.br/arquivos/ids/158207/LAPIZ-CON-SACAPUNTA-LATE.jpg.jpg?v=639221590141470000"
       }
     ],
-    "description": "Delineador de trazo fluido y pigmentación intensa para definir la mirada con precisión."
+    "description": "Lápiz delineador cremoso multifuncional en colores intensos, perfectos para difuminar y delinear contornos con líneas finas. Fácil de aplicar y cómodo de utilizar gracias a su tapa con sacapuntas."
   }
 ];

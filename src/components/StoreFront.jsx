@@ -18,7 +18,8 @@ import {
   LayoutGrid,
   Home,
   Sparkles,
-  ArrowRight
+  ArrowRight,
+  Info
 } from 'lucide-react';
 import { CATEGORIES, CATEGORY_MAP, DEFAULT_WHATSAPP } from '../data/initialProducts';
 import { getProductImage } from '../lib/supabase';
@@ -336,15 +337,17 @@ export default function StoreFront({
             {product.name}
           </div>
 
-          {product.description && (
-            <p
-              className="card-desc"
-              onClick={() => setQuickViewItem(product)}
-              title={product.description}
-            >
-              {product.description}
-            </p>
-          )}
+          <button
+            type="button"
+            className="card-desc-btn"
+            onClick={(e) => {
+              e.stopPropagation();
+              setQuickViewItem(product);
+            }}
+          >
+            <Info size={11} />
+            <span>Ver descripción</span>
+          </button>
 
           {shades.length > 0 && (
             <div className="card-shades-block">

@@ -118,7 +118,12 @@ export default function QuickViewModal({
           </div>
 
           {product.description && (
-            <p className="quickview-desc">{product.description}</p>
+            <div className="quickview-desc-box">
+              <span className="quickview-desc-kicker">
+                Descripción{product.brand && product.brand !== 'OTROS' ? ` · ${product.brand}` : ''}
+              </span>
+              <p className="quickview-desc">{product.description}</p>
+            </div>
           )}
 
           {/* Interactive Shade Selector Circles */}
