@@ -15,12 +15,23 @@ import {
   ShieldCheck,
   ChevronLeft,
   ChevronRight,
-  ChevronDown
+  ChevronDown,
+  LayoutGrid,
+  Home,
+  Sparkles,
+  ArrowRight
 } from 'lucide-react';
 import { CATEGORIES, CATEGORY_MAP, DEFAULT_WHATSAPP } from '../data/initialProducts';
 import { getProductImage } from '../lib/supabase';
+import {
+  buildSearchIndex,
+  scoreProductForQuery,
+  filterBrandsSmart,
+  POPULAR_SEARCHES
+} from '../lib/smartSearch';
 import CartDrawer, { formatCOP, makeCartKey, parseCartKey } from './CartDrawer';
 import QuickViewModal, { productHasShades } from './QuickViewModal';
+import BrandsExplorerModal from './BrandsExplorerModal';
 
 export default function StoreFront({
   products,
@@ -44,11 +55,30 @@ export default function StoreFront({
   const catStripRef = useRef(null);
   const brandStripRef = useRef(null);
   const catalogStartRef = useRef(null);
+  const searchWrapRef = useRef(null);
+  const searchInputRef = useRef(null);
+
+  const [isSearchOpen, setIsSearchOpen] = useState(false);
+  const [isBrandsOpen, setIsBrandsOpen] = useState(false);
 
   useEffect(() => {
     setVisibleBrandsCount(8);
     setVisibleFlatCount(48);
   }, [searchQuery, selectedCat, selectedBrand, onlyAvailable, onlyFavorites, sortBy]);
+
+  useEffect(() => {
+    const handleClickOutside = (e) => {
+      if (searchWrapRef.current && !searchWrapRef.current.contains(e.target)) {
+        setIsSearchOpen(false);
+      }
+    };
+    document.addEventListener('mousedown', handleClickOutside);
+    document.addEventListener('touchstart', handleClickOutside, { passive: true });
+    return () => {
+      document.removeEventListener('mousedown', handleClickOutside);
+      document.removeEventListener('touchstart', handleClickOutside);
+    };
+  }, []);
 
   // Persistent Cart & Favorites
   const [cart, setCart] = useState(() => {
@@ -144,23 +174,47 @@ export default function StoreFront({
     });
   };
 
+  const searchIndex = useMemo(() => buildSearchIndex(products, CATEGORY_MAP), [products]);
+
+  const topQuickBrands = useMemo(() => {
+    return [...brandsList]
+      .filter((b) => b.name !== 'OTROS')
+      .sort((a, b) => b.count - a.count)
+      .slice(0, 8);
+  }, [brandsList]);
+
+  const matchedBrandsForSearch = useMemo(() => {
+    if (!searchQuery.trim()) return [];
+    return filterBrandsSmart(brandsList, searchQuery).slice(0, 6);
+  }, [brandsList, searchQuery]);
+
   const filteredProducts = useMemo(() => {
-    const q = searchQuery.trim().toLowerCase();
-    return products.filter((p) => {
-      if (selectedCat !== 'all' && p.category !== selectedCat) return false;
-      if (selectedBrand && (p.section || p.brand) !== selectedBrand) return false;
-      if (onlyAvailable && p.outOfStock) return false;
-      if (onlyFavorites && !favorites[p.id]) return false;
+    const q = searchQuery.trim();
+    const matched = [];
+    for (const p of products) {
+      if (selectedCat !== 'all' && p.category !== selectedCat) continue;
+      if (selectedBrand && (p.section || p.brand) !== selectedBrand) continue;
+      if (onlyAvailable && p.outOfStock) continue;
+      if (onlyFavorites && !favorites[p.id]) continue;
       if (q) {
-        const shadeNames = (p.shades || []).map((s) => s.name).join(' ');
-        const haystack = `${p.name} ${p.brand} ${p.section} ${shadeNames} ${CATEGORY_MAP[p.category]?.label || ''}`.toLowerCase();
-        if (!haystack.includes(q)) return false;
+        const score = scoreProductForQuery(p, searchIndex.get(p.id), q);
+        if (score <= 0) continue;
+        matched.push({ product: p, score });
+      } else {
+        matched.push({ product: p, score: 1 });
       }
-      return true;
-    });
-  }, [products, searchQuery, selectedCat, selectedBrand, onlyAvailable, onlyFavorites, favorites]);
+    }
+    if (q) {
+      matched.sort((a, b) => b.score - a.score || a.product.name.localeCompare(b.product.name, 'es'));
+    }
+    return matched.map((m) => m.product);
+  }, [products, searchQuery, selectedCat, selectedBrand, onlyAvailable, onlyFavorites, favorites, searchIndex]);
 
   const groupedOrSorted = useMemo(() => {
+    // Cuando hay una búsqueda activa y el orden está por defecto, mostramos primero los más relevantes
+    if (searchQuery.trim() && sortBy === 'brand') {
+      return { mode: 'flat', items: filteredProducts };
+    }
     if (sortBy === 'brand') {
       const groups = new Map();
       filteredProducts.forEach((p) => {
@@ -176,7 +230,7 @@ export default function StoreFront({
       return a.name.localeCompare(b.name, 'es');
     });
     return { mode: 'flat', items: sorted };
-  }, [filteredProducts, sortBy]);
+  }, [filteredProducts, sortBy, searchQuery]);
 
   const cartSummary = useMemo(() => {
     let totalQty = 0;
@@ -412,31 +466,200 @@ export default function StoreFront({
               <span className="brand-subtitle">Bogotá · Maquillaje & Skincare</span>
             </div>
 
-            <div className="search-box">
-              <Search size={15} className="search-ico" />
-              <input
-                type="search"
-                className="search-input"
-                placeholder="Buscar producto, marca o categoría (ej. rubor, Atenea, Trendy)..."
-                value={searchQuery}
-                onChange={(e) => setSearchQuery(e.target.value)}
-              />
-              {searchQuery && (
-                <button
-                  type="button"
-                  className="search-clear"
-                  onClick={() => setSearchQuery('')}
-                  aria-label="Limpiar búsqueda"
-                >
-                  <X size={13} />
-                </button>
-              )}
+            <div className="search-row-controls" ref={searchWrapRef}>
+              <div className="search-box">
+                <Search size={15} className="search-ico" />
+                <input
+                  ref={searchInputRef}
+                  type="search"
+                  className="search-input"
+                  placeholder="Busca labiales, bases, rubores, Atenea, Trendy..."
+                  value={searchQuery}
+                  onFocus={() => setIsSearchOpen(true)}
+                  onChange={(e) => {
+                    setSearchQuery(e.target.value);
+                    setIsSearchOpen(true);
+                  }}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Escape' || e.key === 'Enter') {
+                      setIsSearchOpen(false);
+                      if (e.key === 'Enter') {
+                        searchInputRef.current?.blur();
+                      }
+                    }
+                  }}
+                />
+                {searchQuery && (
+                  <button
+                    type="button"
+                    className="search-clear"
+                    onClick={() => {
+                      setSearchQuery('');
+                      searchInputRef.current?.focus();
+                    }}
+                    aria-label="Limpiar búsqueda"
+                  >
+                    <X size={13} />
+                  </button>
+                )}
+
+                {/* Smart Instant Search Popover */}
+                {isSearchOpen && (
+                  <div className="search-popover" role="listbox" aria-label="Sugerencias de búsqueda">
+                    {!searchQuery.trim() ? (
+                      <>
+                        <div className="popover-section">
+                          <div className="popover-title">
+                            <Sparkles size={11} color="var(--secondary)" />
+                            <span>Búsquedas rápidas</span>
+                          </div>
+                          <div className="popover-chips">
+                            {POPULAR_SEARCHES.map((item) => (
+                              <button
+                                key={item.query}
+                                type="button"
+                                className="popover-chip"
+                                onClick={() => {
+                                  setSearchQuery(item.query);
+                                  setIsSearchOpen(false);
+                                  window.scrollTo({ top: 0, behavior: 'smooth' });
+                                }}
+                              >
+                                {item.label}
+                              </button>
+                            ))}
+                          </div>
+                        </div>
+
+                        <div className="popover-section">
+                          <div className="popover-title-row">
+                            <span className="popover-title">Marcas populares</span>
+                            <button
+                              type="button"
+                              className="popover-link-btn"
+                              onClick={() => {
+                                setIsSearchOpen(false);
+                                setIsBrandsOpen(true);
+                              }}
+                            >
+                              Ver las {brandsList.length} marcas <ArrowRight size={11} />
+                            </button>
+                          </div>
+                          <div className="popover-chips">
+                            {topQuickBrands.map((b) => (
+                              <button
+                                key={b.name}
+                                type="button"
+                                className="popover-chip brand"
+                                onClick={() => {
+                                  handleSelectBrand(b.name);
+                                  setIsSearchOpen(false);
+                                }}
+                              >
+                                {b.name} <small>({b.count})</small>
+                              </button>
+                            ))}
+                          </div>
+                        </div>
+                      </>
+                    ) : (
+                      <>
+                        {matchedBrandsForSearch.length > 0 && (
+                          <div className="popover-section">
+                            <div className="popover-title">Marcas relacionadas</div>
+                            <div className="popover-chips">
+                              {matchedBrandsForSearch.map((b) => (
+                                <button
+                                  key={b.name}
+                                  type="button"
+                                  className="popover-chip brand"
+                                  onClick={() => {
+                                    setSearchQuery('');
+                                    setSelectedBrand(b.name);
+                                    setIsSearchOpen(false);
+                                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                                  }}
+                                >
+                                  {b.name} <small>({b.count})</small>
+                                </button>
+                              ))}
+                            </div>
+                          </div>
+                        )}
+
+                        <div className="popover-section">
+                          <div className="popover-title-row">
+                            <span className="popover-title">
+                              Productos ({filteredProducts.length})
+                            </span>
+                            {filteredProducts.length > 0 && (
+                              <button
+                                type="button"
+                                className="popover-link-btn"
+                                onClick={() => setIsSearchOpen(false)}
+                              >
+                                Ver todos <ArrowRight size={11} />
+                              </button>
+                            )}
+                          </div>
+
+                          {filteredProducts.length === 0 ? (
+                            <div className="popover-empty">
+                              No encontramos coincidencias para "{searchQuery}". Prueba con otra palabra o revisa las marcas.
+                            </div>
+                          ) : (
+                            <div className="popover-product-list">
+                              {filteredProducts.slice(0, 5).map((p) => (
+                                <button
+                                  key={p.id}
+                                  type="button"
+                                  className="popover-product-row"
+                                  onClick={() => {
+                                    setQuickViewItem(p);
+                                    setIsSearchOpen(false);
+                                  }}
+                                >
+                                  <img src={getProductImage(p)} alt={p.name} loading="lazy" />
+                                  <div className="popover-product-info">
+                                    <span className="popover-product-brand">{p.brand}</span>
+                                    <strong className="popover-product-name">{p.name}</strong>
+                                  </div>
+                                  <div className="popover-product-right">
+                                    <span className="popover-product-price">{formatCOP(p.price)}</span>
+                                    {Array.isArray(p.shades) && p.shades.length > 0 && (
+                                      <span className="popover-product-shades">{p.shades.length} tonos</span>
+                                    )}
+                                  </div>
+                                </button>
+                              ))}
+                            </div>
+                          )}
+                        </div>
+                      </>
+                    )}
+                  </div>
+                )}
+              </div>
+
+              <button
+                type="button"
+                className={`pill-btn brands-trigger-btn ${selectedBrand ? 'active' : ''}`}
+                onClick={() => {
+                  setIsSearchOpen(false);
+                  setIsBrandsOpen(true);
+                }}
+                title="Explorar todas las marcas de la A a la Z"
+              >
+                <LayoutGrid size={14} />
+                <span>{selectedBrand || 'Marcas'}</span>
+                {!selectedBrand && <span className="count-badge">{brandsList.length}</span>}
+              </button>
             </div>
 
             <div className="nav-actions">
               <button
                 type="button"
-                className={`pill-btn ${onlyAvailable ? 'active' : ''}`}
+                className={`pill-btn hide-mobile-btn ${onlyAvailable ? 'active' : ''}`}
                 onClick={() => setOnlyAvailable(!onlyAvailable)}
                 title="Mostrar solo disponibles"
               >
@@ -446,7 +669,7 @@ export default function StoreFront({
 
               <button
                 type="button"
-                className={`pill-btn ${onlyFavorites ? 'active' : ''}`}
+                className={`pill-btn hide-mobile-btn ${onlyFavorites ? 'active' : ''}`}
                 onClick={() => setOnlyFavorites(!onlyFavorites)}
                 title="Ver mis favoritos"
               >
@@ -470,7 +693,7 @@ export default function StoreFront({
                 onClick={() => setIsCartOpen(true)}
               >
                 <ShoppingBag size={14} />
-                <span>Bolsa</span>
+                <span className="hide-mobile-text">Bolsa</span>
                 <span className="count-badge">{cartSummary.totalQty}</span>
               </button>
             </div>
@@ -511,8 +734,8 @@ export default function StoreFront({
             </button>
           </div>
 
-          {/* Brands Strip with Left & Right Subtle Arrows */}
-          <div className="strip-container">
+          {/* Brands Strip with Left & Right Subtle Arrows (Desktop — en celular se usa el Explorador A-Z de Marcas) */}
+          <div className="strip-container desktop-brands-strip">
             <button
               type="button"
               className="strip-scroll-btn"
@@ -596,10 +819,20 @@ export default function StoreFront({
                   type="button"
                   className="pill-btn pill-btn-primary"
                   style={{ padding: '10px 18px', fontSize: 12.5 }}
+                  onClick={() => setIsBrandsOpen(true)}
+                >
+                  <LayoutGrid size={14} />
+                  Explorar {brandsList.length} Marcas
+                </button>
+
+                <button
+                  type="button"
+                  className="pill-btn"
+                  style={{ padding: '10px 18px', fontSize: 12.5 }}
                   onClick={() => setIsCartOpen(true)}
                 >
                   <ShoppingBag size={14} />
-                  Abrir mi Bolsa ({cartSummary.totalQty})
+                  Mi Bolsa ({cartSummary.totalQty})
                 </button>
 
                 <a
@@ -612,7 +845,7 @@ export default function StoreFront({
                   rel="noopener noreferrer"
                 >
                   <MessageCircle size={14} />
-                  Atención por WhatsApp
+                  Asesoría WhatsApp
                 </a>
               </div>
             </div>
@@ -621,6 +854,69 @@ export default function StoreFront({
               <img src="/images/hero.jpg" alt="Attréa Maquillaje Bogotá" />
             </div>
           </section>
+        )}
+
+        {/* Active Filter Pills Bar (1-tap removal) */}
+        {isFilteringCatalog && (
+          <div className="active-filters-bar">
+            {searchQuery.trim() && (
+              <button
+                type="button"
+                className="active-filter-pill"
+                onClick={() => setSearchQuery('')}
+              >
+                <span>Búsqueda: "{searchQuery.trim()}"</span>
+                <X size={12} />
+              </button>
+            )}
+            {selectedBrand && (
+              <button
+                type="button"
+                className="active-filter-pill"
+                onClick={() => setSelectedBrand('')}
+              >
+                <span>Marca: {selectedBrand}</span>
+                <X size={12} />
+              </button>
+            )}
+            {selectedCat !== 'all' && (
+              <button
+                type="button"
+                className="active-filter-pill"
+                onClick={() => setSelectedCat('all')}
+              >
+                <span>Categoría: {CATEGORY_MAP[selectedCat]?.label}</span>
+                <X size={12} />
+              </button>
+            )}
+            {onlyAvailable && (
+              <button
+                type="button"
+                className="active-filter-pill"
+                onClick={() => setOnlyAvailable(false)}
+              >
+                <span>Solo disponibles</span>
+                <X size={12} />
+              </button>
+            )}
+            {onlyFavorites && (
+              <button
+                type="button"
+                className="active-filter-pill"
+                onClick={() => setOnlyFavorites(false)}
+              >
+                <span>Favoritos</span>
+                <X size={12} />
+              </button>
+            )}
+            <button
+              type="button"
+              className="active-filter-clear"
+              onClick={resetFilters}
+            >
+              Limpiar todo
+            </button>
+          </div>
         )}
 
         {/* Secondary Toolbar: Brand Dropdown, Sort & Active Filter Count */}
@@ -836,6 +1132,90 @@ export default function StoreFront({
           </div>
         </div>
       </footer>
+
+      {/* Mobile App-Style Bottom Navigation Bar (visible on phones & small tablets) */}
+      <nav className="mobile-bottom-nav" aria-label="Navegación rápida móvil">
+        <button
+          type="button"
+          className={`mobile-nav-item ${!isFilteringCatalog && !isBrandsOpen && !isCartOpen ? 'active' : ''}`}
+          onClick={() => {
+            resetFilters();
+            setIsBrandsOpen(false);
+            setIsSearchOpen(false);
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          }}
+        >
+          <Home size={18} />
+          <span>Inicio</span>
+        </button>
+
+        <button
+          type="button"
+          className={`mobile-nav-item ${isSearchOpen || Boolean(searchQuery.trim()) ? 'active' : ''}`}
+          onClick={() => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            setTimeout(() => {
+              searchInputRef.current?.focus();
+              setIsSearchOpen(true);
+            }, 150);
+          }}
+        >
+          <Search size={18} />
+          <span>Buscar</span>
+        </button>
+
+        <button
+          type="button"
+          className={`mobile-nav-item ${isBrandsOpen || Boolean(selectedBrand) ? 'active' : ''}`}
+          onClick={() => setIsBrandsOpen(true)}
+        >
+          <LayoutGrid size={18} />
+          <span>Marcas</span>
+        </button>
+
+        <button
+          type="button"
+          className={`mobile-nav-item ${onlyFavorites ? 'active' : ''}`}
+          onClick={() => {
+            setOnlyFavorites((prev) => !prev);
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          }}
+        >
+          <span className="mobile-nav-icon-wrap">
+            <Heart size={18} fill={onlyFavorites ? 'currentColor' : 'none'} />
+            {favCount > 0 && <span className="mobile-nav-badge">{favCount}</span>}
+          </span>
+          <span>Favoritos</span>
+        </button>
+
+        <button
+          type="button"
+          className={`mobile-nav-item ${isCartOpen || cartSummary.totalQty > 0 ? 'active' : ''}`}
+          onClick={() => setIsCartOpen(true)}
+        >
+          <span className="mobile-nav-icon-wrap">
+            <ShoppingBag size={18} />
+            {cartSummary.totalQty > 0 && (
+              <span className="mobile-nav-badge">{cartSummary.totalQty}</span>
+            )}
+          </span>
+          <span>Bolsa</span>
+        </button>
+      </nav>
+
+      {/* Brands Explorer A-Z Modal / Bottom Sheet */}
+      <BrandsExplorerModal
+        isOpen={isBrandsOpen}
+        onClose={() => setIsBrandsOpen(false)}
+        brandsList={brandsList}
+        selectedBrand={selectedBrand}
+        onSelectBrand={(brandName) => {
+          setSelectedBrand(brandName);
+          if (brandName) {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          }
+        }}
+      />
 
       {/* Cart Drawer */}
       <CartDrawer
