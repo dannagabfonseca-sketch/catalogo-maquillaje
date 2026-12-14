@@ -72,11 +72,21 @@ export default function QuickViewModal({
           <X size={16} />
         </button>
 
-        <div className="quickview-media">
+        <div
+          className="quickview-media"
+          style={activeShade ? { borderBottom: `3px solid ${activeShade.hex || 'var(--primary)'}` } : undefined}
+        >
           <img
-            key={getProductImage(product, activeShade)}
+            key={`${product.id}-${selectedShadeIndex}-${getProductImage(product, activeShade)}`}
             src={getProductImage(product, activeShade)}
             alt={activeShade ? `${product.name} - ${activeShade.name}` : product.name}
+            className="shade-fade-img"
+            onError={(e) => {
+              const fallback = product.imageUrl || catInfo?.img || '/images/hero.jpg';
+              if (e.currentTarget.src !== fallback) {
+                e.currentTarget.src = fallback;
+              }
+            }}
           />
           {activeShade && (
             <div className="quickview-shade-overlay">

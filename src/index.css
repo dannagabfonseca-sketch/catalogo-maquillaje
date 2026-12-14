@@ -1828,8 +1828,42 @@ a {
   width: 10px;
   height: 10px;
   border-radius: 50%;
-  border: 1px solid rgba(255, 255, 255, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.75);
   flex: none;
+}
+
+.card-shade-pill-overlay {
+  position: absolute;
+  left: 8px;
+  bottom: 8px;
+  max-width: calc(100% - 16px);
+  background-color: rgba(43, 29, 34, 0.84);
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  padding: 3px 9px;
+  border-radius: var(--radius-pill);
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  pointer-events: none;
+  animation: shadeFadeIn 0.2s ease;
+}
+
+.card-shade-pill-overlay span:last-child {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.shade-fade-img {
+  animation: shadeFadeIn 0.22s ease;
+}
+
+@keyframes shadeFadeIn {
+  from { opacity: 0.55; }
+  to { opacity: 1; }
 }
 
 /* Interactive Shade Swatches (Product Cards, Quick View & Cart) */

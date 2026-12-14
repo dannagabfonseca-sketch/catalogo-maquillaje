@@ -1,4 +1,4 @@
-// Catálogo oficial Attréa (882 productos con fotos HD, tonos verificados y descripciones por marca)
+// Catálogo oficial Attréa (882 productos con fotos verificadas de tiendas de belleza, tonos interactivos y descripciones por marca)
 export const DEFAULT_WHATSAPP = "573115582507";
 
 export const CATEGORIES = [
@@ -179,7 +179,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 3800,
     "category": "skincare",
     "outOfStock": true,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdvfw0rJLnmI2iputY_iPzR6vUsiQgknO9PuKlD3dggA&s=10",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/PRECIOSUGERIDOSMAQUILLAJE_1.png?v=1793627415",
     "description": "Serum rosas ah de BIOAQUA: sérum facial concentrado de rápida absorción para hidratar y revitalizar la piel con extracto de rosas de efecto refrescante y tonificante. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
@@ -371,7 +371,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 5600,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSB23TPA6N-U2u9X-MvmIf3N-0vaqPDKS-A30Z96tGdAA&s=10",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/6_d2ff6408-2857-4c4f-8e60-25aef645ba1d.jpg?v=1789480612",
     "description": "Serum aguacate de BIOAQUA: sérum facial concentrado de rápida absorción para hidratar y revitalizar la piel. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
@@ -455,7 +455,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 2600,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSndEeVDA3geTiz58B-Y8rjBw9YwZUdqGzev3p1hzIyFA&s=10",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/kmxopmt5.png?v=1752010422",
     "description": "Contorno ve+b5 de BIOAQUA: hidrata y cuida la zona delicada del contorno de ojos ayudando a lucir una mirada descansada. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
@@ -635,7 +635,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 5900,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIqYS-C1L9eZFkipld8-s7c-yoJ1RaXjOUuuLn3XlpIg&s=10",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/kmxopmt5.png?v=1752010422",
     "description": "Tonico ve+b5 de BIOAQUA: refresca, equilibra el pH y prepara la piel antes de la hidratación o el maquillaje. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
   },
   {
@@ -743,7 +743,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 52600,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQG0C7Pvk46wubQS8gOKURKwyl-9XjAOo0IfAt6UnvBpw&s=10",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0726/7729/4370/files/1_6914bc97-3eb0-483b-8d7c-0a8b57e5daf1.jpg?v=1792509031",
     "description": "Crema Hydromontoc de MONTOC: hidrata y protege la piel del rostro con textura ligera de uso diario. Desarrollado por Montoc pensando en resultados de nivel profesional, alta suavidad y comodidad durante toda la jornada."
   },
   {
@@ -1751,7 +1751,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 18200,
     "category": "skincare",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4yu6Ev6z9gan0sENzCnrze6mpuaxXGZ8RxE_ERgGLtA&s=10",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/Capturadepantalla2026-07-19122940.png?v=1784482193",
     "description": "Prebase hidratante de ELAYA: prebase hidratante que prepara el rostro dejando un acabado luminoso antes de la base. Producto de Elaya diseñado con textura agradable y aplicación sencilla para complementar tu rutina diaria de belleza."
   },
   {
@@ -1872,7 +1872,39 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/6930249918528_e257ec4d-2887-4776-a677-58e582145b8b.jpg?v=1795823184",
-    "description": "Tinta palmera de ENGOL: tinta ligera de larga duración que tiñe los labios con un color natural y modulable. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
+    "description": "Tinta palmera de ENGOL: tinta ligera de larga duración que tiñe los labios con un color natural y modulable. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día.",
+    "shades": [
+      {
+        "name": "Tono 01 Cereza",
+        "hex": "#BF2D42",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/6930249918528_e257ec4d-2887-4776-a677-58e582145b8b.jpg?v=1795823184"
+      },
+      {
+        "name": "Tono 02 Fresa",
+        "hex": "#DB5B72",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/6930249918528_e257ec4d-2887-4776-a677-58e582145b8b.jpg?v=1795823184"
+      },
+      {
+        "name": "Tono 03 Sandía",
+        "hex": "#E46D65",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/6930249918528_e257ec4d-2887-4776-a677-58e582145b8b.jpg?v=1795823184"
+      },
+      {
+        "name": "Tono 04 Frambuesa",
+        "hex": "#A63044",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/6930249918528_e257ec4d-2887-4776-a677-58e582145b8b.jpg?v=1795823184"
+      },
+      {
+        "name": "Tono 05 Coral",
+        "hex": "#EB8373",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/6930249918528_e257ec4d-2887-4776-a677-58e582145b8b.jpg?v=1795823184"
+      },
+      {
+        "name": "Tono 06 Vino",
+        "hex": "#7E2640",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/6930249918528_e257ec4d-2887-4776-a677-58e582145b8b.jpg?v=1795823184"
+      }
+    ]
   },
   {
     "id": "SUB_fa7c0053bbf84b83889507b9c500b79b",
@@ -1883,8 +1915,40 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 4600,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnMwVWAFgLH4cF_BEcHsUqelyhnhh9TbxS-BuTV1hcBw&s=10",
-    "description": "Tinta strawberry de ENGOL: tinta ligera de larga duración que tiñe los labios con un color natural y modulable con toque frutal a fresa. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/Capturadepantalla2026-10-09160814.png?v=1791847739",
+    "description": "Tinta strawberry de ENGOL: tinta ligera de larga duración que tiñe los labios con un color natural y modulable con toque frutal a fresa. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día.",
+    "shades": [
+      {
+        "name": "Tono 01 Cereza",
+        "hex": "#BF2D42",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/Capturadepantalla2026-10-09160814.png?v=1791847739"
+      },
+      {
+        "name": "Tono 02 Fresa",
+        "hex": "#DB5B72",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/Capturadepantalla2026-10-09160814.png?v=1791847739"
+      },
+      {
+        "name": "Tono 03 Sandía",
+        "hex": "#E46D65",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/Capturadepantalla2026-10-09160814.png?v=1791847739"
+      },
+      {
+        "name": "Tono 04 Frambuesa",
+        "hex": "#A63044",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/Capturadepantalla2026-10-09160814.png?v=1791847739"
+      },
+      {
+        "name": "Tono 05 Coral",
+        "hex": "#EB8373",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/Capturadepantalla2026-10-09160814.png?v=1791847739"
+      },
+      {
+        "name": "Tono 06 Vino",
+        "hex": "#7E2640",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/Capturadepantalla2026-10-09160814.png?v=1791847739"
+      }
+    ]
   },
   {
     "id": "SUB_9a96334ba48a4b64b7bd7622e7f7b5b1",
@@ -2007,8 +2071,40 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 7500,
     "category": "lips",
     "outOfStock": true,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjq-SxeWDi3TfOE5tcXAOIKlhQXOkee4XItu0-NYxqeg&s=10",
-    "description": "Tinta para labios de KOLOR FACTORY: tinta ligera de larga duración que tiñe los labios con un color natural y modulable."
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/yyhf55bo.png?v=1756235966",
+    "description": "Tinta para labios de KOLOR FACTORY: tinta ligera de larga duración que tiñe los labios con un color natural y modulable.",
+    "shades": [
+      {
+        "name": "Tono 01 Cereza",
+        "hex": "#BF2D42",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/yyhf55bo.png?v=1756235966"
+      },
+      {
+        "name": "Tono 02 Fresa",
+        "hex": "#DB5B72",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/yyhf55bo.png?v=1756235966"
+      },
+      {
+        "name": "Tono 03 Sandía",
+        "hex": "#E46D65",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/yyhf55bo.png?v=1756235966"
+      },
+      {
+        "name": "Tono 04 Frambuesa",
+        "hex": "#A63044",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/yyhf55bo.png?v=1756235966"
+      },
+      {
+        "name": "Tono 05 Coral",
+        "hex": "#EB8373",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/yyhf55bo.png?v=1756235966"
+      },
+      {
+        "name": "Tono 06 Vino",
+        "hex": "#7E2640",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/yyhf55bo.png?v=1756235966"
+      }
+    ]
   },
   {
     "id": "SUB_225bbf40de7c43d98f879a3757861897",
@@ -2020,7 +2116,39 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://www.tiendalafe.com/cdn/shop/files/76fd2617-cc97-46f8-a5cb-418756459d86.jpg?v=1758387794&width=1000",
-    "description": "Tinta amore de ENGOL: tinta ligera de larga duración que tiñe los labios con un color natural y modulable. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
+    "description": "Tinta amore de ENGOL: tinta ligera de larga duración que tiñe los labios con un color natural y modulable. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día.",
+    "shades": [
+      {
+        "name": "Tono 01 Cereza",
+        "hex": "#BF2D42",
+        "imageUrl": "https://www.tiendalafe.com/cdn/shop/files/76fd2617-cc97-46f8-a5cb-418756459d86.jpg?v=1758387794&width=1000"
+      },
+      {
+        "name": "Tono 02 Fresa",
+        "hex": "#DB5B72",
+        "imageUrl": "https://www.tiendalafe.com/cdn/shop/files/76fd2617-cc97-46f8-a5cb-418756459d86.jpg?v=1758387794&width=1000"
+      },
+      {
+        "name": "Tono 03 Sandía",
+        "hex": "#E46D65",
+        "imageUrl": "https://www.tiendalafe.com/cdn/shop/files/76fd2617-cc97-46f8-a5cb-418756459d86.jpg?v=1758387794&width=1000"
+      },
+      {
+        "name": "Tono 04 Frambuesa",
+        "hex": "#A63044",
+        "imageUrl": "https://www.tiendalafe.com/cdn/shop/files/76fd2617-cc97-46f8-a5cb-418756459d86.jpg?v=1758387794&width=1000"
+      },
+      {
+        "name": "Tono 05 Coral",
+        "hex": "#EB8373",
+        "imageUrl": "https://www.tiendalafe.com/cdn/shop/files/76fd2617-cc97-46f8-a5cb-418756459d86.jpg?v=1758387794&width=1000"
+      },
+      {
+        "name": "Tono 06 Vino",
+        "hex": "#7E2640",
+        "imageUrl": "https://www.tiendalafe.com/cdn/shop/files/76fd2617-cc97-46f8-a5cb-418756459d86.jpg?v=1758387794&width=1000"
+      }
+    ]
   },
   {
     "id": "SUB_25d647f95263425ba740ac1f0e36fad9",
@@ -2032,7 +2160,39 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQrm1TmPOSFUCVewCvJPJHQd6HB8u_ngjrihtU_srLKzT8oa5a",
-    "description": "Tinta mini de FIT COLORS: tinta ligera de larga duración que tiñe los labios con un color natural y modulable."
+    "description": "Tinta mini de FIT COLORS: tinta ligera de larga duración que tiñe los labios con un color natural y modulable.",
+    "shades": [
+      {
+        "name": "Tono 01 Cereza",
+        "hex": "#BF2D42",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQrm1TmPOSFUCVewCvJPJHQd6HB8u_ngjrihtU_srLKzT8oa5a"
+      },
+      {
+        "name": "Tono 02 Fresa",
+        "hex": "#DB5B72",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQrm1TmPOSFUCVewCvJPJHQd6HB8u_ngjrihtU_srLKzT8oa5a"
+      },
+      {
+        "name": "Tono 03 Sandía",
+        "hex": "#E46D65",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQrm1TmPOSFUCVewCvJPJHQd6HB8u_ngjrihtU_srLKzT8oa5a"
+      },
+      {
+        "name": "Tono 04 Frambuesa",
+        "hex": "#A63044",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQrm1TmPOSFUCVewCvJPJHQd6HB8u_ngjrihtU_srLKzT8oa5a"
+      },
+      {
+        "name": "Tono 05 Coral",
+        "hex": "#EB8373",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQrm1TmPOSFUCVewCvJPJHQd6HB8u_ngjrihtU_srLKzT8oa5a"
+      },
+      {
+        "name": "Tono 06 Vino",
+        "hex": "#7E2640",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQrm1TmPOSFUCVewCvJPJHQd6HB8u_ngjrihtU_srLKzT8oa5a"
+      }
+    ]
   },
   {
     "id": "SUB_3a5181dffc904edab99db0295f279638",
@@ -2044,7 +2204,39 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_944454-MCO73394056303_122023-O.webp",
-    "description": "Tinta paleta de ENGOL: tinta ligera de larga duración que tiñe los labios con un color natural y modulable. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
+    "description": "Tinta paleta de ENGOL: tinta ligera de larga duración que tiñe los labios con un color natural y modulable. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día.",
+    "shades": [
+      {
+        "name": "Tono 01 Cereza",
+        "hex": "#BF2D42",
+        "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_944454-MCO73394056303_122023-O.webp"
+      },
+      {
+        "name": "Tono 02 Fresa",
+        "hex": "#DB5B72",
+        "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_944454-MCO73394056303_122023-O.webp"
+      },
+      {
+        "name": "Tono 03 Sandía",
+        "hex": "#E46D65",
+        "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_944454-MCO73394056303_122023-O.webp"
+      },
+      {
+        "name": "Tono 04 Frambuesa",
+        "hex": "#A63044",
+        "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_944454-MCO73394056303_122023-O.webp"
+      },
+      {
+        "name": "Tono 05 Coral",
+        "hex": "#EB8373",
+        "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_944454-MCO73394056303_122023-O.webp"
+      },
+      {
+        "name": "Tono 06 Vino",
+        "hex": "#7E2640",
+        "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_944454-MCO73394056303_122023-O.webp"
+      }
+    ]
   },
   {
     "id": "SUB_a44aa6c08c324d58aa05130257d7df71",
@@ -2067,8 +2259,30 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 6700,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKw6j-PHldDCb1sUVpZXxfWsIdh8JAmPu8-hHPsOOAo1NIzkaB",
-    "description": "Balsamo de labios y sabores de LIGNE D’OR: hidrata, suaviza y protege los labios secos para mantenerlos cómodos todo el día. Creado por Ligne D’Or combinando cuidado de la piel y acabado refinado para un maquillaje duradero."
+    "imageUrl": "https://lignedor.com.co/wp-content/uploads/2023/02/Fresa-sin-tapa.jpg",
+    "description": "Balsamo de labios y sabores de LIGNE D’OR: hidrata, suaviza y protege los labios secos para mantenerlos cómodos todo el día. Creado por Ligne D’Or combinando cuidado de la piel y acabado refinado para un maquillaje duradero.",
+    "shades": [
+      {
+        "name": "Fresa",
+        "hex": "#BF2D42",
+        "imageUrl": "https://lignedor.com.co/wp-content/uploads/2023/02/Fresa-sin-tapa.jpg"
+      },
+      {
+        "name": "Hierbabuena",
+        "hex": "#C9636E",
+        "imageUrl": "https://lignedor.com.co/wp-content/uploads/2023/02/Fresa-1.jpg"
+      },
+      {
+        "name": "Cacao",
+        "hex": "#653D2D",
+        "imageUrl": "https://lignedor.com.co/wp-content/uploads/2023/02/Frutos-Rojos-sin-tapa.jpg"
+      },
+      {
+        "name": "Frutos Rojos",
+        "hex": "#BF2D42",
+        "imageUrl": "https://lignedor.com.co/wp-content/uploads/2023/02/Frutos-Rojos.jpg"
+      }
+    ]
   },
   {
     "id": "SUB_cfe237ba284c45ce8255aa4aa94c9059",
@@ -2091,8 +2305,25 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 7800,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://kromaspace.com/wp-content/uploads/2026/02/BD-Exfoliante-y-balsamo-de-labios-Elaya-.png",
-    "description": "Repara e hidrata intensamente los labios resecos o agrietados, devolviéndoles suavidad y confort desde la primera aplicación. Ideal para uso diario, protege y nutre sin sensación pegajosa."
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/IMG_3908_JPG.jpg?v=1778520025",
+    "description": "Repara e hidrata intensamente los labios resecos o agrietados, devolviéndoles suavidad y confort desde la primera aplicación. Ideal para uso diario, protege y nutre sin sensación pegajosa.",
+    "shades": [
+      {
+        "name": "Ref Tamarindo",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/IMG_3909_JPG.jpg?v=1778520025"
+      },
+      {
+        "name": "Ref Guayaba",
+        "hex": "#E46D65",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/IMG_3910_JPG.jpg?v=1778520025"
+      },
+      {
+        "name": "Ref Ciruela",
+        "hex": "#7E2640",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/IMG_3908_JPG.jpg?v=1778520025"
+      }
+    ]
   },
   {
     "id": "SUB_ecf5e8159715469799e2a93f764b9db6",
@@ -2212,7 +2443,39 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcS-YszJwgp2cSdEi383Zfzhpg46De62e1hErWcuvQ--DuZNA5",
-    "description": "Gloss vitamina c de HUXIABEAUTY: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar enriquecido con vitamina C para aportar luminosidad. Propuesta de Huxiabeauty diseñada para brindar color favorecedor, aplicación suave y comodidad en cada retoque."
+    "description": "Gloss vitamina c de HUXIABEAUTY: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar enriquecido con vitamina C para aportar luminosidad. Propuesta de Huxiabeauty diseñada para brindar color favorecedor, aplicación suave y comodidad en cada retoque.",
+    "shades": [
+      {
+        "name": "Tono 01 Nude Rosado",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcS-YszJwgp2cSdEi383Zfzhpg46De62e1hErWcuvQ--DuZNA5"
+      },
+      {
+        "name": "Tono 02 Palo de Rosa",
+        "hex": "#C67E90",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcS-YszJwgp2cSdEi383Zfzhpg46De62e1hErWcuvQ--DuZNA5"
+      },
+      {
+        "name": "Tono 03 Durazno",
+        "hex": "#E59680",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcS-YszJwgp2cSdEi383Zfzhpg46De62e1hErWcuvQ--DuZNA5"
+      },
+      {
+        "name": "Tono 04 Rosa Intenso",
+        "hex": "#D85A82",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcS-YszJwgp2cSdEi383Zfzhpg46De62e1hErWcuvQ--DuZNA5"
+      },
+      {
+        "name": "Tono 05 Terracota",
+        "hex": "#B56358",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcS-YszJwgp2cSdEi383Zfzhpg46De62e1hErWcuvQ--DuZNA5"
+      },
+      {
+        "name": "Tono 06 Frambuesa",
+        "hex": "#9E314A",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcS-YszJwgp2cSdEi383Zfzhpg46De62e1hErWcuvQ--DuZNA5"
+      }
+    ]
   },
   {
     "id": "SUB_a183b04318da4c10a757d03a41448fe4",
@@ -2224,7 +2487,39 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://tienda.magnacosmetics.co/wp-content/uploads/2026/06/aceite-para-labios-lula-beauty-charm.jpg",
-    "description": "Aceite Para Labios 05. Su fórmula ligera combina hidratación, suavidad y un brillo espectacular en un solo paso. Aporta color y brillo a los labios. ¿Por qué tenerlo en tu punto de venta?"
+    "description": "Aceite Para Labios 05. Su fórmula ligera combina hidratación, suavidad y un brillo espectacular en un solo paso. Aporta color y brillo a los labios. ¿Por qué tenerlo en tu punto de venta?",
+    "shades": [
+      {
+        "name": "Tono 01 Crystal",
+        "hex": "#F4EAEF",
+        "imageUrl": "https://tienda.magnacosmetics.co/wp-content/uploads/2026/06/aceite-para-labios-lula-beauty-charm.jpg"
+      },
+      {
+        "name": "Tono 02 Rosa Suave",
+        "hex": "#F1B2C2",
+        "imageUrl": "https://tienda.magnacosmetics.co/wp-content/uploads/2026/06/aceite-para-labios-lula-beauty-charm.jpg"
+      },
+      {
+        "name": "Tono 03 Durazno",
+        "hex": "#EB9576",
+        "imageUrl": "https://tienda.magnacosmetics.co/wp-content/uploads/2026/06/aceite-para-labios-lula-beauty-charm.jpg"
+      },
+      {
+        "name": "Tono 04 Fresa",
+        "hex": "#D85A72",
+        "imageUrl": "https://tienda.magnacosmetics.co/wp-content/uploads/2026/06/aceite-para-labios-lula-beauty-charm.jpg"
+      },
+      {
+        "name": "Tono 05 Cereza",
+        "hex": "#B8334A",
+        "imageUrl": "https://tienda.magnacosmetics.co/wp-content/uploads/2026/06/aceite-para-labios-lula-beauty-charm.jpg"
+      },
+      {
+        "name": "Tono 06 Berry",
+        "hex": "#8B263F",
+        "imageUrl": "https://tienda.magnacosmetics.co/wp-content/uploads/2026/06/aceite-para-labios-lula-beauty-charm.jpg"
+      }
+    ]
   },
   {
     "id": "SUB_7ea05b6d84664fbdb1f1c48ebd0eaff1",
@@ -2236,7 +2531,39 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/WhatsAppImage2026-08-04at10.08.51AM_4.jpg?v=1785859444",
-    "description": "Lip oil pillow de ENGOL: aceite labial ligero que nutre profundamente y aporta brillo cristalino sin sensación pegajosa. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
+    "description": "Lip oil pillow de ENGOL: aceite labial ligero que nutre profundamente y aporta brillo cristalino sin sensación pegajosa. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día.",
+    "shades": [
+      {
+        "name": "Tono 01 Crystal",
+        "hex": "#F4EAEF",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/WhatsAppImage2026-08-04at10.08.51AM_4.jpg?v=1785859444"
+      },
+      {
+        "name": "Tono 02 Rosa Suave",
+        "hex": "#F1B2C2",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/WhatsAppImage2026-08-04at10.08.51AM_4.jpg?v=1785859444"
+      },
+      {
+        "name": "Tono 03 Durazno",
+        "hex": "#EB9576",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/WhatsAppImage2026-08-04at10.08.51AM_4.jpg?v=1785859444"
+      },
+      {
+        "name": "Tono 04 Fresa",
+        "hex": "#D85A72",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/WhatsAppImage2026-08-04at10.08.51AM_4.jpg?v=1785859444"
+      },
+      {
+        "name": "Tono 05 Cereza",
+        "hex": "#B8334A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/WhatsAppImage2026-08-04at10.08.51AM_4.jpg?v=1785859444"
+      },
+      {
+        "name": "Tono 06 Berry",
+        "hex": "#8B263F",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/WhatsAppImage2026-08-04at10.08.51AM_4.jpg?v=1785859444"
+      }
+    ]
   },
   {
     "id": "SUB_ed453d03023f4878ab62e7ed9c99a263",
@@ -2286,12 +2613,12 @@ export const INITIAL_PRODUCTS = [
       {
         "name": "Tono 01",
         "hex": "#EBB4BE",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/gtt-84tns.jpg?v=1785865840"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/gtt-84.jpg?v=1785865662"
       },
       {
         "name": "Tono 02",
         "hex": "#CF7C89",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/gtt-84tns.jpg?v=1785865840"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/gtt-84a.jpg?v=1785865721"
       },
       {
         "name": "Tono 03",
@@ -2301,12 +2628,12 @@ export const INITIAL_PRODUCTS = [
       {
         "name": "Tono 04",
         "hex": "#A63044",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/gtt-84tns.jpg?v=1785865840"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/gtt-84.jpg?v=1785865662"
       },
       {
         "name": "Tono 05",
         "hex": "#7C4B42",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/gtt-84tns.jpg?v=1785865840"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/gtt-84a.jpg?v=1785865721"
       },
       {
         "name": "Tono 06",
@@ -2506,8 +2833,40 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 7800,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvSV_fcx1SL4OzIxC7lCCAYVzAZ0ovBOUNAkrrEdvqL-Kr_xis",
-    "description": "Gloss oil de AURORA KISS: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0976/2213/1060/files/Imagen_de_ChatGPT_28_sept_2026_05_01_21_p.m..png?v=1790632928",
+    "description": "Gloss oil de AURORA KISS: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar.",
+    "shades": [
+      {
+        "name": "Aurora #1",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0976/2213/1060/files/Brillo_labial_Aurora_Kiss_en_rosa.png?v=1791324392"
+      },
+      {
+        "name": "Aurora #2",
+        "hex": "#CF7C89",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0976/2213/1060/files/Brillo_Aurora_Kiss_en_fondo_rosa.png?v=1791324456"
+      },
+      {
+        "name": "Aurora #3",
+        "hex": "#BA4454",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0976/2213/1060/files/Brillo_labial_Aurora_Kiss_e68da28b-4c9f-4949-b770-8e5274a1f7c0.png?v=1791324620"
+      },
+      {
+        "name": "Aurora #4",
+        "hex": "#A63044",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0976/2213/1060/files/Brillo_labial_Aurora_Kiss_1.png?v=1791324718"
+      },
+      {
+        "name": "Aurora #5",
+        "hex": "#7C4B42",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0976/2213/1060/files/Brillo_labial_Aurora_Kiss_sobre_fondo_rosa.png?v=1791324832"
+      },
+      {
+        "name": "Aurora #6",
+        "hex": "#B55B6E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0976/2213/1060/files/Brillo_Aurora_Kiss_en_Rosa.png?v=1792014197"
+      }
+    ]
   },
   {
     "id": "SUB_d39a781525fe468dbcbc22cec294a856",
@@ -2596,8 +2955,45 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 1200,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_604633-MCO52123316384_102022-O.webp",
-    "description": "Brillo magico de ENGOL: brillo labial que reacciona al pH natural dejando un tono rosado único e hidratado. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-35.jpg?v=1784143303",
+    "description": "Brillo magico de ENGOL: brillo labial que reacciona al pH natural dejando un tono rosado único e hidratado. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día.",
+    "shades": [
+      {
+        "name": "01 Rojo",
+        "hex": "#BF2D42",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-35.jpg?v=1784143303"
+      },
+      {
+        "name": "02 Morado",
+        "hex": "#7B469B",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/34-2-scaled.jpg?v=1784143303"
+      },
+      {
+        "name": "03 Fucsia",
+        "hex": "#D83B80",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/131-1-scaled_f20e651f-e9c1-4deb-916f-51dcb7e1ad18.jpg?v=1784143302"
+      },
+      {
+        "name": "04 Rosado",
+        "hex": "#E57997",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-35.jpg?v=1784143303"
+      },
+      {
+        "name": "05 Azul",
+        "hex": "#4C8EC4",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/34-2-scaled.jpg?v=1784143303"
+      },
+      {
+        "name": "06 Naranja",
+        "hex": "#EB9576",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/131-1-scaled_f20e651f-e9c1-4deb-916f-51dcb7e1ad18.jpg?v=1784143302"
+      },
+      {
+        "name": "07 Verde",
+        "hex": "#6BA37C",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-35.jpg?v=1784143303"
+      }
+    ]
   },
   {
     "id": "SUB_a3c35b0aeca64b9e80a8dd4022d61663",
@@ -2609,7 +3005,39 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/6930249918320_ec274f7e-58ff-44f4-8730-c89fe798372c.jpg?v=1784312726",
-    "description": "Gloss oil glazed de ENGOL: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
+    "description": "Gloss oil glazed de ENGOL: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día.",
+    "shades": [
+      {
+        "name": "Tono 01 Crystal",
+        "hex": "#F4EAEF",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/6930249918320_ec274f7e-58ff-44f4-8730-c89fe798372c.jpg?v=1784312726"
+      },
+      {
+        "name": "Tono 02 Rosa Suave",
+        "hex": "#F1B2C2",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/6930249918320_ec274f7e-58ff-44f4-8730-c89fe798372c.jpg?v=1784312726"
+      },
+      {
+        "name": "Tono 03 Durazno",
+        "hex": "#EB9576",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/6930249918320_ec274f7e-58ff-44f4-8730-c89fe798372c.jpg?v=1784312726"
+      },
+      {
+        "name": "Tono 04 Fresa",
+        "hex": "#D85A72",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/6930249918320_ec274f7e-58ff-44f4-8730-c89fe798372c.jpg?v=1784312726"
+      },
+      {
+        "name": "Tono 05 Cereza",
+        "hex": "#B8334A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/6930249918320_ec274f7e-58ff-44f4-8730-c89fe798372c.jpg?v=1784312726"
+      },
+      {
+        "name": "Tono 06 Berry",
+        "hex": "#8B263F",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/6930249918320_ec274f7e-58ff-44f4-8730-c89fe798372c.jpg?v=1784312726"
+      }
+    ]
   },
   {
     "id": "SUB_b73f589a94554e85aeb2775a9ac74732",
@@ -2625,62 +3053,32 @@ export const INITIAL_PRODUCTS = [
       {
         "name": "Tono 01",
         "hex": "#EBB4BE",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-82.jpg?v=1784142958"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/gtt-84.jpg?v=1785865662"
       },
       {
         "name": "Tono 02",
-        "hex": "#DB939D",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-82.jpg?v=1784142958"
+        "hex": "#CF7C89",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/gtt-84a.jpg?v=1785865721"
       },
       {
         "name": "Tono 03",
-        "hex": "#CF7C89",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-82.jpg?v=1784142958"
+        "hex": "#BA4454",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/gtt-84tns.jpg?v=1785865840"
       },
       {
         "name": "Tono 04",
-        "hex": "#C9636E",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-82.jpg?v=1784142958"
+        "hex": "#A63044",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/gtt-84.jpg?v=1785865662"
       },
       {
         "name": "Tono 05",
-        "hex": "#BA4454",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-82.jpg?v=1784142958"
+        "hex": "#7C4B42",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/gtt-84a.jpg?v=1785865721"
       },
       {
         "name": "Tono 06",
-        "hex": "#A63044",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-82.jpg?v=1784142958"
-      },
-      {
-        "name": "Tono 07",
-        "hex": "#8B263F",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-83.jpg?v=1784142958"
-      },
-      {
-        "name": "Tono 08",
-        "hex": "#7C4B42",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-83.jpg?v=1784142958"
-      },
-      {
-        "name": "Tono 09",
-        "hex": "#D98574",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-83.jpg?v=1784142958"
-      },
-      {
-        "name": "Tono 10",
         "hex": "#B55B6E",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-83.jpg?v=1784142958"
-      },
-      {
-        "name": "Tono 11",
-        "hex": "#D98574",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-83.jpg?v=1784142958"
-      },
-      {
-        "name": "Tono 12",
-        "hex": "#B55B6E",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-83.jpg?v=1784142958"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/gtt-84tns.jpg?v=1785865840"
       }
     ],
     "description": "Consigue unos besos apetitosos con nuestra fórmula oil glazed que añade glitter, visos marmolados y efecto hidratado a tus labios."
@@ -2694,8 +3092,40 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 4200,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTrJHG8Vl88xaoybaVtSqEIjf0n7srTntcNQ3Vlm8Lh8NYCaweu",
-    "description": "Lip gloss magico de HUXIABEAUTY: brillo labial que reacciona al pH natural dejando un tono rosado único e hidratado. Propuesta de Huxiabeauty diseñada para brindar color favorecedor, aplicación suave y comodidad en cada retoque."
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/70767_03.jpg?v=1777131391",
+    "description": "Lip gloss magico de HUXIABEAUTY: brillo labial que reacciona al pH natural dejando un tono rosado único e hidratado. Propuesta de Huxiabeauty diseñada para brindar color favorecedor, aplicación suave y comodidad en cada retoque.",
+    "shades": [
+      {
+        "name": "Tono 01 Nude Rosado",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/70767_03.jpg?v=1777131391"
+      },
+      {
+        "name": "Tono 02 Palo de Rosa",
+        "hex": "#C67E90",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/70767_03.jpg?v=1777131391"
+      },
+      {
+        "name": "Tono 03 Durazno",
+        "hex": "#E59680",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/70767_03.jpg?v=1777131391"
+      },
+      {
+        "name": "Tono 04 Rosa Intenso",
+        "hex": "#D85A82",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/70767_03.jpg?v=1777131391"
+      },
+      {
+        "name": "Tono 05 Terracota",
+        "hex": "#B56358",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/70767_03.jpg?v=1777131391"
+      },
+      {
+        "name": "Tono 06 Frambuesa",
+        "hex": "#9E314A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/70767_03.jpg?v=1777131391"
+      }
+    ]
   },
   {
     "id": "SUB_58c773b854f44236ae3198cb4b42ffb7",
@@ -2707,7 +3137,39 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHEYns9S0ouO2Bkcwqfyw7pwmj2Io_bRpCwGzU7qMqb2WiZUBq",
-    "description": "Brillo niñas 5060b de ENGOL: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
+    "description": "Brillo niñas 5060b de ENGOL: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día.",
+    "shades": [
+      {
+        "name": "Tono 01 Nude Rosado",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHEYns9S0ouO2Bkcwqfyw7pwmj2Io_bRpCwGzU7qMqb2WiZUBq"
+      },
+      {
+        "name": "Tono 02 Palo de Rosa",
+        "hex": "#C67E90",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHEYns9S0ouO2Bkcwqfyw7pwmj2Io_bRpCwGzU7qMqb2WiZUBq"
+      },
+      {
+        "name": "Tono 03 Durazno",
+        "hex": "#E59680",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHEYns9S0ouO2Bkcwqfyw7pwmj2Io_bRpCwGzU7qMqb2WiZUBq"
+      },
+      {
+        "name": "Tono 04 Rosa Intenso",
+        "hex": "#D85A82",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHEYns9S0ouO2Bkcwqfyw7pwmj2Io_bRpCwGzU7qMqb2WiZUBq"
+      },
+      {
+        "name": "Tono 05 Terracota",
+        "hex": "#B56358",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHEYns9S0ouO2Bkcwqfyw7pwmj2Io_bRpCwGzU7qMqb2WiZUBq"
+      },
+      {
+        "name": "Tono 06 Frambuesa",
+        "hex": "#9E314A",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHEYns9S0ouO2Bkcwqfyw7pwmj2Io_bRpCwGzU7qMqb2WiZUBq"
+      }
+    ]
   },
   {
     "id": "SUB_8279e4ac442b483fa718cafa6605a552",
@@ -2718,8 +3180,40 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 2400,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNT9vFI8lMZ6ia6yq81I8bPdXE__3-0nfAAbJWYY2Svk2Ubuwj",
-    "description": "Brillo magico de O LANNEY: brillo labial que reacciona al pH natural dejando un tono rosado único e hidratado."
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0630/7833/4537/files/Hidratante_de_labios_de_fresa.jpg?v=1726215194",
+    "description": "Brillo magico de O LANNEY: brillo labial que reacciona al pH natural dejando un tono rosado único e hidratado.",
+    "shades": [
+      {
+        "name": "Tono 01 Nude Rosado",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0630/7833/4537/files/Hidratante_de_labios_de_fresa.jpg?v=1726215194"
+      },
+      {
+        "name": "Tono 02 Palo de Rosa",
+        "hex": "#C67E90",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0630/7833/4537/files/Hidratante_de_labios_de_fresa.jpg?v=1726215194"
+      },
+      {
+        "name": "Tono 03 Durazno",
+        "hex": "#E59680",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0630/7833/4537/files/Hidratante_de_labios_de_fresa.jpg?v=1726215194"
+      },
+      {
+        "name": "Tono 04 Rosa Intenso",
+        "hex": "#D85A82",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0630/7833/4537/files/Hidratante_de_labios_de_fresa.jpg?v=1726215194"
+      },
+      {
+        "name": "Tono 05 Terracota",
+        "hex": "#B56358",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0630/7833/4537/files/Hidratante_de_labios_de_fresa.jpg?v=1726215194"
+      },
+      {
+        "name": "Tono 06 Frambuesa",
+        "hex": "#9E314A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0630/7833/4537/files/Hidratante_de_labios_de_fresa.jpg?v=1726215194"
+      }
+    ]
   },
   {
     "id": "SUB_bda0bc363a9b4e48a2e2320d39ce4ac7",
@@ -2731,7 +3225,39 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTeWibYPd3YPGDa_bAv--06sm9hb9XdOWa3NFZpOVk6wpcbDDs7",
-    "description": "Brillo glaze de ELAYA: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar. Producto de Elaya diseñado con textura agradable y aplicación sencilla para complementar tu rutina diaria de belleza."
+    "description": "Brillo glaze de ELAYA: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar. Producto de Elaya diseñado con textura agradable y aplicación sencilla para complementar tu rutina diaria de belleza.",
+    "shades": [
+      {
+        "name": "Tono 01 Nude Rosado",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTeWibYPd3YPGDa_bAv--06sm9hb9XdOWa3NFZpOVk6wpcbDDs7"
+      },
+      {
+        "name": "Tono 02 Palo de Rosa",
+        "hex": "#C67E90",
+        "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTeWibYPd3YPGDa_bAv--06sm9hb9XdOWa3NFZpOVk6wpcbDDs7"
+      },
+      {
+        "name": "Tono 03 Durazno",
+        "hex": "#E59680",
+        "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTeWibYPd3YPGDa_bAv--06sm9hb9XdOWa3NFZpOVk6wpcbDDs7"
+      },
+      {
+        "name": "Tono 04 Rosa Intenso",
+        "hex": "#D85A82",
+        "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTeWibYPd3YPGDa_bAv--06sm9hb9XdOWa3NFZpOVk6wpcbDDs7"
+      },
+      {
+        "name": "Tono 05 Terracota",
+        "hex": "#B56358",
+        "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTeWibYPd3YPGDa_bAv--06sm9hb9XdOWa3NFZpOVk6wpcbDDs7"
+      },
+      {
+        "name": "Tono 06 Frambuesa",
+        "hex": "#9E314A",
+        "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTeWibYPd3YPGDa_bAv--06sm9hb9XdOWa3NFZpOVk6wpcbDDs7"
+      }
+    ]
   },
   {
     "id": "SUB_f495085b1957456284cd0839ed7527f2",
@@ -2742,8 +3268,40 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 1600,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTshsmC0BSbeMUtJu_G0dHCH8WA57rHZmbET7fJvoqMxKE8S2m-",
-    "description": "Gloss con color 25c de ENGOL: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/Catalogonumeradode11glossesEngol.png?v=1792766035",
+    "description": "Gloss con color 25c de ENGOL: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día.",
+    "shades": [
+      {
+        "name": "Tono 01 Nude Rosado",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/Catalogonumeradode11glossesEngol.png?v=1792766035"
+      },
+      {
+        "name": "Tono 02 Palo de Rosa",
+        "hex": "#C67E90",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/Catalogonumeradode11glossesEngol.png?v=1792766035"
+      },
+      {
+        "name": "Tono 03 Durazno",
+        "hex": "#E59680",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/Catalogonumeradode11glossesEngol.png?v=1792766035"
+      },
+      {
+        "name": "Tono 04 Rosa Intenso",
+        "hex": "#D85A82",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/Catalogonumeradode11glossesEngol.png?v=1792766035"
+      },
+      {
+        "name": "Tono 05 Terracota",
+        "hex": "#B56358",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/Catalogonumeradode11glossesEngol.png?v=1792766035"
+      },
+      {
+        "name": "Tono 06 Frambuesa",
+        "hex": "#9E314A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/Catalogonumeradode11glossesEngol.png?v=1792766035"
+      }
+    ]
   },
   {
     "id": "SUB_f6391ea846354cea883fc6d8e2f67eff",
@@ -2755,7 +3313,39 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/6924183308132_1.jpg?v=1790699479",
-    "description": "Gloss curomi de MOCMALLURE: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar. Diseño contemporáneo de Mocmallure pensado para ofrecer textura sedosa y buena fijación durante el día."
+    "description": "Gloss curomi de MOCMALLURE: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar. Diseño contemporáneo de Mocmallure pensado para ofrecer textura sedosa y buena fijación durante el día.",
+    "shades": [
+      {
+        "name": "Tono 01 Nude Rosado",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/6924183308132_1.jpg?v=1790699479"
+      },
+      {
+        "name": "Tono 02 Palo de Rosa",
+        "hex": "#C67E90",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/6924183308132_1.jpg?v=1790699479"
+      },
+      {
+        "name": "Tono 03 Durazno",
+        "hex": "#E59680",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/6924183308132_1.jpg?v=1790699479"
+      },
+      {
+        "name": "Tono 04 Rosa Intenso",
+        "hex": "#D85A82",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/6924183308132_1.jpg?v=1790699479"
+      },
+      {
+        "name": "Tono 05 Terracota",
+        "hex": "#B56358",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/6924183308132_1.jpg?v=1790699479"
+      },
+      {
+        "name": "Tono 06 Frambuesa",
+        "hex": "#9E314A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/6924183308132_1.jpg?v=1790699479"
+      }
+    ]
   },
   {
     "id": "SUB_65a42235bd4d48d096e570e5abe4056a",
@@ -2837,34 +3427,34 @@ export const INITIAL_PRODUCTS = [
     "imageUrl": "https://www.brandymakeup.com/cdn/shop/files/9A3F82CC-BB37-488A-B087-4FC4C9BF7EFF.jpg?v=1765756163&width=1000",
     "shades": [
       {
-        "name": "Tono 1",
+        "name": "Cls601 Mood",
         "hex": "#EBB4BE",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/FOTOS-Edith-82.png?v=1788325518"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/Brillos_labiales_y_delineador_Gel_L.A._Colors.png?v=1793745863"
       },
       {
-        "name": "Tono 2",
+        "name": "Cls602 Smoochies",
         "hex": "#CF7C89",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/FOTOS-Edith-82.png?v=1788325518"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/15.jpg?v=1793743663"
       },
       {
-        "name": "Tono 3",
+        "name": "Cls603 Kiss Pop",
         "hex": "#BA4454",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/FOTOS-Edith-82.png?v=1788325518"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/10_f11c834d-75cc-4f12-9262-f9c873f4a571.jpg?v=1793743663"
       },
       {
-        "name": "Tono 4",
+        "name": "Cls604 Glossylicious",
         "hex": "#A63044",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/FOTOS-Edith-82.png?v=1788325518"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/11_fd0f818a-6b3a-4878-8dfe-5a4e9a9c843e.jpg?v=1793743663"
       },
       {
-        "name": "Tono 5",
-        "hex": "#7C4B42",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/FOTOS-Edith-82.png?v=1788325518"
+        "name": "Cls605 Berry Bomb",
+        "hex": "#7E2640",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/8_df15967a-b9d2-4677-a607-73f060614931.jpg?v=1793743663"
       },
       {
-        "name": "Tono 6",
+        "name": "Cls606 Bonbon",
         "hex": "#B55B6E",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/FOTOS-Edith-82.png?v=1788325518"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0674/7403/0640/files/9_fe0459b9-8fa6-4f43-8246-ebef8c710413.jpg?v=1793743664"
       }
     ],
     "description": "Brillo intenso, textura ligera y tonos rosados irresistibles para unos labios jugosos y luminosos ."
@@ -2879,7 +3469,39 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://pandoramaquillaje.com/wp-content/uploads/2025/04/Photoroom_20250405_144427.jpg",
-    "description": "Brillo rollon mini de ENGOL: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
+    "description": "Brillo rollon mini de ENGOL: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día.",
+    "shades": [
+      {
+        "name": "Tono 01 Nude Rosado",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://pandoramaquillaje.com/wp-content/uploads/2025/04/Photoroom_20250405_144427.jpg"
+      },
+      {
+        "name": "Tono 02 Palo de Rosa",
+        "hex": "#C67E90",
+        "imageUrl": "https://pandoramaquillaje.com/wp-content/uploads/2025/04/Photoroom_20250405_144427.jpg"
+      },
+      {
+        "name": "Tono 03 Durazno",
+        "hex": "#E59680",
+        "imageUrl": "https://pandoramaquillaje.com/wp-content/uploads/2025/04/Photoroom_20250405_144427.jpg"
+      },
+      {
+        "name": "Tono 04 Rosa Intenso",
+        "hex": "#D85A82",
+        "imageUrl": "https://pandoramaquillaje.com/wp-content/uploads/2025/04/Photoroom_20250405_144427.jpg"
+      },
+      {
+        "name": "Tono 05 Terracota",
+        "hex": "#B56358",
+        "imageUrl": "https://pandoramaquillaje.com/wp-content/uploads/2025/04/Photoroom_20250405_144427.jpg"
+      },
+      {
+        "name": "Tono 06 Frambuesa",
+        "hex": "#9E314A",
+        "imageUrl": "https://pandoramaquillaje.com/wp-content/uploads/2025/04/Photoroom_20250405_144427.jpg"
+      }
+    ]
   },
   {
     "id": "SUB_123cd8b8ef874112b2652f06c6e689d1",
@@ -2891,7 +3513,39 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/6922946009388_8.jpg?v=1792706235",
-    "description": "Brillo rollon grande de ENGOL: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
+    "description": "Brillo rollon grande de ENGOL: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día.",
+    "shades": [
+      {
+        "name": "Tono 01 Nude Rosado",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/6922946009388_8.jpg?v=1792706235"
+      },
+      {
+        "name": "Tono 02 Palo de Rosa",
+        "hex": "#C67E90",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/6922946009388_8.jpg?v=1792706235"
+      },
+      {
+        "name": "Tono 03 Durazno",
+        "hex": "#E59680",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/6922946009388_8.jpg?v=1792706235"
+      },
+      {
+        "name": "Tono 04 Rosa Intenso",
+        "hex": "#D85A82",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/6922946009388_8.jpg?v=1792706235"
+      },
+      {
+        "name": "Tono 05 Terracota",
+        "hex": "#B56358",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/6922946009388_8.jpg?v=1792706235"
+      },
+      {
+        "name": "Tono 06 Frambuesa",
+        "hex": "#9E314A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/6922946009388_8.jpg?v=1792706235"
+      }
+    ]
   },
   {
     "id": "SUB_8667970e896b4699aeda77ea1172e47e",
@@ -2903,7 +3557,39 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://kevincococolombia.com/wp-content/uploads/2025/09/Sin-titulo-3-55.jpg",
-    "description": "Gloss con color vaquita de KEVIN & COCO: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar. Estilo creativo de Kevin & Coco que combina diseños llamativos con fórmulas prácticas para looks versátiles."
+    "description": "Gloss con color vaquita de KEVIN & COCO: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar. Estilo creativo de Kevin & Coco que combina diseños llamativos con fórmulas prácticas para looks versátiles.",
+    "shades": [
+      {
+        "name": "Tono 01 Nude Rosado",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://kevincococolombia.com/wp-content/uploads/2025/09/Sin-titulo-3-55.jpg"
+      },
+      {
+        "name": "Tono 02 Palo de Rosa",
+        "hex": "#C67E90",
+        "imageUrl": "https://kevincococolombia.com/wp-content/uploads/2025/09/Sin-titulo-3-55.jpg"
+      },
+      {
+        "name": "Tono 03 Durazno",
+        "hex": "#E59680",
+        "imageUrl": "https://kevincococolombia.com/wp-content/uploads/2025/09/Sin-titulo-3-55.jpg"
+      },
+      {
+        "name": "Tono 04 Rosa Intenso",
+        "hex": "#D85A82",
+        "imageUrl": "https://kevincococolombia.com/wp-content/uploads/2025/09/Sin-titulo-3-55.jpg"
+      },
+      {
+        "name": "Tono 05 Terracota",
+        "hex": "#B56358",
+        "imageUrl": "https://kevincococolombia.com/wp-content/uploads/2025/09/Sin-titulo-3-55.jpg"
+      },
+      {
+        "name": "Tono 06 Frambuesa",
+        "hex": "#9E314A",
+        "imageUrl": "https://kevincococolombia.com/wp-content/uploads/2025/09/Sin-titulo-3-55.jpg"
+      }
+    ]
   },
   {
     "id": "SUB_17659f363eba486292efa25102ffac8e",
@@ -2919,12 +3605,12 @@ export const INITIAL_PRODUCTS = [
       {
         "name": "01 Rojo",
         "hex": "#BF2D42",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/232-2.jpg?v=1784145703"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-101.jpg?v=1784145703"
       },
       {
         "name": "02 Rosado",
         "hex": "#E57997",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/232-2.jpg?v=1784145703"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/235-scaled.jpg?v=1784145703"
       },
       {
         "name": "03 Morado",
@@ -2944,7 +3630,39 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/C6887C26-5A26-4668-8D4E-B4950F085A26.jpg?v=1711927359",
-    "description": "Brillo escarchado Shiny de IMAN OF NOBLE: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
+    "description": "Brillo escarchado Shiny de IMAN OF NOBLE: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar.",
+    "shades": [
+      {
+        "name": "Tono 01 Nude Rosado",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/C6887C26-5A26-4668-8D4E-B4950F085A26.jpg?v=1711927359"
+      },
+      {
+        "name": "Tono 02 Palo de Rosa",
+        "hex": "#C67E90",
+        "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/C6887C26-5A26-4668-8D4E-B4950F085A26.jpg?v=1711927359"
+      },
+      {
+        "name": "Tono 03 Durazno",
+        "hex": "#E59680",
+        "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/C6887C26-5A26-4668-8D4E-B4950F085A26.jpg?v=1711927359"
+      },
+      {
+        "name": "Tono 04 Rosa Intenso",
+        "hex": "#D85A82",
+        "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/C6887C26-5A26-4668-8D4E-B4950F085A26.jpg?v=1711927359"
+      },
+      {
+        "name": "Tono 05 Terracota",
+        "hex": "#B56358",
+        "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/C6887C26-5A26-4668-8D4E-B4950F085A26.jpg?v=1711927359"
+      },
+      {
+        "name": "Tono 06 Frambuesa",
+        "hex": "#9E314A",
+        "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/C6887C26-5A26-4668-8D4E-B4950F085A26.jpg?v=1711927359"
+      }
+    ]
   },
   {
     "id": "SUB_de4f0b8a50464bffbcd2bf31e170d956",
@@ -2956,7 +3674,39 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdvvFt_MkoDpgC4wM465ibHWIjlUHCgnBrbZrEza2QBFa10Mic",
-    "description": "Gloss con color de VICTORIA SPIRIT: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
+    "description": "Gloss con color de VICTORIA SPIRIT: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar.",
+    "shades": [
+      {
+        "name": "Tono 01 Nude Rosado",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdvvFt_MkoDpgC4wM465ibHWIjlUHCgnBrbZrEza2QBFa10Mic"
+      },
+      {
+        "name": "Tono 02 Palo de Rosa",
+        "hex": "#C67E90",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdvvFt_MkoDpgC4wM465ibHWIjlUHCgnBrbZrEza2QBFa10Mic"
+      },
+      {
+        "name": "Tono 03 Durazno",
+        "hex": "#E59680",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdvvFt_MkoDpgC4wM465ibHWIjlUHCgnBrbZrEza2QBFa10Mic"
+      },
+      {
+        "name": "Tono 04 Rosa Intenso",
+        "hex": "#D85A82",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdvvFt_MkoDpgC4wM465ibHWIjlUHCgnBrbZrEza2QBFa10Mic"
+      },
+      {
+        "name": "Tono 05 Terracota",
+        "hex": "#B56358",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdvvFt_MkoDpgC4wM465ibHWIjlUHCgnBrbZrEza2QBFa10Mic"
+      },
+      {
+        "name": "Tono 06 Frambuesa",
+        "hex": "#9E314A",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdvvFt_MkoDpgC4wM465ibHWIjlUHCgnBrbZrEza2QBFa10Mic"
+      }
+    ]
   },
   {
     "id": "SUB_a3c789c83f074caf9b89c4c9c87bb5d9",
@@ -2968,7 +3718,39 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/image00003_0288f160-94ad-477c-8d84-100f704c7bcd.jpg?v=1772209012",
-    "description": "Labial líquido de IMAN OF NOBLE: labial líquido de color intenso y aplicación precisa con acabado uniforme."
+    "description": "Labial líquido de IMAN OF NOBLE: labial líquido de color intenso y aplicación precisa con acabado uniforme.",
+    "shades": [
+      {
+        "name": "Tono 01 Nude Suave",
+        "hex": "#D9A796",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/image00003_0288f160-94ad-477c-8d84-100f704c7bcd.jpg?v=1772209012"
+      },
+      {
+        "name": "Tono 02 Palo de Rosa",
+        "hex": "#C67E90",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/image00003_0288f160-94ad-477c-8d84-100f704c7bcd.jpg?v=1772209012"
+      },
+      {
+        "name": "Tono 03 Malva",
+        "hex": "#AE637A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/image00003_0288f160-94ad-477c-8d84-100f704c7bcd.jpg?v=1772209012"
+      },
+      {
+        "name": "Tono 04 Coral",
+        "hex": "#D96B62",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/image00003_0288f160-94ad-477c-8d84-100f704c7bcd.jpg?v=1772209012"
+      },
+      {
+        "name": "Tono 05 Rojo Clásico",
+        "hex": "#B8293D",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/image00003_0288f160-94ad-477c-8d84-100f704c7bcd.jpg?v=1772209012"
+      },
+      {
+        "name": "Tono 06 Vino",
+        "hex": "#7B243C",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/image00003_0288f160-94ad-477c-8d84-100f704c7bcd.jpg?v=1772209012"
+      }
+    ]
   },
   {
     "id": "SUB_e80f3cdd2a664a1a9e27e78fc3543062",
@@ -2980,7 +3762,39 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZhRAgJHDPWfc-AWGLWi6LzEstw55MoqvrOUkL2c7wiwgyLdfU",
-    "description": "Lip gloss your de HUXIABEAUTY: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar. Propuesta de Huxiabeauty diseñada para brindar color favorecedor, aplicación suave y comodidad en cada retoque."
+    "description": "Lip gloss your de HUXIABEAUTY: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar. Propuesta de Huxiabeauty diseñada para brindar color favorecedor, aplicación suave y comodidad en cada retoque.",
+    "shades": [
+      {
+        "name": "Tono 01 Nude Rosado",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZhRAgJHDPWfc-AWGLWi6LzEstw55MoqvrOUkL2c7wiwgyLdfU"
+      },
+      {
+        "name": "Tono 02 Palo de Rosa",
+        "hex": "#C67E90",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZhRAgJHDPWfc-AWGLWi6LzEstw55MoqvrOUkL2c7wiwgyLdfU"
+      },
+      {
+        "name": "Tono 03 Durazno",
+        "hex": "#E59680",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZhRAgJHDPWfc-AWGLWi6LzEstw55MoqvrOUkL2c7wiwgyLdfU"
+      },
+      {
+        "name": "Tono 04 Rosa Intenso",
+        "hex": "#D85A82",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZhRAgJHDPWfc-AWGLWi6LzEstw55MoqvrOUkL2c7wiwgyLdfU"
+      },
+      {
+        "name": "Tono 05 Terracota",
+        "hex": "#B56358",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZhRAgJHDPWfc-AWGLWi6LzEstw55MoqvrOUkL2c7wiwgyLdfU"
+      },
+      {
+        "name": "Tono 06 Frambuesa",
+        "hex": "#9E314A",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZhRAgJHDPWfc-AWGLWi6LzEstw55MoqvrOUkL2c7wiwgyLdfU"
+      }
+    ]
   },
   {
     "id": "SUB_45d8bc28d9594ba7b7b63ef7e2bb60b3",
@@ -3021,7 +3835,39 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8fsDsZNHQUqMgQcoI2U79eRuV4g3t9cPS3qgqnEJw_QtUFmtB",
-    "description": "Gloss con color mini jugo de KEVIN & COCO: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar. Estilo creativo de Kevin & Coco que combina diseños llamativos con fórmulas prácticas para looks versátiles."
+    "description": "Gloss con color mini jugo de KEVIN & COCO: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar. Estilo creativo de Kevin & Coco que combina diseños llamativos con fórmulas prácticas para looks versátiles.",
+    "shades": [
+      {
+        "name": "Tono 01 Nude Rosado",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8fsDsZNHQUqMgQcoI2U79eRuV4g3t9cPS3qgqnEJw_QtUFmtB"
+      },
+      {
+        "name": "Tono 02 Palo de Rosa",
+        "hex": "#C67E90",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8fsDsZNHQUqMgQcoI2U79eRuV4g3t9cPS3qgqnEJw_QtUFmtB"
+      },
+      {
+        "name": "Tono 03 Durazno",
+        "hex": "#E59680",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8fsDsZNHQUqMgQcoI2U79eRuV4g3t9cPS3qgqnEJw_QtUFmtB"
+      },
+      {
+        "name": "Tono 04 Rosa Intenso",
+        "hex": "#D85A82",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8fsDsZNHQUqMgQcoI2U79eRuV4g3t9cPS3qgqnEJw_QtUFmtB"
+      },
+      {
+        "name": "Tono 05 Terracota",
+        "hex": "#B56358",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8fsDsZNHQUqMgQcoI2U79eRuV4g3t9cPS3qgqnEJw_QtUFmtB"
+      },
+      {
+        "name": "Tono 06 Frambuesa",
+        "hex": "#9E314A",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8fsDsZNHQUqMgQcoI2U79eRuV4g3t9cPS3qgqnEJw_QtUFmtB"
+      }
+    ]
   },
   {
     "id": "SUB_9019d984acea4e57bc06958f135d356f",
@@ -3033,7 +3879,39 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_628362-MCO112254526096_062026-O.webp",
-    "description": "Consiente tus labios con el Dúo para Labios Miel , una rutina completa que hidrata durante el día y repara intensamente durante la noche."
+    "description": "Consiente tus labios con el Dúo para Labios Miel , una rutina completa que hidrata durante el día y repara intensamente durante la noche.",
+    "shades": [
+      {
+        "name": "Tono 01 Nude Rosado",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_628362-MCO112254526096_062026-O.webp"
+      },
+      {
+        "name": "Tono 02 Palo de Rosa",
+        "hex": "#C67E90",
+        "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_628362-MCO112254526096_062026-O.webp"
+      },
+      {
+        "name": "Tono 03 Durazno",
+        "hex": "#E59680",
+        "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_628362-MCO112254526096_062026-O.webp"
+      },
+      {
+        "name": "Tono 04 Rosa Intenso",
+        "hex": "#D85A82",
+        "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_628362-MCO112254526096_062026-O.webp"
+      },
+      {
+        "name": "Tono 05 Terracota",
+        "hex": "#B56358",
+        "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_628362-MCO112254526096_062026-O.webp"
+      },
+      {
+        "name": "Tono 06 Frambuesa",
+        "hex": "#9E314A",
+        "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_628362-MCO112254526096_062026-O.webp"
+      }
+    ]
   },
   {
     "id": "SUB_5ec2c84d60844663b8c151d761863906",
@@ -3057,7 +3935,39 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://mentarosa.co/cdn/shop/files/BrilloFatOil1.jpg?v=1712072477",
-    "description": "Brillo con color escarchado de FATOIL: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
+    "description": "Brillo con color escarchado de FATOIL: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar.",
+    "shades": [
+      {
+        "name": "Tono 01 Nude Rosado",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://mentarosa.co/cdn/shop/files/BrilloFatOil1.jpg?v=1712072477"
+      },
+      {
+        "name": "Tono 02 Palo de Rosa",
+        "hex": "#C67E90",
+        "imageUrl": "https://mentarosa.co/cdn/shop/files/BrilloFatOil1.jpg?v=1712072477"
+      },
+      {
+        "name": "Tono 03 Durazno",
+        "hex": "#E59680",
+        "imageUrl": "https://mentarosa.co/cdn/shop/files/BrilloFatOil1.jpg?v=1712072477"
+      },
+      {
+        "name": "Tono 04 Rosa Intenso",
+        "hex": "#D85A82",
+        "imageUrl": "https://mentarosa.co/cdn/shop/files/BrilloFatOil1.jpg?v=1712072477"
+      },
+      {
+        "name": "Tono 05 Terracota",
+        "hex": "#B56358",
+        "imageUrl": "https://mentarosa.co/cdn/shop/files/BrilloFatOil1.jpg?v=1712072477"
+      },
+      {
+        "name": "Tono 06 Frambuesa",
+        "hex": "#9E314A",
+        "imageUrl": "https://mentarosa.co/cdn/shop/files/BrilloFatOil1.jpg?v=1712072477"
+      }
+    ]
   },
   {
     "id": "SUB_872d32bd272e4baa8c676726ba97f354",
@@ -3237,7 +4147,39 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/KC246489_7.jpg?v=1758043839",
-    "description": "Lip oil de KEVIN & COCO: aceite labial ligero que nutre profundamente y aporta brillo cristalino sin sensación pegajosa. Estilo creativo de Kevin & Coco que combina diseños llamativos con fórmulas prácticas para looks versátiles."
+    "description": "Lip oil de KEVIN & COCO: aceite labial ligero que nutre profundamente y aporta brillo cristalino sin sensación pegajosa. Estilo creativo de Kevin & Coco que combina diseños llamativos con fórmulas prácticas para looks versátiles.",
+    "shades": [
+      {
+        "name": "Tono 01 Crystal",
+        "hex": "#F4EAEF",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/KC246489_7.jpg?v=1758043839"
+      },
+      {
+        "name": "Tono 02 Rosa Suave",
+        "hex": "#F1B2C2",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/KC246489_7.jpg?v=1758043839"
+      },
+      {
+        "name": "Tono 03 Durazno",
+        "hex": "#EB9576",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/KC246489_7.jpg?v=1758043839"
+      },
+      {
+        "name": "Tono 04 Fresa",
+        "hex": "#D85A72",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/KC246489_7.jpg?v=1758043839"
+      },
+      {
+        "name": "Tono 05 Cereza",
+        "hex": "#B8334A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/KC246489_7.jpg?v=1758043839"
+      },
+      {
+        "name": "Tono 06 Berry",
+        "hex": "#8B263F",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/KC246489_7.jpg?v=1758043839"
+      }
+    ]
   },
   {
     "id": "SUB_74c8647cf52348ac81c71695d348b99f",
@@ -3312,7 +4254,7 @@ export const INITIAL_PRODUCTS = [
       {
         "name": "Tono 02",
         "hex": "#CF7C89",
-        "imageUrl": "https://pintabonita.com/wp-content/uploads/2025/12/Ultraplump_purpure_tono_1_cb6bef.png"
+        "imageUrl": "https://pintabonita.com/wp-content/uploads/2025/12/Ultraplump_purpure_tonos_e94a7f7.webp"
       },
       {
         "name": "Tono 03",
@@ -3322,7 +4264,7 @@ export const INITIAL_PRODUCTS = [
       {
         "name": "Tono 04",
         "hex": "#7C4B42",
-        "imageUrl": "https://pintabonita.com/wp-content/uploads/2025/12/Ultraplump_purpure_tono_1_cb6bef.png"
+        "imageUrl": "https://pintabonita.com/wp-content/uploads/2025/12/Ultraplump_purpure_tonos_e94a7f7.webp"
       },
       {
         "name": "Tono 05",
@@ -3411,7 +4353,39 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_894910-MLM96992256137_112025-O.webp",
-    "description": "Ofrece un color intenso y elegante con un acabado mate moderno. Su fórmula de larga duración se adhiere perfectamente a los labios, proporcionando un tono vibrante que se mantiene por horas."
+    "description": "Ofrece un color intenso y elegante con un acabado mate moderno. Su fórmula de larga duración se adhiere perfectamente a los labios, proporcionando un tono vibrante que se mantiene por horas.",
+    "shades": [
+      {
+        "name": "Tono 01 Nude Suave",
+        "hex": "#D9A796",
+        "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_894910-MLM96992256137_112025-O.webp"
+      },
+      {
+        "name": "Tono 02 Palo de Rosa",
+        "hex": "#C67E90",
+        "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_894910-MLM96992256137_112025-O.webp"
+      },
+      {
+        "name": "Tono 03 Malva",
+        "hex": "#AE637A",
+        "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_894910-MLM96992256137_112025-O.webp"
+      },
+      {
+        "name": "Tono 04 Coral",
+        "hex": "#D96B62",
+        "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_894910-MLM96992256137_112025-O.webp"
+      },
+      {
+        "name": "Tono 05 Rojo Clásico",
+        "hex": "#B8293D",
+        "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_894910-MLM96992256137_112025-O.webp"
+      },
+      {
+        "name": "Tono 06 Vino",
+        "hex": "#7B243C",
+        "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_894910-MLM96992256137_112025-O.webp"
+      }
+    ]
   },
   {
     "id": "SUB_c6672ff402c74ec4b595930b92fadceb",
@@ -3509,7 +4483,39 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/KC1476_0.jpg?v=1792633771",
-    "description": "Labiales+llavero osito de KEVIN & COCO: realza y cuida tus labios con textura cómoda y acabado favorecedor. Estilo creativo de Kevin & Coco que combina diseños llamativos con fórmulas prácticas para looks versátiles."
+    "description": "Labiales+llavero osito de KEVIN & COCO: realza y cuida tus labios con textura cómoda y acabado favorecedor. Estilo creativo de Kevin & Coco que combina diseños llamativos con fórmulas prácticas para looks versátiles.",
+    "shades": [
+      {
+        "name": "Tono 01 Nude Suave",
+        "hex": "#D9A796",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/KC1476_0.jpg?v=1792633771"
+      },
+      {
+        "name": "Tono 02 Palo de Rosa",
+        "hex": "#C67E90",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/KC1476_0.jpg?v=1792633771"
+      },
+      {
+        "name": "Tono 03 Malva",
+        "hex": "#AE637A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/KC1476_0.jpg?v=1792633771"
+      },
+      {
+        "name": "Tono 04 Coral",
+        "hex": "#D96B62",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/KC1476_0.jpg?v=1792633771"
+      },
+      {
+        "name": "Tono 05 Rojo Clásico",
+        "hex": "#B8293D",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/KC1476_0.jpg?v=1792633771"
+      },
+      {
+        "name": "Tono 06 Vino",
+        "hex": "#7B243C",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/KC1476_0.jpg?v=1792633771"
+      }
+    ]
   },
   {
     "id": "SUB_2dcceab9127841ef96a85370ce6a1a79",
@@ -3520,8 +4526,40 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 7800,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSl3DaXg7t3LBmeUoXPQuYoKY_1pFgcg6_84vYnUV1JfMeipj3R",
-    "description": "Labial liquido matte no transfiere de ENGOL: labial de alta pigmentación y acabado mate suave con larga duración sin resecar. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/p9-msb220.jpg?v=1796590954",
+    "description": "Labial liquido matte no transfiere de ENGOL: labial de alta pigmentación y acabado mate suave con larga duración sin resecar. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día.",
+    "shades": [
+      {
+        "name": "Tono 01 Nude Suave",
+        "hex": "#D9A796",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/p9-msb220.jpg?v=1796590954"
+      },
+      {
+        "name": "Tono 02 Palo de Rosa",
+        "hex": "#C67E90",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/p9-msb220.jpg?v=1796590954"
+      },
+      {
+        "name": "Tono 03 Malva",
+        "hex": "#AE637A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/p9-msb220.jpg?v=1796590954"
+      },
+      {
+        "name": "Tono 04 Coral",
+        "hex": "#D96B62",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/p9-msb220.jpg?v=1796590954"
+      },
+      {
+        "name": "Tono 05 Rojo Clásico",
+        "hex": "#B8293D",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/p9-msb220.jpg?v=1796590954"
+      },
+      {
+        "name": "Tono 06 Vino",
+        "hex": "#7B243C",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/p9-msb220.jpg?v=1796590954"
+      }
+    ]
   },
   {
     "id": "SUB_fc018301694b492784a9415190a458f2",
@@ -3533,7 +4571,39 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://s.alicdn.com/@sc04/kf/Hb673653d4b944cefac125bd42be38002S/The-Latest-Nude-Matte-Lipstick-Makeup-Set-Is-a-Long-lasting-and-Durable-Lip-Gloss-Beauty-and-Cosmetic-Set-for-Lips.jpg_1024x1024.jpg",
-    "description": "Labial en barra de MOCMALLURE: labial cremoso de color vibrante que mantiene los labios suaves e hidratados. Diseño contemporáneo de Mocmallure pensado para ofrecer textura sedosa y buena fijación durante el día."
+    "description": "Labial en barra de MOCMALLURE: labial cremoso de color vibrante que mantiene los labios suaves e hidratados. Diseño contemporáneo de Mocmallure pensado para ofrecer textura sedosa y buena fijación durante el día.",
+    "shades": [
+      {
+        "name": "Tono 01 Nude Suave",
+        "hex": "#D9A796",
+        "imageUrl": "https://s.alicdn.com/@sc04/kf/Hb673653d4b944cefac125bd42be38002S/The-Latest-Nude-Matte-Lipstick-Makeup-Set-Is-a-Long-lasting-and-Durable-Lip-Gloss-Beauty-and-Cosmetic-Set-for-Lips.jpg_1024x1024.jpg"
+      },
+      {
+        "name": "Tono 02 Palo de Rosa",
+        "hex": "#C67E90",
+        "imageUrl": "https://s.alicdn.com/@sc04/kf/Hb673653d4b944cefac125bd42be38002S/The-Latest-Nude-Matte-Lipstick-Makeup-Set-Is-a-Long-lasting-and-Durable-Lip-Gloss-Beauty-and-Cosmetic-Set-for-Lips.jpg_1024x1024.jpg"
+      },
+      {
+        "name": "Tono 03 Malva",
+        "hex": "#AE637A",
+        "imageUrl": "https://s.alicdn.com/@sc04/kf/Hb673653d4b944cefac125bd42be38002S/The-Latest-Nude-Matte-Lipstick-Makeup-Set-Is-a-Long-lasting-and-Durable-Lip-Gloss-Beauty-and-Cosmetic-Set-for-Lips.jpg_1024x1024.jpg"
+      },
+      {
+        "name": "Tono 04 Coral",
+        "hex": "#D96B62",
+        "imageUrl": "https://s.alicdn.com/@sc04/kf/Hb673653d4b944cefac125bd42be38002S/The-Latest-Nude-Matte-Lipstick-Makeup-Set-Is-a-Long-lasting-and-Durable-Lip-Gloss-Beauty-and-Cosmetic-Set-for-Lips.jpg_1024x1024.jpg"
+      },
+      {
+        "name": "Tono 05 Rojo Clásico",
+        "hex": "#B8293D",
+        "imageUrl": "https://s.alicdn.com/@sc04/kf/Hb673653d4b944cefac125bd42be38002S/The-Latest-Nude-Matte-Lipstick-Makeup-Set-Is-a-Long-lasting-and-Durable-Lip-Gloss-Beauty-and-Cosmetic-Set-for-Lips.jpg_1024x1024.jpg"
+      },
+      {
+        "name": "Tono 06 Vino",
+        "hex": "#7B243C",
+        "imageUrl": "https://s.alicdn.com/@sc04/kf/Hb673653d4b944cefac125bd42be38002S/The-Latest-Nude-Matte-Lipstick-Makeup-Set-Is-a-Long-lasting-and-Durable-Lip-Gloss-Beauty-and-Cosmetic-Set-for-Lips.jpg_1024x1024.jpg"
+      }
+    ]
   },
   {
     "id": "SUB_a7b94ec86a8e465fa9c5825f255799cf",
@@ -3624,7 +4694,39 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJC4LT_lECeozy527xlJyV1kDuc1UpT-wy5q9PH3gvMEz8mjlw",
-    "description": "Labial líquido de SKY HIGH: labial líquido de color intenso y aplicación precisa con acabado uniforme."
+    "description": "Labial líquido de SKY HIGH: labial líquido de color intenso y aplicación precisa con acabado uniforme.",
+    "shades": [
+      {
+        "name": "Tono 01 Nude Suave",
+        "hex": "#D9A796",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJC4LT_lECeozy527xlJyV1kDuc1UpT-wy5q9PH3gvMEz8mjlw"
+      },
+      {
+        "name": "Tono 02 Palo de Rosa",
+        "hex": "#C67E90",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJC4LT_lECeozy527xlJyV1kDuc1UpT-wy5q9PH3gvMEz8mjlw"
+      },
+      {
+        "name": "Tono 03 Malva",
+        "hex": "#AE637A",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJC4LT_lECeozy527xlJyV1kDuc1UpT-wy5q9PH3gvMEz8mjlw"
+      },
+      {
+        "name": "Tono 04 Coral",
+        "hex": "#D96B62",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJC4LT_lECeozy527xlJyV1kDuc1UpT-wy5q9PH3gvMEz8mjlw"
+      },
+      {
+        "name": "Tono 05 Rojo Clásico",
+        "hex": "#B8293D",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJC4LT_lECeozy527xlJyV1kDuc1UpT-wy5q9PH3gvMEz8mjlw"
+      },
+      {
+        "name": "Tono 06 Vino",
+        "hex": "#7B243C",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJC4LT_lECeozy527xlJyV1kDuc1UpT-wy5q9PH3gvMEz8mjlw"
+      }
+    ]
   },
   {
     "id": "SUB_a278df6fadf44c9789e54747eae2b95d",
@@ -3640,12 +4742,12 @@ export const INITIAL_PRODUCTS = [
       {
         "name": "Ref Malva",
         "hex": "#C67E90",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Labial-liquido-Hidratante.jpg?v=1778519175"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/IMG_3925_JPG.jpg?v=1778519139"
       },
       {
         "name": "Ref Rosa",
         "hex": "#E57997",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Labial-liquido-Hidratante.jpg?v=1778519175"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/IMG_3926_JPG.jpg?v=1778519139"
       },
       {
         "name": "Ref Avellana",
@@ -3655,7 +4757,7 @@ export const INITIAL_PRODUCTS = [
       {
         "name": "Ref Carmesí",
         "hex": "#BF2D42",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Labial-liquido-Hidratante.jpg?v=1778519175"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/IMG_3925_JPG.jpg?v=1778519139"
       }
     ],
     "description": "Hidratante labial con textura ligera tipo tinta que deja un color vibrante y de larga duración. Su fórmula sin transferencia aporta suavidad y comodidad mientras ayuda a mantener los labios hidratados y con un acabado natural."
@@ -3679,12 +4781,12 @@ export const INITIAL_PRODUCTS = [
       {
         "name": "2 Cinnamon",
         "hex": "#AF7049",
-        "imageUrl": "https://www.lolastore.co/wp-content/uploads/Captura-de-pantalla-2026-04-22-230019.png"
+        "imageUrl": "https://www.lolastore.co/wp-content/uploads/D9624485-9D4D-440D-AE20-A80D35376A6E.jpeg"
       },
       {
         "name": "3 Cappuccino",
         "hex": "#8B263F",
-        "imageUrl": "https://www.lolastore.co/wp-content/uploads/Captura-de-pantalla-2026-04-22-230019.png"
+        "imageUrl": "https://www.lolastore.co/wp-content/uploads/Captura-de-pantalla-2026-04-22-230036.png"
       },
       {
         "name": "4 Express",
@@ -3882,7 +4984,39 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://anikmakeup.com/cdn/shop/files/21_d737f335-5b7e-4bc4-91b2-14bb7a729758.jpg?v=1770040407",
-    "description": "Lapiz de labios con saca puntas de ANI-K: perfilador cremoso que define el contorno de los labios y prolonga la duración del labial. Creado por Ani-K con enfoque en texturas ligeras, uso práctico y un acabado natural que realza tu belleza diaria."
+    "description": "Lapiz de labios con saca puntas de ANI-K: perfilador cremoso que define el contorno de los labios y prolonga la duración del labial. Creado por Ani-K con enfoque en texturas ligeras, uso práctico y un acabado natural que realza tu belleza diaria.",
+    "shades": [
+      {
+        "name": "Tono 01 Nude",
+        "hex": "#CE9B8A",
+        "imageUrl": "https://anikmakeup.com/cdn/shop/files/21_d737f335-5b7e-4bc4-91b2-14bb7a729758.jpg?v=1770040407"
+      },
+      {
+        "name": "Tono 02 Palo de Rosa",
+        "hex": "#C67E90",
+        "imageUrl": "https://anikmakeup.com/cdn/shop/files/21_d737f335-5b7e-4bc4-91b2-14bb7a729758.jpg?v=1770040407"
+      },
+      {
+        "name": "Tono 03 Canela",
+        "hex": "#A5694F",
+        "imageUrl": "https://anikmakeup.com/cdn/shop/files/21_d737f335-5b7e-4bc4-91b2-14bb7a729758.jpg?v=1770040407"
+      },
+      {
+        "name": "Tono 04 Terracota",
+        "hex": "#9E5448",
+        "imageUrl": "https://anikmakeup.com/cdn/shop/files/21_d737f335-5b7e-4bc4-91b2-14bb7a729758.jpg?v=1770040407"
+      },
+      {
+        "name": "Tono 05 Rojo",
+        "hex": "#B8293D",
+        "imageUrl": "https://anikmakeup.com/cdn/shop/files/21_d737f335-5b7e-4bc4-91b2-14bb7a729758.jpg?v=1770040407"
+      },
+      {
+        "name": "Tono 06 Café",
+        "hex": "#6E4234",
+        "imageUrl": "https://anikmakeup.com/cdn/shop/files/21_d737f335-5b7e-4bc4-91b2-14bb7a729758.jpg?v=1770040407"
+      }
+    ]
   },
   {
     "id": "SUB_6ae183f5716348338ff680ecc9144e5a",
@@ -3894,7 +5028,39 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/WhatsApp_Image_2026-09-10_at_3.02.32_PM.jpg?v=1789070608",
-    "description": "El delineador de labios Hi Zis en tono Wine define el contorno con un color vino profundo , ideal para lip combos intensos. Úsalo para perfilar, rellenar o difuminar hacia adentro con un gloss encima."
+    "description": "El delineador de labios Hi Zis en tono Wine define el contorno con un color vino profundo , ideal para lip combos intensos. Úsalo para perfilar, rellenar o difuminar hacia adentro con un gloss encima.",
+    "shades": [
+      {
+        "name": "Tono 01 Nude",
+        "hex": "#CE9B8A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/WhatsApp_Image_2026-09-10_at_3.02.32_PM.jpg?v=1789070608"
+      },
+      {
+        "name": "Tono 02 Palo de Rosa",
+        "hex": "#C67E90",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/WhatsApp_Image_2026-09-10_at_3.02.32_PM.jpg?v=1789070608"
+      },
+      {
+        "name": "Tono 03 Canela",
+        "hex": "#A5694F",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/WhatsApp_Image_2026-09-10_at_3.02.32_PM.jpg?v=1789070608"
+      },
+      {
+        "name": "Tono 04 Terracota",
+        "hex": "#9E5448",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/WhatsApp_Image_2026-09-10_at_3.02.32_PM.jpg?v=1789070608"
+      },
+      {
+        "name": "Tono 05 Rojo",
+        "hex": "#B8293D",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/WhatsApp_Image_2026-09-10_at_3.02.32_PM.jpg?v=1789070608"
+      },
+      {
+        "name": "Tono 06 Café",
+        "hex": "#6E4234",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/WhatsApp_Image_2026-09-10_at_3.02.32_PM.jpg?v=1789070608"
+      }
+    ]
   },
   {
     "id": "SUB_e737bbe2a0bf46e3998cd324c573ccdc",
@@ -3953,7 +5119,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 8500,
     "category": "eyes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_QbXq8gBhdqvjFXICe6inAf3cssnAGQUsYYWwcVn7zCgF_R5F",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-252.jpg?v=1784146210",
     "description": "Delineador 2en1 del-2p de ENGOL: delineador de trazo fluido y pigmentación intensa para definir la mirada con precisión. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
@@ -3989,7 +5155,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 14300,
     "category": "eyes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrxgesbJwy_4RJhJCcwxqO-HVhQVwZi8Xgng4Ir2uG1PX9nXoI",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/Delineador-en-Plumon-Negro-Whit-Expression-CA1844-Anik.webp?v=1741466106",
     "description": "Delineador en plumon -ca1844 de ANI-K: delineador tipo plumón de punta fina para lograr trazos limpios y delineados precisos. Creado por Ani-K con enfoque en texturas ligeras, uso práctico y un acabado natural que realza tu belleza diaria."
   },
   {
@@ -4495,7 +5661,29 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://julietamakeup.com.co/cdn/shop/files/CATALOGOMAQUILLAJE_73.png?v=1789946853&width=1000",
-    "description": "Lapiz de cejas retractil de EMMA DU: lápiz preciso para diseñar, rellenar y definir las cejas con trazo natural."
+    "description": "Lapiz de cejas retractil de EMMA DU: lápiz preciso para diseñar, rellenar y definir las cejas con trazo natural.",
+    "shades": [
+      {
+        "name": "Tono 01 Café Claro",
+        "hex": "#8F6F57",
+        "imageUrl": "https://julietamakeup.com.co/cdn/shop/files/CATALOGOMAQUILLAJE_73.png?v=1789946853&width=1000"
+      },
+      {
+        "name": "Tono 02 Café Medio",
+        "hex": "#694A38",
+        "imageUrl": "https://julietamakeup.com.co/cdn/shop/files/CATALOGOMAQUILLAJE_73.png?v=1789946853&width=1000"
+      },
+      {
+        "name": "Tono 03 Café Oscuro",
+        "hex": "#432E23",
+        "imageUrl": "https://julietamakeup.com.co/cdn/shop/files/CATALOGOMAQUILLAJE_73.png?v=1789946853&width=1000"
+      },
+      {
+        "name": "Tono 04 Negro",
+        "hex": "#252022",
+        "imageUrl": "https://julietamakeup.com.co/cdn/shop/files/CATALOGOMAQUILLAJE_73.png?v=1789946853&width=1000"
+      }
+    ]
   },
   {
     "id": "SUB_0f1012422b5a4f09b8fce22681028ad2",
@@ -4519,7 +5707,29 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_753681-MCO112222008950_062026-P.webp",
-    "description": "Lapiz de cejas mas brocha - 2754-47 de KARITE: lápiz preciso para diseñar, rellenar y definir las cejas con trazo natural. Opción práctica de Karité pensada para aportar buena cobertura y color duradero en tu maquillaje cotidiano."
+    "description": "Lapiz de cejas mas brocha - 2754-47 de KARITE: lápiz preciso para diseñar, rellenar y definir las cejas con trazo natural. Opción práctica de Karité pensada para aportar buena cobertura y color duradero en tu maquillaje cotidiano.",
+    "shades": [
+      {
+        "name": "Tono 01 Café Claro",
+        "hex": "#8F6F57",
+        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_753681-MCO112222008950_062026-P.webp"
+      },
+      {
+        "name": "Tono 02 Café Medio",
+        "hex": "#694A38",
+        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_753681-MCO112222008950_062026-P.webp"
+      },
+      {
+        "name": "Tono 03 Café Oscuro",
+        "hex": "#432E23",
+        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_753681-MCO112222008950_062026-P.webp"
+      },
+      {
+        "name": "Tono 04 Negro",
+        "hex": "#252022",
+        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_753681-MCO112222008950_062026-P.webp"
+      }
+    ]
   },
   {
     "id": "SUB_5940c02ef1aa443da13b687a4946d834",
@@ -4560,7 +5770,29 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_814984-MCO113994864190_072026-O.webp",
-    "description": "Pomada de cejas de RAQUEL: rellena, define y da forma natural a las cejas con excelente fijación y pigmentación. Tradición colombiana de Cosméticos Raquel con fórmulas suaves y confiables pensadas para el cuidado diario."
+    "description": "Pomada de cejas de RAQUEL: rellena, define y da forma natural a las cejas con excelente fijación y pigmentación. Tradición colombiana de Cosméticos Raquel con fórmulas suaves y confiables pensadas para el cuidado diario.",
+    "shades": [
+      {
+        "name": "Tono 01 Café Claro",
+        "hex": "#8F6F57",
+        "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_814984-MCO113994864190_072026-O.webp"
+      },
+      {
+        "name": "Tono 02 Café Medio",
+        "hex": "#694A38",
+        "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_814984-MCO113994864190_072026-O.webp"
+      },
+      {
+        "name": "Tono 03 Café Oscuro",
+        "hex": "#432E23",
+        "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_814984-MCO113994864190_072026-O.webp"
+      },
+      {
+        "name": "Tono 04 Negro",
+        "hex": "#252022",
+        "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_814984-MCO113994864190_072026-O.webp"
+      }
+    ]
   },
   {
     "id": "SUB_7c5d5658f6ee4d22b29866c358f6ca35",
@@ -4584,7 +5816,29 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTyPvdbpBT_LGoL2ku2WtIRr5aST6lkgr3VzGCHOT-wra0Kqio",
-    "description": "Lapiz delineador de cejas retractil de FIT COLORS: delineador de trazo fluido y pigmentación intensa para definir la mirada con precisión."
+    "description": "Lapiz delineador de cejas retractil de FIT COLORS: delineador de trazo fluido y pigmentación intensa para definir la mirada con precisión.",
+    "shades": [
+      {
+        "name": "Tono 01 Café Claro",
+        "hex": "#8F6F57",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTyPvdbpBT_LGoL2ku2WtIRr5aST6lkgr3VzGCHOT-wra0Kqio"
+      },
+      {
+        "name": "Tono 02 Café Medio",
+        "hex": "#694A38",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTyPvdbpBT_LGoL2ku2WtIRr5aST6lkgr3VzGCHOT-wra0Kqio"
+      },
+      {
+        "name": "Tono 03 Café Oscuro",
+        "hex": "#432E23",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTyPvdbpBT_LGoL2ku2WtIRr5aST6lkgr3VzGCHOT-wra0Kqio"
+      },
+      {
+        "name": "Tono 04 Negro",
+        "hex": "#252022",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTyPvdbpBT_LGoL2ku2WtIRr5aST6lkgr3VzGCHOT-wra0Kqio"
+      }
+    ]
   },
   {
     "id": "SUB_1aeef7a7bf9f4a5a95990f336b65a2ab",
@@ -4596,7 +5850,29 @@ export const INITIAL_PRODUCTS = [
     "category": "eyes",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYeTUPtW-eTabBIgA1rFIC7NqejMtktqrwednf1EtX-pECsd6U",
-    "description": "Lapiz delineador de cejas retractil de HUXIABEAUTY: delineador de trazo fluido y pigmentación intensa para definir la mirada con precisión. Propuesta de Huxiabeauty diseñada para brindar color favorecedor, aplicación suave y comodidad en cada retoque."
+    "description": "Lapiz delineador de cejas retractil de HUXIABEAUTY: delineador de trazo fluido y pigmentación intensa para definir la mirada con precisión. Propuesta de Huxiabeauty diseñada para brindar color favorecedor, aplicación suave y comodidad en cada retoque.",
+    "shades": [
+      {
+        "name": "Tono 01 Café Claro",
+        "hex": "#8F6F57",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYeTUPtW-eTabBIgA1rFIC7NqejMtktqrwednf1EtX-pECsd6U"
+      },
+      {
+        "name": "Tono 02 Café Medio",
+        "hex": "#694A38",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYeTUPtW-eTabBIgA1rFIC7NqejMtktqrwednf1EtX-pECsd6U"
+      },
+      {
+        "name": "Tono 03 Café Oscuro",
+        "hex": "#432E23",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYeTUPtW-eTabBIgA1rFIC7NqejMtktqrwednf1EtX-pECsd6U"
+      },
+      {
+        "name": "Tono 04 Negro",
+        "hex": "#252022",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYeTUPtW-eTabBIgA1rFIC7NqejMtktqrwednf1EtX-pECsd6U"
+      }
+    ]
   },
   {
     "id": "SUB_c5e67e23aab848c69294be867c426c95",
@@ -4668,7 +5944,39 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-WoG2TE3r41ZA6Q0C-6yct467AeMPkrOgGylm1HI3G7J8H1UW",
-    "description": "Base efecto mate de ELAYA: base de cobertura modulable con acabado mate natural que ayuda a controlar el brillo. Producto de Elaya diseñado con textura agradable y aplicación sencilla para complementar tu rutina diaria de belleza."
+    "description": "Base efecto mate de ELAYA: base de cobertura modulable con acabado mate natural que ayuda a controlar el brillo. Producto de Elaya diseñado con textura agradable y aplicación sencilla para complementar tu rutina diaria de belleza.",
+    "shades": [
+      {
+        "name": "Tono 01 Claro",
+        "hex": "#F3DAC5",
+        "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-WoG2TE3r41ZA6Q0C-6yct467AeMPkrOgGylm1HI3G7J8H1UW"
+      },
+      {
+        "name": "Tono 02 Natural",
+        "hex": "#E4BC99",
+        "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-WoG2TE3r41ZA6Q0C-6yct467AeMPkrOgGylm1HI3G7J8H1UW"
+      },
+      {
+        "name": "Tono 03 Beige Medio",
+        "hex": "#D3A077",
+        "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-WoG2TE3r41ZA6Q0C-6yct467AeMPkrOgGylm1HI3G7J8H1UW"
+      },
+      {
+        "name": "Tono 04 Canela",
+        "hex": "#B87E54",
+        "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-WoG2TE3r41ZA6Q0C-6yct467AeMPkrOgGylm1HI3G7J8H1UW"
+      },
+      {
+        "name": "Tono 05 Trigueño",
+        "hex": "#98603B",
+        "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-WoG2TE3r41ZA6Q0C-6yct467AeMPkrOgGylm1HI3G7J8H1UW"
+      },
+      {
+        "name": "Tono 06 Oscuro",
+        "hex": "#6E4026",
+        "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-WoG2TE3r41ZA6Q0C-6yct467AeMPkrOgGylm1HI3G7J8H1UW"
+      }
+    ]
   },
   {
     "id": "SUB_a2e4363d8e244e83939e71eaeaf00a98",
@@ -4684,32 +5992,32 @@ export const INITIAL_PRODUCTS = [
       {
         "name": "Tono 01",
         "hex": "#F5E0CE",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-35-40.jpg?v=1784140925"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-36.jpg?v=1784140912"
       },
       {
         "name": "Tono 02",
         "hex": "#E5BF9E",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-35-40.jpg?v=1784140925"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/cepillo-33.jpg?v=1784140912"
       },
       {
         "name": "Tono 03",
         "hex": "#CD996F",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-35-40.jpg?v=1784140925"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/cepillo-29.jpg?v=1784140912"
       },
       {
         "name": "Tono 04",
         "hex": "#BD8459",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-35-40.jpg?v=1784140925"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/126-scaled.jpg?v=1784140912"
       },
       {
         "name": "Tono 05",
         "hex": "#8E5634",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-35-40.jpg?v=1784140925"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-37.jpg?v=1784140912"
       },
       {
         "name": "Tono 06",
         "hex": "#522D1A",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-35-40.jpg?v=1784140925"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-36.jpg?v=1784140912"
       }
     ],
     "description": "La base ligera de baja cobertura que tod@s estábam@s esperando. Es ideal pues su presentación es perfecta para transportarla donde quieras que vayas. Disponible ahora en 6 tonos diferentes."
@@ -4724,7 +6032,39 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://elayabelleza.com/wp-content/uploads/2023/07/base_fluida_ppal.png",
-    "description": "Base fluida de ELAYA: base ligera de acabado natural y fresco que unifica el tono sin sensación pesada. Producto de Elaya diseñado con textura agradable y aplicación sencilla para complementar tu rutina diaria de belleza."
+    "description": "Base fluida de ELAYA: base ligera de acabado natural y fresco que unifica el tono sin sensación pesada. Producto de Elaya diseñado con textura agradable y aplicación sencilla para complementar tu rutina diaria de belleza.",
+    "shades": [
+      {
+        "name": "Tono 01 Claro",
+        "hex": "#F3DAC5",
+        "imageUrl": "https://elayabelleza.com/wp-content/uploads/2023/07/base_fluida_ppal.png"
+      },
+      {
+        "name": "Tono 02 Natural",
+        "hex": "#E4BC99",
+        "imageUrl": "https://elayabelleza.com/wp-content/uploads/2023/07/base_fluida_ppal.png"
+      },
+      {
+        "name": "Tono 03 Beige Medio",
+        "hex": "#D3A077",
+        "imageUrl": "https://elayabelleza.com/wp-content/uploads/2023/07/base_fluida_ppal.png"
+      },
+      {
+        "name": "Tono 04 Canela",
+        "hex": "#B87E54",
+        "imageUrl": "https://elayabelleza.com/wp-content/uploads/2023/07/base_fluida_ppal.png"
+      },
+      {
+        "name": "Tono 05 Trigueño",
+        "hex": "#98603B",
+        "imageUrl": "https://elayabelleza.com/wp-content/uploads/2023/07/base_fluida_ppal.png"
+      },
+      {
+        "name": "Tono 06 Oscuro",
+        "hex": "#6E4026",
+        "imageUrl": "https://elayabelleza.com/wp-content/uploads/2023/07/base_fluida_ppal.png"
+      }
+    ]
   },
   {
     "id": "SUB_3754b25ad0054a9bbe9498df6065e46c",
@@ -4736,7 +6076,39 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://static.wixstatic.com/media/a6243c_ae2b57d886df4500bc1cc5539abe6d88~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
-    "description": "Su fórmula con extracto de arroz deja la piel con una apariencia suave, fresca y luminosa, ideal para el uso diario."
+    "description": "Su fórmula con extracto de arroz deja la piel con una apariencia suave, fresca y luminosa, ideal para el uso diario.",
+    "shades": [
+      {
+        "name": "Tono 01 Claro",
+        "hex": "#F3DAC5",
+        "imageUrl": "https://static.wixstatic.com/media/a6243c_ae2b57d886df4500bc1cc5539abe6d88~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg"
+      },
+      {
+        "name": "Tono 02 Natural",
+        "hex": "#E4BC99",
+        "imageUrl": "https://static.wixstatic.com/media/a6243c_ae2b57d886df4500bc1cc5539abe6d88~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg"
+      },
+      {
+        "name": "Tono 03 Beige Medio",
+        "hex": "#D3A077",
+        "imageUrl": "https://static.wixstatic.com/media/a6243c_ae2b57d886df4500bc1cc5539abe6d88~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg"
+      },
+      {
+        "name": "Tono 04 Canela",
+        "hex": "#B87E54",
+        "imageUrl": "https://static.wixstatic.com/media/a6243c_ae2b57d886df4500bc1cc5539abe6d88~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg"
+      },
+      {
+        "name": "Tono 05 Trigueño",
+        "hex": "#98603B",
+        "imageUrl": "https://static.wixstatic.com/media/a6243c_ae2b57d886df4500bc1cc5539abe6d88~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg"
+      },
+      {
+        "name": "Tono 06 Oscuro",
+        "hex": "#6E4026",
+        "imageUrl": "https://static.wixstatic.com/media/a6243c_ae2b57d886df4500bc1cc5539abe6d88~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg"
+      }
+    ]
   },
   {
     "id": "SUB_6cf59d899f374290aaf91891f11a428b",
@@ -4944,7 +6316,39 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://www.diosabq.com/cdn/shop/files/ChatGPTImage16jun2026_11_33_43.png?v=1781628663&width=1000",
-    "description": "Base liquida de HI ZIS: base de maquillaje que unifica el tono del rostro con cobertura modulable y cómoda. Línea moderna de Hi Zis que destaca por sus empaques funcionales y fórmulas ligeras fáciles de trabajar."
+    "description": "Base liquida de HI ZIS: base de maquillaje que unifica el tono del rostro con cobertura modulable y cómoda. Línea moderna de Hi Zis que destaca por sus empaques funcionales y fórmulas ligeras fáciles de trabajar.",
+    "shades": [
+      {
+        "name": "Tono 01 Claro",
+        "hex": "#F3DAC5",
+        "imageUrl": "https://www.diosabq.com/cdn/shop/files/ChatGPTImage16jun2026_11_33_43.png?v=1781628663&width=1000"
+      },
+      {
+        "name": "Tono 02 Natural",
+        "hex": "#E4BC99",
+        "imageUrl": "https://www.diosabq.com/cdn/shop/files/ChatGPTImage16jun2026_11_33_43.png?v=1781628663&width=1000"
+      },
+      {
+        "name": "Tono 03 Beige Medio",
+        "hex": "#D3A077",
+        "imageUrl": "https://www.diosabq.com/cdn/shop/files/ChatGPTImage16jun2026_11_33_43.png?v=1781628663&width=1000"
+      },
+      {
+        "name": "Tono 04 Canela",
+        "hex": "#B87E54",
+        "imageUrl": "https://www.diosabq.com/cdn/shop/files/ChatGPTImage16jun2026_11_33_43.png?v=1781628663&width=1000"
+      },
+      {
+        "name": "Tono 05 Trigueño",
+        "hex": "#98603B",
+        "imageUrl": "https://www.diosabq.com/cdn/shop/files/ChatGPTImage16jun2026_11_33_43.png?v=1781628663&width=1000"
+      },
+      {
+        "name": "Tono 06 Oscuro",
+        "hex": "#6E4026",
+        "imageUrl": "https://www.diosabq.com/cdn/shop/files/ChatGPTImage16jun2026_11_33_43.png?v=1781628663&width=1000"
+      }
+    ]
   },
   {
     "id": "SUB_34337f308ddd4ec290f5024f5a39bcba",
@@ -4956,7 +6360,39 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWrIiPar1AFK7vBNsFzOLv59vmiYIM1VduyDgFjtyN9HFk45aj",
-    "description": "Base vitamina C de UNA PIANTA: base de maquillaje que unifica el tono del rostro con cobertura modulable y cómoda enriquecido con vitamina C para aportar luminosidad."
+    "description": "Base vitamina C de UNA PIANTA: base de maquillaje que unifica el tono del rostro con cobertura modulable y cómoda enriquecido con vitamina C para aportar luminosidad.",
+    "shades": [
+      {
+        "name": "Tono 01 Claro",
+        "hex": "#F3DAC5",
+        "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWrIiPar1AFK7vBNsFzOLv59vmiYIM1VduyDgFjtyN9HFk45aj"
+      },
+      {
+        "name": "Tono 02 Natural",
+        "hex": "#E4BC99",
+        "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWrIiPar1AFK7vBNsFzOLv59vmiYIM1VduyDgFjtyN9HFk45aj"
+      },
+      {
+        "name": "Tono 03 Beige Medio",
+        "hex": "#D3A077",
+        "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWrIiPar1AFK7vBNsFzOLv59vmiYIM1VduyDgFjtyN9HFk45aj"
+      },
+      {
+        "name": "Tono 04 Canela",
+        "hex": "#B87E54",
+        "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWrIiPar1AFK7vBNsFzOLv59vmiYIM1VduyDgFjtyN9HFk45aj"
+      },
+      {
+        "name": "Tono 05 Trigueño",
+        "hex": "#98603B",
+        "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWrIiPar1AFK7vBNsFzOLv59vmiYIM1VduyDgFjtyN9HFk45aj"
+      },
+      {
+        "name": "Tono 06 Oscuro",
+        "hex": "#6E4026",
+        "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWrIiPar1AFK7vBNsFzOLv59vmiYIM1VduyDgFjtyN9HFk45aj"
+      }
+    ]
   },
   {
     "id": "SUB_397e58de98c34f36948a5d4516a41441",
@@ -5047,7 +6483,39 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://resources.cdn-kaspi.kz/img/m/p/pb5/p66/68826595.jpeg?format=gallery-large",
-    "description": "Base coreana de MEIKE GLAMOUR: base de maquillaje que unifica el tono del rostro con cobertura modulable y cómoda."
+    "description": "Base coreana de MEIKE GLAMOUR: base de maquillaje que unifica el tono del rostro con cobertura modulable y cómoda.",
+    "shades": [
+      {
+        "name": "Tono 01 Claro",
+        "hex": "#F3DAC5",
+        "imageUrl": "https://resources.cdn-kaspi.kz/img/m/p/pb5/p66/68826595.jpeg?format=gallery-large"
+      },
+      {
+        "name": "Tono 02 Natural",
+        "hex": "#E4BC99",
+        "imageUrl": "https://resources.cdn-kaspi.kz/img/m/p/pb5/p66/68826595.jpeg?format=gallery-large"
+      },
+      {
+        "name": "Tono 03 Beige Medio",
+        "hex": "#D3A077",
+        "imageUrl": "https://resources.cdn-kaspi.kz/img/m/p/pb5/p66/68826595.jpeg?format=gallery-large"
+      },
+      {
+        "name": "Tono 04 Canela",
+        "hex": "#B87E54",
+        "imageUrl": "https://resources.cdn-kaspi.kz/img/m/p/pb5/p66/68826595.jpeg?format=gallery-large"
+      },
+      {
+        "name": "Tono 05 Trigueño",
+        "hex": "#98603B",
+        "imageUrl": "https://resources.cdn-kaspi.kz/img/m/p/pb5/p66/68826595.jpeg?format=gallery-large"
+      },
+      {
+        "name": "Tono 06 Oscuro",
+        "hex": "#6E4026",
+        "imageUrl": "https://resources.cdn-kaspi.kz/img/m/p/pb5/p66/68826595.jpeg?format=gallery-large"
+      }
+    ]
   },
   {
     "id": "SUB_8d74b7e13b36443aa5752beed737041b",
@@ -5260,7 +6728,39 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://dcdn-us.mitiendanube.com/stores/005/872/606/products/870-0d47ff46e469d569ef17408609010364-480-0.webp",
-    "description": "Base líquida de LA CATELRRA: base de maquillaje que unifica el tono del rostro con cobertura modulable y cómoda. Referencia de La Catelrra elaborada para complementar tu rutina con aplicación práctica y acabado favorecedor."
+    "description": "Base líquida de LA CATELRRA: base de maquillaje que unifica el tono del rostro con cobertura modulable y cómoda. Referencia de La Catelrra elaborada para complementar tu rutina con aplicación práctica y acabado favorecedor.",
+    "shades": [
+      {
+        "name": "Tono 01 Claro",
+        "hex": "#F3DAC5",
+        "imageUrl": "https://dcdn-us.mitiendanube.com/stores/005/872/606/products/870-0d47ff46e469d569ef17408609010364-480-0.webp"
+      },
+      {
+        "name": "Tono 02 Natural",
+        "hex": "#E4BC99",
+        "imageUrl": "https://dcdn-us.mitiendanube.com/stores/005/872/606/products/870-0d47ff46e469d569ef17408609010364-480-0.webp"
+      },
+      {
+        "name": "Tono 03 Beige Medio",
+        "hex": "#D3A077",
+        "imageUrl": "https://dcdn-us.mitiendanube.com/stores/005/872/606/products/870-0d47ff46e469d569ef17408609010364-480-0.webp"
+      },
+      {
+        "name": "Tono 04 Canela",
+        "hex": "#B87E54",
+        "imageUrl": "https://dcdn-us.mitiendanube.com/stores/005/872/606/products/870-0d47ff46e469d569ef17408609010364-480-0.webp"
+      },
+      {
+        "name": "Tono 05 Trigueño",
+        "hex": "#98603B",
+        "imageUrl": "https://dcdn-us.mitiendanube.com/stores/005/872/606/products/870-0d47ff46e469d569ef17408609010364-480-0.webp"
+      },
+      {
+        "name": "Tono 06 Oscuro",
+        "hex": "#6E4026",
+        "imageUrl": "https://dcdn-us.mitiendanube.com/stores/005/872/606/products/870-0d47ff46e469d569ef17408609010364-480-0.webp"
+      }
+    ]
   },
   {
     "id": "SUB_ddbececd5a0848d989e8ded2bab36a17",
@@ -5272,7 +6772,39 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrehud9shkUQj8WuERlQ4z7QfJZYp1Im_ALFqNY4Ixr1vVXnj4",
-    "description": "Base aloe vera de MISS BETTY: base de maquillaje que unifica el tono del rostro con cobertura modulable y cómoda con aloe vera refrescante y calmante."
+    "description": "Base aloe vera de MISS BETTY: base de maquillaje que unifica el tono del rostro con cobertura modulable y cómoda con aloe vera refrescante y calmante.",
+    "shades": [
+      {
+        "name": "Tono 01 Claro",
+        "hex": "#F3DAC5",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrehud9shkUQj8WuERlQ4z7QfJZYp1Im_ALFqNY4Ixr1vVXnj4"
+      },
+      {
+        "name": "Tono 02 Natural",
+        "hex": "#E4BC99",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrehud9shkUQj8WuERlQ4z7QfJZYp1Im_ALFqNY4Ixr1vVXnj4"
+      },
+      {
+        "name": "Tono 03 Beige Medio",
+        "hex": "#D3A077",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrehud9shkUQj8WuERlQ4z7QfJZYp1Im_ALFqNY4Ixr1vVXnj4"
+      },
+      {
+        "name": "Tono 04 Canela",
+        "hex": "#B87E54",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrehud9shkUQj8WuERlQ4z7QfJZYp1Im_ALFqNY4Ixr1vVXnj4"
+      },
+      {
+        "name": "Tono 05 Trigueño",
+        "hex": "#98603B",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrehud9shkUQj8WuERlQ4z7QfJZYp1Im_ALFqNY4Ixr1vVXnj4"
+      },
+      {
+        "name": "Tono 06 Oscuro",
+        "hex": "#6E4026",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrehud9shkUQj8WuERlQ4z7QfJZYp1Im_ALFqNY4Ixr1vVXnj4"
+      }
+    ]
   },
   {
     "id": "SUB_8db1fa6565ce41b69e15c869e6f05419",
@@ -5406,7 +6938,34 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2_vYW2oD9M_BDqCdStPRcoHxcAbLF5ZjO4mVI-kZTtp3vokkO",
-    "description": "Corrector maxima cobertura de ENGOL: cubre ojeras, rojeces e imperfecciones con textura ligera que se difumina sin acartonar. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
+    "description": "Corrector maxima cobertura de ENGOL: cubre ojeras, rojeces e imperfecciones con textura ligera que se difumina sin acartonar. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día.",
+    "shades": [
+      {
+        "name": "Tono 01 Porcelana",
+        "hex": "#F5E0CE",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2_vYW2oD9M_BDqCdStPRcoHxcAbLF5ZjO4mVI-kZTtp3vokkO"
+      },
+      {
+        "name": "Tono 02 Claro",
+        "hex": "#E8C6A7",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2_vYW2oD9M_BDqCdStPRcoHxcAbLF5ZjO4mVI-kZTtp3vokkO"
+      },
+      {
+        "name": "Tono 03 Natural",
+        "hex": "#D9AC84",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2_vYW2oD9M_BDqCdStPRcoHxcAbLF5ZjO4mVI-kZTtp3vokkO"
+      },
+      {
+        "name": "Tono 04 Beige",
+        "hex": "#C48E63",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2_vYW2oD9M_BDqCdStPRcoHxcAbLF5ZjO4mVI-kZTtp3vokkO"
+      },
+      {
+        "name": "Tono 05 Canela",
+        "hex": "#A46C44",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2_vYW2oD9M_BDqCdStPRcoHxcAbLF5ZjO4mVI-kZTtp3vokkO"
+      }
+    ]
   },
   {
     "id": "SUB_371af7c4b2ee413bb509b01f22f382a0",
@@ -5508,7 +7067,34 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://static.wixstatic.com/media/bce3be_ae940c716dc84ecb9070a3719b2d026c~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
-    "description": "Corrector liquido de BIOAQUA: cubre ojeras, rojeces e imperfecciones con textura ligera que se difumina sin acartonar. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel."
+    "description": "Corrector liquido de BIOAQUA: cubre ojeras, rojeces e imperfecciones con textura ligera que se difumina sin acartonar. Fórmula inspirada en el cuidado facial asiático de Bioaqua para aportar hidratación, frescura y bienestar a tu piel.",
+    "shades": [
+      {
+        "name": "Tono 01 Porcelana",
+        "hex": "#F5E0CE",
+        "imageUrl": "https://static.wixstatic.com/media/bce3be_ae940c716dc84ecb9070a3719b2d026c~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg"
+      },
+      {
+        "name": "Tono 02 Claro",
+        "hex": "#E8C6A7",
+        "imageUrl": "https://static.wixstatic.com/media/bce3be_ae940c716dc84ecb9070a3719b2d026c~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg"
+      },
+      {
+        "name": "Tono 03 Natural",
+        "hex": "#D9AC84",
+        "imageUrl": "https://static.wixstatic.com/media/bce3be_ae940c716dc84ecb9070a3719b2d026c~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg"
+      },
+      {
+        "name": "Tono 04 Beige",
+        "hex": "#C48E63",
+        "imageUrl": "https://static.wixstatic.com/media/bce3be_ae940c716dc84ecb9070a3719b2d026c~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg"
+      },
+      {
+        "name": "Tono 05 Canela",
+        "hex": "#A46C44",
+        "imageUrl": "https://static.wixstatic.com/media/bce3be_ae940c716dc84ecb9070a3719b2d026c~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg"
+      }
+    ]
   },
   {
     "id": "SUB_0160bd8f8b994705a708a4f9b6f5b37b",
@@ -5519,87 +7105,62 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 16300,
     "category": "face",
     "outOfStock": true,
-    "imageUrl": "https://kymaquillate.com/wp-content/uploads/2024/12/Corrector-de-Ojeras-My-Concealer-06-Bloomshell.png",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/MY_CONCEALER_BIG_20ML_BLOOMSHELL.jpg?v=1785450059",
     "shades": [
       {
-        "name": "tono 00 Light",
-        "hex": "#ECD0B5",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/CORRECTOR-PEQUENO-BLOOMSHELL.jpg?v=1757116779"
-      },
-      {
-        "name": "tono 0.5 Warm Ivory",
-        "hex": "#EED1B7",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/CORRECTOR-PEQUENO-BLOOMSHELL.jpg?v=1757116779"
-      },
-      {
-        "name": "Tono 1 Natural",
-        "hex": "#E1BA96",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/CORRECTOR-PEQUENO-BLOOMSHELL.jpg?v=1757116779"
-      },
-      {
-        "name": "tono 2 Beige",
-        "hex": "#D7AB86",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/CORRECTOR-PEQUENO-BLOOMSHELL.jpg?v=1757116779"
-      },
-      {
-        "name": "tono 3 Vainilla",
-        "hex": "#CD996F",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/CORRECTOR-PEQUENO-BLOOMSHELL.jpg?v=1757116779"
-      },
-      {
-        "name": "tono 4 Ivory",
-        "hex": "#BD8459",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/CORRECTOR-PEQUENO-BLOOMSHELL.jpg?v=1757116779"
-      },
-      {
-        "name": "tono 4.5 Olive Beige",
-        "hex": "#A86D45",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/CORRECTOR-PEQUENO-BLOOMSHELL.jpg?v=1757116779"
-      },
-      {
-        "name": "tono 5 Espresso",
-        "hex": "#653D2D",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/CORRECTOR-PEQUENO-BLOOMSHELL.jpg?v=1757116779"
-      },
-      {
-        "name": "tono 5.5 Desert",
-        "hex": "#6F3F24",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/CORRECTOR-PEQUENO-BLOOMSHELL.jpg?v=1757116779"
-      },
-      {
-        "name": "tono 6 Orange",
-        "hex": "#EB9576",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/CORRECTOR-PEQUENO-BLOOMSHELL.jpg?v=1757116779"
-      },
-      {
-        "name": "tono 8 Cocoa",
+        "name": "00 Ligth",
         "hex": "#F5E0CE",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/CORRECTOR-PEQUENO-BLOOMSHELL.jpg?v=1757116779"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/00light.png?v=1785450066"
       },
       {
-        "name": "tono 9 Lila",
-        "hex": "#B991CE",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/CORRECTOR-PEQUENO-BLOOMSHELL.jpg?v=1757116779"
+        "name": "0.5 Warm Ivory",
+        "hex": "#ECD0B5",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/238-1.png?v=1785450060"
       },
       {
-        "name": "tono 10 Yellow",
-        "hex": "#F3DB8E",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Muestras_de_pintura_estrelladas_en_brazo.png?v=1793808649"
+        "name": "01 Natural",
+        "hex": "#E1BA96",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/01NATURAL.png?v=1785450068"
       },
       {
-        "name": "tono 11 Green",
-        "hex": "#6BA37C",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Muestras_de_pintura_estrelladas_en_brazo.png?v=1793808649"
+        "name": "02 Beige",
+        "hex": "#D7AB86",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/02BEIGE.png?v=1785450070"
       },
       {
-        "name": "tono 12 Blue",
-        "hex": "#4C8EC4",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Muestras_de_pintura_estrelladas_en_brazo.png?v=1793808649"
+        "name": "03 Vainilla",
+        "hex": "#CD996F",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/03VAINILLA.png?v=1785450066"
       },
       {
-        "name": "tono 13 White",
-        "hex": "#F9F8F6",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Muestras_de_pintura_estrelladas_en_brazo.png?v=1793808649"
+        "name": "04 Ivory",
+        "hex": "#BD8459",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/04IVORY.png?v=1785450064"
+      },
+      {
+        "name": "4.5 Olive Beige",
+        "hex": "#A86D45",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/239-2.png?v=1785450063"
+      },
+      {
+        "name": "05 Espresso",
+        "hex": "#653D2D",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/Pagina-web-1-48_f3700399-b719-4bef-b210-a789f9fc052f.png?v=1789961265"
+      },
+      {
+        "name": "06 Orange",
+        "hex": "#EB9576",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/322.png?v=1785450062"
+      },
+      {
+        "name": "07 Rosé",
+        "hex": "#E57997",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/07ROSE.png?v=1785450067"
+      },
+      {
+        "name": "08 Cocoa",
+        "hex": "#653D2D",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0374/9006/5467/files/Pagina-web-1-51.png?v=1789961312"
       }
     ],
     "description": "My Concealer es un producto pensado en las necesidades que debe cumplir un corrector pero también con el extra de cuidar la piel, haciéndola lucir sana y sin imperfecciones a la vista."
@@ -5614,7 +7175,34 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_924998-MCO87447851173_072025-O.webp",
-    "description": "Corrector líquido de alta cobertura, textura ligera y acabado natural que oculta las imperfecciones, disimula las ojeras y disminuye los signos de fatiga."
+    "description": "Corrector líquido de alta cobertura, textura ligera y acabado natural que oculta las imperfecciones, disimula las ojeras y disminuye los signos de fatiga.",
+    "shades": [
+      {
+        "name": "Tono 01 Porcelana",
+        "hex": "#F5E0CE",
+        "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_924998-MCO87447851173_072025-O.webp"
+      },
+      {
+        "name": "Tono 02 Claro",
+        "hex": "#E8C6A7",
+        "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_924998-MCO87447851173_072025-O.webp"
+      },
+      {
+        "name": "Tono 03 Natural",
+        "hex": "#D9AC84",
+        "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_924998-MCO87447851173_072025-O.webp"
+      },
+      {
+        "name": "Tono 04 Beige",
+        "hex": "#C48E63",
+        "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_924998-MCO87447851173_072025-O.webp"
+      },
+      {
+        "name": "Tono 05 Canela",
+        "hex": "#A46C44",
+        "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_924998-MCO87447851173_072025-O.webp"
+      }
+    ]
   },
   {
     "id": "SUB_47ef6ff7e37748c2bbfce00c9896bb96",
@@ -5626,7 +7214,24 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1DAfYaGI-oBRKEkdacurxjjB1xTkXic8KN54qpSBVdPG0ybAE",
-    "description": "Contorno en barra de ELAYA: contorno cremoso de fácil difuminado para definir pómulos y perfilar el rostro. Producto de Elaya diseñado con textura agradable y aplicación sencilla para complementar tu rutina diaria de belleza."
+    "description": "Contorno en barra de ELAYA: contorno cremoso de fácil difuminado para definir pómulos y perfilar el rostro. Producto de Elaya diseñado con textura agradable y aplicación sencilla para complementar tu rutina diaria de belleza.",
+    "shades": [
+      {
+        "name": "Tono 01 Claro",
+        "hex": "#B58D6E",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1DAfYaGI-oBRKEkdacurxjjB1xTkXic8KN54qpSBVdPG0ybAE"
+      },
+      {
+        "name": "Tono 02 Medio",
+        "hex": "#8F6246",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1DAfYaGI-oBRKEkdacurxjjB1xTkXic8KN54qpSBVdPG0ybAE"
+      },
+      {
+        "name": "Tono 03 Oscuro",
+        "hex": "#613E2C",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1DAfYaGI-oBRKEkdacurxjjB1xTkXic8KN54qpSBVdPG0ybAE"
+      }
+    ]
   },
   {
     "id": "SUB_25053a9c79e54965a71279dd8860bb62",
@@ -5638,7 +7243,24 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTx7ml5IfD_cnVHCDDDi6TSrMoMBB9SS1uiQVz7y61yhD8X_WbW",
-    "description": "Contorno en barra 3 tonos de HI ZIS: contorno cremoso de fácil difuminado para definir pómulos y perfilar el rostro. Línea moderna de Hi Zis que destaca por sus empaques funcionales y fórmulas ligeras fáciles de trabajar."
+    "description": "Contorno en barra 3 tonos de HI ZIS: contorno cremoso de fácil difuminado para definir pómulos y perfilar el rostro. Línea moderna de Hi Zis que destaca por sus empaques funcionales y fórmulas ligeras fáciles de trabajar.",
+    "shades": [
+      {
+        "name": "Tono 01 Claro",
+        "hex": "#B58D6E",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTx7ml5IfD_cnVHCDDDi6TSrMoMBB9SS1uiQVz7y61yhD8X_WbW"
+      },
+      {
+        "name": "Tono 02 Medio",
+        "hex": "#8F6246",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTx7ml5IfD_cnVHCDDDi6TSrMoMBB9SS1uiQVz7y61yhD8X_WbW"
+      },
+      {
+        "name": "Tono 03 Oscuro",
+        "hex": "#613E2C",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTx7ml5IfD_cnVHCDDDi6TSrMoMBB9SS1uiQVz7y61yhD8X_WbW"
+      }
+    ]
   },
   {
     "id": "SUB_e9ead8b1c4e548029d26ceb537ac8a16",
@@ -5773,7 +7395,24 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://dreamoncosmetics.com/cdn/shop/files/Captura_de_pantalla_2025-05-30_145351.png?v=1748634884",
-    "description": "Contorno hydroboost de OG: define las facciones y aporta calidez bronceada al rostro con acabado natural. Fórmula de OG enfocada en texturas sedosas y acabado moderno pensado para adaptarse a pieles latinas."
+    "description": "Contorno hydroboost de OG: define las facciones y aporta calidez bronceada al rostro con acabado natural. Fórmula de OG enfocada en texturas sedosas y acabado moderno pensado para adaptarse a pieles latinas.",
+    "shades": [
+      {
+        "name": "Tono 01 Claro",
+        "hex": "#B58D6E",
+        "imageUrl": "https://dreamoncosmetics.com/cdn/shop/files/Captura_de_pantalla_2025-05-30_145351.png?v=1748634884"
+      },
+      {
+        "name": "Tono 02 Medio",
+        "hex": "#8F6246",
+        "imageUrl": "https://dreamoncosmetics.com/cdn/shop/files/Captura_de_pantalla_2025-05-30_145351.png?v=1748634884"
+      },
+      {
+        "name": "Tono 03 Oscuro",
+        "hex": "#613E2C",
+        "imageUrl": "https://dreamoncosmetics.com/cdn/shop/files/Captura_de_pantalla_2025-05-30_145351.png?v=1748634884"
+      }
+    ]
   },
   {
     "id": "SUB_b5ac6c555b8c417bba2dd8a036f41782",
@@ -5905,54 +7544,34 @@ export const INITIAL_PRODUCTS = [
     "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-495-scaled.jpg?v=1784141092",
     "shades": [
       {
-        "name": "Tono 01",
+        "name": "Tono 2",
         "hex": "#F5E0CE",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-496-scaled.jpg?v=1784141092"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/NUEVA-COLECCION-40.png?v=1788316944"
       },
       {
-        "name": "Tono 02",
-        "hex": "#EED1B7",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-496-scaled.jpg?v=1784141092"
-      },
-      {
-        "name": "Tono 03",
+        "name": "Tono 1",
         "hex": "#E5BF9E",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-496-scaled.jpg?v=1784141092"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/C-6.png?v=1788316944"
       },
       {
-        "name": "Tono 04",
-        "hex": "#DAAC85",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-496-scaled.jpg?v=1784141092"
-      },
-      {
-        "name": "Tono 05",
+        "name": "Tono 3",
         "hex": "#CD996F",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-496-scaled.jpg?v=1784141092"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/C-7.png?v=1788316944"
       },
       {
-        "name": "Tono 06",
+        "name": "Tono 4",
         "hex": "#BD8459",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-496-scaled.jpg?v=1784141092"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/COLECCION-15-FEBRERO-2.png?v=1788316944"
       },
       {
-        "name": "Tono 07",
-        "hex": "#A86D45",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-496-scaled.jpg?v=1784141092"
-      },
-      {
-        "name": "Tono 08",
+        "name": "Tono 5",
         "hex": "#8E5634",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-496-scaled.jpg?v=1784141092"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/NUEVA-COLECCION-40.png?v=1788316944"
       },
       {
-        "name": "Tono 1.1",
-        "hex": "#6F3F24",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/pc908tn.jpg?v=1785853471"
-      },
-      {
-        "name": "Tono 1.2",
+        "name": "Tono 6",
         "hex": "#522D1A",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/pc908tn.jpg?v=1785853471"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/C-6.png?v=1788316944"
       }
     ],
     "description": "Nuestro polvo compacto Night sella a la perfección tu piel. Con formula ultrafina y liviana fija la base y el corrector dando un efecto MATTE. Da a tu rostro un efecto MATTE natural y hace que tu maquillaje dure más tiempo."
@@ -6166,7 +7785,29 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Polvo-suelto-BANANA-Engol1.jpg?v=1757117075",
-    "description": "Polvo suelto banana y traslúcido de ENGOL: polvo suelto tono banana ideal para sellar el corrector, iluminar ojeras y matificar sin flash. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
+    "description": "Polvo suelto banana y traslúcido de ENGOL: polvo suelto tono banana ideal para sellar el corrector, iluminar ojeras y matificar sin flash. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día.",
+    "shades": [
+      {
+        "name": "Tono 01 Claro",
+        "hex": "#F3DCC6",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Polvo-suelto-BANANA-Engol1.jpg?v=1757117075"
+      },
+      {
+        "name": "Tono 02 Natural",
+        "hex": "#E2BA96",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Polvo-suelto-BANANA-Engol1.jpg?v=1757117075"
+      },
+      {
+        "name": "Tono 03 Beige",
+        "hex": "#CE9B72",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Polvo-suelto-BANANA-Engol1.jpg?v=1757117075"
+      },
+      {
+        "name": "Tono 04 Canela",
+        "hex": "#B0774D",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/Polvo-suelto-BANANA-Engol1.jpg?v=1757117075"
+      }
+    ]
   },
   {
     "id": "SUB_994535edf1d14f22b3aaa29d88ab37a0",
@@ -6178,7 +7819,29 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cocopinkstore.com/cdn/shop/files/IMG_2464-compressed-scaled.jpg?v=1757111028&width=1000",
-    "description": "Sella el maquillaje y controla el brillo con un acabado mate natural . Fórmula ligera y translúcida que se adapta a todos los tonos de piel sin alterar el color."
+    "description": "Sella el maquillaje y controla el brillo con un acabado mate natural . Fórmula ligera y translúcida que se adapta a todos los tonos de piel sin alterar el color.",
+    "shades": [
+      {
+        "name": "Tono 01 Claro",
+        "hex": "#F3DCC6",
+        "imageUrl": "https://cocopinkstore.com/cdn/shop/files/IMG_2464-compressed-scaled.jpg?v=1757111028&width=1000"
+      },
+      {
+        "name": "Tono 02 Natural",
+        "hex": "#E2BA96",
+        "imageUrl": "https://cocopinkstore.com/cdn/shop/files/IMG_2464-compressed-scaled.jpg?v=1757111028&width=1000"
+      },
+      {
+        "name": "Tono 03 Beige",
+        "hex": "#CE9B72",
+        "imageUrl": "https://cocopinkstore.com/cdn/shop/files/IMG_2464-compressed-scaled.jpg?v=1757111028&width=1000"
+      },
+      {
+        "name": "Tono 04 Canela",
+        "hex": "#B0774D",
+        "imageUrl": "https://cocopinkstore.com/cdn/shop/files/IMG_2464-compressed-scaled.jpg?v=1757111028&width=1000"
+      }
+    ]
   },
   {
     "id": "SUB_ae45abd1054141cf920a1ec29fe8ccb6",
@@ -6190,7 +7853,29 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": true,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_647921-MCO116759252579_082026-O.webp",
-    "description": "Polvo suelto neutralizador de ELAYA: polvo suelto ultraligero que sella la base, suaviza poros y controla el brillo facial. Producto de Elaya diseñado con textura agradable y aplicación sencilla para complementar tu rutina diaria de belleza."
+    "description": "Polvo suelto neutralizador de ELAYA: polvo suelto ultraligero que sella la base, suaviza poros y controla el brillo facial. Producto de Elaya diseñado con textura agradable y aplicación sencilla para complementar tu rutina diaria de belleza.",
+    "shades": [
+      {
+        "name": "Tono 01 Claro",
+        "hex": "#F3DCC6",
+        "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_647921-MCO116759252579_082026-O.webp"
+      },
+      {
+        "name": "Tono 02 Natural",
+        "hex": "#E2BA96",
+        "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_647921-MCO116759252579_082026-O.webp"
+      },
+      {
+        "name": "Tono 03 Beige",
+        "hex": "#CE9B72",
+        "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_647921-MCO116759252579_082026-O.webp"
+      },
+      {
+        "name": "Tono 04 Canela",
+        "hex": "#B0774D",
+        "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_647921-MCO116759252579_082026-O.webp"
+      }
+    ]
   },
   {
     "id": "SUB_77f1d9361f7f43a7a72098c497b95113",
@@ -6256,7 +7941,29 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": true,
     "imageUrl": "https://kromaspace.com/wp-content/uploads/2026/07/Polvos-sueltos-4-en-1-Lula-.png",
-    "description": "Consigue un acabado impecable con el Polvo Suelto Corrector 4 en 1 , una innovadora combinación de cuatro tonos inspirados en la teoría del color que ayuda a neutralizar visualmente diferentes subtonos de la piel mientras sella el maquillaje y prolonga su duración."
+    "description": "Consigue un acabado impecable con el Polvo Suelto Corrector 4 en 1 , una innovadora combinación de cuatro tonos inspirados en la teoría del color que ayuda a neutralizar visualmente diferentes subtonos de la piel mientras sella el maquillaje y prolonga su duración.",
+    "shades": [
+      {
+        "name": "Tono 01 Claro",
+        "hex": "#F3DCC6",
+        "imageUrl": "https://kromaspace.com/wp-content/uploads/2026/07/Polvos-sueltos-4-en-1-Lula-.png"
+      },
+      {
+        "name": "Tono 02 Natural",
+        "hex": "#E2BA96",
+        "imageUrl": "https://kromaspace.com/wp-content/uploads/2026/07/Polvos-sueltos-4-en-1-Lula-.png"
+      },
+      {
+        "name": "Tono 03 Beige",
+        "hex": "#CE9B72",
+        "imageUrl": "https://kromaspace.com/wp-content/uploads/2026/07/Polvos-sueltos-4-en-1-Lula-.png"
+      },
+      {
+        "name": "Tono 04 Canela",
+        "hex": "#B0774D",
+        "imageUrl": "https://kromaspace.com/wp-content/uploads/2026/07/Polvos-sueltos-4-en-1-Lula-.png"
+      }
+    ]
   },
   {
     "id": "SUB_5145791758f84d23a7f8a18e845869cb",
@@ -6268,7 +7975,29 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/F42FA580-82CD-4066-966D-8C03EFF1504D.png?v=1785946434",
-    "description": "Sella, ilumina y perfecciona tu look. Eleva tu maquillaje con este polvo suelto de acabado mate y efecto iluminador sutil , ideal para sellar, perfeccionar e iluminar sin resecar."
+    "description": "Sella, ilumina y perfecciona tu look. Eleva tu maquillaje con este polvo suelto de acabado mate y efecto iluminador sutil , ideal para sellar, perfeccionar e iluminar sin resecar.",
+    "shades": [
+      {
+        "name": "Tono 01 Claro",
+        "hex": "#F3DCC6",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/F42FA580-82CD-4066-966D-8C03EFF1504D.png?v=1785946434"
+      },
+      {
+        "name": "Tono 02 Natural",
+        "hex": "#E2BA96",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/F42FA580-82CD-4066-966D-8C03EFF1504D.png?v=1785946434"
+      },
+      {
+        "name": "Tono 03 Beige",
+        "hex": "#CE9B72",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/F42FA580-82CD-4066-966D-8C03EFF1504D.png?v=1785946434"
+      },
+      {
+        "name": "Tono 04 Canela",
+        "hex": "#B0774D",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/F42FA580-82CD-4066-966D-8C03EFF1504D.png?v=1785946434"
+      }
+    ]
   },
   {
     "id": "SUB_bc77aa7c17834276b9b9bca849203b7e",
@@ -6280,7 +8009,29 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": true,
     "imageUrl": "https://exitocol.vtexassets.com/arquivos/ids/33620478/Polvo-SAMY-Suelto-Durazno-8-gr-3714068_a.jpg?v=639160930316100000",
-    "description": "Nuestro polvo suelto durazno peachy loose powder es el complemento ideal para tener un rostro libre de esa oleosidad indeseada y corregir y neutralizar, sutilmente, tonalidades azulosas en pieles medias a trigueñas."
+    "description": "Nuestro polvo suelto durazno peachy loose powder es el complemento ideal para tener un rostro libre de esa oleosidad indeseada y corregir y neutralizar, sutilmente, tonalidades azulosas en pieles medias a trigueñas.",
+    "shades": [
+      {
+        "name": "Tono 01 Claro",
+        "hex": "#F3DCC6",
+        "imageUrl": "https://exitocol.vtexassets.com/arquivos/ids/33620478/Polvo-SAMY-Suelto-Durazno-8-gr-3714068_a.jpg?v=639160930316100000"
+      },
+      {
+        "name": "Tono 02 Natural",
+        "hex": "#E2BA96",
+        "imageUrl": "https://exitocol.vtexassets.com/arquivos/ids/33620478/Polvo-SAMY-Suelto-Durazno-8-gr-3714068_a.jpg?v=639160930316100000"
+      },
+      {
+        "name": "Tono 03 Beige",
+        "hex": "#CE9B72",
+        "imageUrl": "https://exitocol.vtexassets.com/arquivos/ids/33620478/Polvo-SAMY-Suelto-Durazno-8-gr-3714068_a.jpg?v=639160930316100000"
+      },
+      {
+        "name": "Tono 04 Canela",
+        "hex": "#B0774D",
+        "imageUrl": "https://exitocol.vtexassets.com/arquivos/ids/33620478/Polvo-SAMY-Suelto-Durazno-8-gr-3714068_a.jpg?v=639160930316100000"
+      }
+    ]
   },
   {
     "id": "SUB_63c3caec86f84eaca350e935c2c4aa92",
@@ -6306,14 +8057,34 @@ export const INITIAL_PRODUCTS = [
     "imageUrl": "https://www.cosmeticosalpormayor.com/cdn/shop/files/preview_images/4c2acbd6bff34768a0a2e5418eeb03e8.thumbnail.0000000000.jpg?crop=center&height=550&v=1776348858&width=1000",
     "shades": [
       {
-        "name": "Tono 02",
+        "name": "Tono 06",
         "hex": "#F4B4C2",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/BLOOMSHELL-2026-06-05T080108.574.png?v=1788329210"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/Copia-de-ENERO.-37_94e87974-1662-4358-a7dc-001e3634b9f4.png?v=1788327774"
+      },
+      {
+        "name": "Tono 05",
+        "hex": "#EB96AA",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/Copia-de-ENERO.-34.png?v=1788327773"
+      },
+      {
+        "name": "Tono 04",
+        "hex": "#D8758E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/Copia-de-ENERO.-35.png?v=1788327773"
+      },
+      {
+        "name": "Tono 03",
+        "hex": "#CC6E68",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/Copia-de-ENERO.-36.png?v=1788327773"
+      },
+      {
+        "name": "Tono 02",
+        "hex": "#B2526B",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/Rubor-con-aplicador.webp?v=1788327773"
       },
       {
         "name": "Tono 01",
         "hex": "#9E4259",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/BLOOMSHELL-2026-06-05T080108.574.png?v=1788329210"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/Copia-de-ENERO.-37_94e87974-1662-4358-a7dc-001e3634b9f4.png?v=1788327774"
       }
     ],
     "description": "Fórmula resistente a la humedad y al sudor, úsalo también como sombra de ojos o iluminador para looks monocromáticos cohesivos."
@@ -6362,7 +8133,29 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cdnx.jumpseller.com/storejenni/image/76985227/resize/480/433?1779736152",
-    "description": "Rubor en barra de KEVIN & COCO: rubor de textura cremosa o líquida que se funde en la piel dejando un rubor natural y jugoso. Estilo creativo de Kevin & Coco que combina diseños llamativos con fórmulas prácticas para looks versátiles."
+    "description": "Rubor en barra de KEVIN & COCO: rubor de textura cremosa o líquida que se funde en la piel dejando un rubor natural y jugoso. Estilo creativo de Kevin & Coco que combina diseños llamativos con fórmulas prácticas para looks versátiles.",
+    "shades": [
+      {
+        "name": "Tono 01 Rosa Bebé",
+        "hex": "#F4B4C2",
+        "imageUrl": "https://cdnx.jumpseller.com/storejenni/image/76985227/resize/480/433?1779736152"
+      },
+      {
+        "name": "Tono 02 Durazno",
+        "hex": "#EA9884",
+        "imageUrl": "https://cdnx.jumpseller.com/storejenni/image/76985227/resize/480/433?1779736152"
+      },
+      {
+        "name": "Tono 03 Coral",
+        "hex": "#E0756D",
+        "imageUrl": "https://cdnx.jumpseller.com/storejenni/image/76985227/resize/480/433?1779736152"
+      },
+      {
+        "name": "Tono 04 Palo de Rosa",
+        "hex": "#C67185",
+        "imageUrl": "https://cdnx.jumpseller.com/storejenni/image/76985227/resize/480/433?1779736152"
+      }
+    ]
   },
   {
     "id": "SUB_827cd4167c78466fab7bcffeb3c55f45",
@@ -6378,12 +8171,12 @@ export const INITIAL_PRODUCTS = [
       {
         "name": "Tono 01",
         "hex": "#F4B4C2",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-243.jpg?v=1784146176"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-242.jpg?v=1784146176"
       },
       {
         "name": "Tono 02",
         "hex": "#E58A82",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-243.jpg?v=1784146176"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/238-scaled.jpg?v=1784146176"
       },
       {
         "name": "Tono 03",
@@ -6393,7 +8186,7 @@ export const INITIAL_PRODUCTS = [
       {
         "name": "Tono 04",
         "hex": "#9E4259",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-243.jpg?v=1784146176"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-242.jpg?v=1784146176"
       }
     ],
     "description": "Nuestro rubor tipo gelatina es la definición de mejillas sanas y jugosas . Su textura elástica, suave y rebote perfecta se funde en la piel dejando un tono natural, jugoso y fresco ."
@@ -6422,24 +8215,64 @@ export const INITIAL_PRODUCTS = [
     "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/abril-43-1.png?v=1788321158",
     "shades": [
       {
-        "name": "Azul",
-        "hex": "#4C8EC4",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/abril-43-1.png?v=1788321158"
+        "name": "Melu Carrussel 01",
+        "hex": "#F4B4C2",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/CM01_0c336ff4-5aa1-47c2-9f6e-925182a1e8c8.webp?v=1792078182"
       },
       {
-        "name": "Naranja",
-        "hex": "#EB9576",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/abril-43-1.png?v=1788321158"
+        "name": "Melu Trampolin 02",
+        "hex": "#EB96AA",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/CM02_d711558d-a539-4c49-80ef-0f46971400c2.webp?v=1792078207"
       },
       {
-        "name": "Rojo",
-        "hex": "#BF2D42",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/abril-43-1.png?v=1788321158"
+        "name": "Melu Roda Gigante 03",
+        "hex": "#E58A82",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/CM03_0f99843a-ba50-412a-89f4-1f9333eab9eb.webp?v=1792504008"
       },
       {
-        "name": "Rosa Claro",
-        "hex": "#ECD0B5",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/abril-43-1.png?v=1788321158"
+        "name": "Melu Arcade 04",
+        "hex": "#D8758E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/CM04_22d79cd0-42fa-438e-8cf2-fbb2c51f4043.webp?v=1792504020"
+      },
+      {
+        "name": "Melu Karaoque 05",
+        "hex": "#CC6E68",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/CM05_18487372-dc45-4e45-841d-74c456d42898.webp?v=1792504031"
+      },
+      {
+        "name": "Melu Ping Pong 06",
+        "hex": "#C35E7A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/CM06_44f44db3-8633-49ab-b324-b1a90373dffe.webp?v=1792078228"
+      },
+      {
+        "name": "Melu Montanha Russa 07",
+        "hex": "#B2526B",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/CM07_1c2adba5-e980-4d25-803b-21d50d0eebc2.webp?v=1792078239"
+      },
+      {
+        "name": "Melu Piscina De Bolinha 08",
+        "hex": "#9E4259",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/CM08_661f6b10-3b65-4d81-89dc-c1f9986a1da9.webp?v=1792078255"
+      },
+      {
+        "name": "Melu Casa De Boneca 09",
+        "hex": "#C35E7A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/CM09_b39e891a-1b82-4532-9b45-b191721df596.webp?v=1792078266"
+      },
+      {
+        "name": "Melu Video Game 10",
+        "hex": "#B2526B",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/CM09_60528965-2db3-47b2-afa1-adcbf23c18f0.webp?v=1792078281"
+      },
+      {
+        "name": "Melu Circo 11",
+        "hex": "#B2526B",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/CM11_9a40614f-a984-4064-8f19-ae44c0cbf002.webp?v=1792078293"
+      },
+      {
+        "name": "Melu Patins 12",
+        "hex": "#9E4259",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/CM12_733c2de0-60db-41e2-b94b-38cb0b52b21e.webp?v=1792078304"
       }
     ],
     "description": "Hermoso rubor 2 en 1 perfecto para utilizar en los labios, actua segun el ph de piel y da un color rosa super lindo. Disponible en 4 presentaciones super lindas, te encatara!."
@@ -6537,7 +8370,29 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWWTIvCP46pnfl2PRW7SXQI_KJGTqXX8_3PHDVQ7wsvJxc5P31",
-    "description": "Rubor perlado de MIIS COSMETICS: rubor de pigmentación suave con ligero destello luminoso para unas mejillas radiantes. Creación de Miis Cosmetics con estilo femenino, textura ligera y un acabado luminoso pensado para destacar tus rasgos."
+    "description": "Rubor perlado de MIIS COSMETICS: rubor de pigmentación suave con ligero destello luminoso para unas mejillas radiantes. Creación de Miis Cosmetics con estilo femenino, textura ligera y un acabado luminoso pensado para destacar tus rasgos.",
+    "shades": [
+      {
+        "name": "Tono 01 Rosa Bebé",
+        "hex": "#F4B4C2",
+        "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWWTIvCP46pnfl2PRW7SXQI_KJGTqXX8_3PHDVQ7wsvJxc5P31"
+      },
+      {
+        "name": "Tono 02 Durazno",
+        "hex": "#EA9884",
+        "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWWTIvCP46pnfl2PRW7SXQI_KJGTqXX8_3PHDVQ7wsvJxc5P31"
+      },
+      {
+        "name": "Tono 03 Coral",
+        "hex": "#E0756D",
+        "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWWTIvCP46pnfl2PRW7SXQI_KJGTqXX8_3PHDVQ7wsvJxc5P31"
+      },
+      {
+        "name": "Tono 04 Palo de Rosa",
+        "hex": "#C67185",
+        "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWWTIvCP46pnfl2PRW7SXQI_KJGTqXX8_3PHDVQ7wsvJxc5P31"
+      }
+    ]
   },
   {
     "id": "SUB_a2958bde349f41fbab020c687f852438",
@@ -6561,7 +8416,29 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://www.diosabq.com/cdn/shop/files/ChatGPTImage24jun2026_12_13_53.png?v=1782337188",
-    "description": "Rubor en crema de ALMA BEAUTY: rubor de textura cremosa o líquida que se funde en la piel dejando un rubor natural y jugoso. Propuesta de Alma Beauty con texturas cremosas y pigmentación modulable para un acabado natural."
+    "description": "Rubor en crema de ALMA BEAUTY: rubor de textura cremosa o líquida que se funde en la piel dejando un rubor natural y jugoso. Propuesta de Alma Beauty con texturas cremosas y pigmentación modulable para un acabado natural.",
+    "shades": [
+      {
+        "name": "Tono 01 Rosa Bebé",
+        "hex": "#F4B4C2",
+        "imageUrl": "https://www.diosabq.com/cdn/shop/files/ChatGPTImage24jun2026_12_13_53.png?v=1782337188"
+      },
+      {
+        "name": "Tono 02 Durazno",
+        "hex": "#EA9884",
+        "imageUrl": "https://www.diosabq.com/cdn/shop/files/ChatGPTImage24jun2026_12_13_53.png?v=1782337188"
+      },
+      {
+        "name": "Tono 03 Coral",
+        "hex": "#E0756D",
+        "imageUrl": "https://www.diosabq.com/cdn/shop/files/ChatGPTImage24jun2026_12_13_53.png?v=1782337188"
+      },
+      {
+        "name": "Tono 04 Palo de Rosa",
+        "hex": "#C67185",
+        "imageUrl": "https://www.diosabq.com/cdn/shop/files/ChatGPTImage24jun2026_12_13_53.png?v=1782337188"
+      }
+    ]
   },
   {
     "id": "SUB_bd91b328094748ca97a4ed9ede3b89d5",
@@ -6930,7 +8807,29 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://tucatalogodemaquillaje.com/wp-content/uploads/2025/03/atenea-blush-1.jpg",
-    "description": "Rubor redondo de ATENEA: rubor de alta pigmentación y fácil difuminado que aporta frescura y color a tus mejillas. Formulado con el estándar profesional de Atenea para ofrecer alto rendimiento, pigmentación controlada y acabado impecable."
+    "description": "Rubor redondo de ATENEA: rubor de alta pigmentación y fácil difuminado que aporta frescura y color a tus mejillas. Formulado con el estándar profesional de Atenea para ofrecer alto rendimiento, pigmentación controlada y acabado impecable.",
+    "shades": [
+      {
+        "name": "Tono 01 Rosa Bebé",
+        "hex": "#F4B4C2",
+        "imageUrl": "https://tucatalogodemaquillaje.com/wp-content/uploads/2025/03/atenea-blush-1.jpg"
+      },
+      {
+        "name": "Tono 02 Durazno",
+        "hex": "#EA9884",
+        "imageUrl": "https://tucatalogodemaquillaje.com/wp-content/uploads/2025/03/atenea-blush-1.jpg"
+      },
+      {
+        "name": "Tono 03 Coral",
+        "hex": "#E0756D",
+        "imageUrl": "https://tucatalogodemaquillaje.com/wp-content/uploads/2025/03/atenea-blush-1.jpg"
+      },
+      {
+        "name": "Tono 04 Palo de Rosa",
+        "hex": "#C67185",
+        "imageUrl": "https://tucatalogodemaquillaje.com/wp-content/uploads/2025/03/atenea-blush-1.jpg"
+      }
+    ]
   },
   {
     "id": "SUB_852c5927971646828249804fcc800311",
@@ -6985,12 +8884,12 @@ export const INITIAL_PRODUCTS = [
       {
         "name": "Tono 1",
         "hex": "#F5E0CE",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/BLOOMSHELL-2026-06-05T072446.428.png?v=1788318500"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/COLECCION-AGOSTO-andrea-80.png?v=1788318499"
       },
       {
         "name": "Tono 6",
         "hex": "#522D1A",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/BLOOMSHELL-2026-06-05T072446.428.png?v=1788318500"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/COLECCION-AGOSTO-andrea-81.png?v=1788318500"
       }
     ],
     "description": "Rubor en polvo de ANI-K: sella el maquillaje y controla el brillo para un acabado suave y parejo. Creado por Ani-K con enfoque en texturas ligeras, uso práctico y un acabado natural que realza tu belleza diaria."
@@ -7066,7 +8965,29 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/F9B13253-A4A2-458B-9264-7C1807D7D0BA.png?v=1792702974",
-    "description": "Un fucsia atrevido que ilumina el rostro al instante. Su acabado mate mineralizado deja ese colorcito de niña linda, pero peligrosa, con una pigmentación increíble y un difuminado perfecto."
+    "description": "Un fucsia atrevido que ilumina el rostro al instante. Su acabado mate mineralizado deja ese colorcito de niña linda, pero peligrosa, con una pigmentación increíble y un difuminado perfecto.",
+    "shades": [
+      {
+        "name": "Tono 01 Rosa Bebé",
+        "hex": "#F4B4C2",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/F9B13253-A4A2-458B-9264-7C1807D7D0BA.png?v=1792702974"
+      },
+      {
+        "name": "Tono 02 Durazno",
+        "hex": "#EA9884",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/F9B13253-A4A2-458B-9264-7C1807D7D0BA.png?v=1792702974"
+      },
+      {
+        "name": "Tono 03 Coral",
+        "hex": "#E0756D",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/F9B13253-A4A2-458B-9264-7C1807D7D0BA.png?v=1792702974"
+      },
+      {
+        "name": "Tono 04 Palo de Rosa",
+        "hex": "#C67185",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/F9B13253-A4A2-458B-9264-7C1807D7D0BA.png?v=1792702974"
+      }
+    ]
   },
   {
     "id": "SUB_dcbbc5577df14954b771e5b34b3db22a",
@@ -7172,7 +9093,29 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/712f46f2-2ce3-45ff-9c2e-7dd38c121232.webp?v=1706344650&width=1000",
-    "description": "Iluminador luna de KARITE: iluminador de partículas finas para resaltar pómulos, arco de la ceja y nariz con luz sutil. Opción práctica de Karité pensada para aportar buena cobertura y color duradero en tu maquillaje cotidiano."
+    "description": "Iluminador luna de KARITE: iluminador de partículas finas para resaltar pómulos, arco de la ceja y nariz con luz sutil. Opción práctica de Karité pensada para aportar buena cobertura y color duradero en tu maquillaje cotidiano.",
+    "shades": [
+      {
+        "name": "Tono 01 Perla",
+        "hex": "#F5ECE4",
+        "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/712f46f2-2ce3-45ff-9c2e-7dd38c121232.webp?v=1706344650&width=1000"
+      },
+      {
+        "name": "Tono 02 Champagne",
+        "hex": "#F1DFC2",
+        "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/712f46f2-2ce3-45ff-9c2e-7dd38c121232.webp?v=1706344650&width=1000"
+      },
+      {
+        "name": "Tono 03 Rosa Dorado",
+        "hex": "#E8BFB8",
+        "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/712f46f2-2ce3-45ff-9c2e-7dd38c121232.webp?v=1706344650&width=1000"
+      },
+      {
+        "name": "Tono 04 Dorado",
+        "hex": "#DFB77A",
+        "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/712f46f2-2ce3-45ff-9c2e-7dd38c121232.webp?v=1706344650&width=1000"
+      }
+    ]
   },
   {
     "id": "SUB_8a109bef4ff44a3d998975c0aae5060f",
@@ -7244,7 +9187,29 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/4X8A1015.jpg?v=1729190825&width=1000",
-    "description": "Iluminador en polvo de LA CATELRRA: sella el maquillaje y controla el brillo para un acabado suave y parejo. Referencia de La Catelrra elaborada para complementar tu rutina con aplicación práctica y acabado favorecedor."
+    "description": "Iluminador en polvo de LA CATELRRA: sella el maquillaje y controla el brillo para un acabado suave y parejo. Referencia de La Catelrra elaborada para complementar tu rutina con aplicación práctica y acabado favorecedor.",
+    "shades": [
+      {
+        "name": "Tono 01 Perla",
+        "hex": "#F5ECE4",
+        "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/4X8A1015.jpg?v=1729190825&width=1000"
+      },
+      {
+        "name": "Tono 02 Champagne",
+        "hex": "#F1DFC2",
+        "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/4X8A1015.jpg?v=1729190825&width=1000"
+      },
+      {
+        "name": "Tono 03 Rosa Dorado",
+        "hex": "#E8BFB8",
+        "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/4X8A1015.jpg?v=1729190825&width=1000"
+      },
+      {
+        "name": "Tono 04 Dorado",
+        "hex": "#DFB77A",
+        "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/4X8A1015.jpg?v=1729190825&width=1000"
+      }
+    ]
   },
   {
     "id": "SUB_118d6e9131cc441ba811505d683f937e",
@@ -7280,7 +9245,29 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/10.png?v=1780869489",
-    "description": "Los Iluminadores Mocallure llenan tu piel de magia con tonos únicos y destellos encantadores . Suave, radiante y con el brillo perfecto , son el secreto para resaltar tus facciones y robar todas las miradas ."
+    "description": "Los Iluminadores Mocallure llenan tu piel de magia con tonos únicos y destellos encantadores . Suave, radiante y con el brillo perfecto , son el secreto para resaltar tus facciones y robar todas las miradas .",
+    "shades": [
+      {
+        "name": "Tono 01 Perla",
+        "hex": "#F5ECE4",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/10.png?v=1780869489"
+      },
+      {
+        "name": "Tono 02 Champagne",
+        "hex": "#F1DFC2",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/10.png?v=1780869489"
+      },
+      {
+        "name": "Tono 03 Rosa Dorado",
+        "hex": "#E8BFB8",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/10.png?v=1780869489"
+      },
+      {
+        "name": "Tono 04 Dorado",
+        "hex": "#DFB77A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/10.png?v=1780869489"
+      }
+    ]
   },
   {
     "id": "SUB_ba5518269a534a90bb9e2b15be1fb962",
@@ -7292,7 +9279,29 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRw830jHKdWWcsqkgSHWXD0xAsNeT5pr2mI5rp1Gr7yCr7H1Bna",
-    "description": "Iluminador corazon de HI ZIS: iluminador de partículas finas para resaltar pómulos, arco de la ceja y nariz con luz sutil. Línea moderna de Hi Zis que destaca por sus empaques funcionales y fórmulas ligeras fáciles de trabajar."
+    "description": "Iluminador corazon de HI ZIS: iluminador de partículas finas para resaltar pómulos, arco de la ceja y nariz con luz sutil. Línea moderna de Hi Zis que destaca por sus empaques funcionales y fórmulas ligeras fáciles de trabajar.",
+    "shades": [
+      {
+        "name": "Tono 01 Perla",
+        "hex": "#F5ECE4",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRw830jHKdWWcsqkgSHWXD0xAsNeT5pr2mI5rp1Gr7yCr7H1Bna"
+      },
+      {
+        "name": "Tono 02 Champagne",
+        "hex": "#F1DFC2",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRw830jHKdWWcsqkgSHWXD0xAsNeT5pr2mI5rp1Gr7yCr7H1Bna"
+      },
+      {
+        "name": "Tono 03 Rosa Dorado",
+        "hex": "#E8BFB8",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRw830jHKdWWcsqkgSHWXD0xAsNeT5pr2mI5rp1Gr7yCr7H1Bna"
+      },
+      {
+        "name": "Tono 04 Dorado",
+        "hex": "#DFB77A",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRw830jHKdWWcsqkgSHWXD0xAsNeT5pr2mI5rp1Gr7yCr7H1Bna"
+      }
+    ]
   },
   {
     "id": "SUB_74cb243dedd34bc4b1636e3e9f950f2b",
@@ -7328,7 +9337,29 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhiLylQV0ZZSw1rKix_THnEJj0Yexl3wjYL8gcPsPPQBYvdSvq",
-    "description": "Iluminador líquido de MISS BETTY: iluminador cremoso que aporta un brillo jugoso y natural en pómulos y puntos altos del rostro."
+    "description": "Iluminador líquido de MISS BETTY: iluminador cremoso que aporta un brillo jugoso y natural en pómulos y puntos altos del rostro.",
+    "shades": [
+      {
+        "name": "Tono 01 Perla",
+        "hex": "#F5ECE4",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhiLylQV0ZZSw1rKix_THnEJj0Yexl3wjYL8gcPsPPQBYvdSvq"
+      },
+      {
+        "name": "Tono 02 Champagne",
+        "hex": "#F1DFC2",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhiLylQV0ZZSw1rKix_THnEJj0Yexl3wjYL8gcPsPPQBYvdSvq"
+      },
+      {
+        "name": "Tono 03 Rosa Dorado",
+        "hex": "#E8BFB8",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhiLylQV0ZZSw1rKix_THnEJj0Yexl3wjYL8gcPsPPQBYvdSvq"
+      },
+      {
+        "name": "Tono 04 Dorado",
+        "hex": "#DFB77A",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhiLylQV0ZZSw1rKix_THnEJj0Yexl3wjYL8gcPsPPQBYvdSvq"
+      }
+    ]
   },
   {
     "id": "SUB_a1e01d3f7a1f436cb16999aae54929ef",
@@ -7480,7 +9511,29 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/20251013182407_834_12.png?v=1781529855&width=1000",
-    "description": "Puppy angel iluminador de KEVIN & COCO: iluminador de partículas finas para resaltar pómulos, arco de la ceja y nariz con luz sutil. Estilo creativo de Kevin & Coco que combina diseños llamativos con fórmulas prácticas para looks versátiles."
+    "description": "Puppy angel iluminador de KEVIN & COCO: iluminador de partículas finas para resaltar pómulos, arco de la ceja y nariz con luz sutil. Estilo creativo de Kevin & Coco que combina diseños llamativos con fórmulas prácticas para looks versátiles.",
+    "shades": [
+      {
+        "name": "Tono 01 Perla",
+        "hex": "#F5ECE4",
+        "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/20251013182407_834_12.png?v=1781529855&width=1000"
+      },
+      {
+        "name": "Tono 02 Champagne",
+        "hex": "#F1DFC2",
+        "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/20251013182407_834_12.png?v=1781529855&width=1000"
+      },
+      {
+        "name": "Tono 03 Rosa Dorado",
+        "hex": "#E8BFB8",
+        "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/20251013182407_834_12.png?v=1781529855&width=1000"
+      },
+      {
+        "name": "Tono 04 Dorado",
+        "hex": "#DFB77A",
+        "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/20251013182407_834_12.png?v=1781529855&width=1000"
+      }
+    ]
   },
   {
     "id": "SUB_c787eda696554ed59f9e050d446dadf6",
@@ -7504,7 +9557,29 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://bonitaexpress.co/wp-content/uploads/2025/01/Iluminador-Montoc-Light-Set-Individual-tonos-Swatches.jpg",
-    "description": "Iluminador en polvo de MONTOC: sella el maquillaje y controla el brillo para un acabado suave y parejo. Desarrollado por Montoc pensando en resultados de nivel profesional, alta suavidad y comodidad durante toda la jornada."
+    "description": "Iluminador en polvo de MONTOC: sella el maquillaje y controla el brillo para un acabado suave y parejo. Desarrollado por Montoc pensando en resultados de nivel profesional, alta suavidad y comodidad durante toda la jornada.",
+    "shades": [
+      {
+        "name": "Tono 01 Perla",
+        "hex": "#F5ECE4",
+        "imageUrl": "https://bonitaexpress.co/wp-content/uploads/2025/01/Iluminador-Montoc-Light-Set-Individual-tonos-Swatches.jpg"
+      },
+      {
+        "name": "Tono 02 Champagne",
+        "hex": "#F1DFC2",
+        "imageUrl": "https://bonitaexpress.co/wp-content/uploads/2025/01/Iluminador-Montoc-Light-Set-Individual-tonos-Swatches.jpg"
+      },
+      {
+        "name": "Tono 03 Rosa Dorado",
+        "hex": "#E8BFB8",
+        "imageUrl": "https://bonitaexpress.co/wp-content/uploads/2025/01/Iluminador-Montoc-Light-Set-Individual-tonos-Swatches.jpg"
+      },
+      {
+        "name": "Tono 04 Dorado",
+        "hex": "#DFB77A",
+        "imageUrl": "https://bonitaexpress.co/wp-content/uploads/2025/01/Iluminador-Montoc-Light-Set-Individual-tonos-Swatches.jpg"
+      }
+    ]
   },
   {
     "id": "SUB_ac1d9bb0afd7493dbc678afadd4ebd4d",
@@ -7516,7 +9591,29 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://tutiendaprama.com/wp-content/uploads/2026/03/ChatGPT-Image-21-mar-2026-16_54_31.png",
-    "description": "Iluminador en barra de CELESTIAL: iluminador cremoso que aporta un brillo jugoso y natural en pómulos y puntos altos del rostro."
+    "description": "Iluminador en barra de CELESTIAL: iluminador cremoso que aporta un brillo jugoso y natural en pómulos y puntos altos del rostro.",
+    "shades": [
+      {
+        "name": "Tono 01 Perla",
+        "hex": "#F5ECE4",
+        "imageUrl": "https://tutiendaprama.com/wp-content/uploads/2026/03/ChatGPT-Image-21-mar-2026-16_54_31.png"
+      },
+      {
+        "name": "Tono 02 Champagne",
+        "hex": "#F1DFC2",
+        "imageUrl": "https://tutiendaprama.com/wp-content/uploads/2026/03/ChatGPT-Image-21-mar-2026-16_54_31.png"
+      },
+      {
+        "name": "Tono 03 Rosa Dorado",
+        "hex": "#E8BFB8",
+        "imageUrl": "https://tutiendaprama.com/wp-content/uploads/2026/03/ChatGPT-Image-21-mar-2026-16_54_31.png"
+      },
+      {
+        "name": "Tono 04 Dorado",
+        "hex": "#DFB77A",
+        "imageUrl": "https://tutiendaprama.com/wp-content/uploads/2026/03/ChatGPT-Image-21-mar-2026-16_54_31.png"
+      }
+    ]
   },
   {
     "id": "SUB_d22edd1463464ff7b5587b11cb01b32d",
@@ -7528,7 +9625,29 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtWq4jVBA_AFWvjJBQPd1FQ7A55J5CW5q5XShaRvkjRJsYVdwy",
-    "description": "Iluminador powder de LA CATELRRA: iluminador de partículas finas para resaltar pómulos, arco de la ceja y nariz con luz sutil. Referencia de La Catelrra elaborada para complementar tu rutina con aplicación práctica y acabado favorecedor."
+    "description": "Iluminador powder de LA CATELRRA: iluminador de partículas finas para resaltar pómulos, arco de la ceja y nariz con luz sutil. Referencia de La Catelrra elaborada para complementar tu rutina con aplicación práctica y acabado favorecedor.",
+    "shades": [
+      {
+        "name": "Tono 01 Perla",
+        "hex": "#F5ECE4",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtWq4jVBA_AFWvjJBQPd1FQ7A55J5CW5q5XShaRvkjRJsYVdwy"
+      },
+      {
+        "name": "Tono 02 Champagne",
+        "hex": "#F1DFC2",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtWq4jVBA_AFWvjJBQPd1FQ7A55J5CW5q5XShaRvkjRJsYVdwy"
+      },
+      {
+        "name": "Tono 03 Rosa Dorado",
+        "hex": "#E8BFB8",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtWq4jVBA_AFWvjJBQPd1FQ7A55J5CW5q5XShaRvkjRJsYVdwy"
+      },
+      {
+        "name": "Tono 04 Dorado",
+        "hex": "#DFB77A",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtWq4jVBA_AFWvjJBQPd1FQ7A55J5CW5q5XShaRvkjRJsYVdwy"
+      }
+    ]
   },
   {
     "id": "SUB_0f487bfe977944a787d1ffc5c617ae79",
@@ -7549,7 +9668,7 @@ export const INITIAL_PRODUCTS = [
       {
         "name": "Iluminador 02 Jelly",
         "hex": "#EBC1B8",
-        "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/01/01_CRYSTAL-1.png"
+        "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/01/TONOS_4fb3a3ed-1fb4-41c7-86bb-fe.webp"
       },
       {
         "name": "Iluminador 03 Jelly",
@@ -7559,7 +9678,7 @@ export const INITIAL_PRODUCTS = [
       {
         "name": "Iluminador 04 Jelly",
         "hex": "#BE855D",
-        "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/01/01_CRYSTAL-1.png"
+        "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/01/TONOS_4fb3a3ed-1fb4-41c7-86bb-fe.webp"
       }
     ],
     "description": "Logra un brillo natural y jugoso al instante con su innovadora textura jelly que se funde con la piel, aportando un efecto glow fresco y luminoso sin sensación pesada."
@@ -7610,7 +9729,29 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgH680Nm6Vw7UCC5acYo9qWBbVr6f_IjRQwPCEW1AbNZvLTbp-",
-    "description": "Iluminador multicolor de KEVIN & COCO: iluminador de partículas finas para resaltar pómulos, arco de la ceja y nariz con luz sutil. Estilo creativo de Kevin & Coco que combina diseños llamativos con fórmulas prácticas para looks versátiles."
+    "description": "Iluminador multicolor de KEVIN & COCO: iluminador de partículas finas para resaltar pómulos, arco de la ceja y nariz con luz sutil. Estilo creativo de Kevin & Coco que combina diseños llamativos con fórmulas prácticas para looks versátiles.",
+    "shades": [
+      {
+        "name": "Tono 01 Perla",
+        "hex": "#F5ECE4",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgH680Nm6Vw7UCC5acYo9qWBbVr6f_IjRQwPCEW1AbNZvLTbp-"
+      },
+      {
+        "name": "Tono 02 Champagne",
+        "hex": "#F1DFC2",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgH680Nm6Vw7UCC5acYo9qWBbVr6f_IjRQwPCEW1AbNZvLTbp-"
+      },
+      {
+        "name": "Tono 03 Rosa Dorado",
+        "hex": "#E8BFB8",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgH680Nm6Vw7UCC5acYo9qWBbVr6f_IjRQwPCEW1AbNZvLTbp-"
+      },
+      {
+        "name": "Tono 04 Dorado",
+        "hex": "#DFB77A",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgH680Nm6Vw7UCC5acYo9qWBbVr6f_IjRQwPCEW1AbNZvLTbp-"
+      }
+    ]
   },
   {
     "id": "SUB_6ab62d7c7ebe4ad5aff4c461e0a11983",
@@ -8317,7 +10458,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 3900,
     "category": "accessories",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLAmFsoona1rdEglbW9ErTqpcmzdrw-c1oHNwkRA7J-ru1wet0",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0956/0083/6977/files/LASH03-S_bb0a693d-8eb5-437d-ba5f-959bb74a4a9e.png?v=1762910644",
     "description": "Pestañas punto a punto de LA CATELRRA: pestañas postizas ligeras y cómodas diseñadas para aportar volumen y realzar tu mirada. Referencia de La Catelrra elaborada para complementar tu rutina con aplicación práctica y acabado favorecedor."
   },
   {
@@ -8785,7 +10926,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 12400,
     "category": "body",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_CY3M-CtLEiLGFfHFp_w2j-RLvNaJN2RbGYlCitJgOeACEWT1",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/Capturadepantalla2026-07-19125531.png?v=1784483752",
     "description": "Iluminador corporal de ELAYA: cuidado personal formulado para nutrir, suavizar y consentir tu piel o cabello. Producto de Elaya diseñado con textura agradable y aplicación sencilla para complementar tu rutina diaria de belleza."
   },
   {
@@ -8833,7 +10974,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 23400,
     "category": "body",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhmtIQy8QlsFhq1Bm-zcG4aAAGcEHJzgbt8UZ_RtkmKdzyg8y9",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/Capturadepantalla2025-06-10112235.png?v=1749572658",
     "description": "Termo protector desenredante de DREAM ON: cuidado personal formulado para nutrir, suavizar y consentir tu piel o cabello. Edición de Dream On pensada para ofrecer textura confortable, buena pigmentación y una experiencia práctica de uso."
   },
   {
@@ -9326,7 +11467,39 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/MOC2413.jpg?v=1786171186&width=1000",
-    "description": "Labial en barra de MOCMALLURE: labial cremoso de color vibrante que mantiene los labios suaves e hidratados. Diseño contemporáneo de Mocmallure pensado para ofrecer textura sedosa y buena fijación durante el día."
+    "description": "Labial en barra de MOCMALLURE: labial cremoso de color vibrante que mantiene los labios suaves e hidratados. Diseño contemporáneo de Mocmallure pensado para ofrecer textura sedosa y buena fijación durante el día.",
+    "shades": [
+      {
+        "name": "Tono 01 Nude Suave",
+        "hex": "#D9A796",
+        "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/MOC2413.jpg?v=1786171186&width=1000"
+      },
+      {
+        "name": "Tono 02 Palo de Rosa",
+        "hex": "#C67E90",
+        "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/MOC2413.jpg?v=1786171186&width=1000"
+      },
+      {
+        "name": "Tono 03 Malva",
+        "hex": "#AE637A",
+        "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/MOC2413.jpg?v=1786171186&width=1000"
+      },
+      {
+        "name": "Tono 04 Coral",
+        "hex": "#D96B62",
+        "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/MOC2413.jpg?v=1786171186&width=1000"
+      },
+      {
+        "name": "Tono 05 Rojo Clásico",
+        "hex": "#B8293D",
+        "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/MOC2413.jpg?v=1786171186&width=1000"
+      },
+      {
+        "name": "Tono 06 Vino",
+        "hex": "#7B243C",
+        "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/MOC2413.jpg?v=1786171186&width=1000"
+      }
+    ]
   },
   {
     "id": "SUB_d77c0754c06e4edf80cdebc128bd9203",
@@ -9350,7 +11523,29 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYInNFOEcuvLtK3NIWbihIXb6cRD-ZlbEpcthHcxqufOwq2b2_",
-    "description": "Polvo facial loose powder de MOCMALLURE: sella el maquillaje y controla el brillo para un acabado suave y parejo. Diseño contemporáneo de Mocmallure pensado para ofrecer textura sedosa y buena fijación durante el día."
+    "description": "Polvo facial loose powder de MOCMALLURE: sella el maquillaje y controla el brillo para un acabado suave y parejo. Diseño contemporáneo de Mocmallure pensado para ofrecer textura sedosa y buena fijación durante el día.",
+    "shades": [
+      {
+        "name": "Tono 01 Claro",
+        "hex": "#F3DCC6",
+        "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYInNFOEcuvLtK3NIWbihIXb6cRD-ZlbEpcthHcxqufOwq2b2_"
+      },
+      {
+        "name": "Tono 02 Natural",
+        "hex": "#E2BA96",
+        "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYInNFOEcuvLtK3NIWbihIXb6cRD-ZlbEpcthHcxqufOwq2b2_"
+      },
+      {
+        "name": "Tono 03 Beige",
+        "hex": "#CE9B72",
+        "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYInNFOEcuvLtK3NIWbihIXb6cRD-ZlbEpcthHcxqufOwq2b2_"
+      },
+      {
+        "name": "Tono 04 Canela",
+        "hex": "#B0774D",
+        "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYInNFOEcuvLtK3NIWbihIXb6cRD-ZlbEpcthHcxqufOwq2b2_"
+      }
+    ]
   },
   {
     "id": "SUB_488055c11ca749e3bd0767b30e658e9a",
@@ -9361,8 +11556,40 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 3400,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQhcvuvLQt_ruXqRVAsLogO1lotmYf_cwuUDbsvdklBr8dLZZS",
-    "description": "Lip gloss de POLA AYLIN: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0786/5758/5265/files/LIPGLOSSHIDRATANTECONCOLOR_APLICADORGRUESOGLOSSYALLDAYBYPOLAAYLRREF.PA8655.webp?v=1795721562",
+    "description": "Lip gloss de POLA AYLIN: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar.",
+    "shades": [
+      {
+        "name": "Tono 01 Nude Rosado",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/5758/5265/files/LIPGLOSSHIDRATANTECONCOLOR_APLICADORGRUESOGLOSSYALLDAYBYPOLAAYLRREF.PA8655.webp?v=1795721562"
+      },
+      {
+        "name": "Tono 02 Palo de Rosa",
+        "hex": "#C67E90",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/5758/5265/files/LIPGLOSSHIDRATANTECONCOLOR_APLICADORGRUESOGLOSSYALLDAYBYPOLAAYLRREF.PA8655.webp?v=1795721562"
+      },
+      {
+        "name": "Tono 03 Durazno",
+        "hex": "#E59680",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/5758/5265/files/LIPGLOSSHIDRATANTECONCOLOR_APLICADORGRUESOGLOSSYALLDAYBYPOLAAYLRREF.PA8655.webp?v=1795721562"
+      },
+      {
+        "name": "Tono 04 Rosa Intenso",
+        "hex": "#D85A82",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/5758/5265/files/LIPGLOSSHIDRATANTECONCOLOR_APLICADORGRUESOGLOSSYALLDAYBYPOLAAYLRREF.PA8655.webp?v=1795721562"
+      },
+      {
+        "name": "Tono 05 Terracota",
+        "hex": "#B56358",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/5758/5265/files/LIPGLOSSHIDRATANTECONCOLOR_APLICADORGRUESOGLOSSYALLDAYBYPOLAAYLRREF.PA8655.webp?v=1795721562"
+      },
+      {
+        "name": "Tono 06 Frambuesa",
+        "hex": "#9E314A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0786/5758/5265/files/LIPGLOSSHIDRATANTECONCOLOR_APLICADORGRUESOGLOSSYALLDAYBYPOLAAYLRREF.PA8655.webp?v=1795721562"
+      }
+    ]
   },
   {
     "id": "SUB_bff9a6ea9dd84f9ca33b0619f3b301c0",
@@ -9374,7 +11601,39 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/40.jpg?v=1784732808&width=1000",
-    "description": "Brillos labiales hidratantes con llavero de LUCKY MODEL: realza y cuida tus labios con textura cómoda y acabado favorecedor."
+    "description": "Brillos labiales hidratantes con llavero de LUCKY MODEL: realza y cuida tus labios con textura cómoda y acabado favorecedor.",
+    "shades": [
+      {
+        "name": "Tono 01 Nude Rosado",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/40.jpg?v=1784732808&width=1000"
+      },
+      {
+        "name": "Tono 02 Palo de Rosa",
+        "hex": "#C67E90",
+        "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/40.jpg?v=1784732808&width=1000"
+      },
+      {
+        "name": "Tono 03 Durazno",
+        "hex": "#E59680",
+        "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/40.jpg?v=1784732808&width=1000"
+      },
+      {
+        "name": "Tono 04 Rosa Intenso",
+        "hex": "#D85A82",
+        "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/40.jpg?v=1784732808&width=1000"
+      },
+      {
+        "name": "Tono 05 Terracota",
+        "hex": "#B56358",
+        "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/40.jpg?v=1784732808&width=1000"
+      },
+      {
+        "name": "Tono 06 Frambuesa",
+        "hex": "#9E314A",
+        "imageUrl": "https://www.lcbeautycolombia.com/cdn/shop/files/40.jpg?v=1784732808&width=1000"
+      }
+    ]
   },
   {
     "id": "SUB_ec01d1c06cc942e398750932cbe754fc",
@@ -9434,7 +11693,29 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/Expositorlavandadeiluminadores.png?v=1796657505",
-    "description": "Iluminador líquido de BILLION BEAUTY: iluminador cremoso que aporta un brillo jugoso y natural en pómulos y puntos altos del rostro."
+    "description": "Iluminador líquido de BILLION BEAUTY: iluminador cremoso que aporta un brillo jugoso y natural en pómulos y puntos altos del rostro.",
+    "shades": [
+      {
+        "name": "Tono 01 Perla",
+        "hex": "#F5ECE4",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/Expositorlavandadeiluminadores.png?v=1796657505"
+      },
+      {
+        "name": "Tono 02 Champagne",
+        "hex": "#F1DFC2",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/Expositorlavandadeiluminadores.png?v=1796657505"
+      },
+      {
+        "name": "Tono 03 Rosa Dorado",
+        "hex": "#E8BFB8",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/Expositorlavandadeiluminadores.png?v=1796657505"
+      },
+      {
+        "name": "Tono 04 Dorado",
+        "hex": "#DFB77A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/Expositorlavandadeiluminadores.png?v=1796657505"
+      }
+    ]
   },
   {
     "id": "SUB_07c4f88a8e2e4f3fb9ce695c21eae823",
@@ -9725,7 +12006,39 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_748249-CBT110660222088_052026-O.webp",
-    "description": "Labial bonbon de LA.COLORS: labial de color favorecedor y textura confortable para el uso diario. Fórmula de L.A. Colors reconocida por su intensidad de color, buena duración y acabado uniforme."
+    "description": "Labial bonbon de LA.COLORS: labial de color favorecedor y textura confortable para el uso diario. Fórmula de L.A. Colors reconocida por su intensidad de color, buena duración y acabado uniforme.",
+    "shades": [
+      {
+        "name": "Tono 01 Nude Suave",
+        "hex": "#D9A796",
+        "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_748249-CBT110660222088_052026-O.webp"
+      },
+      {
+        "name": "Tono 02 Palo de Rosa",
+        "hex": "#C67E90",
+        "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_748249-CBT110660222088_052026-O.webp"
+      },
+      {
+        "name": "Tono 03 Malva",
+        "hex": "#AE637A",
+        "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_748249-CBT110660222088_052026-O.webp"
+      },
+      {
+        "name": "Tono 04 Coral",
+        "hex": "#D96B62",
+        "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_748249-CBT110660222088_052026-O.webp"
+      },
+      {
+        "name": "Tono 05 Rojo Clásico",
+        "hex": "#B8293D",
+        "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_748249-CBT110660222088_052026-O.webp"
+      },
+      {
+        "name": "Tono 06 Vino",
+        "hex": "#7B243C",
+        "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_748249-CBT110660222088_052026-O.webp"
+      }
+    ]
   },
   {
     "id": "SUB_6487e55002234ec893b3a8a0896762d4",
@@ -10185,7 +12498,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 32500,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkP7ufoJVZ-oq7VQ4U7RwPfkR03PjHeFsEfF1qeOYtuCIH718Y",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/OT_00281125_ATENEAEC_04172.jpg?v=1768921339",
     "description": "Fijador de maquillaje de LA.COLORS: sella y refresca el maquillaje para que se mantenga intacto por más horas. Fórmula de L.A. Colors reconocida por su intensidad de color, buena duración y acabado uniforme."
   },
   {
@@ -10197,7 +12510,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 5200,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGmZYEKORDQwCXwCRR3pfKJl_CgRsb3yHNaDpVRYcfsXjCZKao",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/WhatsAppImage2026-09-01at3.38.51PM_1.jpg?v=1788359732",
     "description": "Fijador de maquillaje de MISS VANESSA: sella y refresca el maquillaje para que se mantenga intacto por más horas."
   },
   {
@@ -10353,7 +12666,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 4600,
     "category": "accessories",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmo7wBH0LAhsNVNWQp8jqfTCAFpOX2c6Ww83J4DxjUdNPCjWrJ",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/WhatsAppImage2026-10-0.jpg?v=1791847573",
     "description": "Cepillo cabello de ENGOL: cepillo diseñado para desenredar suavemente el cabello reduciendo el quiebre y el frizz. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
@@ -10736,7 +13049,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 4500,
     "category": "accessories",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTN3Rke3oM6DwfaOHaLBYrR0KCZbZp8Jpr-uy3sHEeMUb1ZFeKE",
+    "imageUrl": "https://keepbeautymakeup.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-07-at-1.58.59-PM.webp",
     "description": "Aplicador de pestañina de OG: alarga, da volumen y define las pestañas realzando la mirada sin dejar grumos. Fórmula de OG enfocada en texturas sedosas y acabado moderno pensado para adaptarse a pieles latinas."
   },
   {
@@ -10773,7 +13086,29 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0803/1351/6262/files/Rubor-Hello-Kitty-MIIS-COSMETICS.jpg?v=1793829937",
-    "description": "Rubor con fórmula cream to powder. Aporta color y frescura al rostro. ¿Por qué tenerlo en tu punto de venta? Los productos con licencia y de línea infantil son de compra impulsiva y muy buscados para regalo."
+    "description": "Rubor con fórmula cream to powder. Aporta color y frescura al rostro. ¿Por qué tenerlo en tu punto de venta? Los productos con licencia y de línea infantil son de compra impulsiva y muy buscados para regalo.",
+    "shades": [
+      {
+        "name": "Tono 01 Rosa Bebé",
+        "hex": "#F4B4C2",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0803/1351/6262/files/Rubor-Hello-Kitty-MIIS-COSMETICS.jpg?v=1793829937"
+      },
+      {
+        "name": "Tono 02 Durazno",
+        "hex": "#EA9884",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0803/1351/6262/files/Rubor-Hello-Kitty-MIIS-COSMETICS.jpg?v=1793829937"
+      },
+      {
+        "name": "Tono 03 Coral",
+        "hex": "#E0756D",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0803/1351/6262/files/Rubor-Hello-Kitty-MIIS-COSMETICS.jpg?v=1793829937"
+      },
+      {
+        "name": "Tono 04 Palo de Rosa",
+        "hex": "#C67185",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0803/1351/6262/files/Rubor-Hello-Kitty-MIIS-COSMETICS.jpg?v=1793829937"
+      }
+    ]
   },
   {
     "id": "SUB_0d4539f6b6404426841e42cb746f1834",
@@ -11390,7 +13725,29 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDKOdm5S1WB_jsXHn-RDOw7W8rZtq6Ulcleuja85g7gf6KRZzH",
-    "description": "Rubor mini de ENGOL: rubor de alta pigmentación y fácil difuminado que aporta frescura y color a tus mejillas. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
+    "description": "Rubor mini de ENGOL: rubor de alta pigmentación y fácil difuminado que aporta frescura y color a tus mejillas. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día.",
+    "shades": [
+      {
+        "name": "Tono 01 Rosa Bebé",
+        "hex": "#F4B4C2",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDKOdm5S1WB_jsXHn-RDOw7W8rZtq6Ulcleuja85g7gf6KRZzH"
+      },
+      {
+        "name": "Tono 02 Durazno",
+        "hex": "#EA9884",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDKOdm5S1WB_jsXHn-RDOw7W8rZtq6Ulcleuja85g7gf6KRZzH"
+      },
+      {
+        "name": "Tono 03 Coral",
+        "hex": "#E0756D",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDKOdm5S1WB_jsXHn-RDOw7W8rZtq6Ulcleuja85g7gf6KRZzH"
+      },
+      {
+        "name": "Tono 04 Palo de Rosa",
+        "hex": "#C67185",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDKOdm5S1WB_jsXHn-RDOw7W8rZtq6Ulcleuja85g7gf6KRZzH"
+      }
+    ]
   },
   {
     "id": "SUB_9d2004fbe1254bdb9282ec8b0f1bd4d3",
@@ -11402,7 +13759,29 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSs-0hnrnnwSSPCuUnDdnet3k8eYyHcdgcfr_36Qw3IVckdo3PE",
-    "description": "Rubor 4 tonos de MOCMALLURE: paleta de rubores con tonos combinables para aportar color fresco y dimensión a las mejillas. Diseño contemporáneo de Mocmallure pensado para ofrecer textura sedosa y buena fijación durante el día."
+    "description": "Rubor 4 tonos de MOCMALLURE: paleta de rubores con tonos combinables para aportar color fresco y dimensión a las mejillas. Diseño contemporáneo de Mocmallure pensado para ofrecer textura sedosa y buena fijación durante el día.",
+    "shades": [
+      {
+        "name": "Tono 01 Rosa Bebé",
+        "hex": "#F4B4C2",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSs-0hnrnnwSSPCuUnDdnet3k8eYyHcdgcfr_36Qw3IVckdo3PE"
+      },
+      {
+        "name": "Tono 02 Durazno",
+        "hex": "#EA9884",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSs-0hnrnnwSSPCuUnDdnet3k8eYyHcdgcfr_36Qw3IVckdo3PE"
+      },
+      {
+        "name": "Tono 03 Coral",
+        "hex": "#E0756D",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSs-0hnrnnwSSPCuUnDdnet3k8eYyHcdgcfr_36Qw3IVckdo3PE"
+      },
+      {
+        "name": "Tono 04 Palo de Rosa",
+        "hex": "#C67185",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSs-0hnrnnwSSPCuUnDdnet3k8eYyHcdgcfr_36Qw3IVckdo3PE"
+      }
+    ]
   },
   {
     "id": "SUB_0b17b96dcbb644c2ab1d7d66bc95d4ee",
@@ -11423,7 +13802,7 @@ export const INITIAL_PRODUCTS = [
       {
         "name": "Mousse Gerbera",
         "hex": "#E58A82",
-        "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/05/rubor-mousse-2026-1.png"
+        "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/05/rubor-mousse-fresia-2026-1.png"
       },
       {
         "name": "Mousse Lirio",
@@ -11433,7 +13812,7 @@ export const INITIAL_PRODUCTS = [
       {
         "name": "Mousse Tulipan",
         "hex": "#9E4259",
-        "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/05/rubor-mousse-2026-1.png"
+        "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/05/rubor-mousse-fresia-2026-1.png"
       }
     ],
     "description": "El Rubor Mousse ELAYA aporta un toque de color natural, fresco y luminoso a tus mejillas. Su textura suave tipo mousse se difumina fácilmente, dejando un acabado delicado y ligero, ideal para el maquillaje diario."
@@ -11448,7 +13827,29 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://engolcollections.com/cdn/shop/files/glow-227.jpg?v=1784141052",
-    "description": "Rubor espejo de ENGOL: rubor de alta pigmentación y fácil difuminado que aporta frescura y color a tus mejillas. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
+    "description": "Rubor espejo de ENGOL: rubor de alta pigmentación y fácil difuminado que aporta frescura y color a tus mejillas. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día.",
+    "shades": [
+      {
+        "name": "Tono 01 Rosa Bebé",
+        "hex": "#F4B4C2",
+        "imageUrl": "https://engolcollections.com/cdn/shop/files/glow-227.jpg?v=1784141052"
+      },
+      {
+        "name": "Tono 02 Durazno",
+        "hex": "#EA9884",
+        "imageUrl": "https://engolcollections.com/cdn/shop/files/glow-227.jpg?v=1784141052"
+      },
+      {
+        "name": "Tono 03 Coral",
+        "hex": "#E0756D",
+        "imageUrl": "https://engolcollections.com/cdn/shop/files/glow-227.jpg?v=1784141052"
+      },
+      {
+        "name": "Tono 04 Palo de Rosa",
+        "hex": "#C67185",
+        "imageUrl": "https://engolcollections.com/cdn/shop/files/glow-227.jpg?v=1784141052"
+      }
+    ]
   },
   {
     "id": "SUB_b33847a242db473d9ce3ed24cd7d3a7c",
@@ -11464,12 +13865,12 @@ export const INITIAL_PRODUCTS = [
       {
         "name": "Ref 1",
         "hex": "#F4B4C2",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/RuborllaveroperritoEngol_1_261ae91e-790a-4be5-aabf-37aaed264f9e.jpg?v=1789560607"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/RuborllaveroperritoEngol_2_be928cb5-c0b3-49ae-95d1-334fe28afc76.png?v=1789560607"
       },
       {
         "name": "Ref 2",
         "hex": "#E58A82",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/RuborllaveroperritoEngol_1_261ae91e-790a-4be5-aabf-37aaed264f9e.jpg?v=1789560607"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/RuborllaveroperritoEngol_1_9a116d5d-a68f-424d-88e9-31e3919f7982.png?v=1789560607"
       },
       {
         "name": "Ref 3",
@@ -11479,7 +13880,7 @@ export const INITIAL_PRODUCTS = [
       {
         "name": "Ref 4",
         "hex": "#9E4259",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/RuborllaveroperritoEngol_1_261ae91e-790a-4be5-aabf-37aaed264f9e.jpg?v=1789560607"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0717/0424/8458/files/RuborllaveroperritoEngol_2_be928cb5-c0b3-49ae-95d1-334fe28afc76.png?v=1789560607"
       }
     ],
     "description": "Un rubor tan lindo como práctico para llevar a todas partes. Su diseño en forma de corazón incluye un divertido llavero de perrito tipo globo , ideal para colgar en la cosmetiquera, bolso o llaves y tener tu rubor siempre a la mano."
@@ -11494,7 +13895,29 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRjbmPl-hA_qMULCzJ6OgT6_r2gMM8OKSNrbZFkHVfsFNVg0TgP",
-    "description": "Rubor berrys glam de ENGOL: rubor de alta pigmentación y fácil difuminado que aporta frescura y color a tus mejillas con extracto de frutos rojos de acción antioxidante. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
+    "description": "Rubor berrys glam de ENGOL: rubor de alta pigmentación y fácil difuminado que aporta frescura y color a tus mejillas con extracto de frutos rojos de acción antioxidante. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día.",
+    "shades": [
+      {
+        "name": "Tono 01 Rosa Bebé",
+        "hex": "#F4B4C2",
+        "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRjbmPl-hA_qMULCzJ6OgT6_r2gMM8OKSNrbZFkHVfsFNVg0TgP"
+      },
+      {
+        "name": "Tono 02 Durazno",
+        "hex": "#EA9884",
+        "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRjbmPl-hA_qMULCzJ6OgT6_r2gMM8OKSNrbZFkHVfsFNVg0TgP"
+      },
+      {
+        "name": "Tono 03 Coral",
+        "hex": "#E0756D",
+        "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRjbmPl-hA_qMULCzJ6OgT6_r2gMM8OKSNrbZFkHVfsFNVg0TgP"
+      },
+      {
+        "name": "Tono 04 Palo de Rosa",
+        "hex": "#C67185",
+        "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRjbmPl-hA_qMULCzJ6OgT6_r2gMM8OKSNrbZFkHVfsFNVg0TgP"
+      }
+    ]
   },
   {
     "id": "SUB_ae2f3c10143e4696b3fbbac93a87caff",
@@ -11508,24 +13931,64 @@ export const INITIAL_PRODUCTS = [
     "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/abril-43-1.png?v=1788321158",
     "shades": [
       {
-        "name": "Azul",
-        "hex": "#4C8EC4",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/abril-43-1.png?v=1788321158"
+        "name": "Melu Carrussel 01",
+        "hex": "#F4B4C2",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/CM01_0c336ff4-5aa1-47c2-9f6e-925182a1e8c8.webp?v=1792078182"
       },
       {
-        "name": "Naranja",
-        "hex": "#EB9576",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/abril-43-1.png?v=1788321158"
+        "name": "Melu Trampolin 02",
+        "hex": "#EB96AA",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/CM02_d711558d-a539-4c49-80ef-0f46971400c2.webp?v=1792078207"
       },
       {
-        "name": "Rojo",
-        "hex": "#BF2D42",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/abril-43-1.png?v=1788321158"
+        "name": "Melu Roda Gigante 03",
+        "hex": "#E58A82",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/CM03_0f99843a-ba50-412a-89f4-1f9333eab9eb.webp?v=1792504008"
       },
       {
-        "name": "Rosa Claro",
-        "hex": "#ECD0B5",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0671/3783/1120/files/abril-43-1.png?v=1788321158"
+        "name": "Melu Arcade 04",
+        "hex": "#D8758E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/CM04_22d79cd0-42fa-438e-8cf2-fbb2c51f4043.webp?v=1792504020"
+      },
+      {
+        "name": "Melu Karaoque 05",
+        "hex": "#CC6E68",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/CM05_18487372-dc45-4e45-841d-74c456d42898.webp?v=1792504031"
+      },
+      {
+        "name": "Melu Ping Pong 06",
+        "hex": "#C35E7A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/CM06_44f44db3-8633-49ab-b324-b1a90373dffe.webp?v=1792078228"
+      },
+      {
+        "name": "Melu Montanha Russa 07",
+        "hex": "#B2526B",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/CM07_1c2adba5-e980-4d25-803b-21d50d0eebc2.webp?v=1792078239"
+      },
+      {
+        "name": "Melu Piscina De Bolinha 08",
+        "hex": "#9E4259",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/CM08_661f6b10-3b65-4d81-89dc-c1f9986a1da9.webp?v=1792078255"
+      },
+      {
+        "name": "Melu Casa De Boneca 09",
+        "hex": "#C35E7A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/CM09_b39e891a-1b82-4532-9b45-b191721df596.webp?v=1792078266"
+      },
+      {
+        "name": "Melu Video Game 10",
+        "hex": "#B2526B",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/CM09_60528965-2db3-47b2-afa1-adcbf23c18f0.webp?v=1792078281"
+      },
+      {
+        "name": "Melu Circo 11",
+        "hex": "#B2526B",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/CM11_9a40614f-a984-4064-8f19-ae44c0cbf002.webp?v=1792078293"
+      },
+      {
+        "name": "Melu Patins 12",
+        "hex": "#9E4259",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0277/4833/5703/files/CM12_733c2de0-60db-41e2-b94b-38cb0b52b21e.webp?v=1792078304"
       }
     ],
     "description": "Hermoso rubor 2 en 1 perfecto para utilizar en los labios, actua segun el ph de piel y da un color rosa super lindo. Disponible en 4 presentaciones super lindas, te encatara!."
@@ -11627,7 +14090,29 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdP49Cl0Wuxhc2yXseuwGeHR6sbg932GYxnrwO3UDe9ciQ-Msu",
-    "description": "Rubor trío de PURPURE: paleta de rubores con tonos combinables para aportar color fresco y dimensión a las mejillas. Fórmula de Purpure Makeup orientada a entregar color uniforme, suavidad y un toque sofisticado en cada aplicación."
+    "description": "Rubor trío de PURPURE: paleta de rubores con tonos combinables para aportar color fresco y dimensión a las mejillas. Fórmula de Purpure Makeup orientada a entregar color uniforme, suavidad y un toque sofisticado en cada aplicación.",
+    "shades": [
+      {
+        "name": "Tono 01 Rosa Bebé",
+        "hex": "#F4B4C2",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdP49Cl0Wuxhc2yXseuwGeHR6sbg932GYxnrwO3UDe9ciQ-Msu"
+      },
+      {
+        "name": "Tono 02 Durazno",
+        "hex": "#EA9884",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdP49Cl0Wuxhc2yXseuwGeHR6sbg932GYxnrwO3UDe9ciQ-Msu"
+      },
+      {
+        "name": "Tono 03 Coral",
+        "hex": "#E0756D",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdP49Cl0Wuxhc2yXseuwGeHR6sbg932GYxnrwO3UDe9ciQ-Msu"
+      },
+      {
+        "name": "Tono 04 Palo de Rosa",
+        "hex": "#C67185",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdP49Cl0Wuxhc2yXseuwGeHR6sbg932GYxnrwO3UDe9ciQ-Msu"
+      }
+    ]
   },
   {
     "id": "SUB_b16b8ebe9205478d8303079bab1c0e5b",
@@ -11643,32 +14128,22 @@ export const INITIAL_PRODUCTS = [
       {
         "name": "Tono 01",
         "hex": "#F4B4C2",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-91.jpg?v=1784143587"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-35-29.jpg?v=1784144825"
       },
       {
         "name": "Tono 02",
-        "hex": "#EB96AA",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-91.jpg?v=1784143587"
+        "hex": "#E58A82",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-35-30.jpg?v=1784144826"
       },
       {
         "name": "Tono 03",
-        "hex": "#D8758E",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-91.jpg?v=1784143587"
+        "hex": "#C35E7A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-35-31.jpg?v=1784144826"
       },
       {
         "name": "Tono 04",
-        "hex": "#CC6E68",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-91.jpg?v=1784143587"
-      },
-      {
-        "name": "Tono 05",
-        "hex": "#B2526B",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-91.jpg?v=1784143587"
-      },
-      {
-        "name": "Tono 06",
         "hex": "#9E4259",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-36-91.jpg?v=1784143587"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/LPRB-35-29.jpg?v=1784144825"
       }
     ],
     "description": "El clásico rubor de Engol que todas aman, ahora en versión petit , ideal para llevar en cualquier bolso o cosmetiquera. Un rubor en polvo matte, súper pigmentado y de textura aterciopelada, perfecto para dar color y frescura al rostro en segundos."
@@ -11683,7 +14158,29 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTpjhuXF0xT7OBX2dgCInk-sU0BJ-U8M9AYD4iJR5s4rAVyczg-",
-    "description": "Iluminador líquido de BBROSE: iluminador cremoso que aporta un brillo jugoso y natural en pómulos y puntos altos del rostro."
+    "description": "Iluminador líquido de BBROSE: iluminador cremoso que aporta un brillo jugoso y natural en pómulos y puntos altos del rostro.",
+    "shades": [
+      {
+        "name": "Tono 01 Perla",
+        "hex": "#F5ECE4",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTpjhuXF0xT7OBX2dgCInk-sU0BJ-U8M9AYD4iJR5s4rAVyczg-"
+      },
+      {
+        "name": "Tono 02 Champagne",
+        "hex": "#F1DFC2",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTpjhuXF0xT7OBX2dgCInk-sU0BJ-U8M9AYD4iJR5s4rAVyczg-"
+      },
+      {
+        "name": "Tono 03 Rosa Dorado",
+        "hex": "#E8BFB8",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTpjhuXF0xT7OBX2dgCInk-sU0BJ-U8M9AYD4iJR5s4rAVyczg-"
+      },
+      {
+        "name": "Tono 04 Dorado",
+        "hex": "#DFB77A",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTpjhuXF0xT7OBX2dgCInk-sU0BJ-U8M9AYD4iJR5s4rAVyczg-"
+      }
+    ]
   },
   {
     "id": "SUB_53cf3f13abb0418baaed4c0e7ca89ba2",
@@ -11719,7 +14216,39 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8-qedW6EcyuVOwoyVobkn_M7BJDOlZAlOKBSEijk8WNBGW039",
-    "description": "Tinta gelatina de MAGIC YOUR LIFE: producto facial pensado para perfeccionar, unificar y realzar tu maquillaje diario."
+    "description": "Tinta gelatina de MAGIC YOUR LIFE: producto facial pensado para perfeccionar, unificar y realzar tu maquillaje diario.",
+    "shades": [
+      {
+        "name": "Tono 01 Cereza",
+        "hex": "#BF2D42",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8-qedW6EcyuVOwoyVobkn_M7BJDOlZAlOKBSEijk8WNBGW039"
+      },
+      {
+        "name": "Tono 02 Fresa",
+        "hex": "#DB5B72",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8-qedW6EcyuVOwoyVobkn_M7BJDOlZAlOKBSEijk8WNBGW039"
+      },
+      {
+        "name": "Tono 03 Sandía",
+        "hex": "#E46D65",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8-qedW6EcyuVOwoyVobkn_M7BJDOlZAlOKBSEijk8WNBGW039"
+      },
+      {
+        "name": "Tono 04 Frambuesa",
+        "hex": "#A63044",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8-qedW6EcyuVOwoyVobkn_M7BJDOlZAlOKBSEijk8WNBGW039"
+      },
+      {
+        "name": "Tono 05 Coral",
+        "hex": "#EB8373",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8-qedW6EcyuVOwoyVobkn_M7BJDOlZAlOKBSEijk8WNBGW039"
+      },
+      {
+        "name": "Tono 06 Vino",
+        "hex": "#7E2640",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8-qedW6EcyuVOwoyVobkn_M7BJDOlZAlOKBSEijk8WNBGW039"
+      }
+    ]
   },
   {
     "id": "SUB_ebb5d1dcbf9647d6be7b7a912889fda7",
@@ -11760,7 +14289,29 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfUBqIu1r-xHORyl8JakLLrLaK-YNRlHrkiSrQGYtFQJaHEjyR",
-    "description": "Rubor black pink de KARITE: rubor de alta pigmentación y fácil difuminado que aporta frescura y color a tus mejillas. Opción práctica de Karité pensada para aportar buena cobertura y color duradero en tu maquillaje cotidiano."
+    "description": "Rubor black pink de KARITE: rubor de alta pigmentación y fácil difuminado que aporta frescura y color a tus mejillas. Opción práctica de Karité pensada para aportar buena cobertura y color duradero en tu maquillaje cotidiano.",
+    "shades": [
+      {
+        "name": "Tono 01 Rosa Bebé",
+        "hex": "#F4B4C2",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfUBqIu1r-xHORyl8JakLLrLaK-YNRlHrkiSrQGYtFQJaHEjyR"
+      },
+      {
+        "name": "Tono 02 Durazno",
+        "hex": "#EA9884",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfUBqIu1r-xHORyl8JakLLrLaK-YNRlHrkiSrQGYtFQJaHEjyR"
+      },
+      {
+        "name": "Tono 03 Coral",
+        "hex": "#E0756D",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfUBqIu1r-xHORyl8JakLLrLaK-YNRlHrkiSrQGYtFQJaHEjyR"
+      },
+      {
+        "name": "Tono 04 Palo de Rosa",
+        "hex": "#C67185",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfUBqIu1r-xHORyl8JakLLrLaK-YNRlHrkiSrQGYtFQJaHEjyR"
+      }
+    ]
   },
   {
     "id": "SUB_753209033184467dbaa31917d65c4bf8",
@@ -11772,7 +14323,29 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQUeRkyCrjHKaHLOb4ZJ3fxCT3WwfnP6NzkqRnl4FCcitPI3W-",
-    "description": "Iluminador líquido de HUDA BEAUTY: iluminador cremoso que aporta un brillo jugoso y natural en pómulos y puntos altos del rostro."
+    "description": "Iluminador líquido de HUDA BEAUTY: iluminador cremoso que aporta un brillo jugoso y natural en pómulos y puntos altos del rostro.",
+    "shades": [
+      {
+        "name": "Tono 01 Perla",
+        "hex": "#F5ECE4",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQUeRkyCrjHKaHLOb4ZJ3fxCT3WwfnP6NzkqRnl4FCcitPI3W-"
+      },
+      {
+        "name": "Tono 02 Champagne",
+        "hex": "#F1DFC2",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQUeRkyCrjHKaHLOb4ZJ3fxCT3WwfnP6NzkqRnl4FCcitPI3W-"
+      },
+      {
+        "name": "Tono 03 Rosa Dorado",
+        "hex": "#E8BFB8",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQUeRkyCrjHKaHLOb4ZJ3fxCT3WwfnP6NzkqRnl4FCcitPI3W-"
+      },
+      {
+        "name": "Tono 04 Dorado",
+        "hex": "#DFB77A",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQUeRkyCrjHKaHLOb4ZJ3fxCT3WwfnP6NzkqRnl4FCcitPI3W-"
+      }
+    ]
   },
   {
     "id": "SUB_13a6ed1539814853868e15b8437aa3a6",
@@ -11925,7 +14498,29 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/ES5057-shopify-main-display-v1.png?v=1796288400",
-    "description": "Polvo suelto de MOCMALLURE: polvo suelto ultraligero que sella la base, suaviza poros y controla el brillo facial. Diseño contemporáneo de Mocmallure pensado para ofrecer textura sedosa y buena fijación durante el día."
+    "description": "Polvo suelto de MOCMALLURE: polvo suelto ultraligero que sella la base, suaviza poros y controla el brillo facial. Diseño contemporáneo de Mocmallure pensado para ofrecer textura sedosa y buena fijación durante el día.",
+    "shades": [
+      {
+        "name": "Tono 01 Claro",
+        "hex": "#F3DCC6",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/ES5057-shopify-main-display-v1.png?v=1796288400"
+      },
+      {
+        "name": "Tono 02 Natural",
+        "hex": "#E2BA96",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/ES5057-shopify-main-display-v1.png?v=1796288400"
+      },
+      {
+        "name": "Tono 03 Beige",
+        "hex": "#CE9B72",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/ES5057-shopify-main-display-v1.png?v=1796288400"
+      },
+      {
+        "name": "Tono 04 Canela",
+        "hex": "#B0774D",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/ES5057-shopify-main-display-v1.png?v=1796288400"
+      }
+    ]
   },
   {
     "id": "SUB_458d86b660054daba431bbc3887c79cf",
@@ -11973,7 +14568,29 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://lolybeautyshop.com/cdn/shop/files/9728578101219_849a383e-5ef1-4d5a-8324-99f1c9afdc95.jpg?v=1776189503&width=1000",
-    "description": "Polvo suelto de FIX Y GO: polvo suelto ultraligero que sella la base, suaviza poros y controla el brillo facial."
+    "description": "Polvo suelto de FIX Y GO: polvo suelto ultraligero que sella la base, suaviza poros y controla el brillo facial.",
+    "shades": [
+      {
+        "name": "Tono 01 Claro",
+        "hex": "#F3DCC6",
+        "imageUrl": "https://lolybeautyshop.com/cdn/shop/files/9728578101219_849a383e-5ef1-4d5a-8324-99f1c9afdc95.jpg?v=1776189503&width=1000"
+      },
+      {
+        "name": "Tono 02 Natural",
+        "hex": "#E2BA96",
+        "imageUrl": "https://lolybeautyshop.com/cdn/shop/files/9728578101219_849a383e-5ef1-4d5a-8324-99f1c9afdc95.jpg?v=1776189503&width=1000"
+      },
+      {
+        "name": "Tono 03 Beige",
+        "hex": "#CE9B72",
+        "imageUrl": "https://lolybeautyshop.com/cdn/shop/files/9728578101219_849a383e-5ef1-4d5a-8324-99f1c9afdc95.jpg?v=1776189503&width=1000"
+      },
+      {
+        "name": "Tono 04 Canela",
+        "hex": "#B0774D",
+        "imageUrl": "https://lolybeautyshop.com/cdn/shop/files/9728578101219_849a383e-5ef1-4d5a-8324-99f1c9afdc95.jpg?v=1776189503&width=1000"
+      }
+    ]
   },
   {
     "id": "SUB_6c557a7c3945403eaf3f5a75a7becea8",
@@ -11985,7 +14602,29 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://kevincococolombia.com/wp-content/uploads/2026/02/5-20-324x324.jpg",
-    "description": "Kevin & coco iluminador compacto, perfecto para usar en cara o cuerpo, fácil de aplicar, te encantará sus hermosos colores! El iluminador en polvo Pet Planet es un adorable producto de maquillaje inspirado en animales, diseñado para brindar un brillo sutil y."
+    "description": "Kevin & coco iluminador compacto, perfecto para usar en cara o cuerpo, fácil de aplicar, te encantará sus hermosos colores! El iluminador en polvo Pet Planet es un adorable producto de maquillaje inspirado en animales, diseñado para brindar un brillo sutil y.",
+    "shades": [
+      {
+        "name": "Tono 01 Perla",
+        "hex": "#F5ECE4",
+        "imageUrl": "https://kevincococolombia.com/wp-content/uploads/2026/02/5-20-324x324.jpg"
+      },
+      {
+        "name": "Tono 02 Champagne",
+        "hex": "#F1DFC2",
+        "imageUrl": "https://kevincococolombia.com/wp-content/uploads/2026/02/5-20-324x324.jpg"
+      },
+      {
+        "name": "Tono 03 Rosa Dorado",
+        "hex": "#E8BFB8",
+        "imageUrl": "https://kevincococolombia.com/wp-content/uploads/2026/02/5-20-324x324.jpg"
+      },
+      {
+        "name": "Tono 04 Dorado",
+        "hex": "#DFB77A",
+        "imageUrl": "https://kevincococolombia.com/wp-content/uploads/2026/02/5-20-324x324.jpg"
+      }
+    ]
   },
   {
     "id": "SUB_ed9d09eaf6b74817ae5fed95d535df6f",
@@ -11999,19 +14638,29 @@ export const INITIAL_PRODUCTS = [
     "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/thumbnail.webp?v=1764023207",
     "shades": [
       {
-        "name": "Banana",
+        "name": "Cherry Blossom",
+        "hex": "#F1B2C2",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/640_db61c939-e787-4fa4-816f-b09a6b26c66a.webp?v=1764023512"
+      },
+      {
+        "name": "Poundcake",
+        "hex": "#E5BF9E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/s2881886-av-10202505281238568660700-zoom_2cac5ae1-5e63-4a6c-9d3d-52dafea6f6d6.webp?v=1764023512"
+      },
+      {
+        "name": "Banana Bread",
         "hex": "#F3DB8E",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/s2114064-av-41-zoom.webp?v=1764023197"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/s2739431-av-17-zoom.webp?v=1764023512"
       },
       {
-        "name": "Pound Cake 20G",
-        "hex": "#BD8459",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/s2114064-av-41-zoom.webp?v=1764023197"
+        "name": "Kunafa",
+        "hex": "#8E5634",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/640_db61c939-e787-4fa4-816f-b09a6b26c66a.webp?v=1764023512"
       },
       {
-        "name": "Cherry Blosson Cake 20G",
-        "hex": "#BF2D42",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/s2114064-av-41-zoom.webp?v=1764023197"
+        "name": "Peach Pie",
+        "hex": "#EB9576",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/s2881886-av-10202505281238568660700-zoom_2cac5ae1-5e63-4a6c-9d3d-52dafea6f6d6.webp?v=1764023512"
       }
     ],
     "description": "Polvo suelto de HUDA BEAUTY: polvo suelto ultraligero que sella la base, suaviza poros y controla el brillo facial."
@@ -12038,7 +14687,34 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://maquillajepormayorvalmar.com/wp-content/uploads/2026/05/IMG_3748-scaled.jpg",
-    "description": "Corrector pomo de KEVIN & COCO: cubre ojeras, rojeces e imperfecciones con textura ligera que se difumina sin acartonar. Estilo creativo de Kevin & Coco que combina diseños llamativos con fórmulas prácticas para looks versátiles."
+    "description": "Corrector pomo de KEVIN & COCO: cubre ojeras, rojeces e imperfecciones con textura ligera que se difumina sin acartonar. Estilo creativo de Kevin & Coco que combina diseños llamativos con fórmulas prácticas para looks versátiles.",
+    "shades": [
+      {
+        "name": "Tono 01 Porcelana",
+        "hex": "#F5E0CE",
+        "imageUrl": "https://maquillajepormayorvalmar.com/wp-content/uploads/2026/05/IMG_3748-scaled.jpg"
+      },
+      {
+        "name": "Tono 02 Claro",
+        "hex": "#E8C6A7",
+        "imageUrl": "https://maquillajepormayorvalmar.com/wp-content/uploads/2026/05/IMG_3748-scaled.jpg"
+      },
+      {
+        "name": "Tono 03 Natural",
+        "hex": "#D9AC84",
+        "imageUrl": "https://maquillajepormayorvalmar.com/wp-content/uploads/2026/05/IMG_3748-scaled.jpg"
+      },
+      {
+        "name": "Tono 04 Beige",
+        "hex": "#C48E63",
+        "imageUrl": "https://maquillajepormayorvalmar.com/wp-content/uploads/2026/05/IMG_3748-scaled.jpg"
+      },
+      {
+        "name": "Tono 05 Canela",
+        "hex": "#A46C44",
+        "imageUrl": "https://maquillajepormayorvalmar.com/wp-content/uploads/2026/05/IMG_3748-scaled.jpg"
+      }
+    ]
   },
   {
     "id": "SUB_529b273a9a324a7b853d418bbf6f6ccb",
@@ -12086,7 +14762,29 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/white-Photoroom_59.jpg?v=1758751349",
-    "description": "Polvo fijador de ELAYA: sella y refresca el maquillaje para que se mantenga intacto por más horas. Producto de Elaya diseñado con textura agradable y aplicación sencilla para complementar tu rutina diaria de belleza."
+    "description": "Polvo fijador de ELAYA: sella y refresca el maquillaje para que se mantenga intacto por más horas. Producto de Elaya diseñado con textura agradable y aplicación sencilla para complementar tu rutina diaria de belleza.",
+    "shades": [
+      {
+        "name": "Tono 01 Claro",
+        "hex": "#F3DCC6",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/white-Photoroom_59.jpg?v=1758751349"
+      },
+      {
+        "name": "Tono 02 Natural",
+        "hex": "#E2BA96",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/white-Photoroom_59.jpg?v=1758751349"
+      },
+      {
+        "name": "Tono 03 Beige",
+        "hex": "#CE9B72",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/white-Photoroom_59.jpg?v=1758751349"
+      },
+      {
+        "name": "Tono 04 Canela",
+        "hex": "#B0774D",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/white-Photoroom_59.jpg?v=1758751349"
+      }
+    ]
   },
   {
     "id": "SUB_fc02f005535b459db556b23081d92b8d",
@@ -12187,7 +14885,29 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-190.jpg?v=1784143951",
-    "description": "Polvo suelto ultrafino con subtono rosado , diseñado para revivir la piel y aportar luminosidad natural . El toque rosé ayuda a neutralizar el tono apagado o amarillento , dejando la piel con un aspecto más fresco, saludable y radiante sin añadir color visible."
+    "description": "Polvo suelto ultrafino con subtono rosado , diseñado para revivir la piel y aportar luminosidad natural . El toque rosé ayuda a neutralizar el tono apagado o amarillento , dejando la piel con un aspecto más fresco, saludable y radiante sin añadir color visible.",
+    "shades": [
+      {
+        "name": "Tono 01 Claro",
+        "hex": "#F3DCC6",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-190.jpg?v=1784143951"
+      },
+      {
+        "name": "Tono 02 Natural",
+        "hex": "#E2BA96",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-190.jpg?v=1784143951"
+      },
+      {
+        "name": "Tono 03 Beige",
+        "hex": "#CE9B72",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-190.jpg?v=1784143951"
+      },
+      {
+        "name": "Tono 04 Canela",
+        "hex": "#B0774D",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-190.jpg?v=1784143951"
+      }
+    ]
   },
   {
     "id": "SUB_45bd858bf3404544ba11f13898319edf",
@@ -12199,7 +14919,29 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://img.joomcdn.net/d22bbc24c7cf069abc6c182b4a69d3dd88c2539b_original.jpeg",
-    "description": "Rubor líquido de DUNUF: rubor de textura cremosa o líquida que se funde en la piel dejando un rubor natural y jugoso."
+    "description": "Rubor líquido de DUNUF: rubor de textura cremosa o líquida que se funde en la piel dejando un rubor natural y jugoso.",
+    "shades": [
+      {
+        "name": "Tono 01 Rosa Bebé",
+        "hex": "#F4B4C2",
+        "imageUrl": "https://img.joomcdn.net/d22bbc24c7cf069abc6c182b4a69d3dd88c2539b_original.jpeg"
+      },
+      {
+        "name": "Tono 02 Durazno",
+        "hex": "#EA9884",
+        "imageUrl": "https://img.joomcdn.net/d22bbc24c7cf069abc6c182b4a69d3dd88c2539b_original.jpeg"
+      },
+      {
+        "name": "Tono 03 Coral",
+        "hex": "#E0756D",
+        "imageUrl": "https://img.joomcdn.net/d22bbc24c7cf069abc6c182b4a69d3dd88c2539b_original.jpeg"
+      },
+      {
+        "name": "Tono 04 Palo de Rosa",
+        "hex": "#C67185",
+        "imageUrl": "https://img.joomcdn.net/d22bbc24c7cf069abc6c182b4a69d3dd88c2539b_original.jpeg"
+      }
+    ]
   },
   {
     "id": "SUB_41c6050a6af54206ba42648de8dfac96",
@@ -12371,42 +15113,32 @@ export const INITIAL_PRODUCTS = [
       {
         "name": "Tono 01",
         "hex": "#F5E0CE",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/Green-Beige-Pink-Illustrated-Mystery-Box-Instagram-Post-2025-05-09T003320.429.jpg?v=1784140898"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-51.jpg?v=1784142009"
       },
       {
         "name": "Tono 02",
-        "hex": "#EED1B7",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/Green-Beige-Pink-Illustrated-Mystery-Box-Instagram-Post-2025-05-09T003320.429.jpg?v=1784140898"
+        "hex": "#E5BF9E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/216-1-scaled.jpg?v=1784142010"
       },
       {
         "name": "Tono 03",
-        "hex": "#DAAC85",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/Green-Beige-Pink-Illustrated-Mystery-Box-Instagram-Post-2025-05-09T003320.429.jpg?v=1784140898"
+        "hex": "#CD996F",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-52.jpg?v=1784142009"
       },
       {
         "name": "Tono 04",
-        "hex": "#CD996F",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/Green-Beige-Pink-Illustrated-Mystery-Box-Instagram-Post-2025-05-09T003320.429.jpg?v=1784140898"
+        "hex": "#BD8459",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-51.jpg?v=1784142009"
       },
       {
         "name": "Tono 05",
-        "hex": "#BD8459",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/Green-Beige-Pink-Illustrated-Mystery-Box-Instagram-Post-2025-05-09T003320.429.jpg?v=1784140898"
+        "hex": "#8E5634",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/216-1-scaled.jpg?v=1784142010"
       },
       {
         "name": "Tono 06",
-        "hex": "#A86D45",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/Green-Beige-Pink-Illustrated-Mystery-Box-Instagram-Post-2025-05-09T003320.429.jpg?v=1784140898"
-      },
-      {
-        "name": "Tono 07",
-        "hex": "#6F3F24",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/Green-Beige-Pink-Illustrated-Mystery-Box-Instagram-Post-2025-05-09T003320.429.jpg?v=1784140898"
-      },
-      {
-        "name": "Tono 08",
         "hex": "#522D1A",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/Green-Beige-Pink-Illustrated-Mystery-Box-Instagram-Post-2025-05-09T003320.429.jpg?v=1784140898"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-52.jpg?v=1784142009"
       }
     ],
     "description": "Los correctores líquidos #1, amad@s por tod@s. Con 8 tonos diferentes para usos específicos:. Tono 01 Yellow: corrige las ojeras moradas o muy oscuras."
@@ -12420,8 +15152,30 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 7800,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMjVQmmKDRI-Y4w_ljmhjtutKJw7A-y-KTU7OvJfFEMXDdaxJq",
-    "description": "Iluminador e=mc de ENGOL: iluminador de partículas finas para resaltar pómulos, arco de la ceja y nariz con luz sutil. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/1-2-scaled.jpg?v=1784144879",
+    "description": "Iluminador e=mc de ENGOL: iluminador de partículas finas para resaltar pómulos, arco de la ceja y nariz con luz sutil. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día.",
+    "shades": [
+      {
+        "name": "Tono 01 Perla",
+        "hex": "#F5ECE4",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/1-2-scaled.jpg?v=1784144879"
+      },
+      {
+        "name": "Tono 02 Champagne",
+        "hex": "#F1DFC2",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/1-2-scaled.jpg?v=1784144879"
+      },
+      {
+        "name": "Tono 03 Rosa Dorado",
+        "hex": "#E8BFB8",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/1-2-scaled.jpg?v=1784144879"
+      },
+      {
+        "name": "Tono 04 Dorado",
+        "hex": "#DFB77A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/1-2-scaled.jpg?v=1784144879"
+      }
+    ]
   },
   {
     "id": "SUB_b04ae92950cb4e4e80c27a015ed79fc0",
@@ -12457,7 +15211,34 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGq14h8mB7YGNn0xsy7Md80_1atqkRjfoA9tYR6CBiq8soJ7X_",
-    "description": "Corrector pro colores de ENGOL: cubre ojeras, rojeces e imperfecciones con textura ligera que se difumina sin acartonar. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
+    "description": "Corrector pro colores de ENGOL: cubre ojeras, rojeces e imperfecciones con textura ligera que se difumina sin acartonar. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día.",
+    "shades": [
+      {
+        "name": "Tono 01 Porcelana",
+        "hex": "#F5E0CE",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGq14h8mB7YGNn0xsy7Md80_1atqkRjfoA9tYR6CBiq8soJ7X_"
+      },
+      {
+        "name": "Tono 02 Claro",
+        "hex": "#E8C6A7",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGq14h8mB7YGNn0xsy7Md80_1atqkRjfoA9tYR6CBiq8soJ7X_"
+      },
+      {
+        "name": "Tono 03 Natural",
+        "hex": "#D9AC84",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGq14h8mB7YGNn0xsy7Md80_1atqkRjfoA9tYR6CBiq8soJ7X_"
+      },
+      {
+        "name": "Tono 04 Beige",
+        "hex": "#C48E63",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGq14h8mB7YGNn0xsy7Md80_1atqkRjfoA9tYR6CBiq8soJ7X_"
+      },
+      {
+        "name": "Tono 05 Canela",
+        "hex": "#A46C44",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGq14h8mB7YGNn0xsy7Md80_1atqkRjfoA9tYR6CBiq8soJ7X_"
+      }
+    ]
   },
   {
     "id": "SUB_4296e8f3cbae4ac982a1301dc524409d",
@@ -12492,7 +15273,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 13000,
     "category": "accessories",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRVf5GGzNZc6lxZicq7tQ6kHnCyZnBYZm2rUd-BskXCvdPo5zLh",
+    "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/162205/STN-DY2298-1.jpg?v=638987389175770000",
     "description": "Maleta stitch de TRENDY: práctico accesorio para guardar, proteger y organizar tus productos de maquillaje. Diseño juvenil y versátil de Trendy pensado para lograr resultados rápidos, modernos y favorecedores en tu rutina."
   },
   {
@@ -12505,7 +15286,29 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/F42FA580-82CD-4066-966D-8C03EFF1504D.png?v=1785946434",
-    "description": "Sella, ilumina y perfecciona tu look. Eleva tu maquillaje con este polvo suelto de acabado mate y efecto iluminador sutil , ideal para sellar, perfeccionar e iluminar sin resecar."
+    "description": "Sella, ilumina y perfecciona tu look. Eleva tu maquillaje con este polvo suelto de acabado mate y efecto iluminador sutil , ideal para sellar, perfeccionar e iluminar sin resecar.",
+    "shades": [
+      {
+        "name": "Tono 01 Claro",
+        "hex": "#F3DCC6",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/F42FA580-82CD-4066-966D-8C03EFF1504D.png?v=1785946434"
+      },
+      {
+        "name": "Tono 02 Natural",
+        "hex": "#E2BA96",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/F42FA580-82CD-4066-966D-8C03EFF1504D.png?v=1785946434"
+      },
+      {
+        "name": "Tono 03 Beige",
+        "hex": "#CE9B72",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/F42FA580-82CD-4066-966D-8C03EFF1504D.png?v=1785946434"
+      },
+      {
+        "name": "Tono 04 Canela",
+        "hex": "#B0774D",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0778/3166/8018/files/F42FA580-82CD-4066-966D-8C03EFF1504D.png?v=1785946434"
+      }
+    ]
   },
   {
     "id": "SUB_8c733f49a7e0479f92e06130d5a442b5",
@@ -12517,7 +15320,39 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/Lac50214-1.jpg?v=1796121677",
-    "description": "Base de LA CATELRRA: base de maquillaje que unifica el tono del rostro con cobertura modulable y cómoda. Referencia de La Catelrra elaborada para complementar tu rutina con aplicación práctica y acabado favorecedor."
+    "description": "Base de LA CATELRRA: base de maquillaje que unifica el tono del rostro con cobertura modulable y cómoda. Referencia de La Catelrra elaborada para complementar tu rutina con aplicación práctica y acabado favorecedor.",
+    "shades": [
+      {
+        "name": "Tono 01 Claro",
+        "hex": "#F3DAC5",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/Lac50214-1.jpg?v=1796121677"
+      },
+      {
+        "name": "Tono 02 Natural",
+        "hex": "#E4BC99",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/Lac50214-1.jpg?v=1796121677"
+      },
+      {
+        "name": "Tono 03 Beige Medio",
+        "hex": "#D3A077",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/Lac50214-1.jpg?v=1796121677"
+      },
+      {
+        "name": "Tono 04 Canela",
+        "hex": "#B87E54",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/Lac50214-1.jpg?v=1796121677"
+      },
+      {
+        "name": "Tono 05 Trigueño",
+        "hex": "#98603B",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/Lac50214-1.jpg?v=1796121677"
+      },
+      {
+        "name": "Tono 06 Oscuro",
+        "hex": "#6E4026",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0797/2257/8220/files/Lac50214-1.jpg?v=1796121677"
+      }
+    ]
   },
   {
     "id": "SUB_dd5397579e8240bd80262413a6377117",
@@ -12588,7 +15423,34 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0803/1351/6262/files/CorrectorJumboTono2.5Elaya.jpg?v=1793288962",
-    "description": "Corrector jumbo de ELAYA: cubre ojeras, rojeces e imperfecciones con textura ligera que se difumina sin acartonar. Producto de Elaya diseñado con textura agradable y aplicación sencilla para complementar tu rutina diaria de belleza."
+    "description": "Corrector jumbo de ELAYA: cubre ojeras, rojeces e imperfecciones con textura ligera que se difumina sin acartonar. Producto de Elaya diseñado con textura agradable y aplicación sencilla para complementar tu rutina diaria de belleza.",
+    "shades": [
+      {
+        "name": "Tono 01 Porcelana",
+        "hex": "#F5E0CE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0803/1351/6262/files/CorrectorJumboTono2.5Elaya.jpg?v=1793288962"
+      },
+      {
+        "name": "Tono 02 Claro",
+        "hex": "#E8C6A7",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0803/1351/6262/files/CorrectorJumboTono2.5Elaya.jpg?v=1793288962"
+      },
+      {
+        "name": "Tono 03 Natural",
+        "hex": "#D9AC84",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0803/1351/6262/files/CorrectorJumboTono2.5Elaya.jpg?v=1793288962"
+      },
+      {
+        "name": "Tono 04 Beige",
+        "hex": "#C48E63",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0803/1351/6262/files/CorrectorJumboTono2.5Elaya.jpg?v=1793288962"
+      },
+      {
+        "name": "Tono 05 Canela",
+        "hex": "#A46C44",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0803/1351/6262/files/CorrectorJumboTono2.5Elaya.jpg?v=1793288962"
+      }
+    ]
   },
   {
     "id": "SUB_0ccc6527961949a7b096f5918fe8c949",
@@ -12738,7 +15600,29 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdTL5pBHdzK77nmS54L3NToRtxgFtH_8Aq2MFU4q_G8NfVB2Qz",
-    "description": "Rubor en barra de HUDAVIOJI: rubor de textura cremosa o líquida que se funde en la piel dejando un rubor natural y jugoso."
+    "description": "Rubor en barra de HUDAVIOJI: rubor de textura cremosa o líquida que se funde en la piel dejando un rubor natural y jugoso.",
+    "shades": [
+      {
+        "name": "Tono 01 Rosa Bebé",
+        "hex": "#F4B4C2",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdTL5pBHdzK77nmS54L3NToRtxgFtH_8Aq2MFU4q_G8NfVB2Qz"
+      },
+      {
+        "name": "Tono 02 Durazno",
+        "hex": "#EA9884",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdTL5pBHdzK77nmS54L3NToRtxgFtH_8Aq2MFU4q_G8NfVB2Qz"
+      },
+      {
+        "name": "Tono 03 Coral",
+        "hex": "#E0756D",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdTL5pBHdzK77nmS54L3NToRtxgFtH_8Aq2MFU4q_G8NfVB2Qz"
+      },
+      {
+        "name": "Tono 04 Palo de Rosa",
+        "hex": "#C67185",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdTL5pBHdzK77nmS54L3NToRtxgFtH_8Aq2MFU4q_G8NfVB2Qz"
+      }
+    ]
   },
   {
     "id": "SUB_d385c3879fa74a88a70484c7abc8448c",
@@ -12848,7 +15732,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 16000,
     "category": "eyes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDOliFk8FBYDMQZHFXCXP4olV0FZQPShp7_J9Fd7n-VRaM_pF5",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0417/0855/2343/files/160205-800-auto.webp?v=1756752602",
     "description": "Delineadores Urban de TRENDY: delineador de trazo fluido y pigmentación intensa para definir la mirada con precisión. Diseño juvenil y versátil de Trendy pensado para lograr resultados rápidos, modernos y favorecedores en tu rutina."
   },
   {
@@ -13075,7 +15959,39 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0979/0685/2024/files/Pagina-web-2-7_71da1808-2cae-4643-8635-ee0aea3fb5a5.png?v=1788327400",
-    "description": "Bloom me espejo (brillo hidratante)."
+    "description": "Bloom me espejo (brillo hidratante).",
+    "shades": [
+      {
+        "name": "Tono 01 Nude Rosado",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0979/0685/2024/files/Pagina-web-2-7_71da1808-2cae-4643-8635-ee0aea3fb5a5.png?v=1788327400"
+      },
+      {
+        "name": "Tono 02 Palo de Rosa",
+        "hex": "#C67E90",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0979/0685/2024/files/Pagina-web-2-7_71da1808-2cae-4643-8635-ee0aea3fb5a5.png?v=1788327400"
+      },
+      {
+        "name": "Tono 03 Durazno",
+        "hex": "#E59680",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0979/0685/2024/files/Pagina-web-2-7_71da1808-2cae-4643-8635-ee0aea3fb5a5.png?v=1788327400"
+      },
+      {
+        "name": "Tono 04 Rosa Intenso",
+        "hex": "#D85A82",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0979/0685/2024/files/Pagina-web-2-7_71da1808-2cae-4643-8635-ee0aea3fb5a5.png?v=1788327400"
+      },
+      {
+        "name": "Tono 05 Terracota",
+        "hex": "#B56358",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0979/0685/2024/files/Pagina-web-2-7_71da1808-2cae-4643-8635-ee0aea3fb5a5.png?v=1788327400"
+      },
+      {
+        "name": "Tono 06 Frambuesa",
+        "hex": "#9E314A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0979/0685/2024/files/Pagina-web-2-7_71da1808-2cae-4643-8635-ee0aea3fb5a5.png?v=1788327400"
+      }
+    ]
   },
   {
     "id": "SUB_eeed8e1b2765463abdab10b362f17d20",
@@ -13087,7 +16003,29 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCan9zO1Sk51wN_PnkirhUNzBfVwuSaAiJZ-_I28rh4bo2ta_K",
-    "description": "Rubores think de KEVIN & COCO: rubor de alta pigmentación y fácil difuminado que aporta frescura y color a tus mejillas. Estilo creativo de Kevin & Coco que combina diseños llamativos con fórmulas prácticas para looks versátiles."
+    "description": "Rubores think de KEVIN & COCO: rubor de alta pigmentación y fácil difuminado que aporta frescura y color a tus mejillas. Estilo creativo de Kevin & Coco que combina diseños llamativos con fórmulas prácticas para looks versátiles.",
+    "shades": [
+      {
+        "name": "Tono 01 Rosa Bebé",
+        "hex": "#F4B4C2",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCan9zO1Sk51wN_PnkirhUNzBfVwuSaAiJZ-_I28rh4bo2ta_K"
+      },
+      {
+        "name": "Tono 02 Durazno",
+        "hex": "#EA9884",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCan9zO1Sk51wN_PnkirhUNzBfVwuSaAiJZ-_I28rh4bo2ta_K"
+      },
+      {
+        "name": "Tono 03 Coral",
+        "hex": "#E0756D",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCan9zO1Sk51wN_PnkirhUNzBfVwuSaAiJZ-_I28rh4bo2ta_K"
+      },
+      {
+        "name": "Tono 04 Palo de Rosa",
+        "hex": "#C67185",
+        "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCan9zO1Sk51wN_PnkirhUNzBfVwuSaAiJZ-_I28rh4bo2ta_K"
+      }
+    ]
   },
   {
     "id": "SUB_3134f55d1a7742c6b84f107736a847f1",
@@ -13229,7 +16167,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 2400,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlQglZuKcmTNlomNMSwmdzbGo4Yu60w-tXqHKv6-s-Ju7suifz",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0945/3951/3988/files/6952154823452_02031b41-565e-4c3a-8a46-882cb19fb652.jpg?v=1794266793",
     "description": "Lip balm de MISS VANESSA: hidrata, suaviza y protege los labios secos para mantenerlos cómodos todo el día."
   },
   {
@@ -13275,12 +16213,12 @@ export const INITIAL_PRODUCTS = [
       {
         "name": "Tono 2",
         "hex": "#DB939D",
-        "imageUrl": "https://www.lolastore.co/wp-content/uploads/Captura-de-pantalla-2026-04-22-230450.png"
+        "imageUrl": "https://www.lolastore.co/wp-content/uploads/71309D56-F702-45C2-9229-43A1CB09DC21.jpeg"
       },
       {
         "name": "Tono 3",
         "hex": "#CF7C89",
-        "imageUrl": "https://www.lolastore.co/wp-content/uploads/Captura-de-pantalla-2026-04-22-230450.png"
+        "imageUrl": "https://www.lolastore.co/wp-content/uploads/F08CB0A4-47A4-44F7-97F2-785BF8C4C9A5.jpeg"
       },
       {
         "name": "Tono 4",
@@ -13290,12 +16228,12 @@ export const INITIAL_PRODUCTS = [
       {
         "name": "Tono 6",
         "hex": "#BA4454",
-        "imageUrl": "https://www.lolastore.co/wp-content/uploads/Captura-de-pantalla-2026-04-22-230450.png"
+        "imageUrl": "https://www.lolastore.co/wp-content/uploads/71309D56-F702-45C2-9229-43A1CB09DC21.jpeg"
       },
       {
         "name": "Tono 7",
         "hex": "#A63044",
-        "imageUrl": "https://www.lolastore.co/wp-content/uploads/Captura-de-pantalla-2026-04-22-230450.png"
+        "imageUrl": "https://www.lolastore.co/wp-content/uploads/F08CB0A4-47A4-44F7-97F2-785BF8C4C9A5.jpeg"
       },
       {
         "name": "Tono 8",
@@ -13305,12 +16243,12 @@ export const INITIAL_PRODUCTS = [
       {
         "name": "Tono 9",
         "hex": "#7C4B42",
-        "imageUrl": "https://www.lolastore.co/wp-content/uploads/Captura-de-pantalla-2026-04-22-230450.png"
+        "imageUrl": "https://www.lolastore.co/wp-content/uploads/71309D56-F702-45C2-9229-43A1CB09DC21.jpeg"
       },
       {
         "name": "Tono 10",
         "hex": "#D98574",
-        "imageUrl": "https://www.lolastore.co/wp-content/uploads/Captura-de-pantalla-2026-04-22-230450.png"
+        "imageUrl": "https://www.lolastore.co/wp-content/uploads/F08CB0A4-47A4-44F7-97F2-785BF8C4C9A5.jpeg"
       },
       {
         "name": "Tono 11",
@@ -13320,7 +16258,7 @@ export const INITIAL_PRODUCTS = [
       {
         "name": "Tono 12",
         "hex": "#B55B6E",
-        "imageUrl": "https://www.lolastore.co/wp-content/uploads/Captura-de-pantalla-2026-04-22-230450.png"
+        "imageUrl": "https://www.lolastore.co/wp-content/uploads/71309D56-F702-45C2-9229-43A1CB09DC21.jpeg"
       }
     ],
     "description": "Labial barra de ENGOL: labial cremoso de color vibrante que mantiene los labios suaves e hidratados. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
@@ -13468,7 +16406,39 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIEAy_Q3GvU0EIn-tF5yOVvqAl4Ej9t1Fj9MAACmEN4RDLHmYf",
-    "description": "Lápiz de labios cake de TRENDY: perfilador cremoso que define el contorno de los labios y prolonga la duración del labial. Diseño juvenil y versátil de Trendy pensado para lograr resultados rápidos, modernos y favorecedores en tu rutina."
+    "description": "Lápiz de labios cake de TRENDY: perfilador cremoso que define el contorno de los labios y prolonga la duración del labial. Diseño juvenil y versátil de Trendy pensado para lograr resultados rápidos, modernos y favorecedores en tu rutina.",
+    "shades": [
+      {
+        "name": "Tono 01 Nude",
+        "hex": "#CE9B8A",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIEAy_Q3GvU0EIn-tF5yOVvqAl4Ej9t1Fj9MAACmEN4RDLHmYf"
+      },
+      {
+        "name": "Tono 02 Palo de Rosa",
+        "hex": "#C67E90",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIEAy_Q3GvU0EIn-tF5yOVvqAl4Ej9t1Fj9MAACmEN4RDLHmYf"
+      },
+      {
+        "name": "Tono 03 Canela",
+        "hex": "#A5694F",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIEAy_Q3GvU0EIn-tF5yOVvqAl4Ej9t1Fj9MAACmEN4RDLHmYf"
+      },
+      {
+        "name": "Tono 04 Terracota",
+        "hex": "#9E5448",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIEAy_Q3GvU0EIn-tF5yOVvqAl4Ej9t1Fj9MAACmEN4RDLHmYf"
+      },
+      {
+        "name": "Tono 05 Rojo",
+        "hex": "#B8293D",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIEAy_Q3GvU0EIn-tF5yOVvqAl4Ej9t1Fj9MAACmEN4RDLHmYf"
+      },
+      {
+        "name": "Tono 06 Café",
+        "hex": "#6E4234",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIEAy_Q3GvU0EIn-tF5yOVvqAl4Ej9t1Fj9MAACmEN4RDLHmYf"
+      }
+    ]
   },
   {
     "id": "SUB_e1205a08d7b94d9babac1c3ddaf7f643",
@@ -13564,64 +16534,59 @@ export const INITIAL_PRODUCTS = [
     "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-324.jpg?v=1784146614",
     "shades": [
       {
-        "name": "Tono 13",
+        "name": "Tono 01",
         "hex": "#EBB4BE",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-322-1.jpg?v=1784146614"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/engol-ms-b220-01.jpg?v=1795768731"
       },
       {
-        "name": "Tono 14",
+        "name": "Tono 02",
         "hex": "#DB939D",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-322-1.jpg?v=1784146614"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/engol-ms-b220-02.jpg?v=1795768731"
       },
       {
-        "name": "Tono 15",
+        "name": "Tono 03",
         "hex": "#CF7C89",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-322-1.jpg?v=1784146614"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/engol-ms-b220-03.jpg?v=1795768731"
       },
       {
-        "name": "Tono 16",
+        "name": "Tono 04",
         "hex": "#C9636E",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-322-1.jpg?v=1784146614"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/engol-ms-b220-04.jpg?v=1795768731"
       },
       {
-        "name": "Tono 17",
+        "name": "Tono 05",
         "hex": "#BA4454",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-322-1.jpg?v=1784146614"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/engol-ms-b220-05.jpg?v=1795768731"
       },
       {
-        "name": "Tono 18",
+        "name": "Tono 06",
         "hex": "#A63044",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-322-1.jpg?v=1784146614"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/engol-ms-b220-06.jpg?v=1795768731"
       },
       {
-        "name": "Tono 19",
+        "name": "Tono 07",
         "hex": "#8B263F",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-325.jpg?v=1784146614"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/engol-ms-b220-07.jpg?v=1795768731"
       },
       {
-        "name": "Tono 20",
+        "name": "Tono 08",
         "hex": "#7C4B42",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-325.jpg?v=1784146614"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/engol-ms-b220-08.jpg?v=1795768731"
       },
       {
-        "name": "Tono 21",
+        "name": "Tono 09",
         "hex": "#D98574",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-325.jpg?v=1784146614"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/engol-ms-b220-09.jpg?v=1795768731"
       },
       {
-        "name": "Tono 22",
+        "name": "Tono 10",
         "hex": "#B55B6E",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-325.jpg?v=1784146614"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/engol-ms-b220-10.jpg?v=1795768731"
       },
       {
-        "name": "Tono 23",
-        "hex": "#D98574",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-325.jpg?v=1784146614"
-      },
-      {
-        "name": "Tono 24",
+        "name": "Tono 11",
         "hex": "#B55B6E",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-325.jpg?v=1784146614"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0665/4237/1012/files/engol-ms-b220-11.jpg?v=1795768731"
       }
     ],
     "description": "Nuestro clásico labial engol con formula 100% matte y textura aterciopelada, es el labial en barra más perfecto que ha existido. Disponible en 12 tonos que combinan a la perfección con tus labios."
@@ -13792,7 +16757,39 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSXYgsz4evHl5WCzsGg_MqP-MYlg2bbrFpsoJLoXDFTeRrWLRX",
-    "description": "Tinta berry de RUBY ROSE: tinta ligera de larga duración que tiñe los labios con un color natural y modulable con extracto de frutos rojos de acción antioxidante. Propuesta de Ruby Rose famosa por su gran pigmentación, buena adherencia y acabado duradero en climas exigentes."
+    "description": "Tinta berry de RUBY ROSE: tinta ligera de larga duración que tiñe los labios con un color natural y modulable con extracto de frutos rojos de acción antioxidante. Propuesta de Ruby Rose famosa por su gran pigmentación, buena adherencia y acabado duradero en climas exigentes.",
+    "shades": [
+      {
+        "name": "Tono 01 Cereza",
+        "hex": "#BF2D42",
+        "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSXYgsz4evHl5WCzsGg_MqP-MYlg2bbrFpsoJLoXDFTeRrWLRX"
+      },
+      {
+        "name": "Tono 02 Fresa",
+        "hex": "#DB5B72",
+        "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSXYgsz4evHl5WCzsGg_MqP-MYlg2bbrFpsoJLoXDFTeRrWLRX"
+      },
+      {
+        "name": "Tono 03 Sandía",
+        "hex": "#E46D65",
+        "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSXYgsz4evHl5WCzsGg_MqP-MYlg2bbrFpsoJLoXDFTeRrWLRX"
+      },
+      {
+        "name": "Tono 04 Frambuesa",
+        "hex": "#A63044",
+        "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSXYgsz4evHl5WCzsGg_MqP-MYlg2bbrFpsoJLoXDFTeRrWLRX"
+      },
+      {
+        "name": "Tono 05 Coral",
+        "hex": "#EB8373",
+        "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSXYgsz4evHl5WCzsGg_MqP-MYlg2bbrFpsoJLoXDFTeRrWLRX"
+      },
+      {
+        "name": "Tono 06 Vino",
+        "hex": "#7E2640",
+        "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSXYgsz4evHl5WCzsGg_MqP-MYlg2bbrFpsoJLoXDFTeRrWLRX"
+      }
+    ]
   },
   {
     "id": "SUB_81de7d04309f4907bbb242e319d63e91",
@@ -13849,7 +16846,7 @@ export const INITIAL_PRODUCTS = [
       {
         "name": "02 Medium Brown",
         "hex": "#C18B5E",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/Kit_de_cejas_01_1000_x_1000.jpg?v=1761058973"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0746/7404/5236/files/Kit_de_Cejas_02_1000_x_1000.jpg?v=1761058973"
       },
       {
         "name": "03 Dark Brown",
@@ -13981,7 +16978,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 10400,
     "category": "face",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbPp3mmrdCGOn3e6HqbTbpR_HnrhYJXvRFT5mgyQNrON4vM3WV",
+    "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/161957/STN-ID02-1.jpg?v=639166239882230000",
     "description": "Iluminadores x4 de DREAMS: iluminador de partículas finas para resaltar pómulos, arco de la ceja y nariz con luz sutil."
   },
   {
@@ -14018,7 +17015,29 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/162724/STN-ICT1971-1.jpg?v=639032305446670000",
-    "description": "Sombra Iluminador Cosmos Ref ICT1971 . El glow que tanto estaban esperando. ¡El Iluminador Cosmos de Trendy está de regreso! Un favorito que se hizo extrañar y vuelve para darle un toque de luz y color a tus looks de maquillaje."
+    "description": "Sombra Iluminador Cosmos Ref ICT1971 . El glow que tanto estaban esperando. ¡El Iluminador Cosmos de Trendy está de regreso! Un favorito que se hizo extrañar y vuelve para darle un toque de luz y color a tus looks de maquillaje.",
+    "shades": [
+      {
+        "name": "Tono 01 Perla",
+        "hex": "#F5ECE4",
+        "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/162724/STN-ICT1971-1.jpg?v=639032305446670000"
+      },
+      {
+        "name": "Tono 02 Champagne",
+        "hex": "#F1DFC2",
+        "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/162724/STN-ICT1971-1.jpg?v=639032305446670000"
+      },
+      {
+        "name": "Tono 03 Rosa Dorado",
+        "hex": "#E8BFB8",
+        "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/162724/STN-ICT1971-1.jpg?v=639032305446670000"
+      },
+      {
+        "name": "Tono 04 Dorado",
+        "hex": "#DFB77A",
+        "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/162724/STN-ICT1971-1.jpg?v=639032305446670000"
+      }
+    ]
   },
   {
     "id": "SUB_ad55e006153f47678a48e2465d232d4f",
@@ -14042,7 +17061,29 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/164319/STN-PSA2483-1.jpg?v=639246730426670000",
-    "description": "Polvo Suelto Arenita Bob Esponja Psa2483 . Sella tus productos cremosos y evita que la base o el corrector se muevan con el paso del tiempo."
+    "description": "Polvo Suelto Arenita Bob Esponja Psa2483 . Sella tus productos cremosos y evita que la base o el corrector se muevan con el paso del tiempo.",
+    "shades": [
+      {
+        "name": "Tono 01 Claro",
+        "hex": "#F3DCC6",
+        "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/164319/STN-PSA2483-1.jpg?v=639246730426670000"
+      },
+      {
+        "name": "Tono 02 Natural",
+        "hex": "#E2BA96",
+        "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/164319/STN-PSA2483-1.jpg?v=639246730426670000"
+      },
+      {
+        "name": "Tono 03 Beige",
+        "hex": "#CE9B72",
+        "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/164319/STN-PSA2483-1.jpg?v=639246730426670000"
+      },
+      {
+        "name": "Tono 04 Canela",
+        "hex": "#B0774D",
+        "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/164319/STN-PSA2483-1.jpg?v=639246730426670000"
+      }
+    ]
   },
   {
     "id": "SUB_04d59d35ede44f048f2b4aad2dc62394",
@@ -14078,7 +17119,39 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5j0jjKlsUPTihPXvhWTc6Whyy9XrcsxKwQQ&s",
-    "description": "Voluminizador bumper de TRENDY: brillo labial con efecto volumen que realza e hidrata los labios con acabado jugoso. Diseño juvenil y versátil de Trendy pensado para lograr resultados rápidos, modernos y favorecedores en tu rutina."
+    "description": "Voluminizador bumper de TRENDY: brillo labial con efecto volumen que realza e hidrata los labios con acabado jugoso. Diseño juvenil y versátil de Trendy pensado para lograr resultados rápidos, modernos y favorecedores en tu rutina.",
+    "shades": [
+      {
+        "name": "Tono 01 Nude Rosado",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5j0jjKlsUPTihPXvhWTc6Whyy9XrcsxKwQQ&s"
+      },
+      {
+        "name": "Tono 02 Palo de Rosa",
+        "hex": "#C67E90",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5j0jjKlsUPTihPXvhWTc6Whyy9XrcsxKwQQ&s"
+      },
+      {
+        "name": "Tono 03 Durazno",
+        "hex": "#E59680",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5j0jjKlsUPTihPXvhWTc6Whyy9XrcsxKwQQ&s"
+      },
+      {
+        "name": "Tono 04 Rosa Intenso",
+        "hex": "#D85A82",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5j0jjKlsUPTihPXvhWTc6Whyy9XrcsxKwQQ&s"
+      },
+      {
+        "name": "Tono 05 Terracota",
+        "hex": "#B56358",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5j0jjKlsUPTihPXvhWTc6Whyy9XrcsxKwQQ&s"
+      },
+      {
+        "name": "Tono 06 Frambuesa",
+        "hex": "#9E314A",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5j0jjKlsUPTihPXvhWTc6Whyy9XrcsxKwQQ&s"
+      }
+    ]
   },
   {
     "id": "SUB_312e647ea9b5488b85aa0b4e3b2e70fb",
@@ -14137,8 +17210,40 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 20000,
     "category": "lips",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR34ImrGs-lAvByTY1D05YgO2ywM1dbYK3BjMxP4P3gwWImavPy",
-    "description": "Gloss forever de TRENDY: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar. Diseño juvenil y versátil de Trendy pensado para lograr resultados rápidos, modernos y favorecedores en tu rutina."
+    "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/157820/STN-BFG1776-1.jpg?v=639117948190470000",
+    "description": "Gloss forever de TRENDY: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar. Diseño juvenil y versátil de Trendy pensado para lograr resultados rápidos, modernos y favorecedores en tu rutina.",
+    "shades": [
+      {
+        "name": "Tono 01 Nude Rosado",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/157820/STN-BFG1776-1.jpg?v=639117948190470000"
+      },
+      {
+        "name": "Tono 02 Palo de Rosa",
+        "hex": "#C67E90",
+        "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/157820/STN-BFG1776-1.jpg?v=639117948190470000"
+      },
+      {
+        "name": "Tono 03 Durazno",
+        "hex": "#E59680",
+        "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/157820/STN-BFG1776-1.jpg?v=639117948190470000"
+      },
+      {
+        "name": "Tono 04 Rosa Intenso",
+        "hex": "#D85A82",
+        "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/157820/STN-BFG1776-1.jpg?v=639117948190470000"
+      },
+      {
+        "name": "Tono 05 Terracota",
+        "hex": "#B56358",
+        "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/157820/STN-BFG1776-1.jpg?v=639117948190470000"
+      },
+      {
+        "name": "Tono 06 Frambuesa",
+        "hex": "#9E314A",
+        "imageUrl": "https://b2ctrendy.vteximg.com.br/arquivos/ids/157820/STN-BFG1776-1.jpg?v=639117948190470000"
+      }
+    ]
   },
   {
     "id": "SUB_bc5d46bf7ad44a71bd3343d81de970e7",
@@ -14254,7 +17359,29 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcShxkuZmv3g9Ih3AU2uFt4AZB1ucUxlXc-8_wW-wD7G_NHI7qFb",
-    "description": "Iluminador e=mc2 de ENGOL: iluminador de partículas finas para resaltar pómulos, arco de la ceja y nariz con luz sutil. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
+    "description": "Iluminador e=mc2 de ENGOL: iluminador de partículas finas para resaltar pómulos, arco de la ceja y nariz con luz sutil. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día.",
+    "shades": [
+      {
+        "name": "Tono 01 Perla",
+        "hex": "#F5ECE4",
+        "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcShxkuZmv3g9Ih3AU2uFt4AZB1ucUxlXc-8_wW-wD7G_NHI7qFb"
+      },
+      {
+        "name": "Tono 02 Champagne",
+        "hex": "#F1DFC2",
+        "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcShxkuZmv3g9Ih3AU2uFt4AZB1ucUxlXc-8_wW-wD7G_NHI7qFb"
+      },
+      {
+        "name": "Tono 03 Rosa Dorado",
+        "hex": "#E8BFB8",
+        "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcShxkuZmv3g9Ih3AU2uFt4AZB1ucUxlXc-8_wW-wD7G_NHI7qFb"
+      },
+      {
+        "name": "Tono 04 Dorado",
+        "hex": "#DFB77A",
+        "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcShxkuZmv3g9Ih3AU2uFt4AZB1ucUxlXc-8_wW-wD7G_NHI7qFb"
+      }
+    ]
   },
   {
     "id": "SUB_ab099baadef948b4b8c054c164b64b4f",
@@ -14277,7 +17404,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 13700,
     "category": "palettes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIlivdv3x3H1r7iJjSW4ZPH__zyQGXW3PcJw&s",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/zkl3jfgg.png?v=1765213950",
     "description": "Sombras libro de ENGOL: paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
@@ -14289,7 +17416,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 25000,
     "category": "palettes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTONs2c5IChDPaDciEyzNPhVp8QaaHIxr8Au2m1w4h6Uc-0ThJx",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/zkl3jfgg.png?v=1765213950",
     "description": "Sombra libro de ENGOL: paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
@@ -14301,7 +17428,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 13700,
     "category": "palettes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRc_jDiMcaV88PBShkEYyhIhiwSAb3eZ7Ez3yuqDTbC7V5WYwS7",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/zkl3jfgg.png?v=1765213950",
     "description": "Sombras libro de ENGOL: paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
@@ -14462,62 +17589,32 @@ export const INITIAL_PRODUCTS = [
       {
         "name": "Tono 01",
         "hex": "#EBB4BE",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-461-scaled.jpg?v=1784143205"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/gtt-84.jpg?v=1785865662"
       },
       {
         "name": "Tono 02",
-        "hex": "#DB939D",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-461-scaled.jpg?v=1784143205"
+        "hex": "#CF7C89",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/gtt-84a.jpg?v=1785865721"
       },
       {
         "name": "Tono 03",
-        "hex": "#CF7C89",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-461-scaled.jpg?v=1784143205"
+        "hex": "#BA4454",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/gtt-84tns.jpg?v=1785865840"
       },
       {
         "name": "Tono 04",
-        "hex": "#C9636E",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-461-scaled.jpg?v=1784143205"
+        "hex": "#A63044",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/gtt-84.jpg?v=1785865662"
       },
       {
         "name": "Tono 05",
-        "hex": "#BA4454",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-461-scaled.jpg?v=1784143205"
+        "hex": "#7C4B42",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/gtt-84a.jpg?v=1785865721"
       },
       {
         "name": "Tono 06",
-        "hex": "#A63044",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-461-scaled.jpg?v=1784143205"
-      },
-      {
-        "name": "Tono 07",
-        "hex": "#8B263F",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-460-scaled.jpg?v=1784143205"
-      },
-      {
-        "name": "Tono 08",
-        "hex": "#7C4B42",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-460-scaled.jpg?v=1784143205"
-      },
-      {
-        "name": "Tono 09",
-        "hex": "#D98574",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-460-scaled.jpg?v=1784143205"
-      },
-      {
-        "name": "Tono 10",
         "hex": "#B55B6E",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-460-scaled.jpg?v=1784143205"
-      },
-      {
-        "name": "Tono 11",
-        "hex": "#D98574",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-460-scaled.jpg?v=1784143205"
-      },
-      {
-        "name": "Tono 12",
-        "hex": "#B55B6E",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/glow-460-scaled.jpg?v=1784143205"
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0751/0127/4304/files/gtt-84tns.jpg?v=1785865840"
       }
     ],
     "description": "La dosis de formula Matte perfecta para tus labios. ¿Por qué lo necesitas? Estabas en busca de un labial que no se corre. este labial liquido fue diseñado especialmente para ti."
@@ -14531,7 +17628,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 13700,
     "category": "palettes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8KMbIkbLMZQaVeAHcoGkafeWb3Z7eqqJ5pQ&s",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/zkl3jfgg.png?v=1765213950",
     "description": "Sombras libro de ENGOL: paleta de sombras con tonos pigmentados y fáciles de difuminar para crear looks de día o noche. Propuesta de Engol Collections que combina practicidad, pigmentación llamativa y una relación calidad-precio ideal para el día a día."
   },
   {
@@ -15045,7 +18142,39 @@ export const INITIAL_PRODUCTS = [
     "category": "lips",
     "outOfStock": false,
     "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqqqExZeipiAuo1JbbwCQ864bpbaE_jD7EWZ--C2sP2U6izr6NtVztcNsZLPM",
-    "description": "Gloss labial: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar."
+    "description": "Gloss labial: brillo labial de textura cómoda que aporta luminosidad y color jugoso sin resecar.",
+    "shades": [
+      {
+        "name": "Tono 01 Nude Rosado",
+        "hex": "#EBB4BE",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqqqExZeipiAuo1JbbwCQ864bpbaE_jD7EWZ--C2sP2U6izr6NtVztcNsZLPM"
+      },
+      {
+        "name": "Tono 02 Palo de Rosa",
+        "hex": "#C67E90",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqqqExZeipiAuo1JbbwCQ864bpbaE_jD7EWZ--C2sP2U6izr6NtVztcNsZLPM"
+      },
+      {
+        "name": "Tono 03 Durazno",
+        "hex": "#E59680",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqqqExZeipiAuo1JbbwCQ864bpbaE_jD7EWZ--C2sP2U6izr6NtVztcNsZLPM"
+      },
+      {
+        "name": "Tono 04 Rosa Intenso",
+        "hex": "#D85A82",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqqqExZeipiAuo1JbbwCQ864bpbaE_jD7EWZ--C2sP2U6izr6NtVztcNsZLPM"
+      },
+      {
+        "name": "Tono 05 Terracota",
+        "hex": "#B56358",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqqqExZeipiAuo1JbbwCQ864bpbaE_jD7EWZ--C2sP2U6izr6NtVztcNsZLPM"
+      },
+      {
+        "name": "Tono 06 Frambuesa",
+        "hex": "#9E314A",
+        "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqqqExZeipiAuo1JbbwCQ864bpbaE_jD7EWZ--C2sP2U6izr6NtVztcNsZLPM"
+      }
+    ]
   },
   {
     "id": "SUB_c7500f8a521a4a51b1bde2254987a602",
@@ -15068,7 +18197,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 18400,
     "category": "eyes",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdF3GP-LrfcPEl9a0KwcxYbz6KC5lTMMgfNWxEWprDCjokugbf",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0606/4010/0413/files/Capturadepantalla2025-11-09145022.png?v=1762799312",
     "description": "Pestañina magenta de RUBY ROSE: pestañina de color vibrante que alarga y da un toque creativo a tu mirada. Propuesta de Ruby Rose famosa por su gran pigmentación, buena adherencia y acabado duradero en climas exigentes."
   },
   {
@@ -15156,7 +18285,34 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/CorrectorHZExtraCuteenfondoluminoso.png?v=1796053276",
-    "description": "Corrector de HI ZIS: cubre ojeras, rojeces e imperfecciones con textura ligera que se difumina sin acartonar. Línea moderna de Hi Zis que destaca por sus empaques funcionales y fórmulas ligeras fáciles de trabajar."
+    "description": "Corrector de HI ZIS: cubre ojeras, rojeces e imperfecciones con textura ligera que se difumina sin acartonar. Línea moderna de Hi Zis que destaca por sus empaques funcionales y fórmulas ligeras fáciles de trabajar.",
+    "shades": [
+      {
+        "name": "Tono 01 Porcelana",
+        "hex": "#F5E0CE",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/CorrectorHZExtraCuteenfondoluminoso.png?v=1796053276"
+      },
+      {
+        "name": "Tono 02 Claro",
+        "hex": "#E8C6A7",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/CorrectorHZExtraCuteenfondoluminoso.png?v=1796053276"
+      },
+      {
+        "name": "Tono 03 Natural",
+        "hex": "#D9AC84",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/CorrectorHZExtraCuteenfondoluminoso.png?v=1796053276"
+      },
+      {
+        "name": "Tono 04 Beige",
+        "hex": "#C48E63",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/CorrectorHZExtraCuteenfondoluminoso.png?v=1796053276"
+      },
+      {
+        "name": "Tono 05 Canela",
+        "hex": "#A46C44",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/CorrectorHZExtraCuteenfondoluminoso.png?v=1796053276"
+      }
+    ]
   },
   {
     "id": "SUB_9013bf7279024aa396c6e46d7c9155a4",
@@ -15168,7 +18324,29 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/CatalogodeiluminadoresHIZIS.png?v=1792615342",
-    "description": "El iluminador Babe de Hi Zis en tono Soft Pink es un iluminador compacto de alta pigmentación que aporta un brillo rosado suave a los puntos altos del rostro."
+    "description": "El iluminador Babe de Hi Zis en tono Soft Pink es un iluminador compacto de alta pigmentación que aporta un brillo rosado suave a los puntos altos del rostro.",
+    "shades": [
+      {
+        "name": "Tono 01 Perla",
+        "hex": "#F5ECE4",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/CatalogodeiluminadoresHIZIS.png?v=1792615342"
+      },
+      {
+        "name": "Tono 02 Champagne",
+        "hex": "#F1DFC2",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/CatalogodeiluminadoresHIZIS.png?v=1792615342"
+      },
+      {
+        "name": "Tono 03 Rosa Dorado",
+        "hex": "#E8BFB8",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/CatalogodeiluminadoresHIZIS.png?v=1792615342"
+      },
+      {
+        "name": "Tono 04 Dorado",
+        "hex": "#DFB77A",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/CatalogodeiluminadoresHIZIS.png?v=1792615342"
+      }
+    ]
   },
   {
     "id": "SUB_353465f195344c7bab2f02e69fd2b388",
@@ -15204,7 +18382,29 @@ export const INITIAL_PRODUCTS = [
     "category": "face",
     "outOfStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/Productosalineadosenestudioblanco-4.png?v=1796663646",
-    "description": "Rubor en polvo de HI ZIS: sella el maquillaje y controla el brillo para un acabado suave y parejo. Línea moderna de Hi Zis que destaca por sus empaques funcionales y fórmulas ligeras fáciles de trabajar."
+    "description": "Rubor en polvo de HI ZIS: sella el maquillaje y controla el brillo para un acabado suave y parejo. Línea moderna de Hi Zis que destaca por sus empaques funcionales y fórmulas ligeras fáciles de trabajar.",
+    "shades": [
+      {
+        "name": "Tono 01 Rosa Bebé",
+        "hex": "#F4B4C2",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/Productosalineadosenestudioblanco-4.png?v=1796663646"
+      },
+      {
+        "name": "Tono 02 Durazno",
+        "hex": "#EA9884",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/Productosalineadosenestudioblanco-4.png?v=1796663646"
+      },
+      {
+        "name": "Tono 03 Coral",
+        "hex": "#E0756D",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/Productosalineadosenestudioblanco-4.png?v=1796663646"
+      },
+      {
+        "name": "Tono 04 Palo de Rosa",
+        "hex": "#C67185",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0859/3542/3797/files/Productosalineadosenestudioblanco-4.png?v=1796663646"
+      }
+    ]
   },
   {
     "id": "SUB_6d65bc9c56f74fadad493402f52feebc",
@@ -15266,24 +18466,19 @@ export const INITIAL_PRODUCTS = [
     "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/01/9b654203-0de2-4e13-9075-974b638f.png",
     "shades": [
       {
-        "name": "Tono Shine Sis Blue Hizis",
-        "hex": "#4C8EC4",
-        "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/01/9b654203-0de2-4e13-9075-974b638f.png"
+        "name": "Tono 1 - Traslucido Blanco",
+        "hex": "#F9F8F6",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0630/7833/4537/files/TONO_1_b63e1bbc-08d9-47fc-b4d5-e477b6b57790.webp?v=1764258061"
       },
       {
-        "name": "Tono Soft Pink Hizis",
-        "hex": "#F1B2C2",
-        "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/01/9b654203-0de2-4e13-9075-974b638f.png"
+        "name": "Tono 2 -Banana",
+        "hex": "#F3DB8E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0630/7833/4537/files/TONO_2_143d4525-6932-45c1-9b1b-105dc2ba0e6b.webp?v=1764258061"
       },
       {
-        "name": "Tono Soul Made Hizis",
-        "hex": "#A86D45",
-        "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/01/9b654203-0de2-4e13-9075-974b638f.png"
-      },
-      {
-        "name": "Tono Twins Nude Hizis",
-        "hex": "#D7AB86",
-        "imageUrl": "https://pintabonita.com/wp-content/uploads/2026/01/9b654203-0de2-4e13-9075-974b638f.png"
+        "name": "Tono 3 - Medio",
+        "hex": "#C18B5E",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0630/7833/4537/files/TONO_3_21d77079-1105-40d6-bbea-19131dc75899.webp?v=1764258061"
       }
     ],
     "description": "Polvos ultrafinos que sellan el maquillaje dejando un acabado mate y aterciopelado . Ayudan a controlar el brillo , prolongar la duración del maquillaje y mantener una piel suave y fresca durante todo el día."
@@ -15333,7 +18528,7 @@ export const INITIAL_PRODUCTS = [
     "wholesalePrice": 14300,
     "category": "accessories",
     "outOfStock": false,
-    "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8oc3U5dtAQmuoXKtIPD8LPxdu-dtvbSGBSL_5GPzs6vE_Tdez",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0979/0685/2024/files/Pagina-web-2-2026-04-16T163054.311.png?v=1788327184",
     "description": "Cosmetiquera de HI ZIS: práctico accesorio para guardar, proteger y organizar tus productos de maquillaje. Línea moderna de Hi Zis que destaca por sus empaques funcionales y fórmulas ligeras fáciles de trabajar."
   },
   {

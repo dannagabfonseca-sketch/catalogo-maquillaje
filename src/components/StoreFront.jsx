@@ -303,16 +303,39 @@ export default function StoreFront({
         key={product.id}
         className={`product-card ${product.outOfStock ? 'out-of-stock' : ''}`}
       >
-        <div className="card-media" onClick={() => setQuickViewItem(product)}>
+        <div
+          className="card-media"
+          onClick={() => setQuickViewItem(product)}
+          style={activeShade ? { borderBottom: `2.5px solid ${activeShade.hex || 'var(--primary)'}` } : undefined}
+        >
           <img
+            key={`${product.id}-${activeShadeIdx}-${activeImageSrc}`}
             src={activeImageSrc}
             alt={activeShade ? `${product.name} - ${activeShade.name}` : product.name}
             loading="lazy"
+            className="shade-fade-img"
+            onError={(e) => {
+              const fallback = product.imageUrl && product.imageUrl !== activeImageSrc
+                ? product.imageUrl
+                : (catMeta?.img || '/images/hero.jpg');
+              if (e.currentTarget.src !== fallback) {
+                e.currentTarget.src = fallback;
+              }
+            }}
           />
           {product.outOfStock ? (
             <span className="card-badge-out">Agotado</span>
           ) : (
             <span className="card-badge-cat">{catMeta?.label}</span>
+          )}
+          {activeShade && (
+            <div className="card-shade-pill-overlay">
+              <span
+                className="swatch-dot-mini"
+                style={{ backgroundColor: activeShade.hex || '#c48b9f' }}
+              />
+              <span>{activeShade.name}</span>
+            </div>
           )}
           <button
             className={`card-fav-btn ${isFav ? 'is-fav' : ''}`}
